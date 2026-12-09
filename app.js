@@ -107,7 +107,7 @@ async function boot() {
   if (local && local.data) { S = normalise(local.data); REV = local.rev || 0; DIRTY = !!local.dirty; } else S = normalise(shipped);
   try { const lr = await fetch('learning.json'); if (lr.ok) LEARN = await lr.json(); } catch (e) { }
   render(); fitMapBox(); initMap(); setTimeout(fitMapBox, 300);
-  if (PREVIEW) { setStatus('warn', 'Preview · changes stay on this device'); }
+  if (PREVIEW) { setStatus('warn', 'Preview'); $('#savestate').title = 'Preview copy: changes stay on this device and are never saved to your real map'; }
   else if (localStorage.getItem(LS.key)) await pull(true);
   else { setStatus('warn', L('offline')); if (!localStorage.getItem(LS.skip)) askUnlock(); }
   addEventListener('online', () => DIRTY ? schedulePush(200) : pull());
