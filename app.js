@@ -11,6 +11,7 @@ let S = null;               // the whole editable document
 let REV = 0, DIRTY = false; // server revision this copy is based on; unsynced local edits?
 const U = { tab: (matchMedia('(max-width:820px)').matches ? 'map' : 'list'), towns: new Set(), cats: new Set(), q: '', tq: '', editing: false, globe: false, sel: null, connectFrom: null };
 let map = null, mapReady = false, popup = null;
+let LEARN = { slots: [], types: {} }; const LEARN_OPEN = new Set();
 const device = localStorage.getItem(LS.dev) || (() => { const d = (mobile() ? 'phone-' : 'computer-') + uid(); localStorage.setItem(LS.dev, d); return d; })();
 
 /* ---------------- helpers on data ---------------- */
@@ -98,6 +99,7 @@ async function boot() {
   try { shipped = await (await fetch('data.json', { cache: 'no-store' })).json(); } catch (e) { }
   const local = JSON.parse(localStorage.getItem(LS.local) || 'null');
   if (local && local.data) { S = normalise(local.data); REV = local.rev || 0; DIRTY = !!local.dirty; } else S = normalise(shipped);
+  try { const lr = await fetch('learning.json'); if (lr.ok) LEARN = await lr.json(); } catch (e) { }
   render(); fitMapBox(); initMap(); setTimeout(fitMapBox, 300);
   if (localStorage.getItem(LS.key)) await pull(true);
   else { setStatus('warn', L('offline')); if (!localStorage.getItem(LS.skip)) askUnlock(); }
@@ -137,8 +139,8 @@ function bizCard(b) {
   const i = S.businesses.indexOf(b), c = cat(b.cat), P = `businesses.${i}`;
   const links = linksOf(b.id);
   const dir = 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(b.name + ', ' + b.address);
-  return `<article class="card ${U.sel === b.id ? 'sel' : ''}" style="--c:${c.color}" data-id="${esc(b.id)}">
-    <h3 data-path="${P}.name">${esc(b.name)}</h3>
+  return `<article class="card ${U.sel === b.id ? 'sel' : ''}" style="--c:${c.color}" data-id="${esc(b.id)}" data-lkey="biz:${esc(b.id)}">
+    <div class="card-top"><h3 data-path="${P}.name">${esc(b.name)}</h3>${listenBtn('biz:' + b.id, 'Listen: ' + b.name)}</div>
     <div class="meta"><span data-path="${P}.sub">${esc(b.sub)}</span> · ${esc(c.name)} · ${esc(b.town)}</div>
     <p class="note" data-path="${P}.note">${esc(b.note)}</p>
     <div class="addr" data-path="${P}.address">${esc(b.address)}</div>
@@ -159,11 +161,56 @@ function bizCard(b) {
     ${links.length ? `<ul class="links">${links.map(l => { const o = bizBy(l.a === b.id ? l.b : l.a); const li = S.connections.indexOf(l); return `<li>↔ <b>${esc(o ? o.name : '?')}</b> <span data-path="connections.${li}.note">${esc(l.note || '')}</span><button class="x" title="Remove connection" data-act="dellink" data-link="${esc(l.id)}">×</button></li>`; }).join('')}</ul>` : ''}
   </article>`;
 }
+function listenBtn(key, label, cls = '') {
+  return `<button type="button" class="listen ${cls}" data-listen="${esc(key)}" aria-label="${esc(label)}" title="${esc(label)}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5H4Z"/><path d="M15.5 9a4 4 0 0 1 0 6M18 6.5a7.5 7.5 0 0 1 0 11"/></svg></button>`;
+}
+function learnSlotText(cid, sid) {
+  const t = LEARN.types && LEARN.types[cid] && LEARN.types[cid][sid];
+  if (Array.isArray(t)) return t.filter(Boolean);
+  return t && String(t).trim() ? [String(t).trim()] : [];
+}
+function learnBlock(c) {
+  const slots = LEARN.slots || [];
+  const body = slots.map(sl => {
+    const txt = learnSlotText(c.id, sl.id);
+    const content = !txt.length ? `<p class="ph">${esc(LEARN.placeholder || 'Research coming from Friday')}</p>`
+      : txt.length === 1 ? `<p>${esc(txt[0])}</p>` : `<ul>${txt.map(x => `<li>${esc(x)}</li>`).join('')}</ul>`;
+    return `<section class="lslot" data-lkey="learn:${esc(c.id)}:${esc(sl.id)}">
+      <div class="lslot-h"><h4 class="lslot-t">${esc(sl.title)}</h4>${listenBtn(`learn:${c.id}:${sl.id}`, 'Listen: ' + sl.title)}</div>
+      <div class="lslot-b">${content}</div></section>`;
+  }).join('');
+  const n = S.businesses.filter(b => b.cat === c.id).length;
+  return `<details class="learn" data-learn="${esc(c.id)}" ${LEARN_OPEN.has(c.id) ? 'open' : ''}>
+    <summary><span class="learn-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5v-15Z"/><path d="M4 20.5A2.5 2.5 0 0 1 6.5 18H20v3H6.5"/></svg></span><span class="learn-l">Learn about this type</span><span class="learn-n">${slots.length} short sections</span><span class="chev" aria-hidden="true"></span></summary>
+    <div class="learn-body">
+      ${body}
+    </div></details>`;
+}
+function typeGroup(c, ci, list) {
+  return `<section class="tgroup" style="--c:${c.color}" data-type="${esc(c.id)}">
+    <header class="tg-head">
+      <i class="tg-dot" aria-hidden="true"></i>
+      <h2 class="tg-name"><span data-path="categories.${ci}.name">${esc(c.name)}</span></h2>
+      <span class="tg-n">${list.length}</span>
+      <button type="button" class="playall sm" data-playall="${esc(c.id)}" aria-label="Play all learning for ${esc(c.name)}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5v14l12-7L7 5Z"/></svg><span>Play all</span></button>
+    </header>
+    ${learnBlock(c)}
+    <div class="tg-list">${list.map(bizCard).join('')}</div>
+  </section>`;
+}
 function renderList() {
   const v = visible();
-  $('#pane-list').innerHTML = `<div class="editbar">Editing: tap any text to change it. The little ✎ on a button renames it. Everything saves by itself.</div>
-    <div class="row" style="margin-bottom:10px"><button class="btn" data-act="addbiz"><span data-label="addBiz">${esc(L('addBiz'))}</span></button></div>` +
-    (v.length ? v.map(bizCard).join('') : `<div class="empty">No businesses match these filters.</div>`);
+  const groups = S.categories.map((c, i) => [c, i, v.filter(b => b.cat === c.id)]).filter(([, , l]) => l.length);
+  const known = new Set(S.categories.map(c => c.id));
+  const other = v.filter(b => !known.has(b.cat));
+  let html = `<div class="editbar">Editing: tap any text to change it. The little ✎ on a button renames it. Everything saves by itself.</div>
+    <div class="row listbar"><button class="btn" data-act="addbiz"><span data-label="addBiz">${esc(L('addBiz'))}</span></button></div>`;
+  html += groups.map(([c, i, l]) => typeGroup(c, i, l)).join('');
+  if (other.length) html += `<section class="tgroup" data-type="__other"><header class="tg-head"><i class="tg-dot"></i><h2 class="tg-name">Other</h2><span class="tg-n">${other.length}</span></header><div class="tg-list">${other.map(bizCard).join('')}</div></section>`;
+  if (!v.length) html += `<div class="empty">No businesses match these filters.</div>`;
+  const pane = $('#pane-list'); const st = pane.scrollTop;
+  pane.innerHTML = html; pane.scrollTop = st;
+  $$('.learn', pane).forEach(d => d.addEventListener('toggle', () => { d.open ? LEARN_OPEN.add(d.dataset.learn) : LEARN_OPEN.delete(d.dataset.learn); }));
 }
 function bulletList(path, arr) {
   return `<ul>${(arr || []).map((t, j) => `<li class="bl"><span data-path="${path}.${j}">${esc(t)}</span><button class="del ed" title="Delete point" data-act="delbullet" data-path2="${path}" data-j="${j}">×</button></li>`).join('')}
@@ -177,10 +224,10 @@ function renderAbout() {
     <div class="row"><button class="mini" data-act="filtercat" data-cat="${esc(c.id)}">Show these</button><button class="mini ed" data-act="editcat" data-cat="${esc(c.id)}">Colour, group or delete…</button></div></div>`).join('');
   $('#pane-about').innerHTML = `<div class="about">
     <p class="line" data-path="meta.line">${esc(m.line)}</p>
-    <h2 data-path="meta.insightTitle">${esc(m.insightTitle)}</h2>${bulletList('meta.insight', m.insight)}
-    <h2 data-path="meta.goalTitle">${esc(m.goalTitle)}</h2>${bulletList('meta.goal', m.goal)}
-    <h2 data-path="meta.productsTitle">${esc(m.productsTitle)}</h2>${group('Products')}
-    <h2 data-path="meta.servicesTitle">${esc(m.servicesTitle)}</h2>${group('Services')}
+    <section class="asec" data-lkey="about:insight"><div class="asec-h"><h2 data-path="meta.insightTitle">${esc(m.insightTitle)}</h2>${listenBtn('about:insight', 'Listen: ' + m.insightTitle)}</div>${bulletList('meta.insight', m.insight)}</section>
+    <section class="asec" data-lkey="about:goal"><div class="asec-h"><h2 data-path="meta.goalTitle">${esc(m.goalTitle)}</h2>${listenBtn('about:goal', 'Listen: ' + m.goalTitle)}</div>${bulletList('meta.goal', m.goal)}</section>
+    <section class="asec" data-lkey="about:products"><div class="asec-h"><h2 data-path="meta.productsTitle">${esc(m.productsTitle)}</h2>${listenBtn('about:products', 'Listen: ' + m.productsTitle)}</div>${group('Products')}</section>
+    <section class="asec" data-lkey="about:services"><div class="asec-h"><h2 data-path="meta.servicesTitle">${esc(m.servicesTitle)}</h2>${listenBtn('about:services', 'Listen: ' + m.servicesTitle)}</div>${group('Services')}</section>
     ${S.categories.some(c => !['Products', 'Services'].includes(c.group || 'Products')) ? `<h2>Other</h2>${S.categories.map((c, i) => [c, i]).filter(([c]) => !['Products', 'Services'].includes(c.group)).map(([c, i]) => `<div class="catbox" style="--c:${c.color}"><h3 data-path="categories.${i}.name">${esc(c.name)}</h3>${bulletList(`categories.${i}.bullets`, c.bullets)}</div>`).join('')}` : ''}
     <div class="row ed" style="margin-top:10px"><button class="btn" data-act="addcat"><span data-label="addCat">${esc(L('addCat'))}</span></button></div>
     <p class="foot" data-path="meta.footer">${esc(m.footer)}</p></div>`;
@@ -238,9 +285,9 @@ function initMap() {
 }
 function tint() {
   for (const l of map.getStyle().layers) try {
-    if (l.type === 'background') map.setPaintProperty(l.id, 'background-color', '#efe8d8');
-    else if (/water/.test(l.id) && l.type === 'fill') map.setPaintProperty(l.id, 'fill-color', '#cfdcd6');
-    else if (/park|wood|landcover/.test(l.id) && l.type === 'fill') map.setPaintProperty(l.id, 'fill-color', '#e4dfc4');
+    if (l.type === 'background') map.setPaintProperty(l.id, 'background-color', '#f1f0ec');
+    else if (/water/.test(l.id) && l.type === 'fill') map.setPaintProperty(l.id, 'fill-color', '#dbe4ea');
+    else if (/park|wood|landcover/.test(l.id) && l.type === 'fill') map.setPaintProperty(l.id, 'fill-color', '#e6eadf');
   } catch (e) { }
 }
 function renderMap() {
@@ -435,3 +482,8 @@ $('#btn-edit').onclick = () => { U.editing = !U.editing; if (!U.editing) documen
 $('#btn-menu').onclick = () => { $('#menu').hidden = !$('#menu').hidden; };
 addEventListener('keydown', e => { if (e.key === 'Escape' && U.connectFrom) { U.connectFrom = null; renderConnectBar(); } });
 boot();
+
+/* ---------------- offline (service worker) ---------------- */
+if ('serviceWorker' in navigator && /^https?:$/.test(location.protocol)) {
+  addEventListener('load', () => navigator.serviceWorker.register('sw.js').catch(() => { }));
+}

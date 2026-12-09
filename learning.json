@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "note": "Learning sections for each business type. Text lives here, NOT in the synced data, so the sync Worker / KV is never touched by this file. Empty text shows the placeholder. Fill in from Friday's research.",
+  "placeholder": "Research coming from Friday",
+  "slots": [
+    { "id": "overview", "title": "Quick overview" },
+    { "id": "how", "title": "How it works" },
+    { "id": "clients", "title": "Clients" },
+    { "id": "money", "title": "How it makes money" },
+    { "id": "problems", "title": "Problems" },
+    { "id": "terms", "title": "Insider terms" },
+    { "id": "trends", "title": "Trends" },
+    { "id": "say", "title": "What to say" },
+    { "id": "links", "title": "Problems → who could solve them" }
+  ],
+  "types": {
+    "rare": {},
+    "bespoke": {},
+    "property": {},
+    "toys": {},
+    "time": {},
+    "access": {},
+    "wealth": {},
+    "health": {},
+    "kids": {},
+    "travel": {}
+  }
+}
