@@ -3,7 +3,7 @@
    - Map tiles/styles (OpenFreeMap) and postcode lookups: cache first after the first load, so visited map areas work offline.
    - The sync Worker (workers.dev) is never cached: the saved data there is the source of truth.
    Bump VERSION whenever the app files change. */
-const VERSION = 'wtm-v3-research';
+const VERSION = 'wtm-v4-live';
 const SHELL = VERSION + '-shell';
 const RUNTIME = VERSION + '-runtime';
 const FILES = ['./', './index.html', './app.js', './learn.js', './listen.js', './style.css', './data.json', './data.original.json', './learning.json', './manifest.webmanifest', './vendor/maplibre-gl.js', './vendor/maplibre-gl.css'];
