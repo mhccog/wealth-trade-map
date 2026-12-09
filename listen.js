@@ -9,7 +9,7 @@
   if (!SPEEDS.includes(P.rate)) P.rate = 1;
 
   /* ---------- text extraction: exactly what's written, minus buttons/controls ---------- */
-  const SKIP = 'button, select, input, textarea, svg, a.mini, .relabel, .ed, .learn-n, .tg-n, .tg-done, .links li .x, .cite, .wib, .wibrow, .xopen, .tick, .nchips, .donebtn, .srcs, .pl-chips, script, style, [hidden]';
+  const SKIP = 'button, select, input, textarea, svg, a.mini, .relabel, .ed, .learn-n, .tg-n, .tg-done, .links li .x, .cite, .wib, .wibrow, .xopen, .tick, .nchips, .donebtn, .srcs, .pl-chips, .lstate, script, style, [hidden]';
   function readText(root) {
     let out = '';
     const walk = n => {
@@ -75,15 +75,45 @@
   }
   function typeKeys(cid) { return (LEARN.slots || []).map(s => `learn:${cid}:${s.id}`); }
 
-  /* ---------- voice ---------- */
-  let voice = null;
-  function pickVoice() {
-    const vs = synth ? synth.getVoices() : [];
-    voice = vs.find(v => /^en[-_]GB/i.test(v.lang)) || vs.find(v => /^en/i.test(v.lang)) || null;
+  /* ---------- voices ----------
+     1. Recorded natural voices (audio/<voice>/<hash>.mp3, made by scripts/build-audio.py), played through an <audio> element.
+        That is what keeps playing with the iPhone screen locked, and it gets lock-screen controls through the Media Session API.
+     2. The device's own speechSynthesis voices: used when the picked voice is a device voice, or when a section has no recording
+        (text you added or edited yourself). The recording is found by hashing the exact text about to be read. */
+  const AUD = new Audio(); AUD.preload = 'auto'; AUD.setAttribute('playsinline', '');
+  let MAN = null;
+  const VK = 'wtm:voice';
+  let VSEL = localStorage.getItem(VK) || '';            // 'rec:<id>' | 'dev:<voiceURI>' | 'dev:' (automatic device voice) | '' (default)
+  fetch('audio/manifest.json').then(r => (r.ok ? r.json() : null)).then(j => { MAN = j; updateUI(); }).catch(() => { });
+  function h53(str, seed = 0) {                         // cyrb53: same hash as scripts/build-audio.py
+    let h1 = 0xdeadbeef ^ seed, h2 = 0x41c6ce57 ^ seed;
+    for (let i = 0, ch; i < str.length; i++) { ch = str.charCodeAt(i); h1 = Math.imul(h1 ^ ch, 2654435761); h2 = Math.imul(h2 ^ ch, 1597334677); }
+    h1 = Math.imul(h1 ^ (h1 >>> 16), 2246822507); h1 ^= Math.imul(h2 ^ (h2 >>> 13), 3266489909);
+    h2 = Math.imul(h2 ^ (h2 >>> 16), 2246822507); h2 ^= Math.imul(h1 ^ (h1 >>> 13), 3266489909);
+    return 4294967296 * (2097151 & h2) + (h1 >>> 0);
   }
-  if (synth) { pickVoice(); synth.addEventListener?.('voiceschanged', pickVoice); }
+  const selId = () => VSEL || (MAN && MAN.voices && MAN.voices[0] ? 'rec:' + MAN.voices[0].id : 'dev:');
+  function recUrl(item) {
+    const s = selId(); if (!MAN || !s.startsWith('rec:')) return null;
+    const vid = s.slice(4), h = h53(item.lines.join('\n')).toString(16), e = MAN.items && MAN.items[h];
+    return e && (e.v || []).includes(vid) ? `audio/${vid}/${h}.mp3` : null;
+  }
+  const isRich = v => /enhanced|premium|siri|neural|natural/i.test(v.name);
+  const richTag = v => { const m = /premium|enhanced|siri|neural|natural/i.exec(v.name); return m ? (/neural|natural/i.test(m[0]) ? 'Natural' : m[0][0].toUpperCase() + m[0].slice(1).toLowerCase()) : ''; };
+  const cleanName = v => v.name.replace(/\s*\((enhanced|premium|compact)[^)]*\)/i, '').replace(/^(Google|Microsoft)\s+/i, '').replace(/\s+Online\s*\(Natural\)/i, '');
+  function deviceVoices() {
+    const vs = synth ? synth.getVoices() : [];
+    const rank = v => (/^en[-_]GB/i.test(v.lang) ? 0 : /^en/i.test(v.lang) ? 1 : 2) * 2 + (isRich(v) ? 0 : 1);
+    return vs.filter(v => /^en/i.test(v.lang)).sort((a, b) => rank(a) - rank(b) || a.name.localeCompare(b.name));
+  }
+  function deviceVoice() {                              // the device voice to use right now
+    const s = selId(); const list = deviceVoices();
+    if (s.startsWith('dev:') && s.length > 4) { const v = (synth ? synth.getVoices() : []).find(x => x.voiceURI === s.slice(4)); if (v) return v; }
+    return list[0] || null;
+  }
+  if (synth) synth.addEventListener?.('voiceschanged', () => { if (!$('#voicemenu').hidden) renderVoiceMenu(); });
 
-  /* ---------- wake lock: keeps the screen from auto-locking while listening (iOS 16.4+, Android) ---------- */
+  /* ---------- wake lock: keeps the screen from auto-locking while a device voice is reading (iOS 16.4+, Android) ---------- */
   let wl = null;
   async function wake(on) {
     try {
@@ -93,16 +123,50 @@
   }
   document.addEventListener('visibilitychange', () => {
     if (document.visibilityState !== 'visible') return;
-    if (P.state === 'playing') { wake(true); try { synth.resume(); } catch (e) { } }
+    if (P.state === 'playing' && P.mode === 'tts') { wake(true); try { synth.resume(); } catch (e) { } }
   });
 
   /* ---------- playback ---------- */
+  function setAudioSrc() { if (AUD.dataset.src !== P.url) { P.swap = Date.now(); AUD.src = P.url; AUD.dataset.src = P.url; } }
+  function stopAudio() { P.swap = Date.now(); AUD.pause(); if (AUD.dataset.src) { AUD.removeAttribute('src'); AUD.dataset.src = ''; AUD.load(); } }
+  function stopTTS() { P.token++; if (synth) synth.cancel(); }
   function loadSection(i, autoplay = true) {
     const item = P.queue[i]; if (!item) return stop();
     P.i = i; P.chunks = toChunks(item.lines); P.c = 0;
     if (!P.chunks.length) P.chunks = [item.title];
+    P.url = recUrl(item); P.mode = P.url ? 'audio' : 'tts';
     highlight();
-    if (autoplay) speakChunk(); else updateUI();
+    if (P.mode === 'audio') { stopTTS(); setAudioSrc(); AUD.currentTime = 0; AUD.playbackRate = P.rate; } else stopAudio();
+    if (autoplay) play(); else { updateUI(); mediaSession(); }
+  }
+  function play() { P.mode === 'audio' ? playAudio() : speakChunk(); }
+  function playAudio() {
+    const my = ++P.token; setAudioSrc(); AUD.playbackRate = P.rate; P.state = 'playing';
+    const pr = AUD.play();
+    if (pr && pr.catch) pr.catch(err => {
+      if (my !== P.token || P.mode !== 'audio') return;
+      if (err && err.name === 'NotAllowedError') { P.state = 'paused'; updateUI(); mediaSession(); toast('Tap play to start'); }
+      else if (err && err.name !== 'AbortError') toTTS();
+    });
+    wake(false); updateUI(); mediaSession(); prefetchNext();
+  }
+  function toTTS() {                                    // the recording could not be played (offline, missing): use the device voice
+    P.mode = 'tts'; stopAudio();
+    if (!P.warnedRec) { P.warnedRec = true; toast('The recorded voice isn’t available just now. Using this device’s voice.'); }
+    if (P.state === 'playing') speakChunk(); else updateUI();
+  }
+  function prefetchNext() { const nx = P.queue[P.i + 1]; const u = nx && recUrl(nx); if (u) fetch(u).catch(() => { }); }
+  AUD.addEventListener('ended', () => {
+    if (P.mode !== 'audio' || P.state !== 'playing') return;
+    if (P.i + 1 < P.queue.length) loadSection(P.i + 1);
+    else { P.state = 'paused'; AUD.currentTime = 0; updateUI(); mediaSession(); }
+  });
+  AUD.addEventListener('error', () => { if (P.state !== 'idle' && P.mode === 'audio' && AUD.dataset.src) toTTS(); });
+  AUD.addEventListener('pause', () => { if (P.mode === 'audio' && P.state === 'playing' && !AUD.ended && Date.now() - (P.swap || 0) > 400) { P.state = 'paused'; updateUI(); mediaSession(); } });   // phone call, headphones unplugged, lock screen
+  AUD.addEventListener('play', () => { if (P.mode === 'audio' && P.state === 'paused' && P.queue.length) { P.state = 'playing'; updateUI(); mediaSession(); } });
+  ['loadedmetadata', 'ratechange', 'seeked'].forEach(ev => AUD.addEventListener(ev, positionState));
+  function positionState() {
+    try { if (P.mode === 'audio' && isFinite(AUD.duration) && 'setPositionState' in navigator.mediaSession) navigator.mediaSession.setPositionState({ duration: AUD.duration, playbackRate: AUD.playbackRate || 1, position: Math.min(AUD.currentTime, AUD.duration) }); } catch (e) { }
   }
   function speakChunk() {
     if (!synth) { toast('This browser can’t read aloud'); return; }
@@ -110,6 +174,7 @@
     synth.cancel();
     const text = P.chunks[P.c];
     const u = new SpeechSynthesisUtterance(text);
+    const voice = deviceVoice();
     u.rate = P.rate; u.lang = (voice && voice.lang) || 'en-GB'; if (voice) u.voice = voice;
     u.onend = () => { if (my !== P.token || P.state !== 'playing') return; nextChunk(); };
     u.onerror = e => {
@@ -130,13 +195,18 @@
   }
   function pause() {
     if (P.state !== 'playing') return;
-    P.token++; synth.cancel();            // cancel + restart the chunk on resume: pause()/resume() is unreliable on iOS
-    P.state = 'paused'; wake(false); updateUI(); mediaSession();
+    P.state = 'paused';
+    if (P.mode === 'audio') AUD.pause(); else { P.token++; synth.cancel(); }   // TTS: cancel + restart the chunk on resume (pause()/resume() is unreliable on iOS)
+    wake(false); updateUI(); mediaSession();
   }
-  function resume() { if (P.state === 'paused') speakChunk(); }
+  function resume() {
+    if (P.state !== 'paused') return;
+    if (P.mode === 'audio') playAudio(); else speakChunk();
+  }
   function stop() {
-    P.token++; if (synth) synth.cancel();
-    P.state = 'idle'; P.queue = []; wake(false); highlight(); updateUI();
+    stopTTS(); stopAudio();
+    P.state = 'idle'; P.queue = []; P.url = null; wake(false); closeVoiceMenu(); highlight(); updateUI();
+    try { navigator.mediaSession.playbackState = 'none'; } catch (e) { }
   }
   function start(keys, from = 0) {
     P.queue = keys.map(sectionInfo).filter(Boolean);
@@ -147,7 +217,7 @@
   function jump(d) {
     const n = P.i + d; if (n < 0 || n >= P.queue.length) return;
     const wasPlaying = P.state === 'playing';
-    P.token++; synth && synth.cancel();
+    stopTTS();
     loadSection(n, wasPlaying || P.state === 'paused');
   }
 
@@ -167,13 +237,41 @@
     document.body.classList.toggle('listening', active);
     const item = P.queue[P.i];
     $('#pl-title').textContent = item ? item.title : '';
-    $('#pl-sub').textContent = item ? [item.sub, P.queue.length > 1 ? `${P.i + 1} of ${P.queue.length}` : ''].filter(Boolean).join(' · ') : '';
+    $('#pl-sub').textContent = item ? [P.queue.length > 1 ? `${P.i + 1} of ${P.queue.length}` : '', item.sub].filter(Boolean).join(' · ') : '';
+    $('#pl-voice').textContent = voiceLabel();
     player.classList.toggle('paused', P.state !== 'playing');
     $('.pl-play', player).setAttribute('aria-label', P.state === 'playing' ? 'Pause' : 'Play');
     $('.pl-speed', player).textContent = String(P.rate).replace(/\.0$/, '') + '×';
     $('[data-pl=prev]', player).disabled = P.i <= 0;
     $('[data-pl=next]', player).disabled = P.i >= P.queue.length - 1;
   }
+  function voiceLabel() {
+    const s = selId();
+    if (P.mode === 'audio' && s.startsWith('rec:')) { const v = MAN && MAN.voices.find(x => x.id === s.slice(4)); return v ? v.name : 'Voice'; }
+    const dv = deviceVoice();
+    return dv ? cleanName(dv) : 'Device voice';
+  }
+  /* ---------- voice picker ---------- */
+  function closeVoiceMenu() { const m = $('#voicemenu'); if (!m) return; m.hidden = true; $('#pl-voice').setAttribute('aria-expanded', 'false'); }
+  function renderVoiceMenu() {
+    const m = $('#voicemenu'), cur = selId(), dev = deviceVoices();
+    const row = (id, name, desc, tag) => `<button type="button" role="menuitemradio" class="vm-row" data-v="${esc(id)}" aria-checked="${id === cur}"><span class="vm-t"><span class="vm-n">${esc(name)}${tag ? ` <em>${esc(tag)}</em>` : ''}</span>${desc ? `<span class="vm-d">${esc(desc)}</span>` : ''}</span><i class="vm-ck" aria-hidden="true"></i></button>`;
+    m.innerHTML = `<div class="vm-h">Voice</div>`
+      + (MAN && MAN.voices && MAN.voices.length ? `<div class="vm-g">Recorded</div>${MAN.voices.map(v => row('rec:' + v.id, v.name, v.desc)).join('')}` : '')
+      + `<div class="vm-g">This device</div>${row('dev:', 'Automatic', dev[0] ? 'Best English voice on this device' : 'Default device voice')}`
+      + dev.map(v => row('dev:' + v.voiceURI, cleanName(v), v.lang.replace('_', '-'), richTag(v))).join('')
+      + `<p class="vm-note">Recorded voices cover the learning sections. Anything else, such as businesses you add or edit, is read by a device voice.</p>`;
+  }
+  function openVoiceMenu() { renderVoiceMenu(); $('#voicemenu').hidden = false; $('#pl-voice').setAttribute('aria-expanded', 'true'); $('#voicemenu [aria-checked=true]')?.scrollIntoView({ block: 'nearest' }); }
+  function chooseVoice(id) {
+    VSEL = id; localStorage.setItem(VK, id); P.warnedRec = false; closeVoiceMenu();
+    if (P.state !== 'idle') { const playing = P.state === 'playing'; stopTTS(); loadSection(P.i, playing); } else updateUI();   // restart this section in the new voice
+  }
+  $('#pl-voice').addEventListener('click', e => { e.stopPropagation(); $('#voicemenu').hidden ? openVoiceMenu() : closeVoiceMenu(); });
+  $('#voicemenu').addEventListener('click', e => { e.stopPropagation(); const b = e.target.closest('[data-v]'); if (b) chooseVoice(b.dataset.v); });
+  document.addEventListener('click', e => { if (!e.target.closest('#voicemenu, #pl-voice')) closeVoiceMenu(); });
+  document.addEventListener('keydown', e => { if (e.key === 'Escape') closeVoiceMenu(); });
+
   function mediaSession() {
     if (!('mediaSession' in navigator)) return;
     try {
@@ -182,6 +280,8 @@
       navigator.mediaSession.playbackState = P.state === 'playing' ? 'playing' : 'paused';
       const h = (a, f) => { try { navigator.mediaSession.setActionHandler(a, f); } catch (e) { } };
       h('play', resume); h('pause', pause); h('previoustrack', () => jump(-1)); h('nexttrack', () => jump(1)); h('stop', stop);
+      if (P.mode === 'audio') { h('seekbackward', () => { AUD.currentTime = Math.max(0, AUD.currentTime - 10); }); h('seekforward', () => { AUD.currentTime = Math.min(AUD.duration || 1e9, AUD.currentTime + 10); }); h('seekto', d => { if (d && d.seekTime != null) AUD.currentTime = d.seekTime; }); }
+      else { h('seekbackward', null); h('seekforward', null); h('seekto', null); }
     } catch (e) { }
   }
 
@@ -191,7 +291,7 @@
     if (a === 'toggle') P.state === 'playing' ? pause() : resume();
     if (a === 'prev') jump(-1);
     if (a === 'next') jump(1);
-    if (a === 'speed') { P.rate = SPEEDS[(SPEEDS.indexOf(P.rate) + 1) % SPEEDS.length]; localStorage.setItem('wtm:rate', P.rate); if (P.state === 'playing') speakChunk(); else updateUI(); }
+    if (a === 'speed') { P.rate = SPEEDS[(SPEEDS.indexOf(P.rate) + 1) % SPEEDS.length]; localStorage.setItem('wtm:rate', P.rate); if (P.mode === 'audio') { AUD.playbackRate = P.rate; updateUI(); } else if (P.state === 'playing') speakChunk(); else updateUI(); }
     if (a === 'close') stop();
   });
 
@@ -219,6 +319,7 @@
   const mo = new MutationObserver(() => { if (P.state !== 'idle' && !$('.speaking')) highlight(); });
   mo.observe($('.panel'), { childList: true, subtree: true });
 
-  addEventListener('pagehide', () => { P.token++; synth && synth.cancel(); });
-  window.WTMListen = P; // for testing
+  addEventListener('pagehide', () => { if (P.mode !== 'audio') { P.token++; synth && synth.cancel(); } });
+  P.sectionInfo = sectionInfo; P.readText = readText; P.audio = AUD;
+  window.WTMListen = P; // for testing and for scripts/dump-listen-text.mjs
 })();

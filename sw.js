@@ -3,21 +3,23 @@
    - Map tiles/styles (OpenFreeMap) and postcode lookups: cache first after the first load, so visited map areas work offline.
    - The sync Worker (workers.dev) is never cached: the saved data there is the source of truth.
    Bump VERSION whenever the app files change. */
-const VERSION = 'wtm-v4-live';
+const VERSION = 'wtm-v5-voices';
 const SHELL = VERSION + '-shell';
 const RUNTIME = VERSION + '-runtime';
+const AUDIO = 'wtm-audio-v1';   // recorded voices: filled only when a section is played (and the next one), never precached; survives version bumps
 const FILES = ['./', './index.html', './app.js', './learn.js', './listen.js', './style.css', './data.json', './data.original.json', './learning.json', './manifest.webmanifest', './vendor/maplibre-gl.js', './vendor/maplibre-gl.css'];
 
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(SHELL).then(c => c.addAll(FILES)).then(() => self.skipWaiting()));
 });
 self.addEventListener('activate', e => {
-  e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k.startsWith('wtm-') && !k.startsWith(VERSION)).map(k => caches.delete(k)))).then(() => self.clients.claim()));
+  e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k.startsWith('wtm-') && !k.startsWith(VERSION) && !k.startsWith('wtm-audio')).map(k => caches.delete(k)))).then(() => self.clients.claim()));
 });
 self.addEventListener('fetch', e => {
   const req = e.request; if (req.method !== 'GET') return;
   const url = new URL(req.url);
   if (/workers\.dev$/.test(url.hostname)) return;
+  if (url.origin === location.origin && /\/audio\/[^/]+\/[0-9a-f]+\.mp3$/.test(url.pathname)) { e.respondWith(audioResponse(req)); return; }
   if (url.origin === location.origin) {
     e.respondWith((async () => {
       const cache = await caches.open(SHELL);
@@ -41,3 +43,26 @@ self.addEventListener('fetch', e => {
     })());
   }
 });
+
+/* Recorded voices. Safari insists on real 206 answers to the audio element's Range requests, so we keep the whole file in the cache
+   (put when first played) and answer ranges ourselves. Offline, anything already played still plays. */
+async function audioResponse(req) {
+  const cache = await caches.open(AUDIO);
+  let res = await cache.match(req.url);
+  if (!res) {
+    const net = await fetch(req.url).catch(() => null);
+    if (!net || !net.ok) return net || Response.error();
+    await cache.put(req.url, net.clone());
+    res = net;
+  }
+  const range = req.headers.get('range');
+  const buf = await res.arrayBuffer();
+  const type = 'audio/mpeg';
+  if (!range) return new Response(buf, { status: 200, headers: { 'Content-Type': type, 'Content-Length': buf.byteLength, 'Accept-Ranges': 'bytes' } });
+  const m = /bytes=(\d*)-(\d*)/.exec(range); const size = buf.byteLength;
+  let start = m && m[1] !== '' ? +m[1] : 0, end = m && m[2] !== '' ? +m[2] : size - 1;
+  if (m && m[1] === '' && m[2] !== '') { start = Math.max(0, size - +m[2]); end = size - 1; }
+  end = Math.min(end, size - 1);
+  if (start > end) return new Response(null, { status: 416, headers: { 'Content-Range': 'bytes */' + size } });
+  return new Response(buf.slice(start, end + 1), { status: 206, headers: { 'Content-Type': type, 'Content-Range': `bytes ${start}-${end}/${size}`, 'Content-Length': end - start + 1, 'Accept-Ranges': 'bytes' } });
+}

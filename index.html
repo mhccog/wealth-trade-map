@@ -70,7 +70,8 @@
   <button data-tab="links"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></svg><span data-label="links"></span></button>
 </nav>
 <div id="player" class="player" hidden role="region" aria-label="Listen player">
-  <div class="pl-info"><div class="pl-title" id="pl-title"></div><div class="pl-sub" id="pl-sub"></div></div>
+  <div class="pl-info"><div class="pl-title" id="pl-title"></div><div class="pl-sub"><span id="pl-sub"></span><button type="button" id="pl-voice" class="pl-voice" aria-haspopup="true" aria-expanded="false" aria-label="Choose voice"></button></div></div>
+  <div id="voicemenu" class="voicemenu" role="menu" aria-label="Voice" hidden></div>
   <div class="pl-ctrls">
     <button class="pl-btn" data-pl="prev" aria-label="Previous section"><svg viewBox="0 0 24 24"><path d="M18 5v14l-10-7 10-7ZM6 5v14"/></svg></button>
     <button class="pl-btn pl-play" data-pl="toggle" aria-label="Pause"><svg class="i-pause" viewBox="0 0 24 24"><rect x="6" y="5" width="4" height="14" rx="1"/><rect x="14" y="5" width="4" height="14" rx="1"/></svg><svg class="i-play" viewBox="0 0 24 24"><path d="M7 5v14l12-7L7 5Z"/></svg></button>

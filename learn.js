@@ -116,10 +116,10 @@ function renderLearn() {
   const openBtn = (id, label) => `<button type="button" class="xopen" data-gotype="${esc(id)}">${esc(label || 'Open')} ›</button>`;
 
   // 1. the ten types + progress
-  const typesList = `<p class="hmeta">${nDone} of ${ids.length} types marked done</p>
+  const typesList = `<p class="hmeta lstate">${nDone} of ${ids.length} types marked done</p>
     <ul class="tlist">${ids.map(id => { const T = lt(id); return `<li class="${st.types[id] ? 'done' : ''}" style="--c:${esc(lcat(id).color)}">
       <button type="button" class="tick ${st.types[id] ? 'on' : ''}" data-ldone="${esc(id)}" aria-pressed="${!!st.types[id]}" aria-label="Mark ${esc(tname(id))} as done"></button>
-      ${dot(id)}<span class="tl-n">${esc(tname(id))}</span><span class="tl-m">about ${T.readMin} min${st.types[id] ? ', done' : ''}</span>${openBtn(id)}</li>`; }).join('')}</ul>`;
+      ${dot(id)}<span class="tl-n">${esc(tname(id))}</span><span class="tl-m">about ${T.readMin} min<span class="lstate">${st.types[id] ? ', done' : ''}</span></span>${openBtn(id)}</li>`; }).join('')}</ul>`;
 
   // 2. learning path
   const path = LEARN.path || [];
