@@ -9,11 +9,11 @@
   if (!SPEEDS.includes(P.rate)) P.rate = 1;
 
   /* ---------- text extraction: exactly what's written, minus buttons/controls ---------- */
-  const SKIP = 'button, select, input, textarea, svg, a.mini, .relabel, .ed, .learn-n, .tg-n, .links li .x, script, style, [hidden]';
+  const SKIP = 'button, select, input, textarea, svg, a.mini, .relabel, .ed, .learn-n, .tg-n, .tg-done, .links li .x, .cite, .wib, .wibrow, .xopen, .tick, .nchips, .donebtn, .srcs, .pl-chips, script, style, [hidden]';
   function readText(root) {
     let out = '';
     const walk = n => {
-      if (n.nodeType === 3) { out += n.nodeValue.replace(/\s+/g, ' '); return; }
+      if (n.nodeType === 3) { out += n.nodeValue.replace(/\s+/g, ' ').replace(/\s*→\s*/g, ' to ').replace(/\s*↔\s*/g, ' and ').replace(/\s*·\s*/g, ', ').replace(/\s*—\s*/g, ', '); return; }
       if (n.nodeType !== 1) return;
       if (n.matches(SKIP)) return;
       if (n.tagName === 'BR') { out += '\n'; return; }
@@ -44,13 +44,17 @@
       const el = $(`.asec[data-lkey="${CSS.escape(key)}"]`); if (!el) return null;
       return { key, title: $('h2', el).textContent.trim(), sub: 'About', lines: readText(el), el };
     }
+    if (kind === 'hub') {
+      const el = $(`.hsec[data-lkey="${CSS.escape(key)}"]`); if (!el) return null;
+      return { key, title: $('h3', el).textContent.trim(), sub: 'Learn', lines: readText(el), el };
+    }
     return null;
   }
   // split into sentence-sized pieces (iOS Safari can stall on long utterances)
   function toChunks(lines) {
     const out = [];
     for (const l of lines) {
-      const parts = say(l).match(/[^.!?]+[.!?]+["'’)]*\s*|[^.!?]+$/g) || [l];
+      const parts = say(l).match(/.+?(?:[.!?]+["'’)]*(?=\s|$)\s*|$)/g) || [l];   // split at sentence ends only, never inside £1.5m or 3.5%
       let buf = '';
       for (const p of parts) {
         if ((buf + p).length > 220 && buf) { out.push(buf.trim()); buf = ''; }
@@ -66,6 +70,7 @@
     if (kind === 'learn') return typeKeys(a);
     if (kind === 'biz') { const b = bizBy(a); const g = b && b.cat; return S.businesses.filter(x => x.cat === g).map(x => 'biz:' + x.id); }
     if (kind === 'about') return $$('.asec[data-lkey]').map(e => e.dataset.lkey);
+    if (kind === 'hub') return $$('#pane-learn .hsec[data-lkey]').map(e => e.dataset.lkey);
     return [key];
   }
   function typeKeys(cid) { return (LEARN.slots || []).map(s => `learn:${cid}:${s.id}`); }
@@ -150,9 +155,10 @@
   function highlight() {
     $$('.speaking').forEach(e => e.classList.remove('speaking'));
     $$('.listen.on, .playall.on').forEach(e => e.classList.remove('on'));
-    if (P.state === 'idle') return;
+    if (P.state === 'idle') { highlight.last = null; return; }
     const item = P.queue[P.i]; if (!item) return;
-    const el = sectionInfo(item.key)?.el; if (el) el.classList.add('speaking');
+    const el = sectionInfo(item.key)?.el;
+    if (el) { for (let d = el.closest('details'); d; d = d.parentElement && d.parentElement.closest('details')) { if (!d.open) { d.open = true; if (d.dataset.learn) LEARN_OPEN.add(d.dataset.learn); } } el.classList.add('speaking'); if (highlight.last !== item.key) { highlight.last = item.key; setTimeout(() => el.scrollIntoView({ block: 'center', behavior: 'smooth' }), 50); } }
     $$(`[data-listen="${CSS.escape(item.key)}"]`).forEach(b => b.classList.add('on'));
   }
   function updateUI() {

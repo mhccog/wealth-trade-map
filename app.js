@@ -11,6 +11,8 @@ let S = null;               // the whole editable document
 let REV = 0, DIRTY = false; // server revision this copy is based on; unsynced local edits?
 const U = { tab: (matchMedia('(max-width:820px)').matches ? 'map' : 'list'), towns: new Set(), cats: new Set(), q: '', tq: '', editing: false, globe: false, sel: null, connectFrom: null };
 let map = null, mapReady = false, popup = null;
+let SHIPPED = null;         // the data.json that came with the site (new batches are offered from here)
+const PREVIEW = /\.pages\.dev$/.test(location.hostname) || /[?&]preview=1\b/.test(location.search);   // preview copies never read or write the saved data
 let LEARN = { slots: [], types: {} }; const LEARN_OPEN = new Set();
 const device = localStorage.getItem(LS.dev) || (() => { const d = (mobile() ? 'phone-' : 'computer-') + uid(); localStorage.setItem(LS.dev, d); return d; })();
 
@@ -38,10 +40,12 @@ function commit(opts = {}) {           // call after ANY change
   schedulePush();
 }
 function schedulePush(delay = 1200) {
+  if (PREVIEW) return;
   if (!localStorage.getItem(LS.key)) { setStatus('warn', L('offline')); return; }
   setStatus('', L('saving')); clearTimeout(pushTimer); pushTimer = setTimeout(push, delay);
 }
 async function push() {
+  if (PREVIEW) return;
   const key = localStorage.getItem(LS.key); if (!key || !DIRTY) return;
   if (pushing) { schedulePush(800); return; }
   pushing = true; const snapshot = JSON.stringify({ data: S, device });
@@ -57,6 +61,7 @@ async function push() {
   finally { pushing = false; }
 }
 async function pull(initial) {          // load the latest saved copy from the server
+  if (PREVIEW) return false;
   const key = localStorage.getItem(LS.key); if (!key) return false;
   try {
     const r = await fetch(SYNC_URL + '/data', { headers: { 'X-App-Key': key }, cache: 'no-store' });
@@ -98,13 +103,41 @@ async function boot() {
   let shipped = null;
   try { shipped = await (await fetch('data.json', { cache: 'no-store' })).json(); } catch (e) { }
   const local = JSON.parse(localStorage.getItem(LS.local) || 'null');
+  SHIPPED = shipped;
   if (local && local.data) { S = normalise(local.data); REV = local.rev || 0; DIRTY = !!local.dirty; } else S = normalise(shipped);
   try { const lr = await fetch('learning.json'); if (lr.ok) LEARN = await lr.json(); } catch (e) { }
   render(); fitMapBox(); initMap(); setTimeout(fitMapBox, 300);
-  if (localStorage.getItem(LS.key)) await pull(true);
+  if (PREVIEW) { setStatus('warn', 'Preview · changes stay on this device'); }
+  else if (localStorage.getItem(LS.key)) await pull(true);
   else { setStatus('warn', L('offline')); if (!localStorage.getItem(LS.skip)) askUnlock(); }
   addEventListener('online', () => DIRTY ? schedulePush(200) : pull());
   document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible' && !document.activeElement?.isContentEditable) pull(); });
+}
+
+/* ---------------- new batches of businesses ----------------
+   The saved copy (Worker) wins over data.json once it exists, so new businesses shipped in data.json would never show
+   for someone who has already edited. Each batch has an id in data.json meta.batches. A saved copy records the ids it has
+   dealt with in meta.appliedBatches. If a batch is not recorded, we offer it (never add silently), skipping any business
+   already there. "Add them" goes through the normal commit(), so it saves and syncs like any other edit. */
+function pendingBatches() {
+  if (!SHIPPED || !S || !SHIPPED.meta) return [];
+  const applied = new Set((S.meta && S.meta.appliedBatches) || []);
+  return (SHIPPED.meta.batches || []).filter(bt => !applied.has(bt.id)).map(bt => ({
+    ...bt, items: (SHIPPED.businesses || []).filter(b => b.batch === bt.id && !S.businesses.some(x => x.id === b.id || (x.name.toLowerCase() === b.name.toLowerCase() && x.town === b.town)))
+  }));
+}
+function checkAdditions() {
+  const el = $('#banner'); if (!el) return;
+  const items = pendingBatches().reduce((n, b) => n + b.items.length, 0);
+  if (!items || sessionStorage.getItem('wtm:nobanner')) { el.hidden = true; return; }
+  el.innerHTML = `<span>${items} new verified businesses are ready to add to your map. Your edits and connections stay exactly as they are.</span> <button class="mini" data-act="addbatch">Add them</button> <button class="mini" data-act="skipbatch">Not now</button>`;
+  el.hidden = false;
+}
+function addBatches() {
+  const p = pendingBatches(); let n = 0;
+  S.meta.appliedBatches = S.meta.appliedBatches || [];
+  for (const bt of p) { for (const b of bt.items) { S.businesses.push({ ...JSON.parse(JSON.stringify(b)) }); n++; } S.meta.appliedBatches.push(bt.id); }
+  normalise(S); commit(); toast(`Added ${n} businesses`);
 }
 
 /* ---------------- rendering ---------------- */
@@ -117,7 +150,7 @@ function render(keepFocus) {
   $('#btn-edit').setAttribute('aria-pressed', U.editing); $('#btn-edit [data-label]').textContent = U.editing ? L('done') : L('edit');
   $('#btn-edit [data-label]').dataset.label = U.editing ? 'done' : 'edit';
   document.body.classList.toggle('editing', U.editing);
-  renderTowns(); renderCats(); renderList(); renderAbout(); renderLinks(); renderCounts(); applyEditable(); addRelabels(); renderMap(); renderConnectBar();
+  renderTowns(); renderCats(); renderList(); renderAbout(); renderLinks(); renderLearn(); checkAdditions(); renderCounts(); applyEditable(); addRelabels(); renderMap(); renderConnectBar();
   $('.main').dataset.tab = U.tab; $$('.bottomnav button').forEach(b => b.classList.toggle('on', b.dataset.tab === U.tab));
 }
 function renderCounts() { $('#count').textContent = visible().length; $('#lcount').textContent = S.connections.length || ''; }
@@ -164,50 +197,30 @@ function bizCard(b) {
 function listenBtn(key, label, cls = '') {
   return `<button type="button" class="listen ${cls}" data-listen="${esc(key)}" aria-label="${esc(label)}" title="${esc(label)}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5H4Z"/><path d="M15.5 9a4 4 0 0 1 0 6M18 6.5a7.5 7.5 0 0 1 0 11"/></svg></button>`;
 }
-function learnSlotText(cid, sid) {
-  const t = LEARN.types && LEARN.types[cid] && LEARN.types[cid][sid];
-  if (Array.isArray(t)) return t.filter(Boolean);
-  return t && String(t).trim() ? [String(t).trim()] : [];
-}
-function learnBlock(c) {
-  const slots = LEARN.slots || [];
-  const body = slots.map(sl => {
-    const txt = learnSlotText(c.id, sl.id);
-    const content = !txt.length ? `<p class="ph">${esc(LEARN.placeholder || 'Research coming from Friday')}</p>`
-      : txt.length === 1 ? `<p>${esc(txt[0])}</p>` : `<ul>${txt.map(x => `<li>${esc(x)}</li>`).join('')}</ul>`;
-    return `<section class="lslot" data-lkey="learn:${esc(c.id)}:${esc(sl.id)}">
-      <div class="lslot-h"><h4 class="lslot-t">${esc(sl.title)}</h4>${listenBtn(`learn:${c.id}:${sl.id}`, 'Listen: ' + sl.title)}</div>
-      <div class="lslot-b">${content}</div></section>`;
-  }).join('');
-  const n = S.businesses.filter(b => b.cat === c.id).length;
-  return `<details class="learn" data-learn="${esc(c.id)}" ${LEARN_OPEN.has(c.id) ? 'open' : ''}>
-    <summary><span class="learn-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5v-15Z"/><path d="M4 20.5A2.5 2.5 0 0 1 6.5 18H20v3H6.5"/></svg></span><span class="learn-l">Learn about this type</span><span class="learn-n">${slots.length} short sections</span><span class="chev" aria-hidden="true"></span></summary>
-    <div class="learn-body">
-      ${body}
-    </div></details>`;
-}
 function typeGroup(c, ci, list) {
   return `<section class="tgroup" style="--c:${c.color}" data-type="${esc(c.id)}">
     <header class="tg-head">
       <i class="tg-dot" aria-hidden="true"></i>
       <h2 class="tg-name"><span data-path="categories.${ci}.name">${esc(c.name)}</span></h2>
       <span class="tg-n">${list.length}</span>
-      <button type="button" class="playall sm" data-playall="${esc(c.id)}" aria-label="Play all learning for ${esc(c.name)}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5v14l12-7L7 5Z"/></svg><span>Play all</span></button>
+      ${lt(c.id) ? `<button type="button" class="playall sm" data-playall="${esc(c.id)}" aria-label="Play all learning for ${esc(c.name)}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5v14l12-7L7 5Z"/></svg><span>Play all</span></button>` : ''}
+      ${lstate().types[c.id] ? '<span class="tg-done" title="You marked this type as done">✓ Done</span>' : ''}
     </header>
     ${learnBlock(c)}
-    <div class="tg-list">${list.map(bizCard).join('')}</div>
+    <div class="tg-list">${list.map(bizCard).join('') || '<p class="tg-empty">No businesses here yet.</p>'}</div>
   </section>`;
 }
 function renderList() {
   const v = visible();
-  const groups = S.categories.map((c, i) => [c, i, v.filter(b => b.cat === c.id)]).filter(([, , l]) => l.length);
+  const unfiltered = !U.q && !U.towns.size;   // with no search/town filter, a type stays visible (with its learning card) even if it has no businesses
+  const groups = S.categories.map((c, i) => [c, i, v.filter(b => b.cat === c.id)]).filter(([c, , l]) => l.length || (unfiltered && (!U.cats.size || U.cats.has(c.id)) && lt(c.id)));
   const known = new Set(S.categories.map(c => c.id));
   const other = v.filter(b => !known.has(b.cat));
   let html = `<div class="editbar">Editing: tap any text to change it. The little ✎ on a button renames it. Everything saves by itself.</div>
     <div class="row listbar"><button class="btn" data-act="addbiz"><span data-label="addBiz">${esc(L('addBiz'))}</span></button></div>`;
   html += groups.map(([c, i, l]) => typeGroup(c, i, l)).join('');
   if (other.length) html += `<section class="tgroup" data-type="__other"><header class="tg-head"><i class="tg-dot"></i><h2 class="tg-name">Other</h2><span class="tg-n">${other.length}</span></header><div class="tg-list">${other.map(bizCard).join('')}</div></section>`;
-  if (!v.length) html += `<div class="empty">No businesses match these filters.</div>`;
+  if (!groups.length && !other.length) html += `<div class="empty">No businesses match these filters.</div>`;
   const pane = $('#pane-list'); const st = pane.scrollTop;
   pane.innerHTML = html; pane.scrollTop = st;
   $$('.learn', pane).forEach(d => d.addEventListener('toggle', () => { d.open ? LEARN_OPEN.add(d.dataset.learn) : LEARN_OPEN.delete(d.dataset.learn); }));
@@ -446,6 +459,8 @@ document.addEventListener('click', e => {
     case 'dellink': { const lid = a.dataset.link, l = S.connections.find(x => x.id === lid); const A = l && bizBy(l.a), B = l && bizBy(l.b); askConfirm(`Delete "${A ? A.name : '?'} ↔ ${B ? B.name : '?'}"?`, 'This removes the connection between them.').then(ok => { if (ok) { S.connections = S.connections.filter(x => x.id !== lid); commit(); } }); break; }
     case 'editlink': { const l = S.connections.find(x => x.id === a.dataset.link); dialog(`<h2>Connection note</h2><textarea name="n" rows="3">${esc(l.note || '')}</textarea><div class="btns"><button value="cancel" class="btn ghost" formnovalidate>Cancel</button><button value="ok" class="btn primary">Save</button></div>`, f => { l.note = f.n.value.trim(); commit(); return true; }); break; }
     case 'showlink': { const l = S.connections.find(x => x.id === a.dataset.link); const A = bizBy(l.a), B = bizBy(l.b); if (mobile()) setTab('map'); if (mapReady && A && B) map.fitBounds([[Math.min(A.lng, B.lng), Math.min(A.lat, B.lat)], [Math.max(A.lng, B.lng), Math.max(A.lat, B.lat)]], { padding: 80, maxZoom: 12 }); break; }
+    case 'addbatch': addBatches(); break;
+    case 'skipbatch': sessionStorage.setItem('wtm:nobanner', '1'); checkAdditions(); break;
     case 'addbiz': addBusiness(); break;
     case 'delbiz': { const b = bizBy(id); askConfirm(`Delete "${b.name}"?`, 'Its connections are removed too.').then(ok => { if (!ok) return; S.businesses = S.businesses.filter(x => x.id !== id); S.connections = S.connections.filter(l => l.a !== id && l.b !== id); commit(); }); break; }
     case 'relocate': { const b = bizBy(id); geocode(b.address, b.town).then(ll => { if (ll) { b.lat = +ll[0].toFixed(5); b.lng = +ll[1].toFixed(5); commit(); pick(id); toast('Pin moved'); } else toast('Couldn’t find that address'); }); break; }
