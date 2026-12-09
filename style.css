@@ -229,3 +229,11 @@ dialog.cfm{max-width:min(360px,92vw)}
 #btn-menu .menu-l{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
 #btn-menu svg circle{fill:currentColor;stroke:none}
 @media (max-width:820px){ .actions{justify-content:flex-start} .top{padding-top:calc(14px + env(safe-area-inset-top))} }
+
+/* phone: keep the ••• menu on the same row as the other header buttons */
+@media (max-width:820px){
+  .actions{display:grid;grid-template-columns:auto auto 1fr auto;align-items:center;column-gap:8px}
+  .actions .seg{grid-column:1}.actions .savestate{grid-column:2;justify-self:end}
+  .actions #btn-edit{grid-column:3;justify-self:end}
+  .actions .menuwrap{grid-column:4}
+}
