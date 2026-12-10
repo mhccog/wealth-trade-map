@@ -1,0 +1,1 @@
+{"note": "Industry numbers whose primer text is final, so their audio may be recorded. build-audio.py --primers records only these (add --include-provisional to record everything). Edit when Friday confirms more.", "final": [1, 11, 20, 29]}

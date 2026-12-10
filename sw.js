@@ -3,11 +3,11 @@
    - Map tiles/styles (OpenFreeMap) and postcode lookups: cache first after the first load, so visited map areas work offline.
    - The sync Worker (workers.dev) is never cached: the saved data there is the source of truth.
    Bump VERSION whenever the app files change. */
-const VERSION = 'wtm-v5-voices';
+const VERSION = 'wtm-v6-industries';
 const SHELL = VERSION + '-shell';
 const RUNTIME = VERSION + '-runtime';
 const AUDIO = 'wtm-audio-v1';   // recorded voices: filled only when a section is played (and the next one), never precached; survives version bumps
-const FILES = ['./', './index.html', './app.js', './learn.js', './listen.js', './style.css', './data.json', './data.original.json', './learning.json', './manifest.webmanifest', './vendor/maplibre-gl.js', './vendor/maplibre-gl.css'];
+const FILES = ['./', './index.html', './app.js', './learn.js', './listen.js', './style.css', './data.json', './data.original.json', './learning.json', './industries.json', './manifest.webmanifest', './vendor/maplibre-gl.js', './vendor/maplibre-gl.css'];
 
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(SHELL).then(c => c.addAll(FILES)).then(() => self.skipWaiting()));
@@ -19,7 +19,7 @@ self.addEventListener('fetch', e => {
   const req = e.request; if (req.method !== 'GET') return;
   const url = new URL(req.url);
   if (/workers\.dev$/.test(url.hostname)) return;
-  if (url.origin === location.origin && /\/audio\/[^/]+\/[0-9a-f]+\.mp3$/.test(url.pathname)) { e.respondWith(audioResponse(req)); return; }
+  if (/\/(?:audio\/)?[a-z]{2}_[a-z]+\/[0-9a-f]+\.mp3$/.test(url.pathname)) { e.respondWith(audioResponse(req)); return; }   // recorded voices: here (audio/<voice>/<hash>.mp3) or on the primer audio host (<voice>/<hash>.mp3)
   if (url.origin === location.origin) {
     e.respondWith((async () => {
       const cache = await caches.open(SHELL);

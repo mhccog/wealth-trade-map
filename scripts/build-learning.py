@@ -329,4 +329,5 @@ def main():
             json.dump(doc, f, ensure_ascii=False, indent=1)
         print('wrote learning.json', os.path.getsize(os.path.join(ROOT, 'learning.json')), 'bytes')
 
-main()
+if __name__ == '__main__':
+    main()

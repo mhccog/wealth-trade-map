@@ -14,6 +14,7 @@ let map = null, mapReady = false, popup = null;
 let SHIPPED = null;         // the data.json that came with the site (new batches are offered from here)
 const PREVIEW = /\.pages\.dev$/.test(location.hostname) || /[?&]preview=1\b/.test(location.search);   // preview copies never read or write the saved data
 let LEARN = { slots: [], types: {} }; const LEARN_OPEN = new Set();
+let IND = { industries: [], subs: {} }, PMAN = null;   // Industries (industries.json) and the manifest of the recorded primers
 const device = localStorage.getItem(LS.dev) || (() => { const d = (mobile() ? 'phone-' : 'computer-') + uid(); localStorage.setItem(LS.dev, d); return d; })();
 
 /* ---------------- helpers on data ---------------- */
@@ -106,6 +107,8 @@ async function boot() {
   SHIPPED = shipped;
   if (local && local.data) { S = normalise(local.data); REV = local.rev || 0; DIRTY = !!local.dirty; } else S = normalise(shipped);
   try { const lr = await fetch('learning.json'); if (lr.ok) LEARN = await lr.json(); } catch (e) { }
+  try { const ir = await fetch('industries.json'); if (ir.ok) IND = await ir.json(); } catch (e) { }
+  if (IND.audioBase && (IND.industries || []).some(i => i.ready)) fetch(IND.audioBase + 'manifest.json').then(r => (r.ok ? r.json() : null)).then(j => { PMAN = j; }).catch(() => { });
   render(); fitMapBox(); initMap(); setTimeout(fitMapBox, 300);
   if (PREVIEW) { setStatus('warn', 'Preview'); $('#savestate').title = 'Preview copy: changes stay on this device and are never saved to your real map'; }
   else if (localStorage.getItem(LS.key)) await pull(true);
@@ -176,6 +179,7 @@ function bizCard(b) {
     <div class="card-top"><h3 data-path="${P}.name">${esc(b.name)}</h3>${listenBtn('biz:' + b.id, 'Listen: ' + b.name)}</div>
     <div class="meta"><span data-path="${P}.sub">${esc(b.sub)}</span> · ${esc(c.name)} · ${esc(b.town)}</div>
     <p class="note" data-path="${P}.note">${esc(b.note)}</p>
+    ${typeof indLink === 'function' ? indLink(b) : ''}
     <div class="addr" data-path="${P}.address">${esc(b.address)}</div>
     <div class="ed" style="flex-direction:column">
       <div class="field"><b>Phone</b><span data-path="${P}.phone">${esc(b.phone)}</span></div>

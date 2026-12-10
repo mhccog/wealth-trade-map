@@ -7,6 +7,7 @@
     python3 scripts/build-audio.py --check            # report what is missing/stale, change nothing
     python3 scripts/build-audio.py --prune            # also delete audio files no section uses any more
     python3 scripts/build-audio.py --manifest-only    # just rewrite audio/manifest.json from what exists
+    python3 scripts/build-audio.py --primers          # the Industries primers instead (see below)
 
 What it does
   1. scripts/dump-listen-text.mjs opens the real app and writes audio/texts.json: the exact lines the Listen player reads for
@@ -19,6 +20,12 @@ What it does
      change normalise(), so everything is regenerated.
   4. Audio is mono MP3, 24 kHz, 40 kbps. audio/manifest.json lists the voices and the section hashes.
 
+Industry primers (--primers): the same thing for the Industries section of the Learn tab, but kept out of git. 37 primers of ~15 min in two
+voices is far more audio than the repo should carry, so they are encoded at 32 kbps mono into audio-primers/<voice>/<hash>.mp3 (git-ignored),
+with their own manifest, and published to a free Cloudflare Pages project (scripts/deploy-primer-audio.sh). industries.json says where
+(audioBase). Only primers that exist (ready in industries.json) AND are marked final in research/industries/_final.json are recorded
+(--include-provisional overrides).
+
 One-time setup on the box (about 350 MB, not committed; lives outside the repo):
     python3 -m venv tts/venv && tts/venv/bin/pip install kokoro-onnx soundfile
     download kokoro-v1.0.onnx and voices-v1.0.bin from
@@ -28,6 +35,8 @@ Set KOKORO_DIR to the folder holding venv/ and models/ (default: ../tts next to 
 import os, sys, re, json, subprocess, time, argparse, shutil
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 AUDIO = os.path.join(ROOT, 'audio')
+AUDIO_PRIMERS = os.path.join(ROOT, 'audio-primers')
+BITRATE = '40k'
 KDIR = os.environ.get('KOKORO_DIR') or os.path.join(os.path.dirname(ROOT), 'tts')
 NORMALISE_VERSION = 1
 VOICES = [  # id (Kokoro voice), display name, description
@@ -94,16 +103,26 @@ def sanity():
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--no-dump', action='store_true'); ap.add_argument('--check', action='store_true')
-    ap.add_argument('--prune', action='store_true'); ap.add_argument('--manifest-only', action='store_true'); ap.add_argument('--voice'); ap.add_argument('--limit', type=int, default=0)
+    ap.add_argument('--primers', action='store_true'); ap.add_argument('--include-provisional', action='store_true'); ap.add_argument('--prune', action='store_true'); ap.add_argument('--manifest-only', action='store_true'); ap.add_argument('--voice'); ap.add_argument('--limit', type=int, default=0)
     a = ap.parse_args(); sanity()
-    texts_path = os.path.join(AUDIO, 'texts.json')
+    global AUDIO, BITRATE
+    core_texts, primer_texts = os.path.join(AUDIO, 'texts.json'), os.path.join(AUDIO_PRIMERS, 'texts.json')
+    if a.primers: AUDIO, BITRATE = AUDIO_PRIMERS, '32k'
+    texts_path = primer_texts if a.primers else core_texts
     if not a.no_dump:
         env = dict(os.environ)
-        subprocess.check_call(['node', os.path.join(ROOT, 'scripts', 'dump-listen-text.mjs'), texts_path], env=env)
-    items = json.load(open(texts_path, encoding='utf8'))['items']
+        subprocess.check_call(['node', os.path.join(ROOT, 'scripts', 'dump-listen-text.mjs'), core_texts, primer_texts], env=env)
+    items = json.load(open(texts_path, encoding='utf8'))['items'] if os.path.exists(texts_path) else []
+    if a.primers and not a.include_provisional:       # only primers Friday has marked final (research/industries/_final.json)
+        fin = json.load(open(os.path.join(ROOT, 'research', 'industries', '_final.json')))['final']
+        ids = {e['id'] for e in json.load(open(os.path.join(ROOT, 'industries.json')))['industries'] if e['n'] in fin}
+        skipped = {it['key'].split(':')[1] for it in items if it['key'].split(':')[1] not in ids}
+        items = [it for it in items if it['key'].split(':')[1] in ids]
+        print(f"final primers: {sorted(fin)}; {len(skipped)} provisional primers not recorded")
     secs = {}
     for it in items: secs.setdefault(lines_hash(it['lines']), it)           # identical text shares one file
     voices = [v for v in VOICES if not a.voice or v[0] == a.voice]
+    os.makedirs(AUDIO, exist_ok=True)
     manifest_path = os.path.join(AUDIO, 'manifest.json')
     man = json.load(open(manifest_path)) if os.path.exists(manifest_path) else {}
     man_items = man.get('items', {})
@@ -133,7 +152,7 @@ def main():
                     chunks.append(audio.astype('float32')); chunks.append(np.zeros(int(sr * GAP_LINES), dtype='float32'))
                 wav = np.concatenate(chunks[:-1]) if chunks else np.zeros(1, dtype='float32')
                 out = os.path.join(AUDIO, vid, h + '.mp3'); tmp = out + '.tmp.mp3'
-                p = subprocess.run(['ffmpeg', '-loglevel', 'error', '-y', '-f', 'f32le', '-ar', str(sr), '-ac', '1', '-i', '-', '-c:a', 'libmp3lame', '-b:a', '40k', '-ar', '24000', '-ac', '1', tmp], input=wav.tobytes())
+                p = subprocess.run(['ffmpeg', '-loglevel', 'error', '-y', '-f', 'f32le', '-ar', str(sr), '-ac', '1', '-i', '-', '-c:a', 'libmp3lame', '-b:a', BITRATE, '-ar', '24000', '-ac', '1', tmp], input=wav.tobytes())
                 if p.returncode: sys.exit('ffmpeg failed')
                 os.replace(tmp, out)
                 # record this file in its own sidecar so parallel voice runs never fight over manifest.json
@@ -143,7 +162,7 @@ def main():
                 json.dump(idx, open(side, 'w'))
                 print(f"[{vid} {n}/{len(lst)}] {it['key']} {len(wav)/sr:.0f}s audio in {time.time()-t0:.0f}s -> {os.path.getsize(out)//1024} KB", flush=True)
     # (re)write manifest from the sidecars
-    man = {'version': 1, 'engine': 'Kokoro-82M (open source, run on the box)', 'bitrate': '40 kbps mono MP3',
+    man = {'version': 1, 'engine': 'Kokoro-82M (open source, run on the box)', 'bitrate': BITRATE[:-1] + ' kbps mono MP3',
            'voices': [{'id': v, 'name': n, 'desc': d} for v, n, d in VOICES], 'items': {}}
     for vid, _, _ in VOICES:
         side = os.path.join(AUDIO, vid, 'index.json')

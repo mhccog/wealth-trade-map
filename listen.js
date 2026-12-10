@@ -9,7 +9,7 @@
   if (!SPEEDS.includes(P.rate)) P.rate = 1;
 
   /* ---------- text extraction: exactly what's written, minus buttons/controls ---------- */
-  const SKIP = 'button, select, input, textarea, svg, a.mini, .relabel, .ed, .learn-n, .tg-n, .tg-done, .links li .x, .cite, .wib, .wibrow, .xopen, .tick, .nchips, .donebtn, .srcs, .pl-chips, .lstate, script, style, [hidden]';
+  const SKIP = 'button, select, input, textarea, svg, a.mini, .relabel, .ed, .learn-n, .tg-n, .tg-done, .links li .x, .cite, .wib, .wibrow, .xopen, .tick, .nchips, .donebtn, .srcs, .pl-chips, .indrow, .lstate, script, style, [hidden]';
   function readText(root) {
     let out = '';
     const walk = n => {
@@ -44,6 +44,11 @@
       const el = $(`.asec[data-lkey="${CSS.escape(key)}"]`); if (!el) return null;
       return { key, title: $('h2', el).textContent.trim(), sub: 'About', lines: readText(el), el };
     }
+    if (kind === 'ind') {
+      const el = $(`.isec[data-lkey="${CSS.escape(key)}"]`); if (!el) return null;
+      const I = indBy(a);
+      return { key, title: $('.isec-t', el).textContent.trim(), sub: I ? I.title : 'Industry', lines: readText(el), el };
+    }
     if (kind === 'hub') {
       const el = $(`.hsec[data-lkey="${CSS.escape(key)}"]`); if (!el) return null;
       return { key, title: $('h3', el).textContent.trim(), sub: 'Learn', lines: readText(el), el };
@@ -70,6 +75,7 @@
     if (kind === 'learn') return typeKeys(a);
     if (kind === 'biz') { const b = bizBy(a); const g = b && b.cat; return S.businesses.filter(x => x.cat === g).map(x => 'biz:' + x.id); }
     if (kind === 'about') return $$('.asec[data-lkey]').map(e => e.dataset.lkey);
+    if (kind === 'ind') return indKeys(a);
     if (kind === 'hub') return $$('#pane-learn .hsec[data-lkey]').map(e => e.dataset.lkey);
     return [key];
   }
@@ -94,9 +100,13 @@
   }
   const selId = () => VSEL || (MAN && MAN.voices && MAN.voices[0] ? 'rec:' + MAN.voices[0].id : 'dev:');
   function recUrl(item) {
-    const s = selId(); if (!MAN || !s.startsWith('rec:')) return null;
-    const vid = s.slice(4), h = h53(item.lines.join('\n')).toString(16), e = MAN.items && MAN.items[h];
-    return e && (e.v || []).includes(vid) ? `audio/${vid}/${h}.mp3` : null;
+    const s = selId(); if (!s.startsWith('rec:')) return null;
+    const vid = s.slice(4), h = h53(item.lines.join('\n')).toString(16);
+    let e = MAN && MAN.items && MAN.items[h];
+    if (e && (e.v || []).includes(vid)) return `audio/${vid}/${h}.mp3`;
+    e = PMAN && PMAN.items && PMAN.items[h];                                  // industry primers: hosted separately (IND.audioBase)
+    if (e && (e.v || []).includes(vid) && IND.audioBase) return `${IND.audioBase}${vid}/${h}.mp3`;
+    return null;
   }
   const isRich = v => /enhanced|premium|siri|neural|natural/i.test(v.name);
   const richTag = v => { const m = /premium|enhanced|siri|neural|natural/i.exec(v.name); return m ? (/neural|natural/i.test(m[0]) ? 'Natural' : m[0][0].toUpperCase() + m[0].slice(1).toLowerCase()) : ''; };
@@ -224,7 +234,7 @@
   /* ---------- UI ---------- */
   function highlight() {
     $$('.speaking').forEach(e => e.classList.remove('speaking'));
-    $$('.listen.on, .playall.on').forEach(e => e.classList.remove('on'));
+    $$('.listen.on, .playall.on, .primer-play.on').forEach(e => e.classList.remove('on'));
     if (P.state === 'idle') { highlight.last = null; return; }
     const item = P.queue[P.i]; if (!item) return;
     const el = sectionInfo(item.key)?.el;
@@ -303,6 +313,13 @@
       const key = lb.dataset.listen;
       if (P.state !== 'idle' && P.queue[P.i] && P.queue[P.i].key === key) { P.state === 'playing' ? pause() : resume(); return; }
       const keys = contextKeys(key); start(keys, Math.max(0, keys.indexOf(key))); return;
+    }
+    const pp = e.target.closest('[data-playprimer]');
+    if (pp) {
+      e.preventDefault(); e.stopPropagation();
+      const keys = indKeys(pp.dataset.playprimer);
+      if (P.queue.length === keys.length && keys.length && P.queue.every((q, k) => q.key === keys[k])) { if (P.state === 'playing') { pause(); return; } if (P.state === 'paused') { resume(); return; } }
+      start(keys, 0); return;
     }
     const pa = e.target.closest('[data-playall]');
     if (pa) {
