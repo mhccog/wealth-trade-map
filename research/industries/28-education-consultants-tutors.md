@@ -1,6 +1,6 @@
 # 28 · Education consultants, tutors, school and university placement
 
-*Reading time: about 16 minutes · Researched 10 Dec 2026 · UK focus, with the US admissions industry for comparison*
+*Reading time: about 19 minutes · Researched 10 Dec 2026 · UK focus, with the US admissions industry for comparison*
 *(Nannies and governess agencies are in file 29. Independent schools themselves are covered in sector brief 09.)*
 
 ---
@@ -135,6 +135,8 @@
 - **AEGIS** (guardianship accreditation) *(general)*
 - **Sutton Trust** (research on tutoring and inequality) [2][3]
 
+- **On social:** The president of The Tutors' Association, interviewed on The Education Business Podcast, describes leaving classroom teaching and finding "why tutoring worked immediately", and why many education businesses struggle to scale [28].
+
 ---
 
 ## Customers
@@ -150,6 +152,9 @@
 | **VAT-hit families** | Advice on moving to state, grammar or day schools *(trend; Medium)* |
 
 **Who gets tutored:** **45% of London pupils** vs **27%** in the rest of England and **24%** in Wales; **33% urban vs 19% rural** [2].
+
+- **On social:** In a 2011 Netmums thread on grammar-school tutoring, one parent wrote that they felt "my child is at an unfair advantage if they are not tutored"; another said it is "better to be top at a secondary school than bottom at a grammar" — a split that, in our reading, still runs through parent forums today [30].
+- **On social:** On r/UniUK, per search summaries, most commenters on a thread asking if "Oxbridge Admission Courses" are "getting predatory" said paid courses are largely unnecessary, with free official resources enough, though some said real interview coaching can help for maths and science [27].
 
 ---
 
@@ -209,6 +214,7 @@
 - **Varsity Blues.** A US consultant's "side door" — fake athletic profiles and rigged tests — sent parents including Hollywood actors to court and Singer to prison [10].
 - **From NZ to a unicorn.** Crimson Education, started by a teenager, grew to a ~NZ$1bn valuation selling Ivy League admissions guidance [11].
 - **The VAT re-plan.** After January 2025, consultants spent as much time helping families leave or switch schools as getting them in [7][8].
+- **On social:** Parents on r/HENRYUK ask how much to spend on tutors and at what age to start; some began in primary years but reported mixed benefit, saying exam practice at home was often more valuable [24].
 
 ---
 
@@ -221,6 +227,9 @@
 5. **Price polarisation**: cheap online tutors vs premium London agencies [4][5].
 6. **Grammar and state-school routes** gaining interest after VAT *(trend; Medium)*.
 7. **Fewer Chinese boarders** (−11%) (sector brief 09).
+- **On social:** HENRYUK parents compare tutoring agencies and look for tutors with a record of getting children into target schools; London 11+ tutors are described as much in demand [25].
+- **On social:** Study content on TikTok and Instagram (#studytok) now shapes how children revise. A tutoring-tech firm's guide for 11+ parents says "a technique looking satisfying on video is not the same as it working", rating "blurting" and spaced repetition as backed by research and aesthetic highlighting as low use [29].
+- **On social:** Tutoring firms use Facebook and podcasts to reach parents: a 7+/11+ tutoring company's post promoting a podcast interview carried tags such as #elevenplus, #sevenplus, #grammarschool and #mumsnet [31].
 
 ---
 
@@ -243,6 +252,7 @@
 5. **Inequality** criticism — tutoring entrenches advantage [2][3].
 6. **Demand shock** from VAT and falling boarding [7][8].
 7. **Old data**: the only market-size estimate is from 2016 [3].
+- **On social:** Tutors on r/TutorsHelpingTutors and r/tutor complain about platform cuts, with one post saying they have "had it" with tutoring sites' commissions; tutors describe using platforms to build reviews, then moving repeat clients direct where allowed [26].
 
 ---
 
@@ -273,5 +283,13 @@
 | 21 | AEGIS, Educational Guardianship Guide for Schools (2026): https://aegisuk.net/app/uploads/2026/09/AEGIS-Educational-Guardianship-Guide-for-Schools-2026-SEPTEMBER-2026-1.pdf · DfE, National Minimum Standards for Boarding Schools: https://www.gov.uk/government/publications/boarding-schools-national-minimum-standards | **High** |
 | 22 | ISEB, "Common Pre-Tests": https://www.iseb.co.uk/assessments/common-pre-tests/ · school-count estimates from parent-guide sites (e.g. https://www.hrbeducation.co.uk/blog/iseb-common-pre-test-guide) | **High** (ISEB) / **Low** (school counts) |
 | 23 | GOV.UK, "Private individuals employing self-employed workers or personal employees": https://www.gov.uk/guidance/private-individuals-employing-self-employed-workers-or-personal-employees · "Eligibility for enhanced DBS check (child workforce)": https://www.gov.uk/government/publications/work-with-children-enhanced-without-childrens-barred-list-check/eligibility-for-enhanced-dbs-check-child-workforce | **High** |
+| 24 | Reddit r/HENRYUK, "How much do you spend on tutors for your kids and when did you start?": https://www.reddit.com/r/HENRYUK/comments/1e2aj69/how_much_do_you_spend_on_tutors_for_your_kids_and/ | **Low** |
+| 25 | Reddit r/HENRYUK, "What tutoring agencies do you use, or how do you find tutors for your children?": https://www.reddit.com/r/HENRYUK/comments/1w4fa36/what_tutoring_agencies_do_you_use_or_how_do_you/ | **Low** |
+| 26 | Reddit r/TutorsHelpingTutors, "What are normal commission rates that tutoring companies take from tutors?": https://www.reddit.com/r/TutorsHelpingTutors/comments/1juktm2/what_are_normal_commission_rates_that_tutoring/ · r/tutor, "Had it with tutoring sites taking 25% commissions": https://www.reddit.com/r/tutor/comments/hzuxwt/had_it_with_tutoring_sites_taking_25_commissions/ | **Low** |
+| 27 | Reddit r/UniUK, "Is it just me, or are these 'Oxbridge Admission Courses' getting predatory?": https://www.reddit.com/r/UniUK/comments/1ss5ok3/is_it_just_me_or_are_these_oxbridge_admission/ (read through search summaries) | **Low** |
+| 28 | The Education Business Podcast (Omny.fm), "John Nichols: The Uncomfortable Truths of Teaching, Tutoring, and Entrepreneurship" (9 Feb 2026): https://omny.fm/shows/the-education-business-podcast/john-nichols-e | **Medium** |
+| 29 | SharpY Mind, "11+ Study Hacks Trending on TikTok and Instagram: Which Ones the Research Actually Backs" (Sep 2026): https://sharpymind.co.uk/blog/11-plus-tiktok-study-hacks-what-actually-works | **Low** |
+| 30 | Netmums Coffeehouse, "Grammar School & tutoring - pros and cons" (15 Jul 2011): https://www.netmums.com/coffeehouse/being-mum-794/children-4-11-years-60/607899-grammar-school-tutoring-pros-cons.html | **Low** |
+| 31 | Facebook, MyTutorElite post promoting a Qualified Tutor podcast interview (seen via search snippet): https://www.facebook.com/mytutorelite/posts/it-was-a-pleasure-to-be-interviewed-by-ludo-for-the-qualified_tutor-podcast-this/148871657757787/ | **Low** |
 
 *Weak spots: market size is a 2016 estimate; agency margins are our estimate; tutor and consultancy names beyond those cited are unranked; guardianship fees were not researched; consultancy founding stories come from company pages; the ISEB pre-test school count varies by guide; the Oxford state-school figure is official but the independent share is our subtraction.*

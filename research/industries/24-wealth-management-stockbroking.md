@@ -1,6 +1,6 @@
 # 24 · Wealth management and stockbroking
 
-*Reading time: about 13 minutes · Researched 10 Dec 2026 · UK focus*
+*Reading time: about 19 minutes · Researched 10 Dec 2026 · UK focus*
 *(Banking and lending are in file 23. This file covers managing money: advisers, discretionary managers, stockbrokers and platforms.)*
 
 ---
@@ -34,6 +34,12 @@
 | 2023 | **Rathbones combines with Investec Wealth & Investment** | [5] |
 | Mar 2025 | **CVC, Nordic Capital and ADIA complete £5.4bn take-private of Hargreaves Lansdown** | [8] |
 | 2026 | **NatWest buys Evelyn Partners (EV £2.7bn)**, completed 30 June 2026 | [6][7] |
+
+### More history: Huguenot brokers, the Queen's stockbroker and the great merger wave
+- **Cazenove & Co** was founded in **1823** by **Philip Cazenove** (of Huguenot descent) after joining his brother-in-law John Menet's business, and became one of the City's best-known brokers, widely reported to be the **Queen's stockbroker** (never publicly confirmed). In **November 2004** it agreed to combine its investment-banking business with JPMorgan's UK operation as **JPMorgan Cazenove** [20][21].
+- **Why this matters:** the old family-run partnerships either sold to banks after Big Bang or reinvented themselves as **investment managers** looking after private clients' money; the "stockbroker" of 1960 became the "wealth manager" of 2020 *(our reading)*.
+- **Charles Stanley.** Raymond James agreed in **2021** to buy Charles Stanley for about **£279m** [22].
+- **Investec Wealth & Investment UK.** Rathbones agreed in **2023** to buy it in an all-share deal valuing the unit at **£839m** [23].
 
 ---
 
@@ -127,6 +133,18 @@
 - **Hargreaves Lansdown**, once the FTSE 100 platform champion, is now private equity-owned [8].
 - Platforms earn **% of assets plus dealing fees**; app-based brokers (Trading 212, Freetrade) compete on **zero-commission** trades *(general)*.
 
+**Scale benchmarks, year-end 2025 (our reading: size is by funds, not profit)**
+
+| Firm | Figure | Source |
+|---|---|---|
+| **Quilter** | **£141.2bn** assets under management and administration (+18%); adjusted profit before tax **£207m** (+6%); core net flows **£9.1bn** (+75%) | [24] |
+| **Rathbones** | **£115.6bn** funds under management and administration | [5] |
+| **St James's Place** | **£220bn** funds under management | [4] |
+| **AJ Bell** | **£103.3bn** platform assets; **644,000** customers (FY to Sep 2025) | [19] |
+| **Brooks Macdonald** | **£19.2bn** funds under management and advice (to 30 Jun 2025) | [25] |
+
+**Reading it:** the wealth sector now splits into a few **£100bn+ giants** (SJP, Quilter, Rathbones, NatWest/Evelyn), platforms in between and a long tail of **sub-£20bn independents** *(our reading)*.
+
 ---
 
 ## Key players & famous names (UK and global)
@@ -165,6 +183,9 @@
 
 **The advice gap:** most UK adults never take advice — **8.6%** did in a year [2]. The FCA's new **"targeted support"** regime (from **6 April 2026**) lets firms give suggestions to groups of customers without full advice [16].
 
+- **On social:**
+  - **What clients write.** Trustpilot's own AI summary of reviews of a large UK wealth adviser says clients find advisers "approachable, highly professional, and always available to answer questions", while complaints centre on "difficulties accessing account details through the website" and slow admin [33].
+
 ---
 
 ## Rules, regulation & bodies
@@ -183,12 +204,25 @@
 
 **Tax drives demand** (see sector brief 07): non-dom abolition (2025), APR/BPR cap (2026), pensions in IHT (**from April 2027**), higher tax on savings and property income from 2027.
 
+### More regulation detail: advice, ongoing services and protection
+- **Targeted support** started on **6 April 2026**: authorised firms can give **group-based suggestions** about pensions and investments to people with common characteristics, without a full personal recommendation [26].
+- **Ongoing advice fees (CP26/10, PS26/27).** The FCA is simplifying the rules so firms may charge for ongoing services that meet a need and offer fair value, even without a new recommendation each time; **clients must be able to cancel**. The final simplified rules take effect on **2 June 2027** [26][27].
+- **Investor compensation.** From **1 December 2025** the FSCS deposit limit rose to **£120,000**, but **investment protection stays at £85,000** per eligible person per firm (covering ISAs and SIPPs) [28]. *Why it matters to wealthy clients (our reading):* a wealth manager's collapse is covered up to £85,000 for failure to return client assets, so **custody arrangements** (who holds the assets) matter far more than the compensation cap.
+- **Market structure.** The FCA's 2025 survey counted around **5,500** advice firms and **31,000** advisers; 99% of firms meet clients in person, and AI use in the advice process was reported by **14% of small, 38% of medium and over half of large firms** [18].
+
 ---
 
 ## Insider language (glossary)
 
 | Term | Meaning |
 |---|---|
+| **Targeted support** | Group-based suggestions for people with common features; started 6 Apr 2026 [26] |
+| **Ongoing advice service** | Annual review and access to the adviser, paid by a percentage fee [27] |
+| **Assets under advice (AuA)** | Client assets covered by an ongoing advice service or advised in the last 12 months [18] |
+| **Discretionary management** | The manager invests without asking permission for each trade *(general)* |
+| **Paraplanner** | Back-office analyst who prepares advice reports [18] |
+| **Book (of clients)** | An adviser firm's client base, bought and sold as a business [18] |
+| **Platform** | Online service that holds funds and shares for advisers or clients (e.g. AJ Bell) [19] |
 | **AUM / FUM / FUMA** | Assets / funds under management (and administration) |
 | **Net flows / net inflows** | New money in minus withdrawals |
 | **OCF / TER** | Ongoing charges figure / total expense ratio for funds |
@@ -219,6 +253,9 @@
 - **SJP's fee reckoning.** Britain's largest wealth firm set aside hundreds of millions to refund clients who paid for ongoing advice they may not have received, then overhauled its charges in 2025 [4].
 - **The Hargreaves take-private.** A FTSE 100 favourite of DIY investors was taken private for £5.4bn by CVC and partners in 2025 [8].
 - **NatWest buys Evelyn.** The owner of Coutts paid £2.7bn to become one of the UK's biggest wealth managers — bank meets wealth manager [6][7].
+- **On social:**
+  - **The redress-letter moment.** On r/UKPersonalFinance a former SJP client described receiving a letter offering a small refund from SJP's "historic review of ongoing service", saying they "did not have a review meeting" in five years and asking whether it was "a lowball figure" [29].
+  - **An adviser's LinkedIn note about a rival's fees.** In 2017 an independent adviser posted on LinkedIn offering a free "audit, analyse and advise" review to clients of a large adviser network after press coverage of its charges. Peers split in the comments: one said "to criticise one another in public doesn't help the profession"; another asked "IFA sour grapes after all this time?" [34].
 
 ---
 
@@ -231,6 +268,9 @@
 5. **Targeted support** opens mass-market guidance [16].
 6. **IHT planning boom** before April 2027 pension changes (sector brief 07).
 7. **AI tools** for paperwork (fact-finds, suitability reports) [1].
+- **On social:**
+  - **Fee confusion.** A poster quoted their annual all-in charge and asked "am I being ripped off?"; replies explained that SJP-style charges bundle advice and fund costs and advised comparing the **all-in** figure [30].
+  - **Finfluencers on TikTok.** FT Adviser reported an analysis of top-viewed UK finfluencer TikToks tagged #financialfreedom; common breaches of FCA rules included failing to add clear "not financial advice" disclaimers, not signposting sponsorship and exaggerated return claims [35].
 
 ---
 
@@ -253,6 +293,10 @@
 5. **Regulatory cost and redress** (SJP provision) [4].
 6. **Client trust** after scandals.
 7. **The advice gap** — most people never get advice [2].
+- **On social:**
+  - **"Is an adviser ever worth it?"** On r/UKPersonalFinance the common answer is that advice pays for complex tax, pension and inheritance planning, while simple investing is often done cheaply with index funds [31].
+  - **Trust and family money.** A thread about a mother's wealth in an SJP discretionary trust described "appalling" fund performance and high fees, showing how fee disputes become family disputes [32].
+  - **Firms answer for influencers.** The FCA told firms they are "on the hook for all their promotions" including those made through influencers; its director said "Promotions aren't just about the likes, they're about the law" [36].
 
 ---
 
@@ -279,5 +323,22 @@
 | 17 | JD Supra, "FCA changes to ongoing advice rules" (CP26/10): https://www.jdsupra.com/legalnews/fca-changes-to-ongoing-advice-rules-8494570/ | **Medium** |
 | 18 | FCA, "Understanding the advice market: financial advice firms survey 2025", 23 Apr 2026: https://www.fca.org.uk/data/understanding-financial-advice-market | **High** |
 | 19 | AJ Bell, FY25 results announcement: https://www.ajbell.co.uk/sites/ajbell/files/FY25-results-announcement.pdf | **High** |
+| 20 | Wikipedia, "Cazenove (stock broker)": https://en.wikipedia.org/wiki/Cazenove_(stock_broker) · The Independent, "Huguenot exiles who founded swashbuckling City icon": https://www.independent.co.uk/news/business/news/huguenot-exiles-who-founded-swashbuckling-city-icon-18961.html | **Medium** |
+| 21 | JPMorgan press release, "Cazenove and JPMorgan create leading UK investment bank" (2004): https://jpmorganchaseco.gcs-web.com/news-releases/news-release-details/cazenove-and-jpmorgan-create-leading-uk-investment-bank-jpmorgan/ · BBC News: http://news.bbc.co.uk/2/hi/business/3984653.stm | **High** |
+| 22 | International Adviser, "Raymond James splashes out £280m on Charles Stanley": https://www.international-adviser.com/raymond-james-splashes-out-280m-on-charles-stanley/ | **Medium/High** |
+| 23 | Reuters, "Rathbones snaps up Investec's UK wealth arm" (4 Apr 2023): https://www.reuters.com/markets/deals/rathbones-investecs-uk-wealth-arm-merge-deal-valued-839-mln-stg-2023-04-04/ | **High** |
+| 24 | Quilter plc preliminary results 2025: https://media.quilter.com/search/2026/quilter-reports-record-flows-adjusted-profit-of-207-million/ | **High** |
+| 25 | Brooks Macdonald, 2025 full-year results: https://www.brooksmacdonald.com/press-and-media/2025-full-year-results | **High** |
+| 26 | FCA, Advice Guidance Boundary Review: https://www.fca.org.uk/firms/advice-guidance-boundary-review · Freeths explainer: https://www.freeths.co.uk/insights-events/legal-articles/2026/targeted-support-and-the-advice-gap-what-the-new-regime-means-for-pensions-and-investment-firms/ | **High / Medium** |
+| 27 | FCA, PS26/27 "Simplifying the pensions and investment advice rules": https://www.fca.org.uk/publication/policy/ps26-27.pdf | **High** (via search summary; not read in full) |
+| 28 | FSCS, "Investment compensation & protection": https://www.fscs.org.uk/what-we-cover/investments/ · MoneySavingExpert, "Safe savings limit rises to £120,000": https://www.moneysavingexpert.com/news/2025/11/safe-savings-limit-rise-fscs/ | **High / Medium** |
+| 29 | Reddit r/UKPersonalFinance, "St James Place - Redress Letter" (Apr 2025): https://www.reddit.com/r/UKPersonalFinance/comments/1k1bv9l/st_james_place_redress_letter/ | **Low** |
+| 30 | Reddit r/UKPersonalFinance, "St James Place charging 1.96% for retirement mgmt - excessive?" (Sep 2024): https://www.reddit.com/r/UKPersonalFinance/comments/1ff0ize/st_james_place_charging_196_for_retirement_mgmt/ | **Low** |
+| 31 | Reddit r/UKPersonalFinance, "Is a financial advisor ever actually worth it?": https://www.reddit.com/r/UKPersonalFinance/comments/1orxd0f/is_a_financial_advisor_ever_actually_worth_it/ | **Low** |
+| 32 | Reddit r/UKPersonalFinance, "I have a situation with mother, sister and St James's Place" (Jan 2024): https://www.reddit.com/r/UKPersonalFinance/comments/192ibv8/i_have_a_situation_with_mother_sister_and_st/ | **Low** |
+| 33 | Trustpilot, St. James's Place reviews (AI-generated summary, read 10 Dec 2026): https://uk.trustpilot.com/review/www.sjp.co.uk | **Low** |
+| 34 | Money Marketing, "SJP clients offered free advice by IFA amid concerns over charges" (23 Jan 2017; reports a LinkedIn note and reader comments): https://www.moneymarketing.co.uk/news/sjp-clients-offered-free-advice-ifa-amid-concerns-charges/ | **Medium** |
+| 35 | FT Adviser, "TikTok 'finfluencers' breaking FCA rules, analysis finds" (24 Nov 2025): https://www.ftadviser.com/content/dc3946a1-faab-4563-a390-80cd7959559f | **Medium** |
+| 36 | FCA, "FCA warns firms and finfluencers to keep their social media ads lawful" (26 Mar 2024): https://www.fca.org.uk/news/press-releases/fca-warns-firms-and-finfluencers-keep-their-social-media-ads-lawful | **High** |
 
-*Weak spots: discretionary fee tiers come from individual firms' price lists; "worked example" costs are our illustration; Charles Stanley/Raymond James ownership and the platform names are from general knowledge.*
+*Weak spots: discretionary fee tiers come from individual firms' price lists; "worked example" costs are our illustration; platform names beyond AJ Bell are from general knowledge; Charles Stanley/Raymond James price now sourced [22].*

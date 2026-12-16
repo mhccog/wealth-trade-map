@@ -1,6 +1,6 @@
 # 12 · Bespoke luxury travel and private tours
 
-*Reading time: about 12 minutes · Researched 10 Dec 2026 · UK focus with global context · [n] = Sources list; "estimate" = weak number; "(background)" = well-known context not re-sourced here.*
+*Reading time: about 22 minutes · Researched 10 Dec 2026 · UK focus with global context · [n] = Sources list; "estimate" = weak number; "(background)" = well-known context not re-sourced here.*
 
 ## Quick picture (5 lines)
 
@@ -133,6 +133,8 @@ HMRC's TOMS applies when a business **buys in travel services and resells them a
 
 ## Key players & famous names (UK and global)
 
+
+
 **UK-based specialist operators**
 - **Abercrombie & Kent** — Geoffrey Kent's group; safari heritage; UK arm £111m turnover [4][19].
 - **Scott Dunn** — ski and family luxury; Flight Centre-owned since 2023 [21].
@@ -148,9 +150,15 @@ HMRC's TOMS applies when a business **buys in travel services and resells them a
 
 **Famous names:** Thomas Cook; Geoffrey Kent; Tom Marchant [19][21].
 
+**On social:**
+- **The founders talk in public.** Black Tomato's co-founder Tom Marchant, posting on LinkedIn after a Condé Nast Traveller conference panel, wrote "Tech should empower people, not replace them" and described human creativity and relationships as "irreplaceable" [43]. He has also been interviewed on a luxury-business podcast (The Luxury Item, S08 E05) [44].
+
+
 ---
 
 ## Customers
+
+
 
 | Segment | What they want | Signal |
 |---|---|---|
@@ -163,6 +171,10 @@ HMRC's TOMS applies when a business **buys in travel services and resells them a
 
 - **Spend expectations:** 54% of Virtuoso advisers expected modest rises in spend per trip [10].
 - **Behaviour:** HNW clients value one trusted point of contact, discretion and recovery when things go wrong.
+
+**On social:**
+- **Clients discover advisers on Instagram.** Trade-training sites such as Travel Advisor Pro tell luxury advisers to use Instagram Reels as "discovery content" and to convert interest through quick replies to direct messages (per search summaries of those guides) [46]. This matches the r/chubbytravel poster above who found their agent on social media.
+
 
 ---
 
@@ -215,6 +227,10 @@ HMRC's TOMS applies when a business **buys in travel services and resells them a
 
 ## Stories worth knowing
 
+
+
+
+
 1. **One Land Rover.** A&K started with a single vehicle and Geoffrey Kent as guide — and turned safari from hunting into photography and champagne under canvas [19].
 2. **The biggest peacetime repatriation.** Thomas Cook's collapse saw 140,000+ people flown home on 746 flights; 94% returned on their original date [22]. It is why advisers obsess over who holds ATOL.
 3. **The oldest name falls.** Cox & Kings, founded 1758, ended in liquidation and a jailed promoter [20].
@@ -222,9 +238,22 @@ HMRC's TOMS applies when a business **buys in travel services and resells them a
 5. **The commission chase.** The Langham built a platform so agents can track unpaid commission, calling late payment an industry-wide issue [3].
 6. **"Get Lost."** Black Tomato's trip that drops clients somewhere remote to navigate back became the archetype of experience-led luxury (background).
 
+**On social:**
+- **The planning-fee let-down.** On r/chubbytravel a client who had paid for full planning with an agent they "found on social media" said the first itinerary "feels very cookie cutter and didn't take into account any of the major considerations", adding "looks like they just outsource the planning to other travel groups in the respective countries". A revised plan after feedback satisfied them [36].
+- **What's a normal planning fee?** In an r/AffluentRetirement thread titled "Have you ever paid a separate planning fee to a 'Luxury Travel Agent/Advisor'? What's normal?", search summaries say a luxury-travel client was asked for a planning fee before a quote, under terms barring them from booking that trip themselves for 12 months, and walked away, while a Virtuoso adviser said they never charge for cruises or client-selected hotels. The thread itself did not load for us [37].
+- **Bundled prices.** On r/travel, a honeymoon client said the plan ignored their questionnaire details and bundled hotels with private transfers without itemised costs. Replies said bundling is common, especially for new clients, to discourage comparison shopping or booking direct [38].
+
+**On social:**
+- **The viral "billionaire fixer".** One Mile at a Time asked whether the story of the best-known travel-adviser creator on Instagram "add[s] up": the creator says some videos are "recreated to respect the privacy of her clients", while the blogger reports that hoteliers he spoke to had never knowingly received a booking from her team [42]. A commenter who identified as an adviser said some clients now cite the videos as a "my request isn't that ridiculous" cover for odd demands, and that "When real-life starts to mimic fiction then it gets tedious" to say no [42]. Treat the original claims as unverified.
+
+
 ---
 
 ## Trends now
+
+
+
+
 
 - **Experiences over goods** in luxury spending [1].
 - **Virtuoso 2026 Luxe trends:** Crowd Control, Main Character Synergy, FOMO to Slow-mo, Unlimited Luxe, The Healthy Wealthy [18].
@@ -238,6 +267,13 @@ HMRC's TOMS applies when a business **buys in travel services and resells them a
 - **Ultraluxe is rising:** **45%** of Virtuoso advisers reported more requests for exclusive-use, private or exceptionally high-end trips; the leading types were all-inclusive, celebration travel, privacy, active/adventure and hyper-personalised experiences [27].
 - **Climate:** **45%** say clients are altering trips because of climate change; of those, **76%** choose shoulder season, **75%** want moderate-weather destinations and **43%** buy insurance [27].
 - **UK holidaymaker mood (ABTA, 2026–27):** **63%** booked their holiday abroad as a package; **32%** plan to spend more next year (34% last year) and **15%** less [24].
+
+**On social:**
+- **Backlash against "TikTok travel agents".** An X user wrote: "Everyone with a social media handle is now a luxury travel advisor with their only experience being all inclusives in mexico" [39]. A luxury-travel adviser on X argued the job is to be "your ultimate safety net when things go wrong", not just booking [40].
+- **Advisers testing AI itineraries in public.** The same adviser said a test of an AI-generated itinerary for a family trip cost them in "wasted time and logistics", and argued for "on-the-ground vetting" [41]. This matches the file's trend that human designers sell judgement and crisis handling.
+
+**On social:**
+- **"Automating the predictable".** Virtuoso's chief executive Matthew Upchurch, quoted from the Skift Global Forum, described the aim as "automating the predictable so that you can humanise the exception" and told advisers "if you say you're in the business of booking travel, you've already lost before you've started" [45].
 
 
 ---
@@ -256,6 +292,8 @@ HMRC's TOMS applies when a business **buys in travel services and resells them a
 
 ## Problems & pain points
 
+
+
 1. **Thin margins** (A&K UK 0.5–4.1%) [4].
 2. **Liability creep:** becoming a package organiser unawares [6].
 3. **Supplier failure and stranded clients** [22].
@@ -270,6 +308,10 @@ HMRC's TOMS applies when a business **buys in travel services and resells them a
 ### More friction points
 11. **Rule change risk:** the April 2027 reclassification may turn "advice plus bookings" into regulated packages [29].
 12. **No reliable market-size number:** published estimates differ by around 35 times [25][26].
+
+**On social:**
+- **Review-site themes.** Per search summaries of Trustpilot pages for Abercrombie & Kent, Scott Dunn and Black Tomato, customer scores are strong overall but recurring complaints involve communication, itinerary accuracy, value, price transparency and refunds [47]. Trustpilot does not fact-check reviews.
+
 
 ---
 
@@ -312,5 +354,17 @@ HMRC's TOMS applies when a business **buys in travel services and resells them a
 | 33 | Thomas Cook archive, key dates 1841–2014: https://web.archive.org/web/20170805015222/https:/www.thomascook.com/thomas-cook-history/key-dates/ | **Medium** (company history) / **High** |
 | 34 | GOV.UK, Tour Operators' Margin Scheme (VAT Notice 709/5): https://www.gov.uk/guidance/tour-operators-margin-scheme-for-vat-notice-7095 | **High** |
 | 35 | VisitBritain, 2025 IPS UK Total Inbound Update (published 16 Oct 2026): https://www.visitbritain.org/media/6172/download?attachment= | **High** (official survey) |
+| 36 | Reddit r/chubbytravel, "Question about full planning with TA", Aug 2025: https://www.reddit.com/r/chubbytravel/comments/1mw087n/question_about_full_planning_with_ta/ | **Low** (anonymous forum) |
+| 37 | Reddit r/AffluentRetirement, "Have you ever paid a separate planning fee to a 'Luxury Travel Agent/Advisor'?", Sep 2026: https://www.reddit.com/r/AffluentRetirement/comments/1w5edlj/have_you_ever_paid_a_separate_planning_fee_to_a/ | **Low** (anonymous forum) |
+| 38 | Reddit r/travel, "Experience with Virutoso", Apr 2023: https://www.reddit.com/r/travel/comments/128b16i/experience_with_virutoso/ | **Low** (anonymous forum) |
+| 39 | X post criticising TikTok travel agents, Nov 2026: https://x.com/TahsirAhsan/status/2126762511110471738 | **Low** |
+| 40 | X post by a luxury travel adviser on being a safety net, Nov 2026: https://x.com/TravelBluez/status/2124013500884509091 | **Low** |
+| 41 | X post by a luxury travel adviser on testing an AI itinerary, Nov 2026: https://x.com/TravelBluez/status/2125819264062079152 | **Low** |
+| 42 | One Mile at a Time (Ben Schlappig), "Olivia Ferney (Travelwithlivii), The Viral Billionaire Travel Agent: Does Her Story Add Up?", 28 Nov 2026, with reader comments: https://onemileatatime.com/insights/olivia-ferney-travelwithlivii-billionaire-travel-agent/ | **Medium** (named travel journalist/blogger); reader comments **Low** |
+| 43 | LinkedIn, Tom Marchant (Black Tomato) post on the Condé Nast Traveller Points of View panel: https://www.linkedin.com/posts/tom-marchant-4821523_cond%C3%A9nasttraveller-pointsofview-traveltech-activity-7394472231826857985-XJFv | **Medium** (named industry founder) |
+| 44 | The Luxury Item with Scott Kerr, S08 E05, Tom Marchant of Black Tomato: https://theluxuryitem.transistor.fm/episodes/s08-e05-tom-marchant-owner-and-co-founder-of-black-tomato | **Medium** (named guest; episode not listened to, listing only) |
+| 45 | Karryon, "How AI and advisors are humanising travel experiences: Matthew D. Upchurch, Virtuoso CEO", 26 Sep 2024: https://karryon.com.au/luxury/ai-and-advisors-matthew-upchurch/ | **Medium** (trade outlet quoting a named CEO) |
+| 46 | Travel Advisor Pro, "How to Dominate Instagram as a Travel Advisor": https://www.traveladvisorpro.com/instagram-marketing-guide-travel-advisors | **Low** (training-site marketing; search summary only) |
+| 47 | Trustpilot pages for Abercrombie & Kent (https://www.trustpilot.com/review/abercrombiekent.co.uk?page=2), Scott Dunn (https://uk.trustpilot.com/review/www.scottdunn.com?page=3) and Black Tomato (https://ie.trustpilot.com/review/blacktomato.com) | **Low** (unverified customer reviews; search summaries only) |
 
-*Weak spots: UK luxury travel market size (only low-grade research sites that disagree by about 35×; no credible figure found on a second attempt); planning-fee levels; consortium economics; TOMS and ABTA details are background.*
+*Weak spots: UK luxury travel market size — the two research-site figures found (US$2.81bn and ~US$101bn) disagree by about 35×, so no credible figure exists; planning-fee levels; consortium economics; Audley/Original/Steppes turnover via aggregators (gross vs net basis unknown). Not found on a second attempt.*

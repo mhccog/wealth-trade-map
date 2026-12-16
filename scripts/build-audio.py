@@ -103,7 +103,7 @@ def sanity():
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--no-dump', action='store_true'); ap.add_argument('--check', action='store_true')
-    ap.add_argument('--primers', action='store_true'); ap.add_argument('--include-provisional', action='store_true'); ap.add_argument('--prune', action='store_true'); ap.add_argument('--manifest-only', action='store_true'); ap.add_argument('--voice'); ap.add_argument('--limit', type=int, default=0)
+    ap.add_argument('--primers', action='store_true'); ap.add_argument('--include-provisional', action='store_true'); ap.add_argument('--prune', action='store_true'); ap.add_argument('--manifest-only', action='store_true'); ap.add_argument('--voice'); ap.add_argument('--shard', default=''); ap.add_argument('--threads', type=int, default=0); ap.add_argument('--limit', type=int, default=0)
     a = ap.parse_args(); sanity()
     global AUDIO, BITRATE
     core_texts, primer_texts = os.path.join(AUDIO, 'texts.json'), os.path.join(AUDIO_PRIMERS, 'texts.json')
@@ -134,13 +134,23 @@ def main():
             if not os.path.exists(f) or man_items.get(h, {}).get('n', {}).get(vid) != norm:
                 todo.setdefault(vid, []).append((h, it, norm))
     if a.manifest_only: todo = {}
+    if a.shard:                       # --shard i/n : this worker takes every n-th missing section (run n workers in parallel)
+        si, sn = (int(x) for x in a.shard.split('/'))
+        todo = {v: [t for j, t in enumerate(l) if j % sn == si] for v, l in todo.items()}
     print(f"{len(secs)} sections x {len(voices)} voices; to make: " + ', '.join(f'{v}={len(todo.get(v, []))}' for v, _, _ in voices))
     if a.check: return
     if todo:
         import numpy as np
         sys.path.insert(0, '')
         from kokoro_onnx import Kokoro
-        k = Kokoro(os.path.join(KDIR, 'models', 'kokoro-v1.0.onnx'), os.path.join(KDIR, 'models', 'voices-v1.0.bin'))
+        mp, vp = os.path.join(KDIR, 'models', 'kokoro-v1.0.onnx'), os.path.join(KDIR, 'models', 'voices-v1.0.bin')
+        if a.threads:                 # one thread per worker is the most efficient way to use many cores
+            import onnxruntime as rt
+            so = rt.SessionOptions(); so.intra_op_num_threads = a.threads; so.inter_op_num_threads = 1
+            sess = rt.InferenceSession(mp, sess_options=so, providers=['CPUExecutionProvider']); sess._model_path = mp
+            k = Kokoro.from_session(sess, vp)
+        else:
+            k = Kokoro(mp, vp)
         for vid, lst in todo.items():
             os.makedirs(os.path.join(AUDIO, vid), exist_ok=True)
             for n, (h, it, norm) in enumerate(lst[:a.limit] if a.limit else lst, 1):
@@ -157,9 +167,12 @@ def main():
                 os.replace(tmp, out)
                 # record this file in its own sidecar so parallel voice runs never fight over manifest.json
                 side = os.path.join(AUDIO, vid, 'index.json')
-                idx = json.load(open(side)) if os.path.exists(side) else {}
-                idx[h] = {'k': it['key'] + ((':' + it['variant']) if it['variant'] else ''), 'n': norm, 'd': round(len(wav) / sr, 1)}
-                json.dump(idx, open(side, 'w'))
+                import fcntl
+                with open(side + '.lock', 'w') as lk:
+                    fcntl.flock(lk, fcntl.LOCK_EX)
+                    idx = json.load(open(side)) if os.path.exists(side) else {}
+                    idx[h] = {'k': it['key'] + ((':' + it['variant']) if it['variant'] else ''), 'n': norm, 'd': round(len(wav) / sr, 1)}
+                    json.dump(idx, open(side + '.tmp', 'w')); os.replace(side + '.tmp', side)
                 print(f"[{vid} {n}/{len(lst)}] {it['key']} {len(wav)/sr:.0f}s audio in {time.time()-t0:.0f}s -> {os.path.getsize(out)//1024} KB", flush=True)
     # (re)write manifest from the sidecars
     man = {'version': 1, 'engine': 'Kokoro-82M (open source, run on the box)', 'bitrate': BITRATE[:-1] + ' kbps mono MP3',

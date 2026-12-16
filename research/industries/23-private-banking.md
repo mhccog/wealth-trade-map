@@ -1,6 +1,6 @@
 # 23 · Private banking
 
-*Reading time: about 13 minutes · Researched 10 Dec 2026 · UK focus, with the global giants for scale*
+*Reading time: about 19 minutes · Researched 10 Dec 2026 · UK focus, with the global giants for scale*
 *(Investment management and advice sit in file 24. This file is about the banks: deposits, lending and the relationship.)*
 
 ---
@@ -31,6 +31,15 @@
 **Consolidation and crisis (21st century)**
 - **March 2023: UBS rescued Credit Suisse** in a state-brokered deal valued at **CHF 3bn (CHF 0.76 a share)**, with **CHF 25bn of downside protection** and central-bank liquidity [8]. UBS now calls itself the largest truly global wealth manager, with **over $7 trillion of invested assets** and **$5.2bn pre-tax profit** in Global Wealth Management in 2025 [9].
 - **July 2023:** Coutts closed **Nigel Farage's** accounts. An independent review found the closure lawful and chiefly commercial, but that Coutts failed to give proper reasons; NatWest CEO **Dame Alison Rose resigned** after discussing his affairs with a journalist [6][7].
+
+### Coutts in detail: a 330-year chain of partners
+NatWest's heritage hub gives the sequence [18]:
+- **1692:** John Campbell, a Scottish goldsmith, opens at the **Three Crowns, Strand**. **1708:** George Middleton joins; he takes control on Campbell's death in **1712** and marries Campbell's daughter. In the **1720** financial crisis he has to **stop payment temporarily**, then recovers.
+- **1727/1744:** Middleton brings in his brother-in-law **George Campbell** and nephew **David Bruce**; by now the firm has dropped goldsmithing and is **banking only**.
+- **1755:** the firm becomes **Campbell & Coutts** when **James Coutts** marries Campbell's niece; **1761:** James brings in his brother **Thomas Coutts**; **1775:** it becomes **Thomas Coutts & Co**. Thomas takes over another private bank in **1816**, and when he dies in **1822** it is renamed **Coutts & Co**, "banker to British and foreign royalty".
+- **1892:** it converts to an **unlimited liability company** after a series of financial-community crises; **1904:** moves to **440 Strand**; **1914:** buys Robarts, Lubbock & Co; **1920:** merges with National Provincial but keeps its own board; **1968:** becomes part of NatWest; **2021–22:** takes over the lending and customers of **Adam & Company** [18].
+- **Why it matters (our reading):** Coutts shows the sector's long pattern — small partnerships absorbing each other, then being absorbed by retail banks, while keeping a **heritage brand** and a **separate board** to protect the "private" promise.
+- Other heritage names: **Child & Co** (founded 1559, often described as Britain's oldest bank) and **C. Hoare & Co** (1672, still independent) [19] *(Medium: Time Out; Child & Co's founding date is widely repeated but contested)*.
 
 ---
 
@@ -133,6 +142,12 @@
 - A UK lending advisory notes **no reliable published total market size**; disclosed equity-backed lending was **£1.55bn in 2020** [11] *(Low/Medium)*.
 - Typical loan-to-values depend on the portfolio: higher for cash and government bonds, lower for single shares *(general practice; estimate)*.
 
+### Anti-money-laundering rules in practice: the "know your client" file
+- **What is checked.** Under the **Money Laundering Regulations 2017**, a private bank must establish **who the client is**, **where the wealth came from** (source of wealth) and **where the particular money came from** (source of funds). For higher-risk clients — including **politically exposed persons (PEPs)** — it must do **enhanced due diligence**: senior-management approval, source-of-wealth checks and enhanced ongoing monitoring [20][21].
+- **2025 change for domestic PEPs.** From **15 July 2025** the Regulations say firms should start from the position that a **UK PEP** (and their relatives and close associates) presents **lower risk** than a foreign PEP unless other risk factors exist; the FCA's **FG25/3** (7 July 2025, revised 15 July 2025) lets firms use less intrusive source-of-wealth checks for lower-risk domestic PEPs and says firms should **not** treat non-executive board members of civil-service departments as PEPs [20][21].
+- **Why it matters (our reading):** this is the legal reason an onboarding file can take weeks, and why private banks hire **compliance and financial-crime staff** in large numbers.
+- **After Farage.** NatWest's independent review (Travers Smith) found the closure lawful and mainly commercial but criticised handling of confidentiality; the wider review found **no political discrimination** but **possible breaches of FCA rules** about fair treatment and unexplained exits [22][23].
+
 ---
 
 ## Key players & famous names (UK and global)
@@ -155,6 +170,9 @@
 - **UK Finance** and **PIMFA** (joint sector report) [1]
 - **PRA** (Bank of England) and **FCA** [12]
 
+- **On social:**
+  - **The people business.** A LinkedIn post sharing a podcast with a private-banking relationship manager drew the comment that the role is about "connecting threads rather than pushing product" [29].
+
 ---
 
 ## Customers
@@ -169,6 +187,9 @@
 | **Private equity partners** | Loans against carried interest and fund commitments |
 
 **Clients by numbers:** the wider PBWM sector serves **4m+ UK clients** [1]. Private banks themselves focus on a much smaller group at the top.
+
+- **On social:**
+  - **What clients say publicly.** Per search summaries of its Trustpilot page, Coutts reviews cluster around slow service, account closures or difficulty opening accounts, and impersonal handling, with a minority praising the 24/7 help desk and responsive account managers [28].
 
 ---
 
@@ -202,7 +223,11 @@
 | **Margin call** | Demand to add collateral when the portfolio falls |
 | **Liquidity event** | Sale of a business or shares creating cash |
 | **Source of wealth / source of funds** | How the client became rich / where this money came from |
-| **PEP** | Politically exposed person |
+| **PEP** | Politically exposed person; since July 2025 UK PEPs start as lower risk [21] |
+| **EDD** | Enhanced due diligence on higher-risk clients [20] |
+| **Unlimited liability** | Owners are personally liable for losses (Hoare's today; Coutts converted to an unlimited-liability company in 1892) [15][18] |
+| **Heritage brand** | Old bank name kept inside a larger group [18] |
+| **Debanking** | Closing a customer's account, often without giving reasons [22] |
 | **KYC / AML** | Know your customer / anti-money laundering |
 | **Booking centre** | The legal location where an account sits (London, Zurich, Jersey) |
 | **Debanking** | A bank closing a customer's account |
@@ -210,6 +235,9 @@
 | **Wallet share** | How much of a client's total wealth the bank holds |
 | **Interest-only mortgage** | Repay the capital at the end, often from assets |
 | **Carry loan** | Loan against a PE manager's expected carried interest |
+
+- **On social:**
+  - **Two meanings of "private".** On the PistonHeads finance thread, an original poster asked whether a private bank is just "nicer coffee and deeper pile carpets"; a reply said high-street "private" offerings are "often not the same as a true private offering", the real thing bringing more specialist products and corporate-style online banking [26].
 
 ---
 
@@ -220,6 +248,9 @@
 - **Farage vs Coutts.** A 2023 account closure became a national story about free speech, reputational risk and discretion; the review found the closure lawful but badly handled, and the NatWest CEO resigned [6][7].
 - **The weekend Credit Suisse died.** Over a weekend in March 2023, UBS bought its 167-year-old rival for **CHF 3bn** with government backing — the biggest bank rescue since 2008 [8].
 - **The minimum goes up.** Coutts tripled its entry level to **£3m** while Revolut started at **£500k** — showing a split between exclusivity and digital scale [5].
+- **On social:**
+  - **The "leaked" client statements.** X posts repeated an FT report that a Deutsche Bank relationship manager leaked tax statements of a large batch of private-bank accounts by misdirected email; one commenter: "A bank didn't get hacked. A banker hit send on the wrong email" [24].
+  - **The debanking row played out on X.** After a politician posted "The establishment are trying to force me out of the UK by closing my bank accounts", replies split: one broadcaster wrote "You really need to substantiate this", another commentator that "Without access to banking you can't operate in a modern society" [27].
 
 ---
 
@@ -232,6 +263,9 @@
 5. **Tougher conduct rules** on account closures and Consumer Duty [7][13].
 6. **Private markets** (private equity, credit) offered to clients [1].
 7. **AI in KYC and client service** [1].
+- **On social:**
+  - **Where the value is said to lie.** On r/FIREUK a self-described private banker said clients feel most value in **flexible lending** ("borrowing against investments") and **wealth planning** (trusts, offshore bonds), not portfolio management [25].
+  - **Fintech hiring from the private banks.** An X post relaying Citywire said Revolut, building a private-banking product, had been hiring experienced wealth managers from Barclays Private Bank, Evelyn Partners, Rathbones, Brown Shipley, Moneyfarm and Lincoln Private Investment [30].
 
 ---
 
@@ -254,6 +288,9 @@
 5. **Talent**: experienced RMs carry client books and can move with them *(industry pattern)*.
 6. **Concentration risk** in lending to a few large clients.
 7. **Profit volatility**: Hoare's profit fell **21%** in a year [2].
+- **On social:**
+  - **Service depends on the relationship manager.** A PistonHeads finance thread said value is "highly dependent on ... who your relationship manager is"; one poster called Coutts' discretionary management "a bit of a rip-off" but lending "infinitely more flexible"[26].
+  - **"Banks with non-atrocious service."** Per search summaries of r/FatFIREUK and r/fatFIRE threads on private-bank reviews, posters say the relationship manager matters more than the bank's name, rate one big bank's premier tier as responsive but thin on investment ideas, and describe Coutts as mixed [31].
 
 ---
 
@@ -275,9 +312,22 @@
 | 12 | Bank of England, "PRA confirms FSCS deposit limit to be increased to £120,000 from 1 December", Nov 2025: https://www.bankofengland.co.uk/news/2025/november/pra-confirms-fscs-deposit-limit-to-be-increased-to-120000-from-1-december | **High** |
 | 13 | FCA, Consumer Duty (see sector brief 07 sources): https://www.fca.org.uk/firms/consumer-duty | **High** |
 | 14 | FSCS, "Deposit protection limit": https://www.fscs.org.uk/what-we-cover/banks-building-societies-credit-unions/deposit-limit/ | **High** |
-
 | 15 | C. Hoare & Co, "Our history" and Golden Bottle Trust: https://www.hoaresbank.co.uk/our-history · https://www.hoaresbank.co.uk/golden-bottle-trust | **High** (company) |
 | 16 | NatWest Group, "Coutts achieves B Corp status", Jul 2021: https://www.natwestgroup.com/news-and-insights/news-room/press-releases/our-updates/2021/jul/coutts-achieves-b-corp-status.html · Hello! / Telegraph on Palace cash machine (2001): https://www.telegraph.co.uk/news/uknews/1336321/Why-cash-flow-is-no-problem-for-the-Queen.html | **High** |
 | 17 | Legislation.gov.uk, Payment Services and Payment Accounts (Contract Termination) (Amendment) Regulations 2025 (SI 2025/688): https://www.legislation.gov.uk/uksi/2025/688/made · DLA Piper note: https://www.dlapiper.com/en/insights/publications/2025/11/payment-services-and-payment-accounts | **High** |
+| 18 | NatWest Group Heritage Hub, "Coutts & Co": https://www.natwestgroup.com/heritage/companies/coutts-and-co.html | **High** (company archive) |
+| 19 | Time Out, "London mystery: exclusive banking?": https://www.timeout.com/london/things-to-do/london-mystery-exclusive-banking | **Low/Medium** |
+| 20 | The Money Laundering Regulations 2017, reg. 35: https://www.legislation.gov.uk/uksi/2017/692/regulation/35/data.html · Lords written answer HL9009 (1 Jul 2025): https://questions-statements.parliament.uk/written-questions/detail/2025-07-01/HL9009 | **High** |
+| 21 | FCA, "FG25/3: Treatment of politically exposed persons": https://www.fca.org.uk/publications/finalised-guidance/fg25-3-treatment-politically-exposed-persons | **High** |
+| 22 | NatWest Group, "Key findings from Phase 1 of Travers Smith review" (Oct 2023): https://www.natwestgroup.com/news-and-insights/news-room/press-releases/our-updates/2023/oct/key-findings-from-phase-1-of-travers-smith-review.html | **High** |
+| 23 | BBC News, "NatWest review finds no political discrimination in Coutts account closures": https://www.bbc.co.uk/news/business-67729427 · Reuters, "NatWest debanking review finds potential breaches of FCA rules" (15 Dec 2023): https://www.reuters.com/business/finance/natwest-debanking-review-finds-potential-breaches-fca-rules-2023-12-15/ | **High** |
+| 24 | X, FT post on the Deutsche Bank private-bank statements leak and a commenter's summary (17 Nov 2026): https://x.com/FT/status/2122616018321244551 · https://x.com/bnchen/status/2122696957382582734 | **Low** (social; the underlying FT report is High) |
+| 25 | Reddit r/FIREUK, "Are private banks worthwhile?" (Jun 2022): https://www.reddit.com/r/FIREUK/comments/vj4i98/are_private_banks_worthwhile/ | **Low** |
+| 26 | PistonHeads forum, "Private Banks: any good or just deeper carpet?" (Apr 2022): https://www.pistonheads.com/gassing/topic.asp?f=206&h=0&t=1984307 | **Low** |
+| 27 | HuffPost UK, "Twitter Reacts To Nigel Farage's Claims Of Being Pushed Out By 'The Establishment'" (30 Jun 2023; embeds the X posts quoted): https://www.huffingtonpost.co.uk/entry/nigel-farage-establishment-banks-twitter-uk_uk_649e9825e4b065a315b82fd7 | **Medium** |
+| 28 | Trustpilot, Coutts reviews (read through search summaries; page itself timed out): https://www.trustpilot.com/review/coutts.com | **Low** |
+| 29 | LinkedIn post and comments sharing a private-banking relationship-manager podcast: https://www.linkedin.com/posts/simonclarkehk_the-sales-dojos-podcast-activity-7429690600771432448-U2Fk | **Low** |
+| 30 | X post relaying Citywire on Revolut private-banking hires (22 Nov 2026): https://x.com/maxkarpis/status/2124390078453592472 | **Low** |
+| 31 | Reddit r/FatFIREUK, "Banks with non-atrocious service": https://www.reddit.com/r/FatFIREUK/comments/vvhkio/banks_with_nonatrocious_service/ · r/fatFIRE, "European Private Banks Reviews": https://www.reddit.com/r/fatFIRE/comments/18c0kw5/european_private_banks_reviews/ (read through search summaries) | **Low** |
 
-*Weak spots: no public UK private-bank NIM or Lombard market size; HNW/UHNW thresholds are conventions. Heritage brand details (Child & Co, Drummonds, Weatherbys) are general knowledge.*
+*Weak spots: no public UK private-bank NIM or Lombard market size; HNW/UHNW thresholds are conventions. Child & Co's founding date is repeated by trade press but not confirmed from a primary source; Drummonds and Weatherbys details are general knowledge.*

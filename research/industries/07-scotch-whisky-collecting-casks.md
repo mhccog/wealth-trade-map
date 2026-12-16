@@ -1,6 +1,6 @@
 # 07 · Scotch whisky collecting and casks
 
-*Reading time: about 14 minutes · Researched 10 Dec 2026 · Scotland and the UK secondary market*
+*Reading time: about 14 minutes (~3,390 words incl. sources) · Researched, expanded and social-checked 10 Dec 2026 · Scotland and the UK secondary market*
 
 ## Quick picture (5 lines)
 
@@ -24,6 +24,12 @@
 - **2010s–2022, the collector boom:** online auction houses (e.g. Whisky Auctioneer, Scotch Whisky Auctions) and Asian demand drove prices up; cask investment marketing exploded.
 - **2023:** the Macallan Adami sells for **£2.19m**, the most expensive bottle of any wine or spirit [3].
 - **2023–26, the correction:** auction values fall [4]; US tariffs (10% from 2025) cut exports; Diageo and others cut production [8][12]; Brora and Port Ellen have been **rebuilt and reopened** by Diageo *(Medium: industry press)* [10].
+
+### Key dates
+- **1823 Excise Act:** legal distilling for a **£10 annual licence** laid the foundation of the modern industry; **George Smith** took the first licence in **1824**, founding Glenlivet [18].
+- **1898 Pattison crash:** the Pattison brothers' speculative blending business collapsed, triggering an industry-wide crisis; blended brands such as Dewar's and Johnnie Walker later flourished [18].
+- **2009 Regulations:** the Scotch Whisky Regulations 2009 now define Scotch (see Rules) [21].
+- **2023 record:** the Macallan Valerio Adami 60-year-old (1926) sold for **£2,187,500** (see file 01) [18].
 
 ---
 
@@ -51,6 +57,11 @@
 - **Channels:** monthly online auctions (Whisky Auctioneer, Scotch Whisky Auctions, Grand Whisky Auction), big-house sales (Sotheby's, Bonhams), specialist retailers (The Whisky Exchange, Royal Mile Whiskies), private dealers.
 - **What collectors chase:** **Macallan** (above all), **closed distilleries** (Port Ellen, Brora, Rosebank, St Magdalene), **Springbank**, **Karuizawa/Japanese**, **limited releases** (Diageo Special Releases, Prima & Ultima), **independent bottlers** (Gordon & MacPhail, Cadenhead's, Signatory).
 - **Typical scale:** one Whisky Auctioneer monthly sale in Oct 2025 had **6,473 lots, £2.39m hammer, £389 average hammer, 15% buyer's fee** [14]. Across Oct–Dec 2025, aggregated auctions traded **31,467 lots** for **£5.96m** hammer (average **£190**), with **63% of tracked expressions down** over 12 months [15].
+
+### How casks are owned in practice
+- A cask investment means buying whisky held **under HMRC duty suspension in an approved Scottish bonded warehouse**. The buyer should check the warehouse is HMRC-approved and that the **warehousekeeper's records show them as legal owner**, traditionally via a **delivery order (DO)**; a "certificate of ownership" alone is not enough [19].
+- Details to confirm: exact **distillery, distillation year, cask number, cask type, volume**, and **storage and insurance fees**. The SWA guide cites roughly **2% annual loss** from evaporation (the angel's share) [19].
+- **Cask sales are not FCA-regulated**, so buyers have no FSCS protection; trading standards and consumer groups warn against promised returns, unverified casks and sellers who will not confirm ownership [20].
 
 ---
 
@@ -104,6 +115,13 @@
 | **Knight Frank** | Rare whisky index in *The Wealth Report* [2] |
 | **Scotch Whisky Association (SWA)** | Trade body; cask investment guidance [5][13] |
 
+### Who owns the distilleries (2026)
+- **Diageo** owns about **31** Scottish distilleries; **Chivas Brothers (Pernod Ricard)** owns Glenlivet and Glen Moray; **Edrington** owns **The Macallan** [22] *(blog compilation; Low/Medium)*.
+- **Edrington:** The Macallan's core revenue fell **10%** in the year to March 2025 amid weaker consumer confidence and weaker premium sales [23]; workers at The Macallan and Glenrothes voted on strike action amid industry turbulence [23].
+- **Distillery pauses:** Glenglassaugh halted production in January 2026 while Annandale remained operational [23].
+
+- **On social (podcast):** platforms use podcasts as marketing. The Whisky Wealth Warrior Podcast's episode with the founder of cask-trading platform Cask Trade promises "an in-depth look behind the scenes of the whisky cask marketplace" (per listing) [28].
+
 ---
 
 ## Customers
@@ -115,6 +133,11 @@
 - **Private cask owners**: hobbyists, families laying down a "birth-year" cask, and investors sold casks by brokers.
 - **Independent bottlers and blenders** (the real end buyers for many private casks).
 - **Corporate and club buyers** (private-label casks for clubs and companies; see file 02).
+
+- **Typical cask buyers** are private investors drawn by marketing of returns, and the SWA, trading standards and consumer groups all warn that such sales are not FCA-regulated and often lack documented ownership [19][20].
+- **Collectors and drinkers** buy limited bottlings and auction lots (Macallan 1926 sold for £2,187,500; see file 01).
+
+- **On social (MoneySavingExpert):** the forum's advice to a would-be buyer is blunt: "If you want a cask of whisky it should be done because you enjoy whisky and its a hobby purchase, not an investment" (per search summary) [31].
 
 ---
 
@@ -130,6 +153,10 @@
 | **Advertising Standards / CAP Code** | Rules on alcohol and investment advertising |
 | **Geographical Indication** | "Scotch Whisky" is a protected GI in the UK and many export markets |
 | **Bodies** | **SWA**, **Keepers of the Quaich** (industry honour society), **Scotch Malt Whisky Society** (members' club bottling single casks) |
+
+- **Scotch Whisky Regulations 2009:** Scotch must be produced and matured in Scotland, matured **at least three years in oak casks up to 700 litres**, and bottled at **at least 40% ABV** [21].
+- **SWA:** the trade body has **over 90 member companies** and enforces the Geographical Indication [21].
+- **Consumer law:** because cask sales are unregulated by the FCA, enforcement falls to trading standards and consumer law [20].
 
 ---
 
@@ -154,6 +181,14 @@
 | **Hammer** | Auction price before fees |
 | **NAS** | No age statement |
 | **Whisky loch** | The 1980s glut [10] |
+| **Delivery order (DO)** | Document instructing the warehousekeeper to release or transfer a cask; proof of ownership in bond [19] |
+| **Warehousekeeper** | HMRC-approved operator of the bonded warehouse [19] |
+| **Angel's share** | Whisky lost to evaporation, about 2% a year [19] |
+| **Duty suspension** | Spirits held in bond without paying duty until released [19] |
+| **Scotch Whisky Regulations 2009** | Legal definition of Scotch [21] |
+| **Apex 1000** | Rare Whisky 101 index of 1,000 best-performing bottles [22] |
+| **SWA** | Scotch Whisky Association, the trade body [21] |
+| **Pattison crash** | 1898 collapse of a major blending firm [18] |
 
 ---
 
@@ -164,6 +199,10 @@
 3. **The £2.19m bottle.** One of 12 Macallan 1926 bottles with labels by pop artist Valerio Adami set the all-time record [3].
 4. **Casks that didn't exist.** Cask Spirits Global promised one customer returns of **120–150%**; the warehouse named on his certificate denied any connection [6].
 5. **The glut returns.** In 2025–26 producers cut output and paused distilleries as sales fell and US tariffs bit, echoing the 1980s [8][12].
+
+- **A £10 licence that made an industry (1823–24).** The Excise Act turned illicit distillers into licensed ones; George Smith's Glenlivet took the first licence in 1824 [18].
+- **The Pattison collapse (1898).** A speculative blending boom ended in a crash that reshaped the industry [18].
+- **A cask with no paperwork.** The SWA and trading standards repeatedly warn that a "certificate" is not a delivery order; ownership must be recorded by the warehousekeeper [19][20].
 
 ---
 
@@ -176,6 +215,17 @@
 - **Premiumisation** continues at the brand level (ultra-aged releases), while mid-market collectables stagnate [4].
 - **New distilleries** (many opened in the 2010s) now releasing their first whiskies, adding supply.
 
+- **On social:** commentators on X now describe whisky as a long-duration capital bet and cite an FT report's summary of "too much spirit, too few drinkers": the story has shifted from boom to oversupply [25].
+
+- **Distillery turbulence:** Edrington's Macallan revenue fell 10% in the year to March 2025, workers at Macallan and Glenrothes voted on strike action, and Glenglassaugh halted production in January 2026 [23].
+- **Consumer protection push:** the SWA now publishes a dedicated 2026 cask-investment guide and trading standards warn that cask sales sit outside FCA regulation [19][20].
+
+- **On social (YouTube and podcast):** even the brokers now discuss falling prices. A VCL Vintners episode on YouTube says it will "challenge the claim that casks are insulated from wider economic conditions", and its podcast asks "What does the whisky cask market really look like in 2026?" (both per descriptions; VCL sells casks, so read as an interested party) [27].
+
+- **On social (LinkedIn):** sellers are rebranding the pitch. A cask seller's Q1 2026 report says the market has moved from a "flipping" market to an "institutional maturation" market, where "provenance, warehouse security, and patience are the only currencies that matter" (marketing copy, per search summary) [30].
+
+- **On social (X):** tokenisation is the new pitch. A start-up announced a marketplace for "cryptographically verified Scotch whisky casks held in regulated bonded warehouse custody" ("Know the cask. Know the warehouse. Verify the ownership."), a reply called it "really unique", and City AM's post headlined "Scotch whisky casks: Inside the overlooked business" shows mainstream press interest [32].
+
 ## The future (5–10 yrs)
 
 - **A buyer's market for casks** while inventories are high *(inference from [7][8])*.
@@ -183,6 +233,10 @@
 - **Collectors narrow to blue chips** (Macallan, closed distilleries, Springbank), with long-tail bottles stagnating [4].
 - **Asia, India and Africa** as growth markets for Scotch itself *(industry narrative)*.
 - **Consolidation** of smaller new distilleries under financial pressure *(inference)*.
+
+- **Regulation or consolidation of cask sales:** because cask sales sit outside FCA regulation and fraud losses topped £50m in four years [26], pressure is likely to grow for tighter rules, though no bill had been found (inference) [19][20].
+- **Distillery rationalisation:** pauses (Glenglassaugh in 2026) and strike votes suggest more consolidation if demand stays soft (inference) [23].
+- **Collector-market maturity:** with the Knight Frank index and Rare Whisky 101 benchmarks widely quoted, the secondary market may rely more on verified provenance and auction data (inference) [22].
 
 ## Problems & pain points
 
@@ -194,6 +248,17 @@
 6. **Counterfeit bottles** at the rare end.
 7. **Ownership proof** depends on warehouse records [13].
 8. **Duty and VAT** on bottling make DIY exits costly.
+
+- **On social:** whisky enthusiasts on r/Scotch circulate "red flags" lists for cask offers: cold calls, guaranteed returns, certificates in place of a delivery order, and no direct confirmation from the bonded warehouse; BBC stories of buyers losing life savings are widely reshared there as warnings [24].
+
+### Fraud and failures
+- UK whisky-cask fraud losses topped **£50m over four years**; Action Fraud recorded **333 reports in 2025** and **more than 400 in 2026** [26].
+- **Cask Spirits Global** was shut down by the authorities after customers were left out of pocket [26]; an **$80m** cask-investment firm went into administration in May 2025 [26].
+- Victims are advised to **report to Action Fraud** and seek independent valuation and ownership advice [26].
+
+- **On social (TikTok):** promotion and warning sit side by side. One finance account calls whisky casks "an underrated alternative investment" with "potential tax advantages", while another post says "the whisky cask market has exploded in recent years, but scammers are exploiting the lack of regulation" (both per search summaries) [29].
+
+- **On social (Facebook):** investors compare notes in a cask-investors group. One May 2025 post says the poster received an email telling them a cask seller "had gone into insolvency" (an unverified claim), and a Nov 2025 post stresses that "the Scotch Whisky Association is not able to offer advice on the purchase or sale of casks as an investment and is not responsible for regulating the whisky cask market" [33].
 
 ---
 
@@ -218,5 +283,21 @@
 | 15 | wsky1, "December 2025 whisky auction report": https://wsky1.com/market/december-2025 | **Low/Medium** (aggregator) |
 | 16 | The Spirits Business, "Trade reaction: BBC shines light on whisky cask scams", Mar 2025: https://www.thespiritsbusiness.com/2025/03/trade-reaction-bbc-shines-light-on-whisky-cask-scams/ | **Medium** |
 | 17 | The Telegraph, "Savers lose millions after pouring pensions into whisky investment": https://www.telegraph.co.uk/money/investing/news/savers-lose-millions-pouring-pensions-in-whisky-investment/ | **High** (snippet) |
+| 18 | Inside the Cask, "The updated Scotch whisky history timeline": https://insidethecask.com/2023/12/12/the-updated-scotch-whisky-history-timeline/ · Flaviar, "Crash course on the history of Scotch": https://uk.flaviar.com/blogs/flaviar-times/scotch-history-milestones | **Medium** (history blogs; no primary sources) |
+| 19 | Scotch Whisky Association, "Cask Investment" guide (2026): https://www.scotch-whisky.org.uk/media/pulpvzb1/cask-investment-2026.pdf · Brodies LLP, "What you need to know about investing in a Scotch whisky cask": https://brodies.com/insights/food-and-drink/what-you-need-to-know-about-investing-in-a-scotch-whisky-cask/ | **High** (trade body) / **Medium/High** (law firm) |
+| 20 | City of London Trading Standards, whisky fact sheet (2026): https://www.cityoflondon.gov.uk/assets/Business/fact-sheet-2026-whisky.pdf · Which?, "Be wary of whisky cask investments": https://www.which.co.uk/news/article/be-wary-of-whisky-cask-investments-aU7k97S6hvTN | **High** (public authority) / **Medium/High** (consumer group) |
+| 21 | The Scotch Whisky Regulations 2009, reg 3: https://www.legislation.gov.uk/uksi/2009/2890/regulation/3 · SWA FAQs: https://www.scotch-whisky.org.uk/discover-scotch/faqs/ | **High** (statute; trade body) |
+| 22 | Mark Littler, "Who owns Scotland's whisky distilleries? Full 2026 list": https://marklittler.com/scotch-whisky-distilleries-who-owns-what/ · Rare Whisky 101 indices: https://www.rarewhisky101.com/indices/market-performance-indices | **Low/Medium** (blog; index provider) |
+| 23 | Drinks Intelligence, "Cautious consumers pull Edrington down in fiscal 2025": https://drinks-intel.com/subscriber-news/cautious-consumers-pull-edrington-down-in-fiscal-2025-results-data/ · Whisky Magazine on The Macallan and Glenrothes strike votes: https://www.whiskymag.com/articles/scotch-turbulence-continues-as-macallan-and-glenrothes-workers-vote-on-strikes/ | **Medium** (trade press) |
+| 24 | Social (Reddit), r/Scotch, "Cask Whisky Investment Red Flags & Golden Rules": https://www.reddit.com/r/Scotch/comments/14jpkag/cask_whisky_investment_red_flags_golden_rules/ · "Hundreds lose life savings in whisky barrel scam - BBC News": https://www.reddit.com/r/Scotch/comments/1jku6d4/hundreds_lose_life_savings_in_whisky_barrel_scam/ | **Low** (enthusiast posts; sentiment only) |
+| 25 | Social (X), post framing whisky as a "duration trade" after an FT report (Dec 2026): https://x.com/i/status/2128726689362440587 | **Low** (single opinion post) |
+| 26 | City of London Corporation, "Warning over alcohol investments as fraud losses top £50m": https://news.cityoflondon.gov.uk/warning-over-alcohol-investments-as-fraud-losses-top-50m/ · GOV.UK, "Scam whisky investment firm shut down": https://www.gov.uk/government/news/scam-whisky-investment-firm-shut-down-after-customers-left-thousands-of-pounds-out-of-pocket · Forbes, "$80 million Scotch whisky cask investment firm goes bust": https://www.forbes.com/sites/felipeschrieberg/2025/05/02/80-million-scotch-whisky-cask-investment-firm-goes-bust/ · Action Fraud, whisky scams: https://www.actionfraud.org.uk/whisky-scams/ | **High** (public bodies) / **Medium** (Forbes) |
+| 27 | Social (YouTube and podcast), The Whisky Investment Podcast by VCL Vintners, "Whisky Cask Market 2026: Why Cask Prices Are Falling", 12 Apr 2026: https://www.youtube.com/watch?v=ydqDh23TYzg · S3 E6 episode page, 12 Mar 2026: https://www.buzzsprout.com/1740112/episodes/18835024 (descriptions via search summaries) | **Low** (run by a cask broker, an interested party; descriptions only) |
+| 28 | Social (podcast), Whisky Wealth Warrior Podcast, "The Truth About the Whisky Cask Market" with the founder of a cask-trading platform, 4 Sep 2026 (listing via search summary): https://www.listennotes.com/podcasts/the-whisky-warrior/the-truth-about-the-whisky-gW4n-t9VzCm/ | **Low** (platform founder on a promotional-style podcast; listing only) |
+| 29 | Social (TikTok), @theventureroom cask-investment post: https://www.tiktok.com/@theventureroom/video/7653168540228341014 · scam-warning post, 27 Mar 2025: https://www.tiktok.com/@ebeebiebby/video/7486415844419947798 (both via search summaries) | **Low** (anonymous creators; one promotional, one cautionary) |
+| 30 | Social (LinkedIn), Whisky Cask Club, "Whisky Cask Market Report | Q1 2026": https://www.linkedin.com/posts/whisky-cask-club_whisky-cask-market-report-q1-2026-activity-7445685453002944512-6j-z (per search summary) | **Low** (a cask seller's own marketing post) |
+| 31 | Social (MoneySavingExpert forum), "Whisky Cask Investment", Oct 2024, page 2: https://forums.moneysavingexpert.com/discussion/6563094/whisky-cask-investment/p2 (per search summary; the site blocks direct fetches) | **Low** (anonymous forum post; sentiment only) |
+| 32 | Social (X), CannyCask launch post, 24 Aug 2026: https://x.com/i/status/2091799696624783751 · reply, 22 Aug 2026: https://x.com/i/status/2091219445217665259 · City AM, 19 Nov 2026: https://x.com/i/status/2123220407834525935 | **Low** (a start-up's own announcement and an anonymous reply) / **Medium** (City AM headline post) |
+| 33 | Social (Facebook group), cask-investor group posts, 2 May 2025 and 3 Nov 2025 (per search summaries): https://www.facebook.com/groups/323882642348917/posts/1563789938358175/ · https://www.facebook.com/groups/323882642348917/posts/1724329732304194/ | **Low** (anonymous posts in a group of cask buyers; insolvency claim unverified here) |
 
 *Weak spots: the 22 million cask figure (commercial source), the 2% angel's share (rule of thumb), cask exit practices (market practice, not one source), the 1494 first record and Coffey still dates (standard history, not re-checked this pass), and Brora/Port Ellen reopening (industry press knowledge).*

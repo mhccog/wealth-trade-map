@@ -114,6 +114,30 @@ def weak_spots(body):
 def blocks_words(bl):
     return sum(BL.words(b if isinstance(b, str) else (b.get('p') or b.get('x') or b.get('h') or '')) for b in bl)
 
+SOC = re.compile(r'^\*{0,2}On social(?:\s*\([^)]*\))?:?\*{0,2}:?\s*', re.I)
+def tag_social(bl):
+    """Bullets that start 'On social:' (and any indented children) are social-media chatter: strip the prefix and flag them
+    (soc=1 first line, soc=2 continuation) so the app can label them clearly and rate them from their citations."""
+    out = []; i = 0
+    while i < len(bl):
+        b = bl[i]; t = b if isinstance(b, str) else (b.get('x') if isinstance(b, dict) and 'x' in b and not b.get('d') else None)
+        if isinstance(t, str) and SOC.match(t):
+            rest = SOC.sub('', t).strip(); first = True
+            if rest: out.append({'x': rest, 'soc': 1}); first = False
+            i += 1
+            while i < len(bl) and isinstance(bl[i], dict) and bl[i].get('d'):
+                out.append({'x': bl[i]['x'], 'soc': 1 if first else 2}); first = False; i += 1
+            continue
+        if isinstance(b, dict) and isinstance(b.get('h'), str) and SOC.match(b['h'].strip()) and not SOC.sub('', b['h']).strip():
+            i += 1; first = True
+            while i < len(bl) and not (isinstance(bl[i], dict) and ('h' in bl[i] or 'p' in bl[i])):
+                x = bl[i] if isinstance(bl[i], str) else bl[i]['x']
+                out.append({'x': x, 'soc': 1 if first else 2}); first = False; i += 1
+            continue
+        out.append(b); i += 1
+    return out
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('dir', nargs='?', default=os.path.join(ROOT, 'research', 'industries'))
@@ -143,7 +167,7 @@ def main():
             by['quick'] = pre + [''] + by.get('quick', []); warns.append('text before the first heading was added to Quick picture')
         slots, total = {}, 0
         for sid, title in SECTIONS:
-            bl = BL.body_blocks(by.get(sid, []))
+            bl = tag_social(BL.body_blocks(by.get(sid, [])))
             if bl: slots[sid] = bl; total += blocks_words(bl)
         src_body = '\n'.join(by.get('sources', []))
         sources = parse_sources_any(src_body)

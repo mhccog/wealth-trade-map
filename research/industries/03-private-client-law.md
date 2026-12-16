@@ -1,6 +1,6 @@
 # 03 · Private client law
 
-*Reading time: about 15 minutes · Researched 10 Dec 2026 · England and Wales focus (Scotland has its own succession law) · Not legal advice*
+*Reading time: about 15 minutes (~3,780 words incl. sources) · Researched, expanded and social-checked 10 Dec 2026 · England and Wales focus (Scotland has its own succession law) · Not legal advice*
 
 ## Quick picture (5 lines)
 
@@ -24,6 +24,12 @@
 - **2017: Ilott v Mitson.** The Supreme Court ruled that an estranged adult daughter's award should be limited, confirming that for independent adult children "reasonable provision" generally means **maintenance, not a share** [13].
 - **2017–22:** transparency era: the **Trust Registration Service** (TRS) and the **Register of Overseas Entities** (Economic Crime Act 2022).
 - **2025–27:** non-dom abolition, APR/BPR cap and pensions in IHT [5][6][7].
+
+### Firms with long pedigrees
+- **Farrer & Co** dates to **1701** and later acted for the Royal Family, including in the 1936 abdication negotiations [26].
+- **Boodle Hatfield** traces to **1722**, when Robert Andrews began advising the Grosvenor family, the landowners behind much of Mayfair and Belgravia [27].
+- **Withers** was founded in London in **1896** and is now a global private-client firm [27].
+- The core statute for wills in England and Wales is still the **Wills Act 1837**, which the Law Commission's **2025 final report** proposes to replace with a new Wills Act [25].
 
 ---
 
@@ -126,6 +132,8 @@
 - **Trustees, executors and beneficiaries** (including charities as residuary beneficiaries).
 - **People losing capacity** and their deputies.
 
+- **On social (podcasts):** clients now arrive through money-advice shows. Medics Money, a podcast for doctors, ran a deep dive on inheritance tax with a senior private client lawyer at Talbots, while the trade's own Today's Wills & Probate Podcast asked what 250,000 wills "tell us about private practice" and "what clients really want" (per episode descriptions) [38].
+
 ---
 
 ## Rules, regulation & bodies
@@ -142,6 +150,13 @@
 | **Trust Registration Service (HMRC)** | Most UK and many non-UK trusts must register beneficial owners |
 | **Money Laundering Regulations** | Trust and company service providers must do due diligence |
 | **Bodies** | **STEP** [11], **Law Society** Private Client Section, **Society of Will Writers**, **Resolution** (family lawyers), **ACTAPS** (contentious trusts and probate), **CIOT** (tax) |
+
+### More detail on the rules
+- **Will writing is not a reserved legal activity** in England and Wales, so anyone can offer it; unregulated writers fall under consumer law but not SRA rules, and the Lord Chancellor rejected the Legal Services Board's 2013 recommendation to regulate it [29].
+- **Client money and the regulator:** Axiom Ince collapsed in October 2023 with about **£60m** of client money missing; in May 2025 the LSB found the SRA had failed to act adequately and directed it to tighten risk, client-money and intervention controls [28].
+- **Law Commission reform (2025):** a new Wills Act that expressly allows **electronic wills** with safeguards (a reliable system linking signer and witnesses, identifying the original and preventing alteration; "presence" could be remote), and replacing the *Banks v Goodfellow* test of capacity with the **Mental Capacity Act 2005** test, while keeping the presumption of capacity [25].
+- **IHT residence rules (from 6 April 2025):** overseas assets are within IHT if the person is a **long-term UK resident**: resident in 10 consecutive years or 10 of the previous 20; after leaving, the "tail" runs 3–10 years [30].
+- **IHT and business/farm relief:** from 6 April 2026 the combined APR/BPR allowance gives **100% relief on the first £2.5m per estate** (up from the £1m first announced) and **50%** above that; unused allowance can pass to a surviving spouse or civil partner, so a couple can potentially shelter up to £5m [33]. **Unused pensions** enter the estate from **6 April 2027** [31].
 
 ---
 
@@ -170,6 +185,15 @@
 | **TEP** | Trust and Estate Practitioner (full STEP member) |
 | **Grade A fee earner** | Solicitor with 8+ years' experience [16] |
 | **Pre-nup** | Pre-nuptial agreement (persuasive, not binding, in England after *Radmacher* 2010) |
+| **Long-term UK resident (LTR)** | The 10-in-20-years test that decides whether worldwide assets are in the UK IHT net [30] |
+| **Tail** | The 3–10 years after leaving the UK during which IHT can still apply [30] |
+| **Testamentary capacity** | Mental ability to make a will; today the *Banks v Goodfellow* test, proposed to become the Mental Capacity Act test [25] |
+| **Electronic will** | A will in digital form; allowed only with safeguards under the proposed Act [25] |
+| **Reserved legal activity** | Work only authorised persons may do (probate yes; will writing no) [29] |
+| **Client account / client money** | Money held by a firm for a client, protected by SRA rules [28] |
+| **Probate registry** | HMCTS service that issues grants: about 222,000 in January–September 2026 [32] |
+
+- **On social (YouTube):** jargon is being translated for the public. A Lawdit Solicitors podcast episode on YouTube has a solicitor and a probate specialist "break down the probate process in England and Wales in plain English" (per search summary) [37].
 
 ---
 
@@ -180,6 +204,13 @@
 3. **The Garrick connection.** Many senior judges and Chancery lawyers belonged to men-only clubs (see file 02), a reminder of how small and networked this world is.
 4. **The "Great Wealth Transfer".** Industry research expects about **£7tn** to pass between generations over three decades, with more complex estates and more disputes [1]. *(Estimate from a market-research report.)*
 5. **Rising family fights.** The Economist reported in July 2026 that Britons are "increasingly tussling over inheritance" [23]; the STEP Barometer 2026 found contentious probate rising, with **77%** of practitioners seeing the wealth transfer at work [24].
+
+7. **A solicitor to the Crown, by 1936 (Farrer & Co).** A firm founded in 1701 is said to have been involved when Edward VIII abdicated, a reminder that private-client law is built on discretion and family trust [26].
+8. **Three centuries with one landlord (Boodle Hatfield).** Advising the Grosvenor family since 1722 shows how an estate's lawyers can outlive generations of owners [27].
+9. **£60m missing (Axiom Ince, 2023).** A firm's collapse with about £60m of client money missing led the LSB to order the SRA to change its practices in 2025, which now shapes how clients ask about client-money safeguards [28].
+10. **The will that is not a will.** Because will writing is unregulated, anyone can sell one; GOV.UK advises buyers on what to check, and the Law Commission's 2025 reform aims to modernise the rules for everyone [29][25].
+
+- **On social:** a viral X thread on a pop star's estate argued that unsigned intentions leave families unprotected, a shareable lesson on wills; a separate post on a BBC power-of-attorney investigation shows public worry about attorneys' powers [36].
 
 ---
 
@@ -192,6 +223,8 @@
 - **Digital**: online probate (faster grants) [15]; a digital LPA platform still being built by the Office of the Public Guardian [1].
 - **AI**: clients arriving with AI-drafted documents; practitioners say it "feels like it's devaluing our profession" (Law Gazette roundtable) [1].
 - **International mobility**: wealthy families leaving or arriving after the non-dom reforms (data disputed; see file 07 of the sector series).
+
+- **On social (X and Facebook):** pensions and trusts dominate firms' feeds. Rubin Lewis O'Brien's post on unused pensions counting towards the estate for inheritance tax asks "Are you prepared?", Keystone Law shared its private client specialist's call for "a complete overhaul of the rules" after a party pledge on family homes, and a public Facebook group says trusts are "increasingly used" ahead of "upcoming changes to IHT rules set to affect pensions" [39][40].
 
 ## The future (5–10 yrs)
 
@@ -212,6 +245,13 @@
 6. **Compliance**: TRS, AML and sanctions checks on international clients.
 7. **Fee pressure** and price transparency at the lower end.
 8. **AI disruption** of drafting work [1].
+
+- **On social:** executors complain that solicitor-run probate drags: one r/AskUK estate was still open after 15 months, with a five-month wait for bank statements and paper-based tax returns; replies suspect hourly billing rewards delay and note executors can take the work back or use the firm's complaints procedure [34].
+- **On social:** on r/UKPersonalFinance families ask what is fair, and the common advice is to get several quotes, prefer fixed fees to hourly or percentage-of-estate fees, and consider doing simple estates themselves [35].
+
+- **On social (Mumsnet):** executors find the quotes opaque. A poster comparing probate quotes says they "seem quite high", and a reply notes that "some solicitors may charge a percentage of the estate, which obviously isn't good for a simple high value estate" [41].
+
+- **On social (MoneySavingExpert and Reddit):** frustration is spread across the system. One forum poster argues that "HMRC and DWP are the ones who cause the delays" on probate, while a r/LegalAdviceUK poster complains that a solicitor named as executor is "charging their exorbitant rates for doing the most mundane work" (both per search summaries) [42].
 
 ---
 
@@ -243,5 +283,23 @@
 | 22 | Civil Procedure Rules Part 57: https://www.justice.gov.uk/courts/procedure-rules/civil/rules/part57 | **High** |
 | 23 | The Economist, "Britons are increasingly tussling over inheritance", 23 Jul 2026: https://www.economist.com/britain/2026/07/23/britons-are-increasingly-tussling-over-inheritance | **High** (snippet only; paywall) |
 | 24 | DWF, "The rise in probate disputes" (on the STEP Barometer 2026), Jun 2026: https://dwfgroup.com/en/news-and-insights/insights/2026/6/the-rise-in-probate-disputes | **Medium** |
+| 25 | Law Commission, "Modernising wills: Final report" (2025): https://lawcom.gov.uk/publication/modernising-wills-final-report/ · project page: https://lawcom.gov.uk/project/wills/ | **High** (statutory law reform body) |
+| 26 | Farrer & Co (Wikipedia): https://en.wikipedia.org/wiki/Farrer_&_Co · The Times Best Law Firms profile: https://www.thetimes.com/best-law-firms/profile-legal/article/farrer-co-best-law-firms-fzhf30gwr | **Medium** |
+| 27 | Withers, "Our firm: key stats": https://www.withersworldwide.com/en-gb/about/our-firm-key-stats · Boodle Hatfield, "Our history": https://www.boodlehatfield.com/our-history | **Medium** (firm sites) |
+| 28 | Legal Services Board, "LSB orders SRA actions after £60m client money loss at Axiom Ince", May 2025: https://legalservicesboard.org.uk/news/sra-actions-axiom-ince | **High** (regulator of the regulators) |
+| 29 | GOV.UK, "What to consider when buying will writing services": https://www.gov.uk/government/publications/what-to-consider-when-buying-will-writing-services/what-to-consider-when-buying-will-writing-services · House of Commons Library, "Regulation of will writers": https://commonslibrary.parliament.uk/research-briefings/sn05683/ | **High** |
+| 30 | GOV.UK, "Inheritance Tax if you're a long-term UK resident": https://www.gov.uk/guidance/inheritance-tax-if-youre-a-long-term-uk-resident | **High** (official) |
+| 31 | Irwin Mitchell, "The Inheritance Tax Revolution": https://www.irwinmitchell.com/news-and-insights/in-focus/inheritance-tax-revolution · Ashfords, "Focus on: private wealth taxes": https://www.ashfords.co.uk/insights/articles/focus-on-private-wealth-taxes | **Medium** (law-firm commentary) |
+| 32 | ProbateClock, "Probate wait times in 2026" (summarising HMCTS data): https://probateclock.co.uk/probate-times/2026/ | **Low/Medium** (secondary summary of official data) |
+| 33 | GOV.UK, "Inheritance tax reliefs threshold to rise to £2.5m for farmers and businesses": https://www.gov.uk/government/news/inheritance-tax-reliefs-threshold-to-rise-to-25m-for-farmers-and-businesses | **High** (official) |
+| 34 | Social (Reddit), r/AskUK, "Parents Estate. Why are the Solicitors Taking So Long?", Sep 2023: https://www.reddit.com/r/AskUK/comments/16ap3ag/parents_estate_why_are_the_solicitors_taking_so/ | **Low** (anonymous forum posts; sentiment only) |
+| 35 | Social (Reddit), r/UKPersonalFinance, "How much should I be looking to pay for a probate lawyer", May 2024: https://www.reddit.com/r/UKPersonalFinance/comments/1cm7h44/how_much_should_i_be_looking_to_pay_for_a_probate/ | **Low** (anonymous; advice varies and is not legal advice) |
+| 36 | Social (X), viral thread on an unsigned will (Nov 2026): https://x.com/i/status/2125325810949111896 · post on a BBC power-of-attorney investigation (Dec 2026): https://x.com/i/status/2127686834608074884 | **Low** (single posts; the second is partisan commentary) |
+| 37 | Social (YouTube/podcast), Lawdit Solicitors "Tear It Down Podcast", "Probate Explained (UK)" (description read via search summary): https://www.youtube.com/watch?v=rOcsN7LWn_A | **Medium** (named solicitors speaking for their firm; description only) |
+| 38 | Social (podcast), Medics Money, Ep 340, "TRUST ME, I'm an expert in IHT", 1 Sep 2026: https://medicsmoney.co.uk/captivate-podcast/ep-340-trust-me-im-an-expert-in-iht/ · Today's Wills & Probate Podcast, "What do 250,000 wills tell us about private practice in 2026?": https://www.buzzsprout.com/1793483/episodes/19139886-what-do-250-000-wills-tell-us-about-private-practice-in-2026 | **Medium** (named professionals on a money-advice and a trade podcast; episode descriptions only) |
+| 39 | Social (X), Keystone Law, 8 Oct 2026: https://x.com/i/status/2108150546301411410 · Rubin Lewis O'Brien Solicitors, 3 Dec 2026: https://x.com/i/status/2128487165491396802 | **Medium** (law firms' own accounts; marketing voice) |
+| 40 | Social (Facebook group), "Understanding UK Inheritance Tax & Trusts" (group description, per search summary): https://www.facebook.com/groups/ukinheritancetaxandtrusts/ | **Low** (public group description; unverified membership) |
+| 41 | Social (Mumsnet), "Solicitor cost for probate what to expect?", 24 Nov 2023: https://www.mumsnet.com/talk/legal_matters/4949751-solicitor-cost-for-probate-what-to-expect | **Low** (anonymous forum posts; sentiment only) |
+| 42 | Social (MoneySavingExpert forum), "Probate", Jun 2025: https://forums.moneysavingexpert.com/discussion/6614352/probate · Reddit r/LegalAdviceUK, "Solicitors as executors and their fees": https://www.reddit.com/r/LegalAdviceUK/comments/yrunpx/solicitors_as_executors_and_their_fees/ (both per search summaries; the sites block direct fetches) | **Low** (anonymous forum posts; sentiment only) |
 
 *Weak spots: partner billing rates at top firms (no public data), probate percentage fees (estimate), STEP-qualified hourly-rate range (snippet), the £7tn wealth-transfer figure (market-research estimate). History of trusts, probate courts and IHT lineage is standard legal history, not separately cited.*

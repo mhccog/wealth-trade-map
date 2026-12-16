@@ -1,6 +1,6 @@
 # 27 · Spas, wellness retreats and longevity clinics
 
-*Reading time: about 17 minutes · Researched 10 Dec 2026 · UK focus, with the European destination clinics that set the benchmark*
+*Reading time: about 19 minutes · Researched 10 Dec 2026 · UK focus, with the European destination clinics that set the benchmark*
 *(Private hospitals and private GPs are in file 11. This file covers spas, destination retreats and longevity/performance clinics.)*
 
 ---
@@ -33,7 +33,6 @@
 ### More history: the stories behind the brands
 - **Bath's long wait.** The Roman baths (*Aquae Sulis*) date from about AD 43; the Cross Bath was rebuilt in 1783; public bathing was suspended in **1978**. The modern **Thermae Bath Spa** finally opened on **7 August 2006**, after a project **budgeted at about £13m ended up costing £45m** following contractor disputes, building defects and repeated delays [15][16].
 - **Champneys, step by step.** Stanley Lief bought the Tring estate from the Rothschild family and opened it as Britain's **first health farm** in 1925; he ran it until about the 1950s, then it changed hands several times. **Dorothy Purdew** (who started a slimming class with **£60** at 38, and built **70+ slimming clubs** by the late 1970s) bought **Henlow Grange in 1981** with her husband Bob and son Stephen, then Springs (**1990**) and Forest Mere (**1995**); Stephen Purdew bought Tring in **2002**, and the four resorts became one brand. She received an **OBE in 2008** [6][17]. Champneys now has four resorts, two hotels (Eastwell Manor, Mottram Hall) and two city spas [6][17].
-- **The first modern day spa.** Sanctuary in Covent Garden (**1977**) is credited as Britain's first women-only day spa; **Chewton Glen**'s purpose-built spa opened in **1990**, an early sign that country-house hotels would treat spas as a core product rather than an extra [18][19] *(Medium: trade-press and hotel histories)*.
 - **Switzerland's cell-therapy origin.** Clinique La Prairie dates its beginnings to **1931**, when physician **Paul Niehans** injected a dying patient with calf parathyroid cells and called the result "cellular therapy"; the clinic became Montreux's rejuvenation destination, and in **2020** opened its first urban **Longevity Hubs** (Madrid and Bangkok) [20]. Modern medicine does not accept "fresh-cell therapy"; treat the founding story as brand history, not clinical evidence *(our reading)*.
 
 ---
@@ -112,13 +111,6 @@
 - **UK:** a **$223.8bn** wellness economy (2022), **#5 in the world** and **#2 in Europe**, equal to **7.3% of GDP** — mostly physical activity, prevention, personal care and healthy eating [2].
 - **Global:** **$6.8 trillion** in 2024 (+7.9%), forecast to reach nearly **$9.8 trillion by 2029** [1]. GWI notes the industry's language shifting from "wellness" to **healthspan and longevity** [1].
 
-**Unit economics, in plain terms (our reading)**
-- **Spas** are labour-heavy (one therapist, one client, one hour); profit comes from **occupancy of treatment rooms**, retail and packaging with rooms.
-- **Retreats** sell **room-nights at a premium**; programmes lift revenue per guest well above a hotel's.
-- **Longevity clinics** sell **recurring memberships** plus high-margin tests; the risk is churn once the novelty fades.
-
-**Worked example (our calculation):** Clinique La Prairie's ~2,000 clients × CHF 32,000 ≈ **CHF 64m** of programme revenue a year — an *estimate*, since not every client buys the average programme.
-
 ---
 
 ## Key players & famous names (UK and global)
@@ -126,7 +118,7 @@
 **UK**
 - **Champneys** (Tring, Forest Mere, Henlow, Eastwell) [6]
 - **Thermae Bath Spa** [5]
-- **Grayshott**, **Chewton Glen**, **Lime Wood**, **Pennyhill Park**, **Gleneagles**, **Coworth Park** *(spa hotels; names)*
+- **Grayshott**, **Chewton Glen**, **Lime Wood**, **Pennyhill Park**, **Gleneagles**, **Coworth Park** *(spa hotels; names; Chewton Glen's spa opened 1990 [19]; Sanctuary, Covent Garden, 1977, is credited as Britain's first women-only day spa [18])*
 - **HOOKE** (Mayfair) [4]; **Lanserhof at The Arts Club** [10]; Harley Street diagnostic clinics
 - Bodies: **UK Spa Association**, **Good Spa Guide** (ratings) [9]
 
@@ -159,6 +151,9 @@
 
 **Trend in clients:** more men, younger clients, and families buying memberships (HOOKE's **£2,700** child add-on) [4].
 
+- **On social:** A reviewer of London's Neko Health scan wrote on LinkedIn that they "left with little I didn't already know", praised the doctor consultation, noted the "Instagramable factor" and said the clinic is "quite pushy" about booking the next scan [33].
+- **On social:** Per search summaries of Trustpilot and TripAdvisor, UK spa guests praise treatments, staff and grounds, while repeated complaints at big-name spas and day spas are cold or ageing pools, crowding and dated changing rooms [36].
+
 ---
 
 ## Rules, regulation & bodies
@@ -168,7 +163,7 @@
 | **CQC registration** | Any provider of a **regulated activity** in England (e.g. diagnostics, treatment by doctors) must register | [12] |
 | **Non-surgical cosmetics** | Government plans **local-authority licensing** for Botox and fillers; CQC restrictions on **high-risk** filler procedures, with further consultation from 2026 | [8] |
 | **Royal College of Radiologists** | Warns about elective whole-body MRI screening of healthy people | [7] |
-| **ASA / CAP Code** | Health claims in ads must be backed by evidence; prescription-only medicines can't be advertised to the public | *General; see file 11* |
+| **ASA / CAP Code** | Health claims in ads must be backed by evidence; IV-drip benefit claims were found unsubstantiated in ASA rulings | [25] |
 | **Food and supplements** | Health claims regulated under retained EU law | *General* |
 | **Spa safety** | Pool water, legionella and hygiene rules (HSE, local authorities) | *General* |
 | **Hotel and licensing law** | Retreats are also hospitality businesses | *General* |
@@ -208,6 +203,8 @@
 | **NAD+ infusion** | IV vitamin-type drip marketed for ageing and energy; MHRA treats it as a medicine when claims are made [27] |
 | **Joining fee** | One-off charge on top of annual membership (£1,500 at Lanserhof at The Arts Club in 2019) [10] |
 
+- **On social:** "Biohacker" versus "longevity expert": the chief executive of a longevity skincare brand told Business of Fashion that "the biohackers are the ones that are more aggressive on self-experimentation. The longevity experts wait a little bit more to see the evidence" [34].
+
 ---
 
 ## Stories worth knowing
@@ -220,6 +217,8 @@
 
 - **The Mayfair wellness bet that did not work (so far).** Lanserhof at The Arts Club opened in 2019 as a joint venture. In its **2024 accounts** the club took a **£6.4m write-down** on the venture, swung to a **£3.8m pre-tax loss** (from a £360,000 profit) on turnover of **£30.9m**, and owed shareholders close to **£20m** in loans; after a settlement the club became **sole owner of the venture in 2025** and said it was exploring new partners [28]. Lesson: **a luxury clinic is a fixed-cost business that needs high occupancy from day one** *(our reading)*.
 - **The peptide gold rush.** A Guardian investigation found clinics selling experimental peptides with benefit claims; the regulator confirmed such claims are not permitted, and the clinic involved deleted them after being approached [26].
+- **On social:** r/longevity users ask if clinics are "ahead of their time or just packaged really well"; replies say monitoring is useful but speculative protocols are a warning sign [29].
+- **On social:** A make-up artist posted an Instagram story from Neko Health saying "I always said the next phase of beauty ideals would be displaying your DNA"; a trend analyst told Dazed that sharing lab results "acts as a subtle flex" and that "clean data" is now doing for health what "clean eating" did on Instagram [35].
 
 ---
 
@@ -232,6 +231,8 @@
 5. **Wearable partnerships** (e.g. SHA with Whoop) [11].
 6. **Regulation catching up** on aesthetics [8].
 7. **Social bathing** (sauna and cold plunge clubs) *(trend; Medium)*.
+- **On social:** r/Biohackers users report mixed NAD-IV results, from short-term energy to no benefit, and debate cost [30].
+- **On social:** A BBC reporter who tried a Neko scan wrote that her "socials are inundated with videos of enthusiastic clients filming themselves in scan machines, getting their bloods taken and testing their grip strength", while NHS England warned of "over-diagnosis, unnecessary investigations and avoidable anxiety" [32].
 
 ---
 
@@ -254,6 +255,8 @@
 5. **Seasonality and gift-voucher dependence** for UK spas *(general)*.
 6. **Thin public financials**: most players are private; only entity-level filings exist [6].
 7. **Trust**: "detox" and anti-ageing claims attract scepticism.
+- **On social:** r/PeterAttia users warn whole-body MRI mainly adds incidental findings and anxiety unless tied to proven interventions [31].
+- **On social:** A dietitian and influencer, quoted by Business of Fashion from a video, said "True longevity advice works precisely because it's boring, repeatable, and grounded in a lot of evidence. It just doesn't lend itself to viral clips…" [34].
 
 ---
 
@@ -289,5 +292,13 @@
 | 26 | The Guardian, "Medicines watchdog to investigate UK peptide clinics", 4 Apr 2026: https://www.theguardian.com/society/2026/apr/04/medicines-watchdog-to-investigate-uk-peptide-clinics-over-health-claims | **High** |
 | 27 | The Guardian, "How UK rehab clinics are cashing in on NAD+", 23 Feb 2025: https://www.theguardian.com/society/2025/feb/23/its-not-ethical-and-its-not-medical-how-uk-rehab-clinics-are-cashing-in-on-nad | **High** |
 | 28 | City AM, "The Arts Club plunges to £4m loss after wellness venture sours", 14 Jan 2026: https://www.cityam.com/mayfair-based-the-arts-club-plunges-to-4m-loss-after-wellness-venture-sours/ | **High** (quotes Companies House accounts) |
+| 29 | Reddit r/longevity, "I can't tell if longevity clinics are ahead of their time or just packaged really well": https://www.reddit.com/r/longevity/comments/1t5bfcd/i_cant_tell_if_longevity_clinics_are_ahead_of/ | **Low** |
+| 30 | Reddit r/Biohackers, "any experience with NAD IVs?" and "NAD+ IV Therapy": https://www.reddit.com/r/Biohackers/comments/xydfj2/any_experience_with_nad_ivs/ · https://www.reddit.com/r/Biohackers/comments/1ch3c7d/nad_iv_therapy/ | **Low** |
+| 31 | Reddit r/PeterAttia, "Doctor-led longevity care recommendations?": https://www.reddit.com/r/PeterAttia/comments/1r98b9x/doctorled_longevity_care_recommendations/ | **Low** |
+| 32 | BBC News, "I went for a full body MOT and the results came as a shock" (8 Aug 2026): https://www.bbc.co.uk/news/articles/cx2dj82v1rko | **High** |
+| 33 | LinkedIn post, "I tried the Neko Health scan TikTok is talking about": https://www.linkedin.com/posts/gkove_i-tried-the-neko-health-scan-tiktok-is-talking-activity-7424740032512565248-in-P | **Low** |
+| 34 | Business of Fashion, "How Biohacking Became the New Anti-Ageing" (10 Mar 2026): https://www.businessoffashion.com/articles/beauty/how-biohacking-became-the-new-anti-ageing/ | **Medium** |
+| 35 | Dazed, "How displaying your DNA became a status symbol" (18 Jul 2025; quotes an Instagram story): https://origin.dazeddigital.com/beauty/article/68248/1/will-displaying-your-dna-and-biomarkers-become-the-ultimate-status-symbol | **Medium** |
+| 36 | Trustpilot, Champneys reviews: https://uk.trustpilot.com/review/www.champneys.com · TripAdvisor, Chewton Glen Spa: https://www.tripadvisor.com/Attraction_Review-g503837-d208385-Reviews-Chewton_Glen_Spa-New_Milton_New_Forest_National_Park_Hampshire_Hampshire_England.html (read through search summaries) | **Low** |
 
-*Weak spots: Champneys nightly prices not sourced (left as "a few hundred pounds", Low); longevity market size is a vendor estimate; Clinique La Prairie figures are CEO statements; spa-hotel names unranked. The ASA/supplement rows are general.*
+*Weak spots: Champneys nightly prices not sourced (left as "a few hundred pounds", Low); longevity market size is a vendor estimate; Clinique La Prairie figures are CEO statements and its founding story is company history; spa-hotel names unranked. Supplement-claims and spa-safety rows are general.*

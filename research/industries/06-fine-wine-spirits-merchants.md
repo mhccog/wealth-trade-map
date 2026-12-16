@@ -1,6 +1,6 @@
 # 06 · Fine wine and spirits merchants
 
-*Reading time: about 14 minutes · Researched 10 Dec 2026 · UK focus (London is the world's fine wine trading hub)*
+*Reading time: about 14 minutes (~3,380 words incl. sources) · Researched, expanded and social-checked 10 Dec 2026 · UK focus (London is the world's fine wine trading hub)*
 
 ## Quick picture (5 lines)
 
@@ -25,6 +25,11 @@
 - **2000: Liv-ex**, the London International Vintners Exchange, founded as a trading platform and price index for the trade *(general history)*.
 - **2010–11:** Chinese demand drove a **Lafite boom and bust**.
 - **2022–25:** a post-pandemic peak, then a long fall in prices; merchants cut staff and diversify [2][4].
+
+### The oldest names
+- **Hedges & Butler (1667)** is often cited as the oldest London wine and spirits merchant, older than **Berry Bros. & Rudd (1698)**, **Justerini & Brooks (1749)** and **Corney & Barrow (1780)** [21].
+- **1982 Bordeaux:** Robert Parker's rave reviews and 100-point scores helped drive US demand and made the vintage a landmark for en primeur buying [23].
+- **Fraud as history:** counterfeiter **Rudy Kurniawan** was sentenced to **10 years** in federal prison, with **$28,405,502.50 restitution** and **$20m forfeiture**, for selling fake rare Burgundy and Bordeaux made by blending cheaper wine into old bottles with forged labels [22].
 
 ---
 
@@ -61,6 +66,11 @@
 - **Logistics and bond** (receipt, inspection, photography, condition reports).
 - **Events** (tastings, dinners, producer visits).
 
+### In bond, duty-paid and the storage economics
+- Wine stored in an **HMRC-approved bonded warehouse** stays "in bond": UK **duty and VAT are suspended** until it is cleared for UK use; moves between bonded warehouses do not trigger them [24].
+- **Storage prices (2026):** Octavian lists direct vault storage at **£19.80 per case** for up to 30 cases, **£18.74** for 31–99 and **£17.31** for 100+ (ex VAT, £100 minimum) [24]; London City Bond quotes about **£20.50 per item per year** including VAT from January 2027 [24].
+- **En primeur** means buying wine as barrel samples, before bottling, for delivery about two years later, with the merchant as intermediary between château/négociant and client [23]. Liv-ex reported that Bordeaux's **2025 campaign** drew demand for only a handful of wines [25].
+
 ---
 
 ## How it makes money (margins, fees, real figures with sources)
@@ -92,6 +102,12 @@
 - Duty per 75cl bottle now runs from about **£2.46 at 11.5%** to **£3.10 at 14.5%** (12.5%: **£2.67**) [7], plus 20% VAT.
 - Fine wine is a **"wasting asset"** for Capital Gains Tax purposes (predicted life under 50 years) and is usually **CGT-exempt** for private investors *(HMRC rule; check with an adviser)*.
 
+### Duty arithmetic (our calculation)
+Wine of **8.5–22% ABV** attracts **£30.62 per litre of pure alcohol** from 1 February 2026 [26]. A 75cl bottle at 13.5% contains about 0.101 litres of pure alcohol, so duty is about **£3.10 a bottle** before VAT *(calculation from [26])*. A case of 12 therefore carries about **£37 duty** before 20% VAT, which is why in-bond storage matters for stock held to age.
+
+### Market data
+- Liv-ex's **Fine Wine 1000** closed 2025 **down 4.5%**, with the average case cost down **12.3%** as buyers moved to cheaper wines [25]. (The Liv-ex 100, a narrower index, fell 2.5%; indices differ.)
+
 ---
 
 ## Key players & famous names (UK and global)
@@ -110,6 +126,13 @@
 | **Critics** | Robert Parker (retired), Jancis Robinson, Neal Martin, Antonio Galloni, Jane Anson | Scores move prices |
 | **Masters of Wine (Institute of Masters of Wine)** | Qualification | The trade's top credential |
 
+### Trade bodies and societies
+- **The Wine and Spirit Trade Association (WSTA)** is an independent UK trade association representing **350+** wine and spirits businesses, offering regulatory, technical and networking support [29].
+- **The Wine Society** was formed in **1874** as a co-operative after its founders bought surplus exhibition wines [29].
+- **Investment platforms** such as Cult Wines and Vinovest sell wine as a collectible; wine itself is **not FCA-regulated**, so investors lack FSCS protection [29].
+
+- **On social (Instagram):** the old houses are refreshing their image. Elite Traveler's post on Justerini & Brooks says the wine merchant has been "serving royalty and collectors" and that its St James's headquarters "unveiled a completely refreshed look" (per search summary) [35].
+
 ---
 
 ## Customers
@@ -120,6 +143,8 @@
 - **International clients** using London bonds as a neutral vault.
 - **Gift buyers** and **family cellar planning** (birth-year wines, port for christenings).
 - **Executors** selling inherited cellars (see files 01 and 03).
+
+- **On social (Reddit):** enthusiasts split merchants by job. In a r/wine thread on UK merchants a poster picks Berry Bros for "proper fine wine and en primeur and whisky" and says they have found "some real bargains on the BBX exchange" (per search summary) [34].
 
 ---
 
@@ -135,6 +160,13 @@
 | **Insolvency Service / councils' trading standards** | Wind up scam firms; prosecutions [9][18] |
 | **Food Standards and labelling** | Labelling and allergen rules |
 | **Bodies** | **WSTA** (Wine and Spirit Trade Association), **Institute of Masters of Wine**, **WSET** (education), **Liv-ex** (market infrastructure), **Bordeaux Place** (négociants) |
+
+- **Alcohol duty:** the rate above (£30.62 per litre of pure alcohol for 8.5–22% ABV from 1 Feb 2026) is set by statute and administered by HMRC [26].
+- **Bonded storage** requires HMRC approval, and in-bond movements are tracked under duty-suspension rules [24].
+- **Fraud and provenance:** the Kurniawan case shows why merchants rely on authenticated provenance, original-condition cases and trusted storage chains [22].
+
+- **Trade body role:** the WSTA lobbies and advises on duty, labelling and compliance, but is not a regulator [29].
+- **Investment gap:** because fine wine is not an FCA-regulated investment, buyers rely on merchants' own audits, clear title and fee transparency, plus voluntary codes such as the Wine Investment Association's [29].
 
 ---
 
@@ -158,6 +190,17 @@
 | **Bin end** | Remaining stock sold off |
 | **MW** | Master of Wine |
 | **Case (12 × 75cl), magnum (1.5l)** | Standard formats |
+| **En primeur / futures** | Buying wine before bottling, usually from a barrel tasting campaign [23] |
+| **In bond / duty-paid (UK)** | Stored under duty suspension / after duty and VAT have been paid [24] |
+| **Ex-château / ex-négociant** | Price at the estate vs. at the trading house [25] |
+| **Ex-London** | Price for goods already in a UK bonded warehouse [25] |
+| **OWC** | Original wooden case |
+| **Liv-ex Fine Wine 1000** | Benchmark index of fine wine prices; −4.5% in 2025 [25] |
+| **Counterfeit** | A faked bottle; Kurniawan is the famous case [22] |
+| **Duty per litre of pure alcohol** | The basis for UK alcohol duty [26] |
+| **WSTA** | Wine and Spirit Trade Association (350+ members) [29] |
+| **Co-operative society** | Members-owned wine merchant, such as The Wine Society (1874) [29] |
+| **Wine investment platform** | Firm selling wine as an asset; unregulated by the FCA [29] |
 
 ---
 
@@ -168,6 +211,10 @@
 3. **Scams in bond.** A Hertfordshire case jailed three people for **14½ years** in total over an estimated **£37m** wine investment fraud [9]; Oenofuture was wound up in March 2026 with about **2,600 investors** affected [18]; "recovery" scammers then targeted victims [8].
 4. **Merchants turn exchanges.** BBR's BBX lets clients trade **£1bn+** of wine without it leaving the warehouse [13].
 5. **BBR's English bet.** In 2023 the oldest wine merchant bought half of **Hambledon**, one of England's founding sparkling wine estates [16].
+
+- **The oldest merchant.** Hedges & Butler dates to **1667** and is often cited as London's oldest wine merchant [21].
+- **The Parker effect (1982).** A critic's 100-point scores helped create the modern en primeur market [23].
+- **The man who blended fake Burgundy.** Kurniawan's scheme (cheap wine in old bottles with forged labels) ended in a 10-year sentence and $28.4m restitution [22].
 
 ---
 
@@ -180,6 +227,14 @@
 - **Duty rises** and strength-based pricing [7].
 - **Younger drinkers drinking less** (moderation trend) *(general; WSTA reports falling volumes)* [20].
 - **Scam enforcement** and more consumer warnings [8][18].
+
+- **On social:** trade posts on X in Q4 2026 split between "pervasive caution" among buyers and claims the market "stopped falling in 2026", with recovery described as narrow and selective rather than broad [28].
+
+- **On social (YouTube):** en primeur tasting has moved onto video. A Master of Wine's 2026 playlist has him tasting "barrel samples from the 2025 vintage during the 2026 En Primeur campaign", showing that en primeur tasting now has a video presence (per search summary) [30].
+
+- **On social (LinkedIn):** market commentators say the pricing cycle has turned. A fine wine adviser's October 2026 report says "US buyers are restocking, and back-vintage Bordeaux is in more demand than younger vintages", and text on a Liv-ex analyst's profile says wine prices are at "the bottom of the previous cycle" (per search summaries) [31].
+
+- **On social (X):** the trade's summary posts are cautious. Vinetur reported Liv-ex calling the Bordeaux 2025 campaign "middling, with weak sales but selective demand for fairly priced estates", and that "Burgundy overtakes Bordeaux as buyers shift in the fine wine market toward bottles meant for earlier drinking" [32].
 
 ## The future (5–10 yrs)
 
@@ -199,6 +254,15 @@
 6. **Duty and VAT costs**, and admin [7].
 7. **Shipping and Brexit paperwork** for EU trade.
 8. **Ageing customer base**; younger people drink less.
+
+- **On social:** wine-forum advice to newcomers is blunt: en primeur rarely beats buying back-vintages already in bottle, and storage, insurance, delivery and commissions can erase paper gains; it suits specific wines or formats you genuinely want, not a general return plan [27].
+
+- **No investor protection:** fine wine is outside FCA regulation and the FSCS, so mis-selling and provenance risks fall on the buyer [29].
+- **Duty and storage costs** (about £3.10 duty per standard bottle and roughly £17–20 per case a year to store) eat into long-hold returns *(calculation from sources above)*.
+
+- **On social (X):** illiquidity is the hook for new pitches. An investor-style post calls en primeur "the original illiquid bet: pay now, wait years, hope the market agrees" and proposes tokenisation as the fix (a promotional opinion, not evidence) [33].
+
+- **On social (Facebook):** sellers are already pitching the slump as a buying chance. A fine wine investment firm's May 2026 post asks "Are investors missing the current fine wine entry opportunity?" and says "many investors wait until an asset is already rising before they act", which is sales copy, not evidence [36].
 
 ---
 
@@ -226,5 +290,21 @@
 | 18 | City of London fact sheet, Oenofuture Ltd (2026): https://www.cityoflondon.gov.uk/assets/Business/fact-sheet-2026-oenofuture.pdf | **High** (official) |
 | 19 | Evidence run passage on Liv-ex 1000 (−10.5% to Jan 2025) from a market commentary page | **Low/Medium** |
 | 20 | WSTA market reports: https://wsta.co.uk/research_list/wsta-market-report/ · Harpers, "WSTA chief urges government action for £35bn UK wine sector": https://harpers.co.uk/news/fullstory.php/aid/32805/WSTA_chief_urges_government_action_for__A335bn_UK_wine_sector.html | **Medium/High** |
+| 21 | Hedges & Butler (Ian Macleod Distillers): https://www.ianmacleod.com/brands/hedges-butler · Berry Bros. & Rudd history: https://www.bbr.com/about/history · Justerini & Brooks history: https://www.justerinis.com/about-us/our-history | **Medium** (company histories) |
+| 22 | US Attorney SDNY, "Rudy Kurniawan sentenced to 10 years": https://www.justice.gov/archive/usao/nys/pressreleases/August14/RudyKurniawanSentencing.php · FBI: https://www.fbi.gov/news/stories/rare-wine-dealer-sentenced-in-counterfeiting-scheme | **High** (official) |
+| 23 | Decanter, "The history of en primeur": https://www.decanter.com/premium/the-history-of-en-primeur-a-stop-start-story-533440/ · "The 1982 vintage": https://www.decanter.com/features/the-1982-vintage-the-year-that-was-246978/ | **Medium/High** (trade magazine) |
+| 24 | Octavian, "Open a wine storage account": https://www.octavian.co.uk/open-an-account/ · Capital Vintners storage: https://capitalvintners.com/storage-management/ | **Medium** (price lists of storage firms) |
+| 25 | Liv-ex, "January market report": https://www.liv-ex.com/january-market-report/ · Vinetur on Liv-ex 2025 en primeur campaign: https://www.vinetur.com/en/20260630103509/liv-ex-says-bordeauxs-2025-en-primeur-campaign-drew-demand-for-only-a-handful-of-wines.html | **Medium/High** |
+| 26 | GOV.UK, "Alcohol Duty rates" (from 1 Feb 2026): https://www.gov.uk/guidance/alcohol-duty-rates | **High** (official) |
+| 27 | Social (Reddit), r/wine, "First time buying Bordeaux en primeur": https://www.reddit.com/r/wine/comments/1qty3au/first_time_buying_bordeaux_en_primeur/ · "Price drop en-primeur wine", Apr 2025: https://www.reddit.com/r/wine/comments/1k61asw/price_drop_enprimeur_wine/ | **Low** (anonymous forum posts; sentiment only) |
+| 28 | Social (X), trade-press posts on Liv-ex trading and the 2026 market: https://x.com/i/status/2129965744620450121 · https://x.com/i/status/2130826501914296709 | **Low** (headline posts relaying others' data; not used for figures) |
+| 29 | WSTA, FAQs and membership: https://wsta.co.uk/faqs/ · https://wsta.co.uk/membership/ · The Wine Society, "The origins of The Wine Society": https://www.thewinesociety.com/discover/explore/150th-anniversary/the-origins-of-the-wine-society/ · Cult Wines FAQs: https://www.wineinvestment.com/faqs/ | **Medium/High** (trade body; society; investment firm marketing) |
+| 30 | Social (YouTube), David Allen MW, "Bordeaux En Primeur 2025 Vintage" playlist (description via search summary): https://www.youtube.com/playlist?list=PLv2HH_fDqBaJNt2Uuzs8ntGHFcXihsYh7 | **Medium** (named Master of Wine; description only, videos not watched) |
+| 31 | Social (LinkedIn), fine wine consultant Miles Davis, "Fine Wine Market Report October 2026", 20 Oct 2026: https://www.linkedin.com/pulse/fine-wine-market-report-october-2026-miles-davis-cpque · text on a Liv-ex market analyst's profile page, Oct 2026 (per search summary): https://uk.linkedin.com/in/sophia-gilmour-a4725a214 | **Medium** (named market commentators; search summaries, and the analyst text is a profile-page snippet) |
+| 32 | Social (X), Vinetur wine news posts, 1 Jul 2026 (en primeur campaign) and May 2026 (Burgundy vs Bordeaux): https://x.com/i/status/2072430603094356114 · https://x.com/i/status/2056569344738398497 | **Medium** (trade news outlet summarising Liv-ex; headline posts only) |
+| 33 | Social (X), investor commentary on en primeur and tokenisation, 2 Sep 2026: https://x.com/i/status/2095178695472238781 | **Low** (individual opinion; promotional angle) |
+| 34 | Social (Reddit), r/wine, "UK wine drinkers: Wine Society or Majestic?": https://www.reddit.com/r/wine/comments/1b2b0bw/uk_wine_drinkers_wine_society_or_majestic/ (per search summary; Reddit blocks direct fetches) | **Low** (anonymous forum post; sentiment only) |
+| 35 | Social (Instagram), Elite Traveler post on Justerini & Brooks, 18 Sep 2026 (per search summary): https://www.instagram.com/p/DdcYJOUl6Uh/ | **Medium** (reputable luxury title's account; caption only) |
+| 36 | Social (Facebook), a fine wine investment firm's page post, 11 May 2026 (per search summary): https://www.facebook.com/finewineinvestment/ | **Low** (promotional post by an interested seller; no data) |
 
 *Weak spots: merchant gross margins and storage fees (no public averages; estimates flagged), the exact Liv-ex peak-to-2025 fall (secondary sources, "roughly 30%"), BBR's prior-year figures (the two reported years' profit numbers do not reconcile exactly, possibly restated), and history items marked "general history" (Wine Society 1874, Liv-ex 2000, Lafite bubble).*

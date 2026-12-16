@@ -1,6 +1,6 @@
 # 18 · Savile Row tailoring and shirtmaking
 
-*Reading time: about 11 minutes · Researched 10 Dec 2026 · London focus · [n] = Sources list; "estimate" = weak number; "(background)" = well-known context not re-sourced here.*
+*Reading time: about 20 minutes · Researched 10 Dec 2026 · London focus · [n] = Sources list; "estimate" = weak number; "(background)" = well-known context not re-sourced here.*
 
 ## Quick picture (5 lines)
 
@@ -20,7 +20,7 @@
 - **Beau Brummell** (Regency) made sober, perfectly cut dark coats the gentleman's uniform (background).
 
 **The golden century (1846–1950s)**
-- **1846:** **Henry Poole** opened an entrance on Savile Row; in **1860** he cut a short smoking jacket for the Prince of Wales — credited as the first **dinner jacket** (tuxedo) [9][7].
+- **1846:** **Henry Poole** opened an entrance on Savile Row; in **1865** the firm cut a short smoking jacket for the future Edward VII — which Poole's own history credits as the first **dinner jacket** (tuxedo) [14][9].
 - **1849:** Henry Huntsman founded **Huntsman** [9]; **1865: Dege & Skinner**, still family-run [10].
 - Poole's ledgers (from 1865, 130 handwritten books) list clients from **Bismarck to Churchill** — who refused to pay a **£137** bill after a dispute [7].
 - **Gieves & Hawkes** has occupied **No. 1 Savile Row since 1913** [11].
@@ -33,8 +33,15 @@
 
 **Modern era**
 - **2012–13:** tailors protested **Abercrombie & Fitch's** children's store at No. 3; it opened in 2013 and closed by 2021 [9].
-- **2022:** **Frasers Group** (Mike Ashley) bought **Gieves & Hawkes** and its No. 1 Savile Row flagship out of administration [11].
+- **2022:** **Frasers Group** (Mike Ashley) bought **Gieves & Hawkes** and its No. 1 Savile Row flagship from its Hong Kong parent, Trinity Ltd, which was being liquidated (November 2022) [11][15].
 - **2024:** bespoke orders rebound as people return to offices [3].
+
+### More dates and shifts
+- **1806:** **James Poole** opened the tailoring business; **Henry Poole** inherited it in 1846 and created the Savile Row entrance, making it the Row's first tailor. **Napoleon III** granted a warrant in **1858** [14].
+- **1906:** Anderson & Sheppard was founded; **Huntsman** dates to **1849** [9][14].
+- **1950s to 2006:** the Row shrank from about **40 tailoring firms to 19** by 2006, with rents up **57% since 1995** and tailors fearing redevelopment and chain-store entry [16].
+- **2004:** the SRBA was launched by **five houses**; it now has **22 member and associate houses** [17].
+- **2020:** **Kilgour** entered administration and is now an online-only ready-to-wear label [15].
 
 ---
 
@@ -78,6 +85,25 @@
 - **Houses:** Turnbull & Asser, Emma Willis, Budd, New & Lingwood, Hilditch & Key, Harvie & Hudson; chains include Charles Tyrwhitt and T.M. Lewin (background) [5].
 - **Ready-made prices:** **£145–£495** at old houses; **~£37** on multi-buy at chains, ~£70 full price (Sept 2026 checks) [5].
 
+### What "bespoke" means under the SRBA rulebook
+The Savile Row Bespoke Association's standards are the most precise definition of the craft that exists:
+- **A Master Cutter must oversee every tailor** employed by a member house [17].
+- **Garments are made within 100 yards of Savile Row** [17].
+- **Members must offer at least 2,000 cloths** [17].
+- **Technical rules:** jacket foreparts **hand-canvassed**, **buttonholes sewn by hand**, **sleeves attached by hand** and **linings felled by hand** [17].
+- **Time:** an average of **50+ hours** to make a suit [17]; the Association's standard also calls for **three intermediate fittings** and about **30 measurements** [17].
+- **Full membership** also requires employing a **salaried apprentice** [17].
+
+**Cloth supply:** SRBA associate members include mills and merchants such as **Dormeuil, Dugdale Bros, Harrisons and Huddersfield Fine Worsteds** [18].
+
+### Who owns the Row today
+| House | Ownership | Source |
+|---|---|---|
+| **Gieves & Hawkes** (No. 1) | **Frasers Group** since Nov 2022; before that Hong Kong's Trinity Ltd | [15] |
+| **Huntsman** (No. 11) | Privately owned by **Pierre Lagrange** | [15] |
+| **Anderson & Sheppard** | Family-owned; **Anda Rowland's** family reported to hold **80%** | [15] **Low/Medium** |
+| **Turnbull & Asser** (Jermyn St) | **Ali Fayed** since 1986 (see Key players); Royal Warrant from **King Charles III in 2024** | [19] |
+
 ---
 
 ## How it makes money (margins, fees, real figures with sources)
@@ -106,9 +132,25 @@
 - **Ceremonial and military** uniforms (Gieves & Hawkes heritage) [11].
 - **Archive and heritage storytelling** (Poole's ledgers) [7].
 
+### Shirt and menswear company numbers (filed accounts)
+| Company | Figure | Source |
+|---|---|---|
+| **Charles Tyrwhitt** | Turnover **£305.7m** (12 months to 3 Aug 2024) | City AM [19] |
+| **Hawes & Curtis** | Turnover **£46.7m** (2024) | The Accounts [19] **Medium** |
+| **Turnbull & Asser** | Turnover **£9.3m** (year to 25 Jan 2024) | The Accounts [19] **Medium** |
+| **Smythson** (stationery, for scale) | £27.3m (FY to Mar 2024) | see file 19 |
+
+**Our reading:** a chain shirtmaker turns over **about 33 times** as much as the royal-warrant Jermyn Street house (305.7 ÷ 9.3), showing that **volume, not heritage, is where shirt profit sits** — while heritage houses survive on brand, a few loyal customers and royal warrants [19].
+
+### Why the economics are tight
+- A bespoke house cannot easily produce more suits: the SRBA's 50+ hours of hand work per suit and the need for a Master Cutter cap output per head [17].
+- Rents matter: tailors said rents had risen 57% between 1995 and 2006 [16].
+
 ---
 
 ## Key players & famous names (UK and global)
+
+
 
 | House | Founded | Note |
 |---|---|---|
@@ -125,9 +167,16 @@
 
 **Bodies:** **Savile Row Bespoke Association** [2]; Golden Shears (tailoring students' award, background); Merchant Taylors' Company (livery, background).
 
+**On social:**
+- **Podcast: Henry Poole's Simon Cundey.** The Menswear Style Podcast (episode 17, January 2017) interviews Simon Cundey of Henry Poole, with the show notes promising how "their family introduced the Tuxedo to America", alongside tailors Gresham Blake and Joshua Kane on modernising the dinner jacket [26]. It shows how the houses use podcasts and YouTube as storytelling channels.
+- **YouTube: houses filming their own workshops.** A July 2026 film on the Savile Row Tales channel describes Redmayne's Cumbrian workshop and invites viewers to "Watch Tom Mahon, our Master Tailor, passing on the craft to the next generation" [27]. House and creator channels are now where many prospects first meet a cutter.
+
+
 ---
 
 ## Customers
+
+
 
 | Segment | Notes |
 |---|---|
@@ -138,6 +187,10 @@
 | **Royal, military, ceremonial** | Gieves & Hawkes heritage [11] |
 | **Celebrities and film** | James Bond (Turnbull & Asser shirts) [6] |
 | **International via trunk shows** | Gulf, Asia, US (see file 02) |
+
+**On social:**
+- **Trustpilot: praise in store, grumbles online.** The small Trustpilot page for Gieves & Hawkes carries reviews such as "Top Notch Service!" for the Savile Row shop, but also "Dreadful e-commerce experience" and a complaint that "Post sale customer experience is a non-existent" over a ready-to-wear shirt [28]. These are anonymous, unverified opinions about retail, not bespoke, but they show where service gaps get noticed.
+
 
 ---
 
@@ -155,6 +208,8 @@
 ---
 
 ## Insider language (glossary)
+
+
 
 | Term | Meaning |
 |---|---|
@@ -175,20 +230,50 @@
 | **MTM** | Made-to-measure |
 | **Split yoke / gauntlet button** | Shirtmaking details |
 
+### More terms
+| Term | Meaning |
+|---|---|
+| **Master Cutter** | The senior cutter who must oversee each tailor in an SRBA house [17] |
+| **Hand-canvassed** | Canvas stitched to the cloth by hand, not fused with glue [17] |
+| **Fell** | To sew a lining edge by hand [17] |
+| **Forepart** | The front section of a jacket [17] |
+| **100-yard rule** | SRBA rule that garments be made within 100 yards of Savile Row [17] |
+| **Appointed house** | A tailor with a Royal Warrant, e.g. Turnbull & Asser [19] |
+| **Bunch / cutting length** | Sample book / the amount of cloth sold for one suit |
+
+**On social:**
+- **"House style" is the YouTube hook.** Kirby Allison's walking-tour video is titled "Huntsman v Henry Poole v Anderson & Sheppard House Style Comparison", and its description asks "What Makes A Savile Row Tailor Unique?" [25]. The term "house style" (each firm's signature cut) is how enthusiasts compare houses before choosing one.
+
+
 ---
 
 ## Stories worth knowing
 
-1. **The dinner jacket.** Henry Poole's 1860 smoking jacket for the Prince of Wales became the tuxedo — named after Tuxedo Park, New York, where an American client wore it (background) [9].
+
+
+1. **The dinner jacket.** Henry Poole's 1865 smoking jacket for the Prince of Wales (the firm's own dating)  became the tuxedo — named after Tuxedo Park, New York, where an American client wore it (background) [9].
 2. **Churchill's unpaid bill.** Poole's ledgers show Churchill refusing to pay £137 after a dispute [7].
 3. **Children's clothes at No. 3.** Tailors protested Abercrombie & Fitch's kidswear store in 2012 — a fight over the street's identity [9].
-4. **Mike Ashley buys No. 1.** Frasers bought Gieves & Hawkes in 2022 from administration [11].
+4. **Mike Ashley buys No. 1.** Frasers bought Gieves & Hawkes in November 2022 from its liquidating Hong Kong owner, Trinity [15].
 5. **Turnbull & Asser's decade of losses.** The royal shirtmaker has lost money every year since 2015 despite ~£10m turnover [6].
 6. **Abbey Road.** Three of the four Beatles on the cover wore Tommy Nutter (background).
+
+7. **The Row shrinks.** In 1950s there were about 40 tailors; by 2006 only 19 remained, and the Row's defenders fought chain shops and rent rises [16].
+8. **Napoleon's tailor.** Henry Poole received Napoleon III's warrant in 1858, long before the dinner jacket [14].
+9. **A name loses its shop.** Kilgour's collapse in 2020 and its move online show that even a Savile Row name can lose its shop [15].
+
+**On social:**
+- **"Below the Row."** A short film follows apprentice coatmaker James and his master Paul in the lower workrooms of Henry Poole & Co. It was posted to Reddit (r/london, r/malefashionadvice) and shows the mentor–apprentice relationship that the skills-shortage debate is about [20].
+- **Custom is not bespoke.** On X, one reply to a question about custom suits said: "There is a difference between custom and bespoke. Custom means an adjusted template based on your size," adding that off-the-rack plus tailoring "can often get you to the same point" [21]. The confusion mirrors the file's point that "bespoke" is used loosely.
+
 
 ---
 
 ## Trends now
+
+
+
+
 
 - **Office return drives bespoke demand** [3].
 - **Softer, more casual tailoring:** suits worn with T-shirts; cotton, linen and seersucker [3].
@@ -196,6 +281,16 @@
 - **Heritage storytelling** (archives, films) [7].
 - **Consolidation and outside owners** (Frasers) [11].
 - **Ready-to-wear extensions** to reach new clients — with brand-dilution risk [8].
+
+**On social:**
+- **Younger customers, from the trade.** Huntsman's managing director, in a Fortune India X post from its luxury summit, "says Savile Row is a benchmark for bespoke tailoring, as luxury houses adapt to younger customers while preserving craftsmanship, personalisation and quality" [22].
+
+- **Reddit's value debate.** On r/malefashionadvice, a long post titled "You probably don't need Made-to-Measure suits" argues that "most men look fine in ready-to-wear (RTW) suits, once they find a maker that works for them", and that with made-to-measure "you're making decisions from measurements and a fitter's judgment…hoping the finished garment behaves the way everyone expects" [24]. Search summaries of an r/HENRYUK thread asking "Custom suit tailoring from Saville Row or internationally?" say replies favour bespoke for unusual builds and better-value made-to-measure or off-the-rack for standard ones [23].
+
+**On social:**
+- **LinkedIn: training is the story.** A London commentator's October 2026 LinkedIn post on the SRBA's pre-apprenticeship courses running full ends by asking: "do you see renewed interest in training in the trades you know, or does Savile Row stand apart?" [29]. Cutting, coat-making and trouser-making are described as the specialist skills being taught.
+- **"Day in the life" content on Instagram and Facebook.** Per search snippets, a Tailored Gents at Savile Row Instagram reel invites viewers to "Spend a day in the life" of a tailor through client fittings and errands, and a Facebook film for Redmayne 1860 is titled "A DAY IN THE LIFE OF A SAVILE ROW TAILOR" with "Heritage, chalk & scissors" in the blurb [30]. I could not load the Facebook page itself.
+
 
 ---
 
@@ -212,6 +307,8 @@
 
 ## Problems & pain points
 
+
+
 1. **Skills shortage** (cutters, coat-makers) [12].
 2. **Rents and overheads** in Mayfair (background).
 3. **Profitability** — even famous names lose money [6].
@@ -220,6 +317,10 @@
 6. **Casualisation** of dress codes [3].
 7. **Dependence on trunk shows and overseas clients** (see file 02).
 8. **Succession** in family houses (background).
+
+**On social:**
+- **StyleForum: fit worries on made-to-measure.** Per search summaries (the page returned a 403 when I tried to open it), a StyleForum thread comparing made-to-measure experiences at several London and overseas makers has one poster praising a high-street-house made-to-measure suit as best-fitting and another reporting fit problems after in-store adjustment [31].
+
 
 ---
 
@@ -240,5 +341,23 @@
 | 11 | The Guardian, "Frasers Group buys Gieves & Hawkes", Nov 2022: https://www.theguardian.com/business/2022/nov/24/mike-ashleys-frasers-group-buys-london-tailor-gieves-hawkes · Gieves & Hawkes, No. 1 Savile Row: https://www.gievesandhawkes.com/pages/no-1-savile-row | **High** / **Medium** |
 | 12 | Savile Row Bespoke, latest news (apprenticeships, training fund): https://www.savilerowbespoke.com/news/latest-news/ | **Medium** |
 | 13 | TheVOU, "How Savile Row bespoke tailoring works…": https://thevou.com/blog/savile-row-tailoring-british-bespoke-styling-men/ | **Low** |
+| 14 | Henry Poole & Co, Timeline: https://henrypoole.com/heritage-savile-row/timeline/ · The Dinner Suit: https://henrypoole.com/heritage-savile-row/the-dinner-suit/ · London Museum, Savile Row history: https://www.londonmuseum.org.uk/collections/london-stories/savile-row-the-heart-of-london-tailoring/ | **High** (firm's own archive) / **High** |
+| 15 | The Industry Fashion, Frasers buys Gieves & Hawkes: https://www.theindustry.fashion/frasers-group-purchases-savile-row-tailor-gieves-hawkes/ · SCMP: https://www.scmp.com/business/china-business/article/3201042/britains-frasers-group-buys-gieves-and-hawkes-further-dismantling-chinese-fashion-tycoon-qiu-yafus · Umbrex, Huntsman profile: https://umbrex.com/resources/fashion-brand-profiles/huntsman/ · Wikipedia, Savile Row tailoring (A&S, Kilgour): https://en.wikipedia.org/wiki/Savile_Row_tailoring | **Medium** (press) / **Low** (Wikipedia) |
+| 16 | The Telegraph, "Savile Row loses its rag": https://www.telegraph.co.uk/finance/2938270/Savile-Row-loses-its-rag.html | **Medium** (2006 press) |
+| 17 | Savile Row Bespoke, About us and membership requirements: https://www.savilerowbespoke.com/about-us/ · https://www.savilerowbespoke.com/about-us/membership-requirements/ · Savile Row: Inside Out brochure: https://www.savilerowbespoke.com/wp-content/uploads/2015/06/Savile-Row-Inside-Out.pdf | **High** (rulebook; association self-describes) |
+| 18 | Savile Row Bespoke, Inside Out brochure (associate members): https://www.savilerowbespoke.com/wp-content/uploads/2015/06/Savile-Row-Inside-Out.pdf | **High** (2015 list; membership has since changed) |
+| 19 | The Accounts, Turnbull & Asser: https://theaccounts.uk/company/01066321/turnbull-asser-limited/ · Royal Warrant Holders Association: https://www.royalwarrant.org/company/turnbull-asser-ltd · City AM, Charles Tyrwhitt record sales: https://www.cityam.com/charles-tyrwhitt-office-return-helps-sales-to-new-record/ · The Accounts, Hawes & Curtis: https://theaccounts.uk/company/03281481/hawes-curtis-limited/ | **Medium** / **High** (Royal Warrant) |
+| 20 | Savile Row Bespoke, "Below the Row", Nov 2014: https://www.savilerowbespoke.com/2014/11/below-the-row/ · Reddit r/london, Below the Row: https://www.reddit.com/r/london/comments/2n9cv0/below_the_row_underneath_savile_row_the_home_of/ | **Medium** (association) / **Low** (forum) |
+| 21 | X reply on custom vs bespoke, Nov 2026: https://x.com/HallamStanton/status/2122379712324345967 | **Low** |
+| 22 | X, Fortune India post quoting Huntsman's managing director, Nov 2026: https://x.com/FortuneIndia/status/2125912812312760387 | **Medium** (trade media) |
+| 23 | Reddit r/HENRYUK, "Custom suit tailoring from Saville Row or internationally?": https://www.reddit.com/r/HENRYUK/comments/1wh0o0k/hi_all_custom_suit_tailoring_from_saville_row_or/ | **Low** (anonymous forum) |
+| 24 | Reddit r/malefashionadvice, "You probably don't need Made-to-Measure suits": https://www.reddit.com/r/malefashionadvice/comments/1w5si2f/you_probably_dont_need_madetomeasure_suits/ | **Low** (anonymous forum) |
+| 25 | YouTube, Kirby Allison, "London Savile Row Walking Tour - Huntsman v Henry Poole v Anderson & Sheppard House Style Comparison", Aug 2019: https://www.youtube.com/watch?v=fgCDHWI-xYo | **Medium** (named menswear creator and retailer; commercial interest) |
+| 26 | Menswear Style Podcast, ep. 17, Simon Cundey of Henry Poole, Jan 2017: https://castro.fm/episode/lVl0l7 | **Medium** (named host and guest) |
+| 27 | Savile Row Tales (YouTube) via FashionTube, "Step Inside Redmayne", Jul 2026: https://fashiontube.org/v/4jiLmqtkuo8 · channel: https://www.youtube.com/@savilerowtales | **Low** (brand marketing; channel page did not load) |
+| 28 | Trustpilot, Gieves & Hawkes reviews: https://www.trustpilot.com/review/www.gievesandhawkes.com | **Low** (unverified reviews; few of them) |
+| 29 | LinkedIn, Voytech Pasztorik on SRBA pre-apprenticeship courses, Oct 2026: https://www.linkedin.com/posts/voytech-pasztorik_independentluxury-craftsmanship-activity-7515682767876247552-geZ3 | **Low** (named commentator; relays SRBA and AFP reports) |
+| 30 | Instagram reel, Tailored Gents at Savile Row: https://www.instagram.com/reel/DKaa0m7ywLa/ · Facebook, Redmayne 1860 "Day in the Life" video (Orbit Media): https://www.facebook.com/orbitmedialtd/videos/redmayne-1860/428046551745741/ | **Low** (search snippets only; marketing content) |
+| 31 | StyleForum, "MTM suit experiences with Mason & Sons / Kent Wong / Grahame Browne / Jasper Littman / E&R / A. Wood": https://www.styleforum.net/threads/mtm-suit-experiences-with-mason-sons-kent-wong-grahame-browne-jasper-littman-e-r-a-wood.628833/ | **Low** (anonymous forum; per search summaries) |
 
-*Weak spots: MTM price range (Low); exact founding years for Anderson & Sheppard and Richard Anderson, the ASA "bespoke" ruling and Westminster planning policy are background; most houses file small-company accounts without turnover.*
+*Weak spots: MTM price range (Low); Anderson & Sheppard ownership share (Wikipedia-grade source); the ASA 'bespoke' ruling and Westminster planning policy are background; most houses file small-company accounts without turnover; SRBA membership counts differ by date (15 in a 2015 brochure, 22 now).*

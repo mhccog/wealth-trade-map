@@ -1,6 +1,6 @@
 # 15 · Bespoke furniture makers and handmade rugs
 
-*Reading time: about 12 minutes · Researched 10 Dec 2026 · UK focus with global rug context · [n] = Sources list; "estimate" = weak number; "(background)" = well-known context not re-sourced here.*
+*Reading time: about 21 minutes · Researched 10 Dec 2026 · UK focus with global rug context · [n] = Sources list; "estimate" = weak number; "(background)" = well-known context not re-sourced here.*
 
 ## Quick picture (5 lines)
 
@@ -32,6 +32,13 @@
 - **2007:** The Rug Company becomes a **GoodWeave** licensee (successor to RugMark), with unannounced inspections against child labour [11].
 - **2018:** the US reimposes sanctions including a ban on Iranian rugs; Iran's exports collapse [6].
 
+### More furniture history
+- **Gillows of Lancaster** was founded by **Robert Gillow in the 1730s**; it supplied Windsor chairs from the 1750s, first buying them in and later employing makers directly. **Waring & Gillow Ltd** was formed in **1897** [15].
+- **High Wycombe** became Britain's chair capital in the 19th century: Chiltern **"bodgers"** turned beech legs and spindles in woodland workshops while Wycombe framers assembled Windsor chairs [15].
+- **Edward Barnsley** took over **Geoffrey Lupton's Froxfield workshop in 1923**, kept most of the staff and carried on Cotswold Arts and Crafts furniture; his first apprentice, Herbert "Bert" Upton, started in 1924. The workshop stayed at Froxfield until Barnsley died in **1987** [16].
+- **Robert "Mouseman" Thompson's** Kilburn workshop began in **1894**; the mouse trademark dates from **1919** [16].
+- **The Furniture Makers' Company** became the City of London's **83rd livery company on 29 March 1963**. Its charity dates from 1903 and merged into the Company in 2011; it funds apprenticeships, bursaries and scholarships [17].
+
 ---
 
 ## How it works (value chain, day-to-day, who does what)
@@ -62,6 +69,11 @@
 | **Antique & decorative rugs** | Dealers (often Mayfair/Kensington), auctions | Value by age, origin, condition, dyes |
 
 - **Hand-knotted vs hand-tufted:** knotted rugs are tied knot by knot (lasting generations); **hand-tufted** are gun-punched into a backing and glued — far cheaper and quicker [4][13].
+
+### Handmade rugs: the trade by the numbers
+- **Imports:** the UK imported about **US$55m of knotted carpets (HS 5701) in 2024**: **India about $20–22m, Turkey about $5m, Nepal about $5m** — trade-data aggregators, so treat as an **estimate** [18]. At roughly $1.30 to the pound that is **about £42m** in total (our conversion). It suggests the luxury hand-knotted import trade is small compared with the £10.45bn of furniture imports in [1].
+- **Child labour:** GoodWeave estimates **about 200,000 children worked in South Asia's handmade carpet industry in 2024**, down from about **1 million in 1995**. GoodWeave certified **1.15 million rugs and home textiles** in 2024 [19].
+- **Collapse of supply in Iran:** see [6]; the vacuum favours Nepal and India.
 
 ---
 
@@ -97,9 +109,16 @@
 - **Rugs:** London studios design and sell; weaving partners are paid per square metre; the studio's margin covers design, showrooms, stock and designer commissions (background). Import duties and freight are smaller than people assume; time and knot density dominate cost [5].
 - **Antique rugs:** dealer buy-sell spread; condition and natural dyes drive value (background).
 
+### More ways to size the market
+- **Walpole (2022):** the luxury sector's "Interior Design, Home & Craftsmanship" group had turnover of about **£916m** [20]. That is the nearest official-style figure for the UK luxury home and craft trade.
+- **ONS (March 2025):** the broader "specialised design activities" class (SIC 7410) has **23,920 VAT/PAYE businesses** and **£9.09bn** turnover — it includes interior, graphic and fashion design, so it overstates the luxury furniture trade [21].
+- **Interior-design market:** a private estimate puts the UK interior design market at about **£1.6bn in 2024** with about **6,352 businesses** — **Low / estimate** [21].
+
 ---
 
 ## Key players & famous names (UK and global)
+
+
 
 **Furniture**
 - **LINLEY** (1985; marquetry, bespoke libraries, yacht and residence interiors) [2].
@@ -116,9 +135,15 @@
 - **Standards:** **GoodWeave** (child-labour-free certification) [11].
 - **Producer centres:** Kathmandu (Nepal), Jaipur and Bhadohi (India), Iran (Tabriz, Kashan, Isfahan), Turkey, Afghanistan [6].
 
+**On social:**
+- **Makers as media figures.** Furniture maker Sebastian Cox appeared on Livingetc's Home Truths podcast to discuss how to "run a practice that is both ethical and profitable at the same time" (episode page; not listened to) [30]. On LinkedIn, rug houses such as Christopher Farr and The Rug Company present their work as craft-led, artisan-made objects (per search summaries of their company pages) [31].
+
+
 ---
 
 ## Customers
+
+
 
 | Segment | Buying behaviour |
 |---|---|
@@ -129,6 +154,10 @@
 | **Collectors** | Studio furniture and antique carpets as art |
 | **Corporate/boardroom clients** | Statement tables, panelling |
 | **Overseas clients** | Gulf, US — UK design shipped abroad (exports £3.4bn for all furniture) [1] |
+
+**On social:**
+- **Wealthy clients want to see the making.** In a Reed "All About Business" podcast on YouTube, British furniture maker Tom Faulkner discusses "the growing appetite among wealthy clients to understand how things are made" and why British manufacturing remains a selling point in the American market (from the episode description; transcript not read in full) [29].
+
 
 ---
 
@@ -145,9 +174,16 @@
 | **Child labour / modern slavery** | GoodWeave certification; Modern Slavery Act statements for larger firms [11] |
 | **Bodies** | Furniture Makers' Company, FIRA, British Furniture Confederation, Heritage Crafts [1][7][10] |
 
+### Timber, CITES and the Red List: the detail
+- **UKTR:** an operator placing timber or timber products on the GB market for the first time must carry out **due diligence** to show it was legally harvested — unless the timber has a valid **CITES permit**, which is accepted as proof [22].
+- **Rosewoods (*Dalbergia*)** are CITES Appendix II species, so raw timber normally needs a permit. **Finished furniture** is exempt only where the listed-wood content is up to **10 kg per shipment**; above that a permit is needed. **Finished musical instruments** are exempt [22].
+- **Red List 2025:** Heritage Crafts classes general **weaving, marquetry, chair making and carpentry/joinery as currently viable**; the three critically endangered furniture crafts are the narrow ones listed in [7][8]. Check the list entry by craft rather than assuming "furniture" is endangered [23].
+
 ---
 
 ## Insider language (glossary)
+
+
 
 | Term | Meaning |
 |---|---|
@@ -169,20 +205,55 @@
 | **Persian / Turkish knot** | Asymmetric / symmetric knots (background) |
 | **Antique / semi-antique / decorative** | Over ~100 years / 50–100 / collectable for looks rather than age (background) |
 
+### More terms
+| Term | Meaning |
+|---|---|
+| **Pattern book** | Illustrated designs a cabinet-maker publishes to win clients (Chippendale's *Director*, 1754) [9] |
+| **Bodger** | Itinerant chair-leg turner who worked in woods [15] |
+| **Windsor chair** | Stick-back chair with turned legs and spindles; made in Wycombe and Lancaster [15] |
+| **Vase technique** | Classification of 17th-century Persian carpets, applied to the Clark carpet [14] (details background) |
+| **Sickle-leaf** | Curved-leaf motif in the Clark carpet's design (background) [14] |
+| **Livery company** | City of London guild; the Furniture Makers' Company is the 83rd [17] |
+| **GoodWeave** | Certification against child labour in rugs [19] |
+| **HS 5701** | Customs code for knotted carpets and rugs [18] |
+| **CITES Appendix II** | Species whose trade is controlled by permit [22] |
+| **Apprentice** | Salaried trainee; Barnsley took them from 1924 [16] |
+
+**On social:**
+- **"Hand knotted", "hand-loomed", "hand-tufted".** Brand posts on LinkedIn use the terms precisely — for example a rug designer's post describing a collection that "features hand knotted and hand-loomed rugs" [32] — while TikTok "rug-making" content is mostly about tufting, a different, faster method [33]. Buyers who mix the words up are the ones the r/orientalrugs "flip the rug" advice is for.
+
+
 ---
 
 ## Stories worth knowing
+
+
+
+
 
 1. **The Dumfries House commission.** In 1759 a young earl ordered 50+ pieces from Chippendale; the bills survive, making it the best-documented set — and in 2007 the house and contents were saved for the nation by a consortium led by the then Prince Charles (rescue story background) [9].
 2. **The Mouseman.** Robert Thompson carved a small mouse on every piece, reportedly after a remark about being "as poor as a church mouse" — still the trademark of his workshop (background).
 3. **Iran's lost market.** Carpets were once among Iran's top non-oil exports at over $2bn; sanctions and currency rules brought exports below $50m [6].
 4. **From refugee craft to designer rugs.** Tibetan refugees' knotting in Nepal became the backbone of the global contemporary rug trade; The Rug Company built a London brand on it [11].
-5. **A $33.8m carpet.** The 17th-century "Clark Sickle-Leaf" Persian carpet sold at Sotheby's New York in 2013 for about $33.8m, a record for any rug (background).
+5. **A $33.8m carpet.** On 5 June 2013 Sotheby's New York sold the 17th-century **Clark Sickle-Leaf** Persian "vase-technique" carpet for **$33,765,000** including premium — a record for any carpet at auction. The Corcoran Gallery of Art sold it from the William A. Clark collection; an anonymous telephone bidder won [14].
 6. **Endangered chairs.** Fair Isle chair making, basketwork furniture and rattan furniture are critically endangered in the 2025 Red List [7][8].
+
+**On social:**
+- **Clients who don't know what it takes.** An r/woodworking thread titled "Dealing with folks that have no clue what it takes to make what they are asking for" drew advice, per search summaries, to give a ballpark based on materials and rough labour before investing in drawings, confirm it fits the budget, then issue a final price, so the quote doesn't feel like a "bait-and-switch" [24].
+
+- **The handmade paradox.** Another r/woodworking thread, per search summaries, says cheap "farmhouse" designs create a false impression that handmade furniture is inexpensive, so buyers can be surprised when a custom table costs far more [25].
+
+**On social:**
+- **Buy a workshop, inherit the team.** In the Reed podcast, Tom Faulkner tells how he bought a fabrication workshop in Swindon, inheriting two employees, and grew through word of mouth and interior designers, and how he handled the early months of US tariffs with "a decision that cost him margin but protected his customer relationships" (episode description) [29].
+
 
 ---
 
 ## Trends now
+
+
+
+
 
 - **Spending up, UK factories flat:** imports from China (40%) and Vietnam (+16.2%) take the growth [1].
 - **Kitchens and fitted joinery** growing (+5%) [1].
@@ -190,6 +261,15 @@
 - **Skills loss:** 17,000 fewer furniture jobs since 2021 [1]; three furniture crafts critically endangered [7][8].
 - **Rugs:** silk accents and higher knot counts at the top; hand-tufted and machine "lookalikes" at the bottom [4][5].
 - **Ethical supply:** GoodWeave and modern-slavery scrutiny [11].
+
+**On social:**
+- **Buyers learning to check construction.** An r/orientalrugs thread titled "Where to buy and best practices" drew advice, per search summaries: start with trusted local dealers, and flip the rug to check it is handmade — the pattern should stay sharp, individual knots should be visible and the fringe should be the warp ends rather than sewn on [26]. Dealer guides agree: a hand-tufted rug has a canvas or latex backing and no visible knots [27].
+
+- **Time is the price.** A bespoke-rug maker's blog says a hand-knotted rug typically takes months after design approval and that knotting "cannot be rushed without affecting quality" — company content, so a marketing view, **Low** [28].
+
+**On social:**
+- **#rugtiktok.** A Vice report on the TikTok tufting boom (2020) described rug-making videos as satisfying because "you see something go from blank and empty to colorful and complete", and said the whole process "takes just one minute" on TikTok [33]. It is a different craft from hand-knotting, but it shapes what younger buyers think a handmade rug is.
+
 
 ---
 
@@ -206,6 +286,8 @@
 
 ## Problems & pain points
 
+
+
 1. **Imports** undercut UK making [1].
 2. **Skills pipeline** and ageing makers [1][7].
 3. **Cash flow** on long commissions; deposits and staged payments are critical [12].
@@ -216,6 +298,10 @@
 8. **Sanctions** cutting off Persian supply [6].
 9. **Long lead times** frustrating clients (background).
 10. **Copying** of designs by cheaper producers (background).
+
+**On social:**
+- **Fast videos, slow reality.** In the same Vice piece, a rug-maker said that working with a manual tufting machine, "I'd have to charge a ton of money for really small pieces because of the time it takes" [33]. Short videos compress hours or months of work into seconds, which makes the real price of a commissioned piece harder to explain.
+
 
 ---
 
@@ -236,5 +322,25 @@
 | 11 | The Rug Company, Our History and Responsible Trading: https://www.therugcompany.com/our-history/ · https://www.therugcompany.com/responsible-trading/ · House & Garden: https://www.houseandgarden.co.uk/article/interiors-specialist-the-rug-company | **Medium** |
 | 12 | Furniture School, "How to cost a furniture commission": https://furnitureschool.co.uk/how-to-cost-a-furniture-commission/ · Sprintlaw, contract risks for custom furniture: https://sprintlaw.co.uk/articles/key-contract-risks-for-uk-custom-furniture-businesses/ | **Low** |
 | 13 | HideRugs, "Bespoke rugs UK compared": https://hiderugs.co.uk/blog/bespoke-rugs/ | **Low** |
+| 14 | HALI, "New world record for a carpet sold at auction": https://www.hali.com/editorial/sickle-leaf-carpet-breaks-record-at-sothebys-new-york · CBS News: https://www.cbsnews.com/news/persian-rug-from-1600s-fetches-record-337m-at-auction/ · BBC News: https://www.bbc.com/news/world-us-canada-22801657 | **High** |
+| 15 | Regional Furniture Society, Gillows of Lancaster and London: https://regionalfurnituresociety.org/about-the-rfs/online-articles/gillows-of-lancaster-and-london/gillows-of-lancaster-and-london-full-article/ · Wycombe Museum, History of chair bodgers: https://wycombemuseum.org.uk/collections/history-of-bodgers · RFS, The Windsor Chair: https://regionalfurnituresociety.org/about-the-rfs/online-articles/the-windsor-chair/the-windsor-chair-full-article/ | **High** (learned society) / **Medium** (museum) |
+| 16 | Barnsley Workshop, Our heritage: https://barnsley-furniture.co.uk/our-heritage/ · RFS, Edward Barnsley and his workshop: https://regionalfurnituresociety.org/wp-content/uploads/2022/04/rfs-nl-19-gunn-br.pdf · Robert Thompson's, history: https://www.robertthompsons.co.uk/history | **Medium** (company histories) / **High** (RFS) |
+| 17 | The Furniture Makers' Company, History of the livery: https://furnituremakers.org.uk/about/history-of-the-livery/ | **High** |
+| 18 | EximDataX, UK knotted carpet imports (HS 5701): https://eximdatax.com/trade-data/united-kingdom/knotted-carpet-5701 · IndexBox, UK knotted carpet imports 2024: https://www.indexbox.io/blog/united-kingdom-knotted-carpet-imports-2023/ | **Low** (trade-data aggregators; HMRC original not accessed) |
+| 19 | US Department of Labor, GoodWeave certification example: https://www.dol.gov/agencies/ilab/sourcingstrong/steps-to-a-social-compliance-system/step-7-independent-review/example-in-action-goodweave-certification-program · GoodWeave, 2024 Form 990: https://goodweave.org/wp-content/uploads/2025/09/GWI-24-990-PD-Copy.pdf | **High** / **Medium** (NGO self-report) |
+| 20 | Walpole / Frontier Economics, Luxury in the Making: https://walpolemedia.imgix.net/luxury-in-the-making_creative_workforce.pdf · FashionUnited summary: https://fashionunited.uk/news/business/uk-luxury-sector-worth-81-billion-pounds-to-the-economy/2024031874665 | **High** / **Medium** |
+| 21 | ONS, UK enterprises in fashion and textile industry by subclass: https://www.ons.gov.uk/file?uri=%2Fbusinessindustryandtrade%2Fbusiness%2Factivitysizeandlocation%2Fadhocs%2F3432enterprisesbysubclassesinthefashionandtextileindustry%2Fah1837.xls · Halman Thompson, Interior design statistics: https://halmanthompson.com/interior-design-statistics/ | **High** (ONS) / **Low** (private estimate) |
+| 22 | GOV.UK, Regulations: timber and FLEGT licences: https://www.gov.uk/guidance/regulations-timber-and-flegt-licences · GOV.UK, CITES imports and exports: https://www.gov.uk/guidance/cites-imports-and-exports · Musicians' Union, instruments made of endangered species: https://musiciansunion.org.uk/working-performing/working-overseas/musical-instruments-made-of-endangered-species | **High** / **Medium** |
+| 23 | Heritage Crafts, Red List 2025: https://heritagecrafts.org.uk/skills/redlist/ | **High** |
+| 24 | Reddit r/woodworking, "Dealing with folks that have no clue what it takes to make what they are asking for", Sep 2023: https://www.reddit.com/r/woodworking/comments/16mxfet/dealing_with_folks_that_have_no_clue_what_it/ | **Low** (anonymous forum) |
+| 25 | Reddit r/woodworking, "The Market for Quality Wooden Furniture and Items", Apr 2017: https://www.reddit.com/r/woodworking/comments/662yvh/the_market_for_quality_wooden_furniture_and_items/ | **Low** (anonymous forum) |
+| 26 | Reddit r/orientalrugs, "Where to buy and best practices": https://www.reddit.com/r/orientalrugs/comments/1uza29w/where_to_buy_and_best_practices/ | **Low** (anonymous forum) |
+| 27 | Tufenkian, "Hand-Tufted vs. Hand-Knotted Rugs": https://www.tufenkian.com/blogs/faq/hand-tufted-vs-hand-knotted-rugs · Reddit r/orientalrugs, "Machine-made or hand-knotted? Here's how to tell": https://www.reddit.com/r/orientalrugs/comments/1mwfckd/machinemade_or_handknotted_heres_how_to_tell/ | **Low** (retailer blog and forum) |
+| 28 | TVR, "What to Ask Before Commissioning a Bespoke Rug", May 2026: https://www.thibaultvanrenne.com/en/blog/what-to-ask-before-commissioning-a-bespoke-rug | **Low** (maker's marketing) |
+| 29 | YouTube, Reed "All About Business" podcast: "How a £5,000 Workshop Became a Global Luxury Furniture Brand | Tom Faulkner", May 2026: https://www.youtube.com/watch?v=bnTaGntEGDE | **Medium** (named founder; description read, transcript not read in full) |
+| 30 | Livingetc, "Listen To Our Livingetc Podcast: Home Truths With Sebastian Cox", Aug 2020: https://www.livingetc.com/whats-news/livingetc-podcast-home-truths-sebastian-cox-239633 | **Medium** (reputable outlet; named maker; episode not listened to) |
+| 31 | LinkedIn company pages: Christopher Farr https://www.linkedin.com/company/christopher-farr · The Rug Company https://www.linkedin.com/company/the-rug-company | **Low** (brand pages; search summaries only) |
+| 32 | LinkedIn, Jennifer Manners Design, "EXEMPLARY CRAFTSMANSHIP…" post: https://www.linkedin.com/posts/jennifer-manners-design_exemplary-craftsmanship-jennifer-manners-activity-7153405942993227777-S5_e | **Low** (brand marketing; search snippet only) |
+| 33 | VICE, "The Handmade Rug Scene is Booming, Thanks to TikTok", Aug 2020: https://www.vice.com/en/article/handmade-tufting-gun-rug-scene-is-booming-thanks-to-tiktok/ | **Medium** (reputable outlet reporting TikTok creators; dated 2020) |
 
-*Weak spots: no market size for UK bespoke furniture or luxury rugs; designer mark-ups and deposits are convention (estimate); timber, fire-safety and CITES rules, the Mouseman and Clark carpet stories are background, not re-sourced.*
+*Weak spots: still no credible market size for UK bespoke furniture or luxury rugs (Walpole's £916m group and ONS design classes are only proxies); rug import values come from trade-data aggregators, not HMRC directly (estimate); designer mark-ups and deposits are convention (estimate); the Mouseman mouse story and Fire Safety rules are background.*

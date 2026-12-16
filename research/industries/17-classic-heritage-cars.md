@@ -1,6 +1,6 @@
 # 17 · Classic and heritage cars
 
-*Reading time: about 11 minutes · Researched 10 Dec 2026 · UK focus with global auction context · [n] = Sources list; "estimate" = weak number; "(background)" = well-known context not re-sourced here.*
+*Reading time: about 19 minutes · Researched 10 Dec 2026 · UK focus with global auction context · [n] = Sources list; "estimate" = weak number; "(background)" = well-known context not re-sourced here.*
 
 ## Quick picture (5 lines)
 
@@ -15,14 +15,14 @@
 ## Origins & history
 
 **The first enthusiasts (1890s–1950s)**
-- **1896:** the "Emancipation Run" celebrated the end of the red-flag law; it lives on as the **London to Brighton Veteran Car Run**, the world's longest-running motoring event (background).
+- **14 November 1896:** the Light Locomotives on the Highway Act ended the man-on-foot rule and raised the limit for light vehicles to 14 mph. Harry Lawson's Motor Car Club celebrated with the **"Emancipation Run"** from London to Brighton: about **33 cars set out, roughly 22 arrived**. The run was revived in **1927**, and the **Royal Automobile Club** has organised the annual **Veteran Car Run since 1930** [11].
 - Clubs created the vocabulary: **Veteran** (pre-1905), **Edwardian** (1905–18), **Vintage** (1919–30) — the Vintage Sports-Car Club (1934) and Veteran Car Club defined eras (background).
-- **1952:** Lord Montagu opens the motor museum at **Beaulieu** (now the National Motor Museum) (background).
+- **1952:** Lord Montagu opens a five-car display at Palace House, **Beaulieu**; it became the **National Motor Museum in 1972** [12].
 
 **From hobby to asset class (1960s–2000s)**
 - Restoration became an industry as 1950s–60s sports cars (Jaguar E-Type, Aston DB4/5, MGs, Austin-Healeys) aged (background).
 - The **late-1980s bubble** — Ferraris traded like shares — crashed in 1990–91 (background).
-- **1993:** the **Goodwood Festival of Speed**; **1998:** **Goodwood Revival** — period-dress racing (background).
+- **Goodwood:** the circuit opened on **18 September 1948** (15,000 spectators); the **Festival of Speed** began in **1993** (25,000 visitors); the first **Revival** was held on **18 September 1998**, exactly 50 years on [13].
 - Specialist auctions grew: **Bonhams**, **H&H**, **Silverstone Auctions**, Historics; **RM Sotheby's** and **Gooding** in the US; Christie's bought **Gooding & Company** in 2024 (see file 01).
 
 **The 2010s boom and the 2020s reset**
@@ -31,6 +31,11 @@
 - **2021:** E10 petrol arrives in the UK, raising worries for older fuel systems (background).
 - **2024–25:** values soften, especially for traditional British classics; the **1957 Jaguar XKSS** failed to sell in London in Nov 2024 and its guide value fell by **£3.6m** [3].
 - **2025:** FBHVC's five-yearly survey shows the sector still growing, slowly [1].
+
+### Landmarks that built the market
+- **15 March 1961:** Jaguar unveiled the **E-Type** at Geneva; Enzo Ferrari is said to have called it "the most beautiful car in the world", and an Autocar road test recorded **150.4 mph** [12].
+- **2018:** a 1962 **Ferrari 250 GTO** sold for **US$48,405,000** at RM Sotheby's Monterey, a then-record [14].
+- **5 May 2022:** the **1955 Mercedes-Benz 300 SLR Uhlenhaut Coupé** sold in a private RM Sotheby's auction at the Mercedes-Benz Museum, Stuttgart, for **€135m (about US$142m)** to an unnamed collector [14].
 
 ---
 
@@ -99,9 +104,37 @@
 - **Factory heritage arms:** certification fees, restorations, parts, continuation cars [4][9].
 - **Insurers:** agreed-value policies; average classic premium reported ~**£123** (insurer data, **estimate**) [7].
 
+### What auction houses charge (2025 UK motor sales)
+| House | Buyer's premium | Source |
+|---|---|---|
+| **Bonhams** | **15% + VAT** on the first £500,000 of hammer price; **12% + VAT** above | [15] |
+| **Iconic Auctioneers** (Silverstone) | **12.5% + VAT** (15% including VAT) | [15] |
+| **H&H Classics** | **12.5% + VAT**, £250 minimum | [15] |
+
+**Worked examples (our calculations):** on a **£100,000** hammer price, Bonhams' premium is £15,000 + £3,000 VAT = **£18,000**, so the buyer pays **£118,000**; Iconic's is £12,500 + £2,500 VAT = **£15,000**, so **£115,000**. On a **£1m** hammer at Bonhams: 15% of £500,000 (£75,000) + 12% of the other £500,000 (£60,000) = £135,000 + VAT = **£162,000** premium. Sellers also pay commission (terms vary, background), so house revenue per car is higher than the buyer-side figure.
+
+### A snapshot of 2025 sale results
+| Sale | Result | Source |
+|---|---|---|
+| **Paris week (Artcurial, Bonhams, RM Sotheby's)** | **€104.74m**, **85%** sold | The Classic Valuer [16] |
+| **RM Sotheby's Paris** | **94 of 110** lots sold (**85.5%**), **£54.5m** | Classic Auction Review [16] |
+| **Bonhams Paris** | **87 of 96** (**90.6%**), **£14.1m** | [16] |
+| **Iconic, Silverstone Festival** | **86 of 124** (**69%**), **£5.29m** | The Classic Valuer [16] |
+
+**Our reading:** Paris and Monterey carry the money, while a UK regional sale at 69% sell-through shows how selective buyers have become [16].
+
+### Index view
+- **HAGI Top 50** (a basket of top-end collector cars): **−3.7% in 2025** but **+31.3% over ten years** — figures from secondary reports, so **Medium/Low** [17].
+- **Hagerty's Market Rating** stayed in a **58–61** range through 2025 and ticked up in December [17].
+
+### Provenance as a money-maker
+A **Heritage Certificate** from the British Motor Museum costs **£58 plus postage** and is a certified copy of the factory ledger showing a vehicle's original specification, dates and numbers [18]. For a seller, documented originality is a selling point (our reading).
+
 ---
 
 ## Key players & famous names (UK and global)
+
+
 
 **Auction houses:** Bonhams (Goodwood Festival of Speed and Revival sales; Revival 2025 its lowest since 2016) [3]; H&H; Iconic Auctioneers (Silverstone); Historics; RM Sotheby's; Gooding Christie's; Broad Arrow (see file 01).
 
@@ -114,6 +147,10 @@
 **Bodies & events:** **FBHVC** (federation of 500+ clubs, background), **FIVA** (international), Goodwood, Salon Privé, Hampton Court Concours, London Concours, Silverstone Festival, Beaulieu, British Motor Museum [1][2].
 
 **Famous names:** Lord Montagu, Lord March/Duke of Richmond (Goodwood), the DB5 of James Bond (background).
+
+**On social:**
+- **Trade voices on podcasts.** The UK podcast Wheels & Deals with The Old Car Lady, hosted by a classic-car dealer, interviewed Classic Car Weekly's markets editor in January 2026; the episode notes list "The decline of Jaguar E-Type values and whether they've had their day" and "The rise of usable and practical 90s classics like the Golf GTI and Peugeot 205 GTI" [25]. The show is also on Instagram, TikTok, Facebook and YouTube.
+
 
 ---
 
@@ -147,6 +184,8 @@
 
 ## Insider language (glossary)
 
+
+
 | Term | Meaning |
 |---|---|
 | **Matching numbers** | Original engine/chassis numbers match |
@@ -166,9 +205,28 @@
 | **Historic tax class** | £0 VED category [10] |
 | **Veteran / Edwardian / Vintage** | Era labels (pre-1905 / 1905–18 / 1919–30) |
 
+### More terms
+| Term | Meaning |
+|---|---|
+| **Hammer price** | The winning bid, before buyer's premium and VAT [15] |
+| **Buyer's premium** | Auction fee charged to the buyer on top of the hammer price [15] |
+| **No reserve** | Sold to the highest bidder whatever the price |
+| **Chassis number** | The car's unique identity; checked against the Heritage Certificate [18] |
+| **Emancipation Run** | The 1896 London–Brighton celebration; ancestor of the Veteran Car Run [11] |
+| **HAGI** | Historic Automobile Group International; index of collector cars [17] |
+| **Market Rating** | Hagerty's score of collector-car market conditions [17] |
+| **Brass-era** | Early cars with brass lamps and fittings (pre-1919) (background) |
+| **Concours d'Elegance** | Judged display of cars (background) |
+
+**On social:**
+- **"Dead capital", "tainted stock", "mark to market".** In a LinkedIn post urging classic-car dealers to clear old stock, the author calls unsold cars "dead capital" and says a car on a website for too long becomes "tainted" stock because buyers wonder what is wrong with it; the post argues dealers should "mark to market" [23]. The post also promotes an online auction platform, so read it as trade opinion with a commercial interest.
+
+
 ---
 
 ## Stories worth knowing
+
+
 
 1. **The €135m Mercedes.** One of two 300 SLR Uhlenhaut Coupés sold in 2022 in a secret auction — still the record [3].
 2. **The XKSS that didn't sell.** A no-sale in London in Nov 2024 cut its guide value by £3.6m and dragged Jaguar's brand index down 21.4% [3].
@@ -177,9 +235,22 @@
 5. **Brexit and the Revival.** Bonhams' Goodwood Revival sale hit its lowest total since 2016; top cars now sell in the EU, UAE and US [3].
 6. **The Brighton run.** A 1896 celebration of new freedom to drive is still run every November (background).
 
+7. **Twenty-two of thirty-three.** The first London to Brighton run in 1896 ended with about 22 of the ~33 starters reaching the seafront — the start of a 130-year tradition [11].
+8. **Geneva, 1961.** Jaguar unveiled a car it said could do 150 mph; an Autocar test recorded 150.4 mph, and Enzo Ferrari is said to have called it the most beautiful car in the world [12].
+9. **A private auction.** The €135m 300 SLR sale was held privately inside the Mercedes-Benz Museum in Stuttgart, with the buyer unnamed [14].
+
+**On social:**
+- **The E-Type "nosedive".** In a December 2025 PistonHeads thread, a poster said E-Type values appeared to have "nosedived", citing a fully restored car that sold at auction for less than its restoration had cost, and wondered whether the 1960s Jaguars "have had their day in the sun with the boomer generation" [19]. A reply: "It's the changing of the generations," with the moneyed toy-buyers now looking at 1980s–90s cars [19].
+- **Dealer asking prices vs auction.** A later reply noted "an unusually big disparity between the auction prices and the prices still being asked by dealers" and blamed some of it on sellers thinking "it's going to be 2020/21 forever" [19].
+
+
 ---
 
 ## Trends now
+
+
+
+
 
 - **Two-speed market:** best cars and modern classics firm; average British classics weak [3].
 - **Ageing owners** and slower values [6][2].
@@ -187,6 +258,16 @@
 - **Factory heritage and continuation** programmes expand [4][9].
 - **EV conversions and restomods** gain acceptance among younger buyers (background).
 - **Apprenticeships**: more businesses offering or planning them [1][2].
+
+**On social:**
+- **"The buyers are in control."** A September 2025 PistonHeads thread on modern classics said the market was the "worst sellers market I've seen in a decade" with prices "getting slashed"; other posters disagreed, saying good examples still sold at auction, and one said there is "a cull of the dross" whenever cars tip into classic status [20].
+- **Boomers and the next owners.** On X, replies to a viral post about the classic-car market said "boomers want to sell their cars at classic car prices" while younger buyers "don't have that level of attachment", and that the market is "moving to 90s and 00s models" [21].
+- **The poster-child question on Reddit.** An r/classiccars thread titled "are prices going down?" — per search summaries — links falling values for many older and British classics to fading boomer-era demand and estates selling cars heirs don't want, while iconic cars stay strong [22].
+
+**On social:**
+- **Dealers told to sell up.** The same LinkedIn post says "the forecourt is currently a graveyard of capital" for many specialist dealers and that "a younger generation of enthusiasts (i.e. in their 40s and 50s) seek out the cars of their youth", pushing demand toward 1990s to mid-2000s modern classics [23].
+- **"Old cars are cool".** A LinkedIn post by Dr Chris Arnold on why Gen Z buys older cars says "On social media old cars are cool, both for their aesthetics and as a potential investment", quoting an Instagram comment: "Older cars just look prettier, modern electric cars are ugly" [24]. His post cites several statistics that I have not verified.
+
 
 ---
 
@@ -203,6 +284,8 @@
 
 ## Problems & pain points
 
+
+
 1. **Falling values** for core British classics [3].
 2. **Ageing buyer base** [6].
 3. **Export/import friction** post-Brexit [3][5].
@@ -212,6 +295,10 @@
 7. **Fraud and fakes**: re-bodied or "recreated" cars passed off as original (background).
 8. **Storage costs** and idle cars — 290,924 unused 10+ years [7].
 9. **Insurance valuation lag** when markets fall (background).
+
+**On social:**
+- **Restoration fraud and hidden rust.** On the Jag-lovers forum (a 2015 thread), an E-Type buyer described being misled on "restored" cars and parts; a reply described a restorer returning a car "prep'd in red oxide paint" with "all the rust under the red oxide paint" [26]. It is an old, anecdotal thread, but the hidden-rust worry is a standing theme in classic forums.
+
 
 ---
 
@@ -229,5 +316,21 @@
 | 8 | IBISWorld, Classic Car Dealers in the UK: https://www.ibisworld.com/united-kingdom/industry/classic-car-dealers/5139/ | **Low/Medium** (paywalled; snippet) |
 | 9 | Jaguar Classic, D-Type Continuation: https://www.jaguar.com/en-gb/jdx/about-jaguar/jaguar-classic/d-type-continuation.html | **High** (manufacturer) |
 | 10 | GOV.UK, Historic vehicles: tax exemption and MOT: https://www.gov.uk/historic-vehicles/vehicles-exempt-from-vehicle-tax · TfL ULEZ exemptions: https://tfl.gov.uk/modes/driving/ultra-low-emission-zone/discounts-and-exemptions | **High** |
+| 11 | London to Brighton Veteran Car Run, history: https://www.veterancarrun.com/history-of-the-run · National Motor Museum: https://nationalmotormuseum.org.uk/story-of-motoring/motoring-topics/london-to-brighton-veteran-car-run/ · Royal Automobile Club: https://www.royalautomobileclub.co.uk/motoring/motoring-events/london-to-brighton-veteran-car-run/ | **High** / **Medium** |
+| 12 | Autocar, Jaguar E-Type history: https://www.autocar.co.uk/car-news/features/history-iconic-jaguar-e-type · JLR Media, 50 years of E-Type: https://media.jlr.com/corporate/news/2011/01/jaguar-celebrates-50-years-iconic-e-type · Beaulieu overview: https://www.wonderfulmuseums.com/museum/beaulieu-national-motor-museum/ | **Medium** |
+| 13 | Goodwood, 75 years of motorsport: https://www.goodwood.com/grr/event-coverage/festival-of-speed/how-were-celebrating-75-years-of-goodwood-motorsport-in-2023/ · Goodwood Revival history: https://www.goodwood.com/motorsport/goodwood-revival/about/ | **High** (event owner) |
+| 14 | RM Sotheby's, 300 SLR Uhlenhaut Coupé sale: https://rmsothebys.com/media-center/press-releases/rm-sotheby-s-announces-the-sale-of-the-most-valuable-car-in-the-world-the-1955-mercedes-benz-300-slr-uhlenhaut-coup%C3%A9-is-sold-for-135-000-000/ · RM Sotheby's, most valuable car ever sold at auction (250 GTO): https://rmsothebys.com/media-center/press-releases/the-most-valuable-car-ever-sold-at-auction/ | **High** (seller; self-reported) |
+| 15 | Bonhams, Buyer's premium UK: https://www.bonhams.com/how-to-buy/buyers-premium-united-kingdom/ · Iconic Auctioneers FAQs: https://silverstoneauctions.com/frequently-asked-questions | **High** (published terms) |
+| 16 | The Classic Valuer, Paris 2025 results: https://www.theclassicvaluer.com/post/analysis-the-ultimate-guide-to-the-results-of-paris-2025 · Classic Auction Review: https://www.classicauctionreview.co.uk/auctionstats.aspx · The Classic Valuer, Iconic Silverstone 2025: https://www.theclassicvaluer.com/auction-summary/iconic-auctioneers-iconic-silverstone-festival-2025-collectors-cars-225b73 | **Medium** (specialist data sites) |
+| 17 | Crown Continental, classic car auction growth: https://www.crowncontinental.com/magazine/top-5-classic-car-models-by-auction-price-growth-for-hnw-investors · Hagerty, December market rating: https://www.hagerty.com/media/market-trends/hagerty-insider/hagerty-market-rating/collector-car-market-shows-signs-of-life-in-december/ | **Low/Medium** (HAGI figures second-hand) / **Medium** |
+| 18 | British Motor Museum, Certificate costs and delivery: https://www.britishmotormuseum.co.uk/archive/certificate-costs-and-delivery · Heritage Certificates: https://www.britishmotormuseum.co.uk/archive/heritage-certificates | **High** (museum's published price) |
+| 19 | PistonHeads, "Classic Jag values", Dec 2025: https://www.pistonheads.com/gassing/topic.asp?f=85&h=0&t=2131829 | **Low** (enthusiast forum) |
+| 20 | PistonHeads, "Modern classic prices tumbling - bargains to be had!", Sep 2025: https://www.pistonheads.com/gassing/topic.asp?f=255&h=0&t=2125763 | **Low** (enthusiast forum) |
+| 21 | X replies on the classic-car market and generations, Nov 2026: https://x.com/Sagedonesaid/status/2124361926054666722 · https://x.com/Mr704intheQC/status/2124583357862355310 | **Low** |
+| 22 | Reddit r/classiccars, "are prices going down?": https://www.reddit.com/r/classiccars/comments/1wiiddf/are_prices_going_down/ | **Low** (anonymous forum) |
+| 23 | LinkedIn, "British Classic Car Dealers: Liquidate Legacy Stock to Survive" (post that promotes an online classic-car auction platform), 2026: https://www.linkedin.com/posts/marklivesey_online-classic-and-collectible-car-auctions-activity-7420100895742369792-Mx89 | **Low** (commercial interest; opinion) |
+| 24 | LinkedIn, Dr Chris Arnold, "Why Gen Z prefers older cars over EVs", Aug 2025: https://www.linkedin.com/posts/dr-chris-arnold_classiccars-elan-vwbeetle-activity-7358789754412224515-5n0P | **Low** (named author; statistics in the post not verified) |
+| 25 | Wheels & Deals with The Old Car Lady, ep. 17, "Richie Barnett | 2025 Market Review, E-Type Declines…", 9 Jan 2026: https://www.buzzsprout.com/2531391/episodes/18476134-richie-barnett-2025-market-review-e-type-declines-the-382k-ford | **Medium** (named trade editor as guest; episode notes only, not listened to) |
+| 26 | Jag-lovers Forums, "[E-Type] Fraud...a warning", Jun 2015: https://forums.jag-lovers.com/t/e-type-fraud-a-warning/120533 | **Low** (anonymous forum; dated) |
 
-*Weak spots: restorer hourly rates, insurance market size and dealer market size are estimates; owner age figures couldn't be extracted cleanly from the FBHVC PDF; era definitions, Goodwood and Beaulieu dates are background.*
+*Weak spots: restorer hourly rates, insurance market size and dealer market size are estimates; HAGI return figures are second-hand (Low/Medium); owner-age figures couldn't be extracted from the FBHVC PDF; era definitions are background; Gooding Europe 2025 totals not found.*

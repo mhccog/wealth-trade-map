@@ -1,6 +1,6 @@
 # 16 · Supercars and hand-built sports cars
 
-*Reading time: about 11 minutes · Researched 10 Dec 2026 · UK makers with global context · [n] = Sources list; "estimate" = weak number; "(background)" = well-known context not re-sourced here.*
+*Reading time: about 20 minutes · Researched 10 Dec 2026 · UK makers with global context · [n] = Sources list; "estimate" = weak number; "(background)" = well-known context not re-sourced here.*
 
 ## Quick picture (5 lines)
 
@@ -15,8 +15,8 @@
 ## Origins & history
 
 **The founders (1900s–1950s)**
-- **Rolls-Royce** — Charles Rolls and Henry Royce met in 1904; the Silver Ghost (1907) earned "best car in the world" (background).
-- **Aston Martin** (1913) and **Bentley** (1919; "Bentley Boys" won Le Mans five times 1924–30) (background).
+- **Rolls-Royce** — Charles Rolls and Henry Royce met at the **Midland Hotel, Manchester, on 4 May 1904**; Rolls-Royce Limited followed in 1906 and the **Silver Ghost** in 1907 [13].
+- **Aston Martin** (1913, **Lionel Martin and Robert Bamford**) and **Bentley** (1919, **W.O. Bentley**; wins at Le Mans in 1924, 1927, 1928, 1929 and 1930) [14][15].
 - **Lotus** (Colin Chapman, 1948/1952) — "simplify, then add lightness" (background).
 - **Morgan** (1909, Malvern) — still family-flavoured, ash-wood frames (background).
 - Jaguar (E-Type, 1961) defined the British sports car in its heyday (background).
@@ -31,6 +31,14 @@
 - **Geely** bought Lotus (2017) and moved it towards EVs (background).
 - **2025:** **CYVN** (Abu Dhabi) completed its acquisition of McLaren Automotive and merged it with EV start-up **Forseven** [6].
 - **2025:** the **US–UK Economic Prosperity Deal** set a 10% tariff on the first 100,000 UK cars a year (27.5% above) [10].
+
+### More history, with dates
+- **1931:** Rolls-Royce bought Bentley; car production later moved from Derby to **Crewe in 1946** [13].
+- **1947:** **David Brown** bought Aston Martin (and Lagonda); the **DB5** followed in 1960. **Ford** took 75% in 1987 and full ownership by about 1993–94; Aston moved to purpose-built **Gaydon** in 2003 [14].
+- **1952:** Colin Chapman formed the Lotus Engineering Company; Lotus moved to **Hethel, Norfolk in 1966**. **Geely** bought 51% of Group Lotus in 2017, and the 2021 **Emira** was Lotus's last petrol sports car [16].
+- **1992:** the **McLaren F1** launched at **£540,000**; **106** were built [17].
+- **The Bentley Boys:** **Woolf Barnato** won all three of his Le Mans starts (1928–30), a record that still stands, and the "Boys" turned racing into the brand's identity [15].
+- **2019:** Italy's Investindustrial bought a majority of **Morgan** (April 2019); the Morgan family kept a minority [18].
 
 ---
 
@@ -59,6 +67,15 @@
 ### Day-to-day in a hand-built factory
 - **Takt time** in hours, not seconds; leather hides hand-selected; paint and coachlines by hand (Rolls-Royce's coachline painted freehand, background).
 - Small volume means high **fixed cost per car**; every unsold car hurts.
+
+### Where the volume really is: three British models
+| Maker | Scale in 2025 | What it shows |
+|---|---|---|
+| **Bentley** (Crewe) | **10,131** cars, of which **4,567 Continental GTs**; **4,328 employees** (4,254 in the UK); revenue about **€2.6bn** | A "volume" luxury maker; about **70% of buyers specify Mulliner personalisation** [19] |
+| **Morgan** (Malvern Link) | **515 cars** (up 23% from 419); turnover **£49.4m**; **£3.8m pre-tax loss** | Hand-built at tiny scale, still loss-making [18] |
+| **Lotus Technology** (Geely) | **6,520 vehicles** in 2025 (1,968 sports cars, 4,552 "lifestyle" vehicles); revenue **US$519m** | Most of the volume came from "lifestyle" (SUV and EV) models [16] |
+
+**Our calculations:** Bentley's average revenue per car is about **€258,000** (€2.615bn ÷ 10,131) [19]. Morgan's is about **£96,000** (£49.4m ÷ 515) [18]. Bentley builds about **20 times** as many cars as Morgan (10,131 ÷ 515).
 
 ---
 
@@ -103,9 +120,14 @@
 - **Heritage and certified pre-owned, servicing, licensing, merchandise, experiences** (background).
 - **Losses** come from platform development, EV programmes, low volumes, debt interest and missed delivery targets [4][6][7].
 
+### Value after the first sale: how the F1 became an asset
+The McLaren F1 cost **£540,000** new in 1992 [17]. One 1994 car sold at **RM Sotheby's Abu Dhabi in December 2025 for US$25.3m** (US$25,317,500) [17]. The jump shows why makers study the secondary market: a limited run that appreciates builds the brand and feeds the next launch's waiting list.
+
 ---
 
 ## Key players & famous names (UK and global)
+
+
 
 **UK makers:** Rolls-Royce (Goodwood, BMW), Bentley (Crewe, VW), Aston Martin (Gaydon, listed; Lawrence Stroll executive chairman), McLaren (Woking, CYVN; CEO Nick Collins after the merger), Lotus (Hethel, Geely), Morgan (Malvern), **plus** Caterham, Ariel, Noble, TVR (dormant revival), **Gordon Murray Automotive** (T.50), BAC (background except [1][6][7]).
 
@@ -117,9 +139,15 @@
 
 **Famous names:** Henry Royce, W.O. Bentley, Colin Chapman, Gordon Murray, Bruce McLaren (background).
 
+**On social:**
+- **CEOs on podcasts.** Bentley's chairman and CEO Frank-Steffen Walliser appears on a podcast titled "Heritage, Industrialised Craftsmanship, & the Most Complex Consumer Good in the World", and McLaren's CEO Nick Collins on one titled "Pull don't push: how McLaren's CEO Nick Collins is rewiring the luxury car marker" (episode titles and listings only; not listened to) [25]. Aston Martin's CEO Adrian Hallmark has also appeared on an episode about whether an EV will follow [25].
+
+
 ---
 
 ## Customers
+
+
 
 | Segment | What they want |
 |---|---|
@@ -131,6 +159,10 @@
 
 - Rolls-Royce's commission values have hit records (2022 highest commission value; ~€500k average) [8].
 - US demand matters: Morgan's US sales are about a third of revenue [7].
+
+**On social:**
+- **Spotters and "supercar season".** Instagram and TikTok accounts of "supercar spotters" in Mayfair and Knightsbridge turn owners' cars into content; coverage by the FT and MyLondon describes spotters hunting for rare cars on the richest streets, and residents complain about noise (per search summaries) [27]. For some owners the attention is part of the point.
+
 
 ---
 
@@ -146,9 +178,18 @@
 | **Consumer credit (FCA)** | Car finance commission rules; the 2024–26 motor-finance commission scandal (background) |
 | **Contract law** | Flip clauses and resale restrictions enforced in some cases (see file 04) |
 
+### The ZEV mandate in more detail (UK)
+- **2026 target:** **33% of new car registrations** and **24% of new vans** must be zero-emission [20].
+- **Small-volume derogation:** manufacturers registering **1,000–2,499** cars or vans can apply to have their ZEV target set at **0%**, but must submit a transition-to-ZEV timetable; the 2026 deadline was **30 April 2026** [20].
+- **Micro-volume makers** under 1,000 are exempt automatically [20].
+- **Hybrids** remain legal to sell until **2035** [20].
+- **Practical effect:** Morgan (515 cars) and most hypercar makers sit below the 1,000 line; Bentley (10,131) and Aston (5,448) do not [18][19][4].
+
 ---
 
 ## Insider language (glossary)
+
+
 
 | Term | Meaning |
 |---|---|
@@ -168,20 +209,57 @@
 | **Carbon tub / monocoque** | Core structure (McLaren's speciality) |
 | **Q / MSO / Mulliner** | Bespoke divisions [8] |
 
+### More terms
+| Term | Meaning |
+|---|---|
+| **ZEV mandate** | UK rule setting the share of new cars that must be zero-emission each year [20] |
+| **Derogation** | A formal relief from a rule — here a 0% ZEV target for small-volume makers [20] |
+| **Micro-volume** | Makers registering under 1,000 vehicles a year; exempt [20] |
+| **Continental GT** | Bentley's best-selling grand tourer [19] |
+| **Beyond100** | Bentley's electrification strategy [12] |
+| **Mulliner** | Bentley's bespoke division; ~70% of buyers specify it [19] |
+| **Coachline** | Hand-painted stripe along a car's flank |
+| **Special edition** | Limited run to a set spec |
+| **Limited run** | A fixed number of cars (e.g. 399, 999) [11] |
+| **ASP** | Average selling price [4] |
+
+**On social:**
+- **"Supercar season".** Search summaries of press on London's spotter scene refer to a summer "supercar season", when visiting owners' cars arrive in Knightsbridge and Mayfair — trade slang for a seasonal pattern [27].
+
+
 ---
 
 ## Stories worth knowing
 
+
+
+
+
 1. **Bentley Boys.** Wealthy amateur racers won Le Mans in the 1920s and created the brand's swagger (background).
 2. **The 1998 name split.** VW bought Bentley and the Crewe factory but BMW secured the Rolls-Royce name — so Rolls-Royce moved to a new home at Goodwood in 2003 (background).
 3. **The $20–30m Boat Tail.** Rolls-Royce built three; one included a champagne set in the boot deck [8].
-4. **Aston's debt cycle.** Seven bankruptcies in its history (background), a 2018 IPO, a 2020 rescue — and still £1.38bn of net debt in 2025 [4].
+4. **Aston's debt cycle.** Press accounts count **seven bankruptcies** in its history; it floated in **October 2018**, was rescued in 2020 — and still had £1.38bn of net debt in 2025 [4][14].
 5. **McLaren's reset.** A 2023 pre-tax loss of £843m, then a 2025 merger with an EV start-up under Abu Dhabi ownership [6].
 6. **Ferrari's model.** Deliberately building "one fewer car than the market wants" (Enzo Ferrari, attributed; background) delivers ~30% margins [5].
+
+7. **Seven bankruptcies, one survivor.** Aston Martin was founded in 1913, passed through David Brown and Ford, floated in 2018 and needed a 2020 rescue [14].
+8. **The F1 that became a $25m asset.** A car sold for £540,000 in 1992 changed hands for about US$25.3m in 2025 [17].
+9. **Barnato's perfect record.** Woolf Barnato started Le Mans three times and won three times, 1928–30 [15].
+10. **The Morgan paradox.** In 2025 Morgan built 515 cars, up 23% on the year, and still lost £3.8m [18].
+
+**On social:**
+- **A dream car rejected.** On PistonHeads a new Aston Martin DB12 Volante owner described electrical glitches from the first drive (blind-spot warning, scorching air from the vents), then brake, boot and window faults, and said "we've decided to reject the car and waiting for our money back" [21]. Other owners in the thread reported trouble-free cars, and one said a dealer had told them early DB12s arrived with a list of faults needing long software updates [21].
+- **Paying your way up the allocation list.** In an r/fatFIRE thread, "Petrolheads of fatFIRE: hacking dealership allocations?", a buyer chasing a Porsche 992 GT3 said three dealers had no allocations for "someone they don't have a prior relationship with" and were "pretty much saying 'buy Macan Turbo for your wife and maybe we can talk'". They added that a friend wanting an SF90 was told by a Ferrari rep there were no allocations, then that "he needs to purchase other cars first" [22]. Anecdote only.
+
+**On social:**
+- **The warranty department's champagne.** On YouTube, creator Doug DeMuro's "Here's What It Cost Me to Own an Aston Martin For a Year" (2016) opens with him selling his used V8 Vantage and joking that "the people at the Aston Martin warranty department can finally open up that giant bottle of Champaign they've been saving". He says the unlimited-mileage warranty was "worth every penny" [28]. It shows the ownership-cost genre that buyers watch before buying.
+
 
 ---
 
 ## Trends now
+
+
 
 - **Personalisation as profit engine** [5][8].
 - **Volumes falling** at Aston, Bentley and Rolls-Royce in 2025 as China and tariffs bite [2][3][4].
@@ -190,6 +268,10 @@
 - **Gulf and Chinese capital** owning British brands [6][7].
 - **US tariffs** reshaping export plans [10].
 - **Experiential ownership:** owner clubs, track programmes, factory visits (background).
+
+**On social:**
+- **Personalisation as the product.** A LinkedIn post that appears to come from Aston Martin says its designer specifications offered "an incredibly broad range of choice and expression from our existing palette of colours and materials", while "Q by Aston Martin" "offers the tools to those who" want more (the snippet is cut off) [26]. Bentley, Lotus and others market similar bespoke programmes.
+
 
 ---
 
@@ -206,6 +288,10 @@
 
 ## Problems & pain points
 
+
+
+
+
 1. **Scale**: fixed costs over tiny volumes [1][4].
 2. **Debt and losses** at independents [4][6].
 3. **EV transition** cost and buyer reluctance [7].
@@ -215,6 +301,14 @@
 7. **Supply chain** fragility for specialist parts (background).
 8. **Skills:** craft trim, paint and carbon specialists (background).
 9. **Image risk**: emissions and wealth optics (background).
+
+**On social:**
+- **Loved, but fiddly: the Lotus Emira.** In a Lotus Emira Forum thread, "Farewell to my Emira", an owner who sold after 11 months listed "A CO2 sensor, the infamous paint blistering, some paint deciding to leave the car halfway through an epic European road trip" and doors that trapped a passenger, yet wrote "I absolutely loved it". Another owner listed doors, rear wings, tailgate and supercharger replaced under warranty and said Lotus "stood by the warranty on each issue — just too many of them" [23]. Owner anecdotes, not measured failure rates.
+- **Morgan reliability is argued over, not settled.** A PistonHeads thread on the Morgan Aero 8 buying guide splits between owners saying their Morgans have been reliable and others citing "comments of owners and ex-owners on this thread…definitely more negative about build and reliability" [24].
+
+**On social:**
+- **Delivery and service sagas.** Per search summaries, owner threads on the Aston Martin Forum and McLaren Life, and Trustpilot reviews, complain about opaque factory tracking, shifting delivery dates and parts or service delays, and say some McLaren Artura buyers were moved back in the queue [29]. Those pages did not load for us, so treat this as a pattern in how owners complain rather than a measured failure rate.
+
 
 ---
 
@@ -234,5 +328,22 @@
 | 10 | GOV.UK, "Landmark economic deal with United States…", May 2025: https://www.gov.uk/government/news/landmark-economic-deal-with-united-states-saves-thousands-of-jobs-for-british-car-makers-and-steel-industry · White House fact sheet, Jun 2025: https://www.whitehouse.gov/fact-sheets/2025/06/fact-sheet-implementing-the-general-terms-of-the-u-s-uk-economic-prosperity-deal/ | **High** |
 | 11 | evo, "£2m McLaren W1": https://www.evo.co.uk/mclaren/w1 · Hagerty UK, Aston Martin Valhalla: https://www.hagerty.co.uk/articles/aston-martin-valhalla-1064bhp-of-driving-heaven/ · Autocar, GMA T.50 enters production: https://www.autocar.co.uk/car-news/new-cars/gordon-murray-automotive-t50-v12-supercar-enters-production · What Car?, every car made in the UK: https://www.whatcar.com/news/every-car-made-in-the-uk/n27334 | **Medium** (specialist press) |
 | 12 | Reuters, "Bentley to launch SUV EV in 2026, extend sales of plug-in hybrids to 2035", Nov 2024: https://www.reuters.com/business/autos-transportation/bentley-launch-suv-ev-2026-extend-sales-plug-in-hybrids-2035-2024-11-07/ · electrive, "Rolls-Royce backs away from full electrification target for 2030", Mar 2026: https://www.electrive.com/2026/03/19/rolls-royce-backs-away-from-full-electrification-target-for-2030/ | **High** / **Medium** |
+| 13 | Rolls-Royce Motor Cars, Heritage 1904 to today: https://newsroom.rolls-roycemotorcars.com/rolls-royce-heritage-from-1904-to-today---and-beyond/ · 20 years at Goodwood: https://newsroom.rolls-roycemotorcars.com/20-years-at-goodwood---the-home-of-rolls-royce-2003-2023/ | **High** (company history; self-reported) |
+| 14 | Aston Martin, "113 years in the making": https://www.astonmartin.com/en/our-world/113-years-in-the-making · Reuters, Aston Martin timeline: https://www.reuters.com/article/us-astonmartin-stroll-history-timeline/timeline-twists-and-turns-in-aston-martins-long-history-idUSKBN1ZU15W/ · ABC News, "survived 7 bankruptcies": https://abcnews.com/Business/british-automaker-aston-martin-survived-bankruptcies-now-invest/story?id=58417290 | **High** / **Medium** |
+| 15 | 24 Hours of Le Mans, Bentley anecdotes, dates and wins: https://www.24h-lemans.com/en/news/bentley-at-the-24-hours-of-le-mans-1-top-anecdotes-dates-and-wins-52813 · Bentley Motors, Bentley Boys and Girls: https://www.bentleymotors.com/en/about-bentley/history-and-heritage/bentley-boys-and-girls.html | **High** |
+| 16 | Lotus Cars, About Lotus: https://www.lotuscars.com/en-GB/lotus-story/about-lotus · Lotus Technology FY2025 results: https://ir.group-lotus.com/news-releases/news-release-details/lotus-technology-reports-unaudited-fourth-quarter-and-full-1 | **High** (company; self-reported) |
+| 17 | Sports Car Digest, McLaren F1 20th anniversary: https://sportscardigest.com/mclaren-f1-celebrates-20th-anniversary/ · Classic.com, 1994 McLaren F1, RM Sotheby's Abu Dhabi 2025: https://www.classic.com/a/rm-sothebys-abu-dhabi-2025-8pJPZan/lots/1994-mclaren-f1-4aLeQMp | **Medium** |
+| 18 | The Accounts, Morgan Motor Company Ltd: https://theaccounts.uk/company/07459137/morgan-motor-company-limited/ · Reuters, Investindustrial buys Morgan stake: https://www.reuters.com/article/business/italys-investindustrial-buys-majority-stake-in-uks-morgan-motor-company-idUSKCN1QM1OH/ | **Medium** (aggregator) / **High** (Reuters) |
+| 19 | Audi Group, Quarterly Update FY2025 (Bentley): https://www.audi.com/en/publications/more/download-quarterly-update-2025-9033/download?disposition=attachment · Bentley Sustainability Report 2025: https://cdn.bentleymotors.com/downloads/corporate/GRI_Report_2025.pdf · Forbes, "Fewer cars, more revenue", Dec 2025: https://www.forbes.com/sites/scottyreiss/2025/12/05/fewer-cars-more-revenue-bentleys-bespoke-recipe-for-the-future/ | **High** (company) / **Medium** (Forbes contributor) |
+| 20 | GOV.UK, Updates to the VETS Order 2023: https://www.gov.uk/government/publications/vehicle-emissions-trading-schemes-vets-order-2023-updates/updates-to-the-vehicle-emissions-trading-schemes-vets-order-2023 · GOV.UK, "Backing British business": https://www.gov.uk/government/news/backing-british-business-prime-minister-unveils-plan-to-support-carmakers | **High** |
+| 21 | PistonHeads, "Disappointed new DB12 owner...have we just been unlucky?", Jun 2025: https://www.pistonheads.com/gassing/topic.asp?f=70&h=0&t=2116930 | **Low** (owner forum) |
+| 22 | Reddit r/fatFIRE, "Petrolheads of fatFIRE: hacking dealership allocations?": https://www.reddit.com/r/fatFIRE/comments/wycu70/petrolheads_of_fatfire_hacking_dealership/ | **Low** (anonymous forum) |
+| 23 | Reddit r/supercars, "Advice on McLaren vs Lotus vs Maserati in Scandinavia": https://www.reddit.com/r/supercars/comments/1tlbift/advice_on_mclaren_vs_lotus_vs_maserati_in/ · Lotus Emira Forum, "Farewell to my Emira": https://www.emiraforum.com/threads/farewell-to-my-emira.8827/ | **Low** (owner forums) |
+| 24 | PistonHeads, "Morgan Aero 8 | PH Used Buying Guide": https://www.pistonheads.com/gassing/topic.asp?f=23&h=0&i=80&t=2040679 | **Low** (owner forum) |
+| 25 | Podcast listings (episode titles only): Bentley CEO Frank-Steffen Walliser https://exa.ai/library/podcast/p8j1vs8lwpy/episode/k308j6cbhl7 · Aston Martin CEO Adrian Hallmark https://exa.ai/library/podcast/8y61ldgsy0x/episode/mx9ytnncycv · McLaren CEO Nick Collins https://exa.ai/library/podcast/np4vprrc6vj/episode/9p3nd86z9v7 | **Medium** (named CEOs; episodes not listened to) |
+| 26 | LinkedIn post on Q by Aston Martin (appears to be from Aston Martin): https://www.linkedin.com/feed/update/urn:li:activity:6637677390841606144 | **Low** (company marketing post; search snippet only) |
+| 27 | Supercar-spotter coverage: FT, "Meet the supercar spotters" https://www.ft.com/content/22b38695-e35e-4349-891f-f28f32ef2b57 · MyLondon https://www.mylondon.news/news/zone-1-news/gallery/meet-londons-supercar-spotters-scouring-27555804 | **Medium** (press reporting on Instagram/TikTok spotters; search summaries only) |
+| 28 | YouTube, Doug DeMuro, "Here's What It Cost Me to Own an Aston Martin For a Year", Nov 2016: https://youtu.be/hrrFAjxKtj0 | **Medium** (named, widely followed creator; dated) |
+| 29 | Aston Martin Forum, "Terrible service from Aston Martin UK" https://www.astonmartinlife.com/threads/terrible-service-from-aston-martin-uk.14546/ · McLaren Life, "Artura Delivery Updates" https://www.mclarenlife.com/threads/artura-delivery-updates.109629/ · Trustpilot, Aston Martin https://uk.trustpilot.com/review/astonmartin.com | **Low** (owner forums and reviews; search summaries only, pages did not load) |
 
-*Weak spots: allocation/flip-clause practices (dealer and enthusiast sources only); dealer margins (no public data); Lotus loss figure via regional press; most founding-history dates are background.*
+*Weak spots: allocation/flip-clause practices (dealer and enthusiast sources only); dealer margins (no public data); Lotus loss figure via regional press; Morgan figures via an accounts aggregator; Bentley's 70% Mulliner figure comes from Forbes; some Rolls-Royce and Jaguar history is background.*

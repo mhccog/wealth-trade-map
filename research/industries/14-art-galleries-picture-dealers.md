@@ -1,6 +1,6 @@
 # 14 · Art galleries and picture dealers
 
-*Reading time: about 12 minutes · Researched 10 Dec 2026 · London focus with global context · [n] = Sources list; "estimate" = weak number; "(background)" = well-known context not re-sourced here.*
+*Reading time: about 19 minutes · Researched 10 Dec 2026 · London focus with global context · [n] = Sources list; "estimate" = weak number; "(background)" = well-known context not re-sourced here.*
 
 ## Quick picture (5 lines)
 
@@ -134,6 +134,8 @@ The Art Basel and UBS 2026 report gives the cost structure of the dealer trade f
 
 ## Key players & famous names (UK and global)
 
+
+
 **Historic London dealers:** Colnaghi (1760), Agnew's (1817), Marlborough Fine Art, Hazlitt (background), Richard Green, Philip Mould ("Fake or Fortune?") (background) [8][9].
 
 **Contemporary/mega-galleries with London spaces:** Gagosian, Hauser & Wirth, David Zwirner, Pace, Thaddaeus Ropac, White Cube, Lisson, Victoria Miro, Sadie Coles, Stephen Friedman (closed 2026) [4][11].
@@ -146,9 +148,15 @@ The Art Basel and UBS 2026 report gives the cost structure of the dealer trade f
 
 **Auction rivals:** Sotheby's (London is its No. 2 centre), Christie's, Phillips, Bonhams (taken over by lender Pemberton in 2025) [2][4].
 
+**On social:**
+- **Fair leaders on the record.** Artnet's podcast The Art Angle has hosted both Art Basel's Noah Horowitz (episode title: "What does it take to keep Art Basel on top?") and the fair's former director Marc Spiegler, so the people who run the market's biggest fairs are publicly debating its shape [22][26]. (Horowitz episode: title and page only.)
+
+
 ---
 
 ## Customers
+
+
 
 | Segment | Behaviour |
 |---|---|
@@ -161,6 +169,10 @@ The Art Basel and UBS 2026 report gives the cost structure of the dealer trade f
 
 - London's buyers are **international**; tax and residency changes (non-dom regime ended April 2025, background) affect where collectors live and buy [2][11].
 - Paris is gaining with collectors, though Frieze London remains larger than Art Basel Paris [11].
+
+**On social:**
+- **Discovery has moved to the phone.** Gallery advice pages describe Instagram and "ArtTok" as places where collectors and galleries find emerging artists through Reels and studio videos, with higher-value works typically moving into direct messages or a gallery site (per search summaries) [23]. A gallery commentator on LinkedIn argues a gallery's programme "has to be findable and legible on a phone" because that is where a collector forms a first impression [21].
+
 
 ---
 
@@ -180,6 +192,8 @@ The Art Basel and UBS 2026 report gives the cost structure of the dealer trade f
 ---
 
 ## Insider language (glossary)
+
+
 
 | Term | Meaning |
 |---|---|
@@ -216,9 +230,17 @@ The Art Basel and UBS 2026 report gives the cost structure of the dealer trade f
 | **Droit de suite** | French term for ARR [7][16] |
 | **SIC 47.781** | The ONS industry code for retail sale in commercial art galleries [14] |
 
+**On social:**
+- **"Velvet roping", "gatekeeping" and "inquire for price".** On The Art Angle, former Art Basel director Marc Spiegler said the art world needs to be "less gatekeeping, less velvet roping" [22]. Artist-business coaches describe "inquire for price" as a way for galleries to control negotiations and keep sales routed through the gallery (per search summaries of a podcast transcript) [24].
+
+
 ---
 
 ## Stories worth knowing
+
+
+
+
 
 1. **Duveen's dictum.** Duveen saw that "Europe has a great deal of art, and America has a great deal of money" (attributed; background) and built a business moving country-house pictures to US museums [10].
 2. **The world's oldest gallery.** Colnaghi has dealt pictures since 1760 [8]; Agnew's stock books from the 1840s to 2013 now sit in the National Gallery archive [9].
@@ -228,9 +250,20 @@ The Art Basel and UBS 2026 report gives the cost structure of the dealer trade f
 6. **The Lewis Collection.** Sotheby's London set a **£200m estimate** in June 2026 — the highest ever for a European auction — evidence London's top end still works [2].
 7. **Knoedler (2011).** New York's oldest gallery closed abruptly in November 2011 after it emerged it had sold forged Abstract Expressionist paintings. Dealer **Glafira Rosales** supplied them, claiming an anonymous "Mr. X" owner; they were painted by **Pei-Shen Qian** in Queens. Collectors paid **over $80m** for the fakes, and Rosales pleaded guilty in 2013 to wire fraud, money laundering and tax crimes [13]. It is the lesson every secondary dealer studies: **provenance must be checked, not assumed**.
 
+**On social:**
+- **Why prices are hidden — from the gallery side.** In an r/ContemporaryArt thread titled "How the Fine Art Market is a Scam", a self-described gallery insider, per search summaries, said prices are not posted publicly "to discourage 'art flippers' from treating artworks like stocks", not to hide arbitrary pricing [17].
+
+- **Why hidden prices put buyers off.** The r/artcollecting post asking how people feel about galleries that don't list prices suggested "some buyers might assume that if they need to inquire about the price, it may already be out of their budget and become discouraged" [18].
+
+**On social:**
+- **Closing "while we are ahead".** In a LinkedIn post, art-tech firm Vasari noted two London galleries had announced closures by choice; one gallerist's farewell said "Economic pressures, market shifts, and the rise of new digital platforms have transformed how art is discovered, shared, and collected", and the other, "We are stopping while we are ahead" [21].
+
+
 ---
 
 ## Trends now
+
+
 
 - **Return to growth, led by the top end and older sectors** in 2025 [1].
 - **Smaller dealers** reported some of the strongest uplift, though costs keep rising [1].
@@ -239,6 +272,10 @@ The Art Basel and UBS 2026 report gives the cost structure of the dealer trade f
 - **Paris rising** as a rival hub [2][11].
 - **Compliance load:** AML, sanctions, import VAT [2][6].
 - **Alternative models:** galleries without permanent spaces (5% of SLAD dealers in 2022), shared spaces and project rooms [3].
+
+**On social:**
+- **Insiders on who is buying.** On The Art Angle (Jan 2026), Marc Spiegler argued that the number of very wealthy people keeps growing but "galleries have been very, very bad at recruiting them into buying art", and that more wealthy spending is going to experiences [22].
+
 
 ---
 
@@ -256,6 +293,10 @@ The Art Basel and UBS 2026 report gives the cost structure of the dealer trade f
 
 ## Problems & pain points
 
+
+
+
+
 1. **Rising costs**: rent, fairs, staff, insurance [1][3][4].
 2. **Thin, lumpy profits** that depend on a few sales [4].
 3. **Brexit friction** and import VAT [2].
@@ -266,6 +307,15 @@ The Art Basel and UBS 2026 report gives the cost structure of the dealer trade f
 8. **Authenticity and title risk** (background).
 9. **Unpaid artists in insolvencies** — Friedman's artists couldn't retrieve works [4].
 10. **Data opacity:** offshore parents hide true profitability [4].
+
+**On social:**
+- **Discount etiquette.** A May 2026 r/artcollecting thread asked how to ask a gallery for a discount. Search summaries of it, and of Artsy's collector guides, say the polite move is to ask whether there is any room in the price rather than demand a "discount", and that a modest reduction is common while a larger one is a good outcome [19].
+
+- **Life on the gallery floor.** A gallery invigilator described being "polite to condescending rich people", feeling "disposable" and bored for hours, while valuing the time to think [20]. Low-paid front-of-house roles are part of the cost base noted above.
+
+**On social:**
+- **When the gallery can't pay.** A r/ContemporaryArt artist, six years with the same gallery, wrote that it had "been struggling to pay my share" for months and asked what to do [25]. Late payment to artists is a known sore point in the consignment model; this is one anecdote.
+
 
 ---
 
@@ -289,5 +339,15 @@ The Art Basel and UBS 2026 report gives the cost structure of the dealer trade f
 | 14 | ONS, Commercial art galleries for 2023 and 2024 (ad hoc): https://www.ons.gov.uk/businessindustryandtrade/business/activitysizeandlocation/adhocs/2602commercialartgalleriesfor2023and2024 | **High** (official statistics; counts VAT/PAYE-registered businesses) |
 | 15 | Art Basel and UBS, Art Market Report 2026 (Arts Economics): https://theartmarket.artbasel.com/download/The-Art-Basel-and-UBS-Art-Market-Report-2026-by-Arts-Economics.pdf · Art Basel summary: https://www.artbasel.com/news/the-art-basel-and-ubs-global-art-market-report-2026 | **High** (industry-standard survey; sample-based) |
 | 16 | DACS, 2024 Year in Review: https://www.dacs.org.uk/about-us/year-in-review-2025/year-in-review | **High** (collecting society) |
+| 17 | Reddit r/ContemporaryArt, "How the Fine Art Market is a Scam" (gallery worker reply), Aug 2017: https://www.reddit.com/r/ContemporaryArt/comments/6snqdy/how_the_fine_art_market_is_a_scam_what_you_know/ | **Low** (anonymous forum; self-described gallery staff) |
+| 18 | Reddit r/artcollecting, "How do you feel about galleries and artist websites that don't list prices?", Jul 2024: https://www.reddit.com/r/artcollecting/comments/1e5c1p3/how_do_you_feel_about_galleries_and_artist/ | **Low** (anonymous forum) |
+| 19 | Reddit r/artcollecting, "How to Ask a Gallery for a Discount?", May 2026: https://www.reddit.com/r/artcollecting/comments/1tcdsup/how_to_ask_a_gallery_for_a_discount/ | **Low** (anonymous forum) |
+| 20 | Reddit r/ContemporaryArt, "Working as an assistant / invigilator at a high end, white cube gallery": https://www.reddit.com/r/ContemporaryArt/comments/1silhub/working_as_an_assistant_invigilator_at_a_high_end/ | **Low** (anonymous forum) |
+| 21 | LinkedIn, Vasari post "Where does digital growth leave galleries?" (quoting two London gallerists): https://www.linkedin.com/posts/vasarisocial_where-does-digital-growth-leave-galleries-activity-7505524580887990272-YYQS | **Medium** (company post quoting named gallerists) |
+| 22 | Artnet, The Art Angle podcast, "Where Art Insiders Are Placing Their Bets in 2026" (host Kate Brown, guest Marc Spiegler), Jan 2026: https://exa.ai/library/podcast/ys6x671cks3/episode/jp03zsx662z | **Medium** (reputable outlet; named expert) |
+| 23 | AGI Fine Art, "Social Media as a Primary Gallery Discovery Channel for Emerging Artists": https://agifineart.com/advice/social-media-artist-gallery-discovery | **Low** (gallery advice page; search summary only) |
+| 24 | Miriam Schulman, transcript of Ep. 410, "How to Make Your Art Easier to Buy": https://www.schulmanart.com/transcript-ep-410/ | **Low** (artist-business podcast; search summary only) |
+| 25 | Reddit r/ContemporaryArt, "My gallery hasn't been able to pay me for over 5 months now. What should I do?": https://www.reddit.com/r/ContemporaryArt/comments/1cjkdtj/my_gallery_hasnt_been_able_to_pay_me_for_over_5/ | **Low** (anonymous forum) |
+| 26 | Art Basel, "What does it take to keep Art Basel on top? Noah Horowitz: The Art Angle podcast": https://www.artbasel.com/stories/art-basel-2026-noah-horowitz-the-art-angle-podcast | **Medium** (fair's own page; episode not listened to) |
 
-*Weak spots: the ~50% primary split and dealer mark-ups (convention, no published survey read — estimate); export-licence thresholds, Knoedler and Duveen quote are background; offshore structures mean UK filings understate global galleries.*
+*Weak spots: the ~50% primary split and dealer mark-ups (convention, no published survey read — estimate); export-licence thresholds and the Duveen quote are background; offshore structures mean UK filings understate global galleries; ONS counts only VAT/PAYE-registered gallery businesses.*

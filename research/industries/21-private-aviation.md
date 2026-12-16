@@ -1,6 +1,6 @@
 # 21 · Private aviation and private airports
 
-*Reading time: about 14 minutes · Researched 10 Dec 2026 · UK focus, set inside a global market*
+*Reading time: about 19 minutes · Researched 10 Dec 2026 · UK focus, set inside a global market*
 
 ---
 
@@ -22,6 +22,10 @@
 - **2021:** **Signature Aviation**, the London-listed FBO giant (once BBA Aviation), was **taken private by Blackstone, Global Infrastructure Partners and Cascade (Bill Gates' investment vehicle)** for **$4.73bn (£3.46bn)** after a bidding war [6].
 - **Covid (2020–22):** first-time flyers fled airline queues; global departures jumped from **2.33m (2020) to 3.76m (2022)** [1].
 - **2026:** UK higher-rate APD for large private jets rose by an extra 50% [7].
+
+### More history: a Gatwick flying school that became a charter giant
+- **Air Partner** began in **1961** at Gatwick as **Airways Training**, a school converting military pilots to civil flying; it became Air London, moved from air-taxi flying to **aircraft broking in 1983**, and took the Air Partner name in **1999** [27]. **Wheels Up** completed its purchase in **April 2022** at **125p a share**, about **$109m** enterprise value, with the Gatwick headquarters kept [27][26].
+- **Why it matters:** the UK charter broker industry grew out of pilot-training and air-taxi firms that learned **brokering other operators' aircraft** was less risky than owning planes *(our reading)*.
 
 ---
 
@@ -120,6 +124,12 @@
 - In 2025 it consulted on raising the weekend/bank-holiday cap to **13,500**, arguing that operators such as **Gulfstream, VistaJet and Flexjet** have based themselves there and need seven-day access [25].
 - **Lesson:** private airports sell *permission to fly*. Planning caps, not runways, are often the scarce asset.
 
+### How UK rules treat a private owner versus a charter operator (more detail)
+- **Private owner, not for hire:** an owner of a complex motor-powered aircraft flying non-commercially must make a **Part-NCC declaration to the UK CAA**, completed by the accountable manager. The owner is the "operator" if they control airworthiness, insurance, flight planning, pilot qualifications and records; if a management company runs those things, the **management company declares instead**. Part-NCC requires an operations manual, a management system and an approved minimum equipment list; owners of turboprops of **5,700 kg or less** may use the lighter **Part-NCO** [28].
+- **Operator for hire:** needs an **AOC** (see above), a much heavier regime.
+- **Emissions trading.** **UK ETS** covers **UK domestic and UK-to-EEA** flights, including business jets, unless the aircraft's maximum take-off mass is under **5,700 kg**; non-commercial operators are exempt unless annual emissions reach **1,000 tonnes of CO2**. **Free allowances ended in 2026.** The **SAF Mandate** required **2%** sustainable fuel in total jet fuel supplied in 2025, and applies to **fuel suppliers**, not directly to operators [29].
+- **Practical result (our reading):** a family office with its own jet carries safety-management duties, emissions-reporting risk and APD, which is why **aircraft management companies** (a role large operators and brokers sell) are valuable.
+
 ---
 
 ## Key players & famous names (UK and global)
@@ -140,6 +150,9 @@
 - **OEMs:** Gulfstream, Bombardier, Dassault, Embraer, Textron [13]
 - **Data:** WingX, Argus, JetNet *(trade data)*; **EBAA** (European Business Aviation Association)
 
+- **On social:**
+  - **A broker that runs on TikTok.** The founder of Amalfi Jets says "a lot of the companies in this industry are dinosaurs" and that his strategy is "Better known beats best", posting several times a day and working with non-aviation micro-influencers; he also says the TikTok audience is only a small slice of the clients who actually book [35][36].
+
 ---
 
 ## Customers
@@ -155,6 +168,9 @@
 
 - **US dominance:** about **68% of global departures** in 2025 (*our calculation from WingX*) [1].
 - **Europe is weaker:** WingX ties sluggish European demand to stagnant economies [1].
+
+- **On social:**
+  - **Jet imagery as a prop.** Instagram and TikTok influencers were caught posing in a Los Angeles studio set built to look like a jet cabin; Dazed wrote that "the jet doesn't exist at all". Our reading: the public image of private flying is far more visible than its quiet, discreet customer base [37].
 
 ---
 
@@ -191,8 +207,16 @@
 | **Hangarage** | Storage in a hangar |
 | **Peak days** | Busy dates when jet-card rates rise or availability is restricted |
 | **APD higher rate** | Air Passenger Duty for private jets |
-| **SAF** | Sustainable aviation fuel |
+| **SAF** | Sustainable aviation fuel; UK mandate of 2% of jet fuel supplied in 2025 [29] |
+| **Part-NCC** | CAA rules for non-commercial complex aircraft; owner or manager makes a declaration [28] |
+| **Part-NCO** | Lighter rules for non-complex private aircraft [28] |
+| **Accountable manager** | Senior person who signs the operator's declaration [28] |
+| **UK ETS** | UK emissions trading scheme covering domestic and UK-EEA flights above thresholds [29] |
+| **Aircraft management** | A company running a private owner's jet (crew, maintenance, compliance) *(general)* |
 | **Owner flying / charter revenue offset** | Chartering an owned jet out to cut costs |
+
+- **On social:**
+  - **"Empty leg" as a hook.** On the VIP Seat podcast, the founder of an empty-leg listing tool called repositioning flights "the standby of private aviation" and said they are "a great marketing hook" more than a reliable product; operators told him the payoff was new jet-card customers, not empty-leg sales [38][39].
 
 ---
 
@@ -203,6 +227,8 @@
 - **NetJets' share idea.** Selling a 1/16 share of a jet turned private flying into a recurring-revenue business that Warren Buffett later bought [11].
 - **Records in the US, stagnation in Europe.** 2025 broke the global record set in 2022, yet Europe stayed below its 2022 high [1].
 - **The grey-charter crackdown.** The ACA and CAA repeatedly warn passengers that a cheap "private" flight may leave them uninsured [3][4].
+- **On social:**
+  - **The fractional debate.** An r/fatFIRE thread asked "why the hell are people using NetJets?" after a quote locked the poster into a five-year share; replies split between those wary of committing hours up front and an owner who said "we tried to run our own airline, and we sucked" [30].
 
 ---
 
@@ -215,6 +241,9 @@
 5. **Consolidation:** Gama/Hunt & Palmer (2026), Signature taken private, Wheels Up/Air Partner [6][21].
 6. **Tax and climate pressure** in the UK and Scotland [7][22].
 7. **Subscription models** grow vs outright ownership [12].
+- **On social:**
+  - **Broker vs membership.** In r/fatFIRE discussions, several people said they left jet cards for brokers because "the booking experience is better and there's no commitment"; others valued guaranteed availability [30][31].
+  - **COP31 jet counts.** X posts amplified CNN/Oxfam counts of private jets landing in the host city, with the line "rules for thee but not for me" [32].
 
 ---
 
@@ -239,6 +268,10 @@
 6. **Skills shortages:** pilots and engineers *(widely reported; unsourced here)*.
 7. **Debt-heavy business models** (VistaJet's reported debt) [12].
 8. **Opaque pricing:** broker margins aren't disclosed [19].
+- **On social:**
+  - **Broker opacity.** An r/PrivateJetCharters post asked why brokers are "allowed to operate like this"; commenters describe very low barriers to entry and wide price differences [33].
+  - **"Empty legs" caveats.** Reddit users ask whether empty-leg deals are "legit or just marketing hype"; replies say they are real but can be cancelled when the main trip changes [34].
+  - **Why empty legs stay a phone-call market.** A commentator on X argued that "the market still runs on phone calls", and that "a cheap empty leg competes with the operator's full-price charter, so the same company has a reason to keep the discount quiet" [40].
 
 ---
 
@@ -268,9 +301,23 @@
 | 20 | Aircraftcharter.com, "UK APD 2026–2027 private jet guide": https://aircraftcharter.com/en/uk-apd-private-jets/ | **Low** |
 | 21 | AIN, "Gama Aviation acquires charter broker Hunt & Palmer", 18 Mar 2026: https://www.ainonline.com/aviation-news/business-aviation/2026-03-18/gama-aviation-acquires-charter-broker-hunt-palmer | **Medium** |
 | 22 | Financial Times, "Scotland promises 'world's highest tax on private jets'" (snippet): https://www.ft.com/content/2136e7bc-6d94-47cb-8eac-799c66076242 | **High** (snippet only) |
+| 23 | Aviation Week, "Part NCC and the operation of non-commercial complex aircraft in the EU": https://aviationweek.com/business-aviation/part-ncc-operation-non-commercial-complex-aircraft-eu-who-risk | **Medium/High** |
 | 24 | Private Jet Card Comparisons, "Jet card prices fall 3.1% in Q3", 5 Oct 2026: https://privatejetcardcomparisons.com/2026/10/05/jet-card-prices-fall-3-1-in-q3-lowest-since-q4-of-2023/ | **Medium** (trade data; North American prices) |
 | 25 | Farnborough Airport 2040, "2025 Consultation": https://farnboroughairport2040.com/current-consultation/ | **Medium/High** (airport's own planning consultation) |
 | 26 | Wheels Up, "Officially closes acquisition of Air Partner plc", 2022: https://investors.wheelsup.com/news/news-details/2022/Wheels-Up-Officially-Closes-Acquisition-of-Air-Partner-plc/default.aspx · The Times: https://www.thetimes.com/business-money/markets/article/wheels-up-agrees-to-buy-air-partner-for-84-8m-n3p6t7plz | **High** |
-| 23 | Aviation Week, "Part NCC and the operation of non-commercial complex aircraft in the EU": https://aviationweek.com/business-aviation/part-ncc-operation-non-commercial-complex-aircraft-eu-who-risk | **Medium/High** |
+| 27 | Business Jet Traveler, "Air Partner": https://bjtonline.com/business-jet-news/air-partner-0 · Austrian Wings, "50 Jahre Air Partner" (2011): https://www.austrianwings.info/2011/04/50-jahre-air-partner/ | **Medium** |
+| 28 | UK CAA, "Part NCC": https://www.caa.co.uk/commercial-industry/aircraft/operations/types-of-operation/part-ncc/part-ncc/ · "Make a Part NCC declaration": https://www.caa.co.uk/commercial-industry/aircraft/operations/types-of-operation/part-ncc/make-a-part-ncc-declaration/ | **High** |
+| 29 | GOV.UK, "UK Emissions Trading Scheme for aviation: how to comply": https://www.gov.uk/guidance/uk-emissions-trading-scheme-for-aviation-how-to-comply · "The SAF Mandate: an essential guide": https://www.gov.uk/government/publications/about-the-saf-mandate/the-saf-mandate-an-essential-guide | **High** |
+| 30 | Reddit r/fatFIRE, "NetJets Owners - what's the advantage, honestly?" (Jun 2024): https://www.reddit.com/r/fatFIRE/comments/1ddzhna/netjets_owners_whats_the_advantage_honestly/ | **Low** |
+| 31 | Reddit r/fatFIRE, "NetJets in 2023" and "Private jet membership" (2023–2025): https://www.reddit.com/r/fatFIRE/comments/10q42xw/netjets_in_2023/ · https://www.reddit.com/r/fatFIRE/comments/1nca83r/private_jet_membership_for_those_of_you_who_have/ | **Low** |
+| 32 | X posts on COP31 private-jet arrivals, e.g. https://x.com/ClimateDepot/status/2120819529961947618 · https://x.com/Breaking_Battle/status/2121232626421993728 (Nov 2026) | **Low** |
+| 33 | Reddit r/PrivateJetCharters, "Why are private jet brokers allowed to operate like this??": https://www.reddit.com/r/PrivateJetCharters/comments/1p5f545/why_are_private_jet_brokers_allowed_to_operate/ | **Low** |
+| 34 | Reddit r/aviation, "Are empty leg flights actually legit, or just marketing hype?": https://www.reddit.com/r/aviation/comments/1qo5tyw/are_empty_leg_flights_actually_legit_or_just/ | **Low** |
+| 35 | Galavante, "Kolin Jones on Amalfi Jets, Travel, and Aviation" (26 Mar 2025): https://galavante.com/events-tastemakers/amalfi-jets/ | **Medium** |
+| 36 | Skift, "How Viral Content Built a $120M Private Aviation Brand" (16 Apr 2026): https://skift.com/2026/04/16/how-viral-content-built-a-120m-private-aviation-brand/ · AeroTime, "Leveraging TikTok for a new generation of private jet flyers" (7 Dec 2024): https://www.aerotime.aero/articles/amalfi-jets-ceo-founder-kolin-jones-private-jet-charter | **Medium** |
+| 37 | Dazed, "Influencers are posing in fake private jets, we're questioning reality" (26 Sep 2020; discusses Instagram/TikTok posts): https://www.dazeddigital.com/life-culture/article/50575/1/instagram-influencers-are-posing-in-fake-private-jets-were-questioning-reality | **Medium** |
+| 38 | Private Jet Card Comparisons, "Are cheap empty leg private jet flights a bait and switch?" (29 Sep 2024; quotes the VIP Seat podcast): https://privatejetcardcomparisons.com/2024/09/29/are-empty-leg-private-jet-flights-bait-and-switch/ | **Medium** |
+| 39 | The VIP Seat podcast, "Overtime Sep 12, 2024: Private Jet Empty Leg Flights": https://www.thevipseat.com/podcast/s/the_vip_seat/overtime_sep_12_2024_private_jet_empty_leg_flights | **Low** |
+| 40 | X post by a business commentator on empty-leg marketplaces (3 Dec 2026): https://x.com/realarmaansidhu/status/2128327214391337158 | **Low** |
 
-*Weak spots: broker margins (training site), VistaJet debt and hourly rate (press snippets), London bizav-only movement split (broker page). Air Partner's founding year (1961) is from memory and not re-checked.*
+*Weak spots: broker margins (training site), VistaJet debt and hourly rate (press snippets), London bizav-only movement split (broker page). Air Partner's founding year is now sourced (Medium).*

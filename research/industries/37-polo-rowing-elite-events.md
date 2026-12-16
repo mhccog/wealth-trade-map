@@ -1,6 +1,6 @@
 # 37 · Polo, rowing and elite sporting and social events
 
-*Reading time: about 11 minutes · Researched 10 Dec 2026 · UK focus*
+*Reading time: about 17 minutes · Researched 10 Dec 2026 · UK focus*
 
 ## Quick picture (5 lines)
 
@@ -36,6 +36,16 @@
 
 **Other pillars:** **Cowes Week** (sailing, 1826), **Glyndebourne** (opera, 1934), **Chelsea Flower Show** (RHS, 1913) [3].
 
+**Henley: how a town meeting became a global regatta**
+- It began at a public meeting in Henley Town Hall on 26 March 1839, proposed by Captain Edmund Gardiner, to capture the "great influx of visitors" that boat races on the reach had drawn. It grew from one day to two in 1840, three in 1886, four in 1906 and five in 1986, and it has been "Royal" since 1851, when Prince Albert became patron [14].
+- **Amateur rules.** By 1886 the rules had barred anyone "engaged in any menial activity". The definition split British rowing for 66 years, from 1890. In 1920 the bricklayer-trained John B. Kelly Sr was excluded, and in 1936 an Australian crew of policemen were excluded from the Grand as "manual workers". Henley dropped the manual-labour wording from 1938 and removed amateurism from its rules in December 1998 [14].
+- **Women.** Women coxswains were allowed from 1975 and an open women's single sculls was added in 1993. The Stewards agreed in December 2016 to equalise the number of open events for men and women, creating three new women's events [14].
+- Entries close 16 days before the regatta. Qualifying races are timed processions, and the Stewards may "select" outstanding crews to keep them apart in the draw. The draw is made at Henley Town Hall on the Saturday before [14].
+
+**Ascot and the Guards**
+- Queen Anne announced the Ascot meeting in the London Gazette of 12 July 1711 (a Plate of 100 guineas), and the first meeting was held in August 1711. Today Ascot draws about 600,000 visitors a year, about 10% of UK racegoers, on 179 acres leased from the Crown Estate [15].
+- The Household Brigade Polo Club became the **Guards Polo Club** in 1969. It is one of four UK clubs staging elite high-goal tournaments (with Cirencester Park, Cowdray Park and the Royal County of Berkshire). Its International Day, held at the end of July, has attracted crowds of over 30,000. Wikipedia quotes 2012 playing-member fees of £22,000 to join plus £5,850 a year, with Household Division officers exempt from the entrance fee, but these figures are dated [16].
+
 ---
 
 ## How it works (value chain, day-to-day, who does what)
@@ -56,15 +66,15 @@ Suppliers: caterers (e.g. at Ascot, Wimbledon), marquee builders, security, flor
 ```
 
 ### Polo: how a high-goal season works
-- **The patron** (a wealthy amateur) owns the team, pays **three professionals**, and plays as the fourth member [8][14].
+- **The patron** (a wealthy amateur) owns the team, pays **three professionals**, and plays as the fourth member [8][17].
 - Each player needs about **12 ponies** for a high-goal season, plus grooms, vets, transport, stabling and tournament entry fees [8].
 - **Handicaps** run from −2 to +10 goals. A team's total sets the level. UK **high-goal** is generally about **17–24 goals**. The **Queen's Cup** and **Gold Cup** are 22-goal events [8][13].
-- Ponies can cost up to **£200,000** each [15].
+- Ponies can cost up to **£200,000** each [18].
 
 ### Rowing: how Henley works
-- A **private regatta run by the Stewards**, financed mainly by **members' subscriptions and guest badges**, which historically covered about **75%** of staging costs [16]. Membership costs **£481** a year in 2026 [7].
+- A **private regatta run by the Stewards**, financed mainly by **members' subscriptions and guest badges**, which historically covered about **75%** of staging costs [19]. Membership costs **£481** a year in 2026 [7].
 - **Racing:** crews from schools, universities, clubs and national teams. In 2026 there were **862 entries**, about **5,000 athletes** and **422 races** [7].
-- Henley added a women's eights event (**The Bridge Challenge Plate**) for **2025**, moving toward gender parity [17].
+- Henley added a women's eights event (**The Bridge Challenge Plate**) for **2025**, moving toward gender parity [20].
 
 ### Tennis: the debenture model
 - The AELTC issues **Centre Court debentures** every five years. Holders get a seat each day for five Championships and the right to **trade the tickets**. The **2026–2030** issue: **2,520 × £116,000 = about £292m** [4][5].
@@ -82,13 +92,28 @@ Suppliers: caterers (e.g. at Ascot, Wimbledon), marquee builders, security, flor
 | **Debentures** (Wimbledon) | **£116,000 each**, 2,520 sold, **about £292m** raised for 2026–2030 | [4][5] |
 | **Racecourse turnover** (Ascot) | **£118.6m** (2025), +4.8% | [6] |
 | **Attendance** | Royal Ascot **286,000+** (2025), about **300,000** expected in 2026 | [6] |
-| **Membership** (Henley Stewards') | **£481** a year. About **6,500** members historically | [7][16] |
+| **Membership** (Henley Stewards') | **£481** a year. About **6,500** members historically | [7][19] |
 | **Hospitality packages** | Wimbledon about **£1,025–£2,275 pp + VAT** (2025). Royal Ascot about **£725–£997 pp** (2026 reports). Henley about **£350–£900 pp + VAT** | [10] *(Low/Medium: agents and guides)* |
 | **Hospitality demand** | Royal Ascot package revenue reportedly **+29%** in 2025 | [10] *(Low: trade site)* |
-| **Polo team costs** | High-goal season about **US$1.5–3m**. Ponies up to **£200,000** | [8][15] *(Medium/Low)* |
+| **Polo team costs** | High-goal season about **US$1.5–3m**. Ponies up to **£200,000** | [8][18] *(Medium/Low)* |
 | **Chelsea Flower Show** | Member tickets from **£96**, public from **£107** (2027) | [3] |
 
 **Where the margin is:** at the top events, **scarcity** (fixed enclosure sizes, waiting lists) lets organisers raise prices steadily. Debentures front-load cash. Hospitality carries high margins for organisers and agents *(industry structure; no filed margin data for agents)*. **Polo clubs** mostly earn from **patron team fees**, memberships, sponsorship (Cartier, banks, car brands) and spectator days. Many clubs are loss-making or underwritten by owners *(estimate; no filed data found)*.
+
+### Checking the Guardian's £586,000 headline (verified)
+We read the full Guardian article (27 June 2026, Rupert Neate) [21].
+
+| Claim | What the article says |
+|---|---|
+| £586,000 for two | Two debenture tickets sold for £586,000, or £293,000 each. A record of £325,000 each was set earlier in 2026 [21] |
+| Issue price | £116,000 each, from the AELTC's 2024 sale of 2,520 debentures, raising £292m [21]. Our check: 2,520 × £116,000 = £292.3m |
+| What you get | A Centre Court seat on each of 14 days for five years. This year's rights were fixed in May, so the buyer gets 2027 to 2030 only [21] |
+| Resale | Holders can resell their whole allocation every Thursday at 11am. The £586,000 sale went through Dowgate Capital, which says buyers are high-net-worth individuals, corporate hospitality firms, private-equity people and people who have sold companies, with overseas interest [21] |
+| Club position | The AELTC says it does not see the actual trade price, takes no commission, and says holders may sell at any price [21] |
+| Seat mix | Debentures are 16.7% of Centre Court's 14,979 seats. Corporate hospitality has 1,340, invited guests 21% and the public 53.5%. There are also 1,250 debenture seats on No 1 Court [21] |
+| Law | The government's ban on reselling live-sport tickets above face value does not apply to Wimbledon debentures [21] |
+
+**Our calculation:** the issue price works out at £23,200 per tournament year (£116,000 over five years). The £293,000 resale covers four years, or £73,250 a year, about 3.2 times the issue price per year. The headline is verified; the market it reveals is a thin, private resale of a few units, not an index *(our calculation)*.
 
 ---
 
@@ -102,8 +127,8 @@ Suppliers: caterers (e.g. at Ascot, Wimbledon), marquee builders, security, flor
 - **RHS** (Chelsea) [3], **Glyndebourne**, **Goodwood** (Festival of Speed, Revival, Glorious Goodwood), the **Royal Yacht Squadron** (Cowes) *(general knowledge)*.
 
 **Governing bodies**
-- **HPA**: about **2,500** players, **70+** outdoor and **30** arena clubs [9][18].
-- **British Rowing** [17].
+- **HPA**: about **2,500** players, **70+** outdoor and **30** arena clubs [9][22].
+- **British Rowing** [20].
 - **BHA** (racing; see file 36).
 - The **LTA** (tennis) *(general knowledge)*.
 
@@ -128,17 +153,26 @@ Suppliers: caterers (e.g. at Ascot, Wimbledon), marquee builders, security, flor
 
 **Wealth-world links:** polo patrons are often **business owners with estates** (horses, land, staff). Hospitality buyers are **private banks, wealth managers and law firms** entertaining clients. Supply chains include **milliners and tailors** (Ascot dress codes), **chauffeurs**, **helicopter and private aviation** (Cowdray, Ascot) and **caterers**.
 
+**Access tiers at Henley, as they developed**
+- The Stewards' Enclosure in its modern form began in 1919 with 300 members, growing to 704 in 1939 and 1,500 in 1956. In 1980 the Stewards set a ceiling of 5,000 (a later figure of about 6,500 members elsewhere in this file suggests the cap has moved, or the counts differ in definition). The waiting list has grown since the 1970s, when membership could be granted on the day you applied, and preference goes to people who have competed at the regatta [14].
+- By contrast, the **Regatta Enclosure** is open to all who pay the admission fee, and has no dress code. Competitors enter free [14].
+- Henley's rules on dress changed in 2021: after a petition by an Oxford rower, women were allowed to wear jackets or blazers with trousers, or trouser suits, in the Stewards' Enclosure. Men must wear a lounge suit or blazer and flannels with a tie. Phones may be used for texts, email and photos but not for talking [14].
+
+- **On social:**
+  - Ascot's drink prices split opinion on X after a visitor posted a bar menu from the Royal Enclosure. One reply: "Basically, everyone is taking advantage of the common person"; another: "It's no more expensive than anywhere else". The AELTC says that, unlike many events, Wimbledon lets guests bring their own food and drink [23].
+  - On LinkedIn, hospitality sellers pitch the Season as a client-entertaining circuit. One post says that with hybrid working "shared in-person experiences become relationship anchors" [24]; Henley's own page calls its official hospitality "one of the summer’s best-kept secrets" [25].
+
 ---
 
 ## Rules, regulation & bodies
 
 - **Dress codes** are rules of entry:
   - Royal Ascot's Royal Enclosure requires **morning dress and top hats for men**, and **formal day wear with hats for women** *(Ascot rules; general knowledge)*.
-  - Henley's Stewards' Enclosure requires **women's skirts or dresses below the knee** (or a formal trouser suit with jacket), and **men in lounge suits or blazers with ties** [19].
+  - Henley's Stewards' Enclosure requires **women's skirts or dresses below the knee** (or a formal trouser suit with jacket), and **men in lounge suits or blazers with ties** [26].
 - **Membership rules:**
   - **Royal Enclosure:** two sponsors, each with **5+ years** as members [6].
   - **Stewards' Enclosure:** two members' support, an application fee, and a **4–10-year** wait [7].
-- **Eligibility:** Henley restricts women's events to those **female at birth**, applying British Rowing's policy (from 2025) [17].
+- **Eligibility:** Henley restricts women's events to those **female at birth**, applying British Rowing's policy (from 2025) [20].
 - **Polo:**
   - **HPA rules and handicaps** [9].
   - **Equine welfare and anti-doping** rules for ponies.
@@ -161,7 +195,7 @@ Suppliers: caterers (e.g. at Ascot, Wimbledon), marquee builders, security, flor
 | **Stewards' Enclosure** | Henley's members-only area [7] |
 | **Badge** | An entry pass (members' or guest badge) |
 | **Debenture** | A five-year bond giving Wimbledon seats and tradable tickets [4] |
-| **Patron** | The amateur owner who funds a polo team [8][14] |
+| **Patron** | The amateur owner who funds a polo team [8][17] |
 | **Handicap / goals** | A polo player's rating (−2 to +10). The team total sets the level |
 | **High-goal / medium-goal / low-goal** | Levels by team handicap. UK high-goal is about 17–24 [8] |
 | **Chukka** | A period of play in polo (about 7 minutes) |
@@ -173,17 +207,33 @@ Suppliers: caterers (e.g. at Ascot, Wimbledon), marquee builders, security, flor
 | **Morning dress** | Tailcoat, waistcoat and striped trousers (Ascot) |
 | **Hospitality package** | Ticket + dining + bar, priced per person [10] |
 | **Box / chalet / marquee** | Private hospitality spaces |
+| **Debenture (Wimbledon)** | A transferable, five-year Centre Court seat for all 14 days, classed as a financial instrument. Introduced in 1920 [21] |
+| **Selected (Henley)** | A crew placed by the Stewards to avoid early meetings. The regatta says it is not seeding [14] |
+| **Bucks / Berks station** | The Buckinghamshire or Berkshire side of the Henley course [14] |
+| **Qualifying races** | Timed races on the Friday before the regatta to pick crews for limited event places [14] |
+
+- **On social:**
+  - On TikTok Henley is sold as "old money" style. One fashion site writes "TikTok may call it 'old money'. Henley has another name for it: getting dressed for the Regatta", and notes that hats are "customary" rather than compulsory in the Stewards' Enclosure [27].
 
 ---
 
 ## Stories worth knowing
 
 1. **The £116,000 seat.** Wimbledon's 2026–30 Centre Court debentures rose about **45%** in price to **£116,000** and still **sold out**, raising about **£292m** for redevelopment. A seat at Centre Court is now an asset class [4][5].
-   *Postscript:* in June 2026 The Guardian ran the headline "Two tickets for Wimbledon Centre Court? That'll be £586,000 please", suggesting resale values far above the issue price. *(Headline only; the article body was not read, so treat the implied resale price as unverified)* [4].
+   *Postscript (checked):* in June 2026 The Guardian reported two Centre Court debentures sold for £586,000 (£293,000 each) against a £116,000 issue price, with a record £325,000 each earlier in 2026. The headline is verified (see the check table in the money section) [4][21].
 2. **The end of the debutantes (1958).** The Queen stopped presentations at court, and the modern Season was born as an event and hospitality business rather than a marriage market [1].
-3. **The skirt-length rule.** Henley's Stewards' Enclosure still insists on **skirts below the knee**. Every year stewards turn people away, which is free publicity for exclusivity [19].
-4. **Henley opens up (2025).** A new women's eights event, a record 2026 entry of **862 crews**, and a controversial eligibility rule show a heritage event modernising on its own terms [7][17].
+3. **The skirt-length rule.** Henley's Stewards' Enclosure still insists on **skirts below the knee**. Every year stewards turn people away, which is free publicity for exclusivity [26].
+4. **Henley opens up (2025).** A new women's eights event, a record 2026 entry of **862 crews**, and a controversial eligibility rule show a heritage event modernising on its own terms [7][20].
 5. **Polo's Netflix moment (2024).** Prince Harry's polo documentary showed the patron system and the cost of the sport to a global audience [8].
+
+- **The bricklayer and the Diamonds.** John B. Kelly Sr, later an Olympic champion, was kept out of Henley in 1920 under the manual-labour rule. His son won the Diamond Sculls in 1947 and his daughter became Grace Kelly. The episode kept the amateur rule in the public eye until it was repealed in the late 1930s [14].
+- **The Guardian architect.** A Spanish architect in north London, who has entered the Wimbledon ballot for seven years without winning, said the debenture "doesn't seem fair" and that "if you're rich enough there is a way to pay your way in" [21].
+
+- **The Peace Regatta (1919).** After the First World War the Stewards were asked to stage a four-day "Peace Regatta" for different cups and some events restricted to armed-services crews. King George V presented a cup that became the trophy of the Australian state eights' championship [14].
+
+- **On social:**
+  - **"Why so many empty seats?"** An overseas viewer on r/wimbledon asks why Centre Court looks half-empty on TV when "people sleeping in tents to get tickets" are queuing outside [28]. The answer in such threads is debenture and hospitality holders leaving for lunch and the bars *(search extract of the replies; not read in full)*. The AELTC handbook for holders asks them to have their ticket scanned on leaving so it can go to Ticket Resale, whose proceeds go to the Wimbledon Foundation [29].
+  - **The Guardian's headline sum travelled.** The Guardian piece reached r/tennis under the label "tennis nonsense", with the post summarising it as sums "far beyond the means of ordinary tennis fans" [30].
 
 ---
 
@@ -192,9 +242,13 @@ Suppliers: caterers (e.g. at Ascot, Wimbledon), marquee builders, security, flor
 - **Premiumisation:** debentures **+45%** [5], record prize money at Ascot [6], rising hospitality prices [10].
 - **Corporate entertaining is resilient,** with new sectors buying (manufacturing up sharply at Royal Ascot) [10] *(Low source)*.
 - **Global entries and audiences:** Henley entries from **21 nations** [7]. Polo's Argentine professionals and Gulf patrons.
-- **Women's sport growth:** Henley's new women's event [17]. **31%** of HPA members are women, and women's handicaps since **2015** [18].
-- **Polo accessibility:** arena polo, university and Pony Club polo, and the HPA's Performance Pathway [18].
+- **Women's sport growth:** Henley's new women's event [20]. **31%** of HPA members are women, and women's handicaps since **2015** [22].
+- **Polo accessibility:** arena polo, university and Pony Club polo, and the HPA's Performance Pathway [22].
 - **Content and media rights:** documentaries, social media, streaming.
+
+- **On social:**
+  - Access, not just price, is the live debate. An r/Rowing newcomer, given Stewards' Enclosure tickets through work, asks what the "going price" would be to pass on his spare badge [31]. A search summary of replies says guest badges are traceable to the member who issued them, so they should not be sold to strangers *(replies not read in full)*. The question reveals how desirable a Henley badge looks from outside.
+  - Royal Ascot is now a content set. A Spanish outlet reports phones and TikTok everywhere, videos from inside the Royal Enclosure despite its no-filming rule, outfits that stretch the dress code, and "social media friendly" zones set up away from the main action [32]. *(Spanish-language piece, paraphrased.)*
 
 ---
 
@@ -204,7 +258,7 @@ Suppliers: caterers (e.g. at Ascot, Wimbledon), marquee builders, security, flor
 
 - **Capacity expansion** (Wimbledon's grounds plans), funded by debentures and hospitality [4].
 - **Hospitality becomes the core product:** "experiences" for international and corporate buyers.
-- **Inclusion pressure:** more scrutiny of dress codes, gender rules and membership waiting lists. Organisers adjust slowly to protect exclusivity [7][17].
+- **Inclusion pressure:** more scrutiny of dress codes, gender rules and membership waiting lists. Organisers adjust slowly to protect exclusivity [7][20].
 - **Polo's model under strain:** the patron system depends on a small number of very rich individuals, so a few departures can shrink high-goal seasons. Expect more sponsorship and media-led formats.
 - **Climate and weather risk:** heat, rain and river conditions (Henley flow), plus equine welfare in heat.
 - **Security costs** rise under new venue security duties.
@@ -213,7 +267,7 @@ Suppliers: caterers (e.g. at Ascot, Wimbledon), marquee builders, security, flor
 
 ## Problems & pain points
 
-1. **Exclusivity vs relevance:** waiting lists and dress codes can look outdated [7][19].
+1. **Exclusivity vs relevance:** waiting lists and dress codes can look outdated [7][26].
 2. **Cost inflation** for staging, security and catering. Price increases risk the public's goodwill.
 3. **Dependence on patrons and corporates** in polo and hospitality [8][10].
 4. **Weather risk** for outdoor events.
@@ -221,6 +275,10 @@ Suppliers: caterers (e.g. at Ascot, Wimbledon), marquee builders, security, flor
 6. **Ticket touting and resale abuse.**
 7. **Equine welfare scrutiny** in polo and racing.
 8. **Scarce membership** frustrates new wealth, who are the natural customers.
+
+- **On social:**
+  - Newcomers to the Season ask practical questions, not romantic ones: the r/Rowing and r/wimbledon threads are about what to expect, where to stay and what happens to a ticket [28][31]. The formal etiquette (Henley's enclosure dress code, for example) is an entry barrier *(our reading; evidence thin, and no social post was found that complains about it)*.
+  - Polo's entry cost is a standing question. A Reddit thread, "Cost of Polo near London", per search summaries only, suggests beginners start with club chukkas and club ponies, and warns that serious team play adds up quickly across horses, coaching, travel and fees [33].
 
 ---
 
@@ -241,11 +299,25 @@ Suppliers: caterers (e.g. at Ascot, Wimbledon), marquee builders, security, flor
 | 11 | The Times, "What has become of the Season?": https://www.thetimes.com/uk/social-media/article/class-ascot-glyndebourne-the-season-katie-glass-wrh5w3mfh?region=global | **High** (major press; snippet only) |
 | 12 | Guards Polo Club, "About the club": https://www.guardspoloclub.com/the-club/about | **Medium** (club's own page) |
 | 13 | HPA Year Book 2025 (Blue Book): https://www.dpv-poloverband.de/public/hpa-blue-book-2025-online-2.lfe3cn.pdf · The Times, "An insider's guide to polo": https://www.thetimes.com/life-style/luxury/article/an-insiders-guide-to-polo-times-luxury-z66p525vc | **High** (governing body yearbook) / **High** (snippet) |
-| 14 | Katie Fulford-Smith, "The Sport of Kings" (Substack): https://thebusinessendoftheworkout.substack.com/p/the-sport-of-kings | **Low** (newsletter) |
-| 15 | The Times, "An insider's guide to polo" (pony prices; as 13) | **High** (snippet only) |
-| 16 | Hear The Boat Sing, "In the wake of the Stewards", Jan 2023: https://heartheboatsing.com/2023/01/30/in-the-wake-of-the-stewards/ · HRR history (archived 2005): https://web.archive.org/web/20070102213905/http:/www.hrr.co.uk/history/history.asp | **Medium/Low** (rowing blog; old official page) |
-| 17 | row2k, "Henley Royal Regatta rule updates…", Dec 2024: https://www.row2k.com/news/12-11-2024/henley-royal-regatta-rule-updates-include-new-women-s-eights-event--transgender-ruling--qualifying-race-rules--more/141703/ · HRR on the women's event for 2025: https://www.hrr.co.uk/henley-royal-regatta-makes-key-steps-towards-achieving-gender-parity-with-new-womens-event-for-2025/ | **Medium** / **High** |
-| 18 | HPA, "Playing": https://hpa-polo.co.uk/playing/ · Horse & Hound via Magzter, "Sport of queens": https://www.magzter.com/stories/animals-pets/Horse-Hound/SPORT-OF-QUEENS · Brummell, interview with HPA CEO Anna Hall: https://www.brummellmagazine.co.uk/discover/women-of-brummell-anna-hall-hurlingham-polo-association-ceo/ | **High** / **Medium** |
-| 19 | Henley Royal Regatta, "Stewards' Enclosure dress code": https://www.hrr.co.uk/stewards-enclosure-dress-code/ | **High** (organiser) |
+| 14 | Wikipedia, "Henley Royal Regatta": https://en.wikipedia.org/wiki/Henley_Royal_Regatta | **Medium** (secondary; the regatta's own site is the primary source) |
+| 15 | Wikipedia, "Royal Ascot" / "Ascot Racecourse": https://en.wikipedia.org/wiki/Royal_Ascot | **Medium** (secondary) |
+| 16 | Wikipedia, "Guards Polo Club": https://en.wikipedia.org/wiki/Guards_Polo_Club | **Medium** (secondary; the fee figures date from 2012) |
+| 17 | Katie Fulford-Smith, "The Sport of Kings" (Substack): https://thebusinessendoftheworkout.substack.com/p/the-sport-of-kings | **Low** (newsletter) |
+| 18 | The Times, "An insider's guide to polo" (pony prices; as 13) | **High** (snippet only) |
+| 19 | Hear The Boat Sing, "In the wake of the Stewards", Jan 2023: https://heartheboatsing.com/2023/01/30/in-the-wake-of-the-stewards/ · HRR history (archived 2005): https://web.archive.org/web/20070102213905/http:/www.hrr.co.uk/history/history.asp | **Medium/Low** (rowing blog; old official page) |
+| 20 | row2k, "Henley Royal Regatta rule updates…", Dec 2024: https://www.row2k.com/news/12-11-2024/henley-royal-regatta-rule-updates-include-new-women-s-eights-event--transgender-ruling--qualifying-race-rules--more/141703/ · HRR on the women's event for 2025: https://www.hrr.co.uk/henley-royal-regatta-makes-key-steps-towards-achieving-gender-parity-with-new-womens-event-for-2025/ | **Medium** / **High** |
+| 21 | The Guardian, "Two tickets for Wimbledon Centre Court? That'll be £586,000 please" (Rupert Neate, 27 Jun 2026): https://www.theguardian.com/sport/2026/jun/27/wimbledon-centre-court-debentures-tennis | **High** (national newspaper; read in full) |
+| 22 | HPA, "Playing": https://hpa-polo.co.uk/playing/ · Horse & Hound via Magzter, "Sport of queens": https://www.magzter.com/stories/animals-pets/Horse-Hound/SPORT-OF-QUEENS · Brummell, interview with HPA CEO Anna Hall: https://www.brummellmagazine.co.uk/discover/women-of-brummell-anna-hall-hurlingham-polo-association-ceo/ | **High** / **Medium** |
+| 23 | Food Bible (LADbible Group), "'Rip-off' Royal Ascot drinks prices are being defended" (17 Jun 2026), reporting X replies: https://www.foodbible.com/news/drinks/royal-ascot-2026-drink-prices-enclosures-083858-20260617 | **Low** (second-hand report of anonymous posts; its prices are not used) |
+| 24 | LinkedIn, post on client entertaining at Wimbledon, Royal Ascot, Henley and Goodwood (spring 2026): https://www.linkedin.com/posts/steve-webster-a01845_as-we-move-towards-the-summer-months-we-activity-7453725745845002240-SoCi | **Low** (author's role not verified; sales-minded post) |
+| 25 | LinkedIn, Henley Royal Regatta, official hospitality post (2026): https://www.linkedin.com/posts/henley-royal-regatta_henleyroyalregatta-hrr2026-corporatehospitality-activity-7441436996046196736-mhXO | **Medium** (organiser's own page; seen as a search listing; promotional) |
+| 26 | Henley Royal Regatta, "Stewards' Enclosure dress code": https://www.hrr.co.uk/stewards-enclosure-dress-code/ | **High** (organiser) |
+| 27 | Fashion Times, "Henley Royal Regatta 2026: The 'Old Money' Dress Code TikTok Is About To Rediscover" (29 Jun 2026): https://www.fashiontimes.co.uk/henley-royal-regatta-2026-fashion-showcase-1760687 | **Low** (fashion site; speculates about TikTok rather than citing videos) |
+| 28 | r/wimbledon, "Why are there so many empty seats on Centre court?" (2024): https://www.reddit.com/r/wimbledon/comments/1dzub5t/why_are_there_so_many_empty_seats_on_centre_court/ | **Low** (question read; replies via search extract only) |
+| 29 | AELTC, 2026 Debenture Handbook, "Ticket Resale": https://content.wimbledon.com/is/content/AELTC/aeltc/wimbledon/live-site/guest/pdfs/2026%20-%20Debenture%20Handbook.pdf | **High** (organiser's own handbook) |
+| 30 | r/tennis, "Two tickets for Wimbledon Centre Court? That'll be £586,000 please" (June 2026): https://www.reddit.com/r/tennis/comments/1ugvwie/two_tickets_for_wimbledon_centre_court_thatll_be/ | **Low** (post only; no figures relied on) |
+| 31 | r/Rowing, "Advice for a complete newbie at Henley Royal Regatta" (2026): https://www.reddit.com/r/Rowing/comments/1uh4ksp/advice_for_a_complete_newbie_at_henley_royal/ · "Stewards Enclosure tickets HRR": https://www.reddit.com/r/Rowing/comments/1kgx6wr/stewards_enclosure_tickets_hrr/ | **Low** (question read; replies via search extract) |
+| 32 | Vanitatis (El Confidencial), "Ascot y el algoritmo: como Instagram y TikTok están contaminando el evento más elitista de Reino Unido" (21 Jun 2025): https://www.vanitatis.elconfidencial.com/casas-reales/2025-06-21/ascot-algoritmo-instagram-tiktok-evento-elitista_4155400/ | **Medium** (reputable Spanish outlet; Spanish-language; a feature, not data) |
+| 33 | Reddit, r/Equestrian, "Cost of Polo near London": https://www.reddit.com/r/Equestrian/comments/1lh8fly/cost_of_polo_near_london/ | **Low** (seen through search summaries only; its figures are not used) |
 
-*Weak-source areas: polo team costs come from a blog and a newsletter (Low), and pony prices are from a Times snippet. Hospitality prices and the +29% Royal Ascot figure come from agents and trade sites (Low/Medium). Henley's 6,500 members and 75% cost coverage are older figures. There are no filed accounts for polo clubs or hospitality agents. Ascot's 1711 founding, Henley's royal patronage, the Royal Enclosure dress code, Martyn's Law and the entertaining-tax rules are general knowledge, not re-verified this session.*
+*Weak-source areas: polo team costs come from a blog and a newsletter (Low), and pony prices are from a Times snippet. Hospitality prices and the +29% Royal Ascot figure come from agents and trade sites (Low/Medium). Henley's 6,500 members and 75% cost coverage are older figures, and Wikipedia gives a 5,000 ceiling set in 1980, so the member count is uncertain. Guards Polo Club fee figures are from 2012. There are no filed accounts for polo clubs or hospitality agents. Ascot's founding and Henley's history now rest on Wikipedia (Medium) in the added passages. The Wimbledon £586,000 claim is verified against the full Guardian article. The social items are anecdotal (Low), not used for hard figures, and several threads were seen only as a question or search extract. The newer social items (a Spanish feature on Ascot, a fashion site on TikTok, LinkedIn posts, a Reddit thread seen through search summaries) are mood, not data.*

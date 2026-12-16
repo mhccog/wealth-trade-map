@@ -46,6 +46,7 @@ function lfmt(s, tid, est) {
   h = h.replace(/(^|[\s(>])\*([^*\s][^*]*?)\*(?=[\s).,;:!?]|$)/g, '$1<em>$2</em>');
   h = h.replace(/\[(\d+[a-z]?)\]/g, (m, n) => { const r = rate(n); return `<sup class="cite${r ? ' r-' + r : ''}" data-cite="${n}" title="${r ? 'Source ' + n + ': ' + RATE_LABEL[r] + ' reliability' : 'Source ' + n}">${n}</sup>`; });
   h = h.replace(/\[(\d\d §[^\]]*)\]/g, '<sup class="cite">$1</sup>');
+  if (tid != null && String(tid).startsWith('ind:')) h = h.replace(/£218m/g, '£218m <span class="unv" title="Only one unfamiliar outlet reports this; no official source found">unverified</span>');
   if (est && isEstimate(s, idx)) h += ' <span class="est" title="Weak or indicative evidence: treat as an estimate">estimate</span>';
   return h;
 }
@@ -56,6 +57,19 @@ function lblocks(bl, tid) {
     const o = typeof b === 'string' ? { x: b } : b;
     if (o.h) { close(); out += `<h5 class="lh">${lfmt(o.h, tid)}</h5>`; }
     else if (o.p) { close(); out += `<p>${lfmt(o.p, tid, true)}</p>`; }
+    else if (o.soc) {
+      if (!ul) { out += '<ul>'; ul = true; }
+      let lab = '';
+      if (o.soc === 1) {          // first note of a social group: label it, rated by the weakest source cited in the group
+        const idx = srcIndex(tid); let worst = '';
+        for (let j = bl.indexOf(b); j < bl.length; j++) {
+          const q = bl[j]; if (!q || typeof q === 'string' || !q.soc || (j > bl.indexOf(b) && q.soc === 1)) break;
+          for (const m of String(q.x).matchAll(/\[(\d+[a-z]?)\]/g)) { const r = idx[m[1]] || idx[m[1].replace(/[a-z]$/, '')]; if (r === 'low') worst = 'low'; else if (r === 'med' && worst !== 'low') worst = 'medium'; }
+        }
+        lab = `<span class="soclab" title="Posts, threads and comments from social media. Colour, not evidence: nobody has checked them.">Social chatter${worst ? ' (' + worst + ' reliability)' : ''}:</span> `;
+      }
+      out += `<li class="d0 soc">${lab}${lfmt(o.x, tid, true)}</li>`;
+    }
     else {
       if (!ul) { out += '<ul>'; ul = true; }
       const to = (o.to || []).filter(x => lcat(x));

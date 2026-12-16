@@ -1,6 +1,6 @@
 # 01 · Auction houses (fine art, classic cars, whisky, jewellery and watches)
 
-*Reading time: about 15 minutes · Researched 10 Dec 2026 · UK focus with global context · Figures are sales totals including buyer's premium unless stated*
+*Reading time: about 17 minutes (~4,210 words incl. sources) · Researched, expanded and social-checked 10 Dec 2026 · UK focus with global context · Figures are sales totals including buyer's premium unless stated*
 
 ## Quick picture (5 lines)
 
@@ -142,6 +142,10 @@
 - **Mercedes-Benz W196R Stromlinienwagen**: **€51.155m** at RM Sotheby's (2025), the second-highest public auction price for a car [24b].
 - **Lord Carrington** (former Foreign Secretary) took over as chairman of Christie's International plc in 1988 [25], an example of the "establishment" board tradition.
 
+- **On social (podcasts):** the big houses now run their own long-form shows. Christie's "Fair Market Value" podcast features its Chairman Emeritus recounting "bringing Christie's to America" and selling a Klimt masterpiece, so the house's legend is told in its own voice [41]. Independent dealers talk back: a Nov 2026 episode of The Baer Faxt Podcast, "I Prefer A Real Auction", has dealer and curator Jeffrey Deitch reviewing the opening evening sales at Sotheby's, Christie's and Phillips [40].
+
+- **On social (Reddit):** buyers rank the houses by tier. One r/MuseumPros commenter says Bonhams "isn't quite at the tier of Christie's and Sotheby's" but has been "expanding their international sales through acquiring smaller international auction houses" (per search summaries) [44].
+
 ---
 
 ## Customers
@@ -159,6 +163,8 @@
 - **Interior designers** (the mid-market "decorative" buyer).
 - **Bidder behaviour**: watch buyers at Phillips Geneva came from **72 countries** with **1,886 registered bidders** [16].
 
+- **On social (TikTok):** Christie's runs a TikTok account, with "#tinymic" clips asking its specialists "what their favourite work is", and individual staff post "day in the life" vlogs from London, aimed at a younger audience that may never enter a saleroom [42].
+
 ---
 
 ## Rules, regulation & bodies
@@ -171,7 +177,7 @@
 | **Auctions (Bidding Agreements) Acts 1927 and 1969** | Make dealer **"rings"** (agreeing not to bid against each other, then re-auctioning privately) a criminal offence [31] |
 | **Ivory Act 2018** | Bans most ivory dealing; exemptions need registration or certificates [29] |
 | **Artist's Resale Right** | Royalty on resales of works by living artists or those dead under 70 years; from **£1,000**, capped at **€12,500** [01 sector file] |
-| **Import VAT / Temporary Admission** | Non-UK lots released to UK buyers carry an effective **5% import VAT** [36] |
+| **Import VAT / Temporary Admission** | Non-UK lots released to UK buyers carry an effective **5% import VAT** [35] |
 | **Export licensing (Arts Council England, Reviewing Committee)** | Can **defer export** of "national treasures" so a UK buyer can match the price |
 | **Consumer law** | Distance-selling rules apply to online-only sales but not to live public auctions the buyer can attend |
 | **Bodies** | **SOFAA** (Society of Fine Art Auctioneers and Valuers), **RICS** (arts and antiques valuers), **NAVA Propertymark**, **BAMF** (British Art Market Federation), **LAPADA** and **BADA** (dealers) |
@@ -219,6 +225,8 @@
 6. **Christie's goes back to the mid-market (2026).** Nine years after shutting South Kensington, it bought Dreweatts. The Art Newspaper noted that winning trophy lots "devours profit margins" [6].
 7. **Charity sales row (2024).** The Guardian reported criticism of a top London house for taking the buyer's premium on charity auctions; houses now state how much goes to the charity [34].
 
+- **On social:** the fee-stacking shock is a repeated story. A first-time Sotheby's watch bidder on Reddit realised only after winning that fee, tax and shipping left the price near grey-market dealers, and replies called the premium "brutal" and pointed to low-fee watch platforms [36].
+
 ---
 
 ## Trends now
@@ -234,6 +242,12 @@
 - **Whisky correction**: secondary values **−48%** in the year to July 2025, average bottle **£263 (−29%)**; top-end Macallan and closed distilleries still find buyers [18][19].
 - **Classic cars split**: modern supercars and blue-chip pre-war cars strong; most British classics flat or falling, with Hagerty reporting nearly **80% of UK values falling or flat** in 2025 [24].
 
+- **On social:**
+  - Collectors on r/Antiques and r/Flipping say premiums have crept up and are stacked with card fees, per-lot handling and shipping, and some have stopped bidding at houses that will not quote shipping first (mostly US small-house commentary) [37].
+  - On X, reaction to a famous dress's December 2026 Sotheby's sale centred on buyer's fees dwarfing its 1997 price, while other posts show traders betting on whether lots clear estimate once premium is added: auctions as spectator sport [38].
+
+- **On social (X):** the trade press treats fee changes as news. The Antiques Trade Gazette posted "Christie's and Bonhams amend buyer's premium rates as new auction season begins" in Sept 2026 and a week later listed news of the two houses "raising their buyer's premium" among its most-read stories [43]. Phillips' rise is a talking point too: The Straits Times posted "Auction house Phillips' no longer a challenger to Sotheby's and Christie's" [43].
+
 ## The future (5–10 yrs)
 
 - **More online, more data**: online bidding is already **81%** at Christie's [1]; expect AI-assisted cataloguing, condition reports and price estimates *(trend inference)*.
@@ -248,11 +262,15 @@
 1. **Supply, not demand, is the bottleneck.** Houses fight for consignments with guarantees and fee waivers that crush margins [6][7].
 2. **Debt and ownership fragility** (Sotheby's, Bonhams) [7][15].
 3. **Compliance load**: AML at £10,000, sanctions, ivory, export licensing [27][28][29].
-4. **Cross-border friction since Brexit**: UK art imports **−45%** and exports **−48%** between 2015 and 2025 [9]; 5% import VAT [36].
+4. **Cross-border friction since Brexit**: UK art imports **−45%** and exports **−48%** between 2015 and 2025 [9]; 5% import VAT [35].
 5. **Valuation risk** in falling categories (whisky, brown furniture, many British classic cars) [18][24].
 6. **Reputational risk**: forgeries, looted antiquities, restitution claims and cartel history [11].
 7. **Talent**: specialist knowledge is scarce and poached; the South Kensington closure lost much of it [6].
 8. **Transparency criticism** of guarantees, chandelier bids and charity-sale premiums [34].
+
+- **On social:** opacity about guarantees and "irrevocable bids". A YouTube explainer and Center for Art Law commentary describe undisclosed guarantors and auctioneer "chandelier" bids as ways demand can look stronger than it is [39].
+
+- **On social (Reddit):** the fee argument has two sides. A r/milsurp "PSA" lectures new collectors to "stop complaining about auction fees" after they feel "scammed" by the buyer's premium on top of the hammer price, while a r/Flipping poster who works with an online auction company says the buyer's premium plus a percentage of sales "is how the auction makes it's money" (per search summaries) [44].
 
 ---
 
@@ -294,6 +312,15 @@
 | 32 | the-saleroom: https://www.the-saleroom.com/en-gb | **Medium** (company claim) |
 | 33 | Auction Eagle, "Auction fees explained" (table of published UK saleroom terms, Oct 2026): https://auctioneagle.co.uk/guides/auction-fees-explained/ | **Low-Medium** (aggregator quoting houses' terms) |
 | 34 | The Guardian, "Top UK auction house told to stop taking buyer's premium for charity sales", 7 Jul 2024: https://www.theguardian.com/society/article/2024/jul/07/top-uk-auction-house-told-to-stop-taking-buyers-premium-for-charity-sales | **High** |
-| 36 | HMRC internal manual IMPS05200 (5% effective import VAT on art): https://www.gov.uk/hmrc-internal-manuals/imports/imps05200 | **High** |
+| 35 | HMRC internal manual IMPS05200 (5% effective import VAT on art): https://www.gov.uk/hmrc-internal-manuals/imports/imps05200 | **High** |
+| 36 | Social (Reddit), r/VacheronConstantin, "Anybody ever bought/sold at Sotheby's?", Apr 2025: https://www.reddit.com/r/VacheronConstantin/comments/1jp84n0/anybody_ever_boughtsold_at_sothebys/ | **Low** (anonymous forum posts; sentiment only) |
+| 37 | Social (Reddit), r/Antiques, "Buyers premium is getting out of control", Dec 2022: https://www.reddit.com/r/Antiques/comments/zdk3vd/buyers_premium_is_getting_out_of_controlor_is_it/ · r/Flipping, "Are buyer's premiums annoying to anyone else?", Feb 2025: https://www.reddit.com/r/Flipping/comments/1j0j923/are_buyers_premiums_annoying_to_anyone_else/ | **Low** (mostly US small-house bidders; sentiment only) |
+| 38 | Social (X), posts on a 9 Dec 2026 Sotheby's sale and on prediction-market trading of lots: https://x.com/i/status/2130874539429232920 · https://x.com/i/status/2121299055611728358 | **Low** (single posts; sentiment only) |
+| 39 | Social (YouTube), "Mechanisms of Auction Houses": https://www.youtube.com/watch?v=XFilwKLZHkk · Center for Art Law, "The Chandelier in the Phantom of the Auction": https://itsartlaw.org/art-law/the-chandelier-in-the-phantom-of-the-auction/ | **Low** (YouTube explainer) / **Medium** (Center for Art Law, a named legal non-profit) |
+| 40 | Social (podcast), The Baer Faxt Podcast, "I Prefer A Real Auction": Jeffrey Deitch & Josh Baer on Christie's and Sotheby's, Nov 2026 (episode listing, per search summary): https://podcastrex.com/shows/the-baer-faxt-podcast/i-prefer-a-real-auction-jeffrey-deitch-josh-baer-on-christies-and-sothebys | **Medium** (named dealer/curator and host; listing summary only) |
+| 41 | Social (podcast), Christie's "Fair Market Value" podcast, episode with the firm's Chairman Emeritus, Jun 2026 (per search summary): https://www.listennotes.com/podcasts/fair-market-value-christies-art-market-F1sKSbhIteP/ | **Medium** (the house's own podcast; marketing voice) |
+| 42 | Social (TikTok), Christie's account, "Asking Christie's Specialists what their favourite work is with #tinymic", Oct 2023: https://www.tiktok.com/@christies_inc/video/7288438004807486751 · creator vlog, "A Day in the Life: Working at Christie's Auction House in ..." (per search summary): https://www.tiktok.com/@liemoen/video/7691417974183300385 | **Medium** (the house's official account) / **Low** (individual creator) |
+| 43 | Social (X), Antiques Trade Gazette posts, Sep 2026: https://x.com/i/status/2094818566621049145 · https://x.com/i/status/2099056756294918542 · The Straits Times, 17 Nov 2026: https://x.com/i/status/2122582494167904678 | **Medium** (reputable trade and news outlets; headline posts only, articles not read) |
+| 44 | Social (Reddit), r/milsurp, "PSA to new collectors: Stop complaining about auction fees": https://www.reddit.com/r/milsurp/comments/zesw3u/psa_to_new_collectors_stop_complaining_about/ · r/Flipping, "Buyer's premiums are BS, right?": https://www.reddit.com/r/Flipping/comments/dotcqi/buyers_premiums_are_bs_right/ · r/MuseumPros, "Bonhams / Christie's / Sotheby's - What's the difference?": https://www.reddit.com/r/MuseumPros/comments/16l87vo/bonhams_christies_sothebys_whats_the_difference/ (all per search summaries; Reddit blocks direct fetches) | **Low** (anonymous forum posts; sentiment only) |
 
 *Weak spots: seller-commission levels (no public data for top lots), Phillips' 29% base rate and ownership details (secondary sources), the Sotheby's 2019 deal price (press figure, not re-verified this pass), and the UK classic-car "80% flat or falling" figure (insurer's index).*

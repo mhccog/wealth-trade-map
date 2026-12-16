@@ -1,6 +1,6 @@
 # 32 · Antiques, antique furniture, silver and objets d'art
 
-*Reading time: about 12 minutes · Researched 10 Dec 2026 · UK focus*
+*Reading time: about 19 minutes · Researched 10 Dec 2026 · UK focus*
 
 ## Quick picture (5 lines)
 
@@ -8,7 +8,7 @@
 2. The UK is the world's **#2 art and antiques market: $10.5bn of sales in 2025**. But UK dealer turnover **fell 1%, a third straight annual decline** [1].
 3. **"Brown furniture"** (traditional Georgian and Victorian mahogany) collapsed. The Antique Furniture Index peaked in **2002** and was down **45% by 2016**, back to 1980s levels. The very best still sells: the **Badminton Cabinet made £19m** [2][3].
 4. Silver is anchored by **hallmarking**, one of the world's oldest consumer-protection systems. The UK's **four assay offices** marked **7.76m articles in 2024** [4].
-5. The trade is squeezed by **regulation** (the **Ivory Act 2018**, in force since **June 2022**, and AML), **fair closures** (Masterpiece and Olympia cancelled in 2023), and the challenge of selling "old" to younger, smaller homes. Its best new argument is **sustainability** [5][6][12].
+5. The trade is squeezed by **regulation** (the **Ivory Act 2018**, in force since **June 2022**, and AML), **fair closures** (Masterpiece and Olympia cancelled in 2023), and the challenge of selling "old" to younger, smaller homes. Its best new argument is **sustainability** [5][6][7].
 
 ---
 
@@ -30,6 +30,17 @@
 **The big turn (2000s–2010s)**
 - Taste moved to **mid-century modern**, minimalism and contemporary art. Smaller homes and young buyers turned away from big mahogany. The **Antique Furniture Index** fell sharply after its 2002 peak [2].
 - Online auction platforms (the-saleroom, Invaluable) turned regional salerooms into global sellers [9].
+
+**Huguenots and the golden age of English silver**
+- **Paul de Lamerie** (1688–1751), the most celebrated English silversmith, came from a Huguenot family. His family left France after the **1685 Edict of Fontainebleau** (which ended toleration of Protestants) and reached England in **1689** [10]. Huguenot refugees brought continental techniques to London silver and shaped the rococo style that collectors prize [10].
+- That is why English silver is collected by maker: a piece by de Lamerie, Paul Storr or Hester Bateman is priced by name, quality and condition, not just by weight of metal.
+
+**Furniture as a market**
+- Georgian furniture was a showcase for the cabinetmakers' pattern books. The best pieces have well-documented histories: the **Harewood Library Table** by Chippendale, for instance, last sold at Christie's in **1965** for **41,000 guineas (£43,050)** and then went to Temple Newsam [11].
+- The long fall in prices for ordinary "brown" furniture is the counterpart to this: the top is thin, and the middle has been abandoned (see Trends).
+
+**The post-war shape of the trade**
+- By the later 20th century the trade had its lasting institutions: BADA (1918) for vetted dealers, LAPADA (1974) for a wider group, and the great fairs. The TV era made the public familiar with valuation, even if it did not make them buyers [8].
 
 ---
 
@@ -68,6 +79,17 @@ Support: restorers/conservators · polishers · upholsterers · silversmiths · 
 - Viewing sales (in person and online), bidding, collecting, sending pieces to restoration, photographing, listing online, doing fairs 4–10 times a year, and talking to decorators.
 - Margin is made **on the buy**. The edge is spotting misattributed or under-catalogued pieces.
 
+### How an antique is authenticated and dated *(general trade practice, with sourced legal markers)*
+1. **Construction.** Furniture is read from the inside: saw marks, dovetails, drawer linings, screws, patination and the colour of unpolished wood. A "marriage" (parts of two pieces joined) or heavy restoration is a major discount.
+2. **Maker and provenance.** A named maker, a label, an exhibition history or a published reference can multiply a price. Documentation matters more at the top.
+3. **Silver.** The hallmark identifies the maker's mark, the metal standard, the assay office and, on older pieces, the year. Since **1999** the date letter has been optional on new pieces, but the three compulsory marks (sponsor's, standard and assay office) remain [12].
+4. **Materials checks.** Dealers must also check whether an item includes ivory, tortoiseshell or other restricted material, which affects whether it can be sold at all (see Rules) [13].
+
+### The silver trade in practice
+- Antique silver is sold for its **maker, date, quality and condition**, not its metal weight. Scrap value is a floor.
+- A common restoration issue is **later decoration** (chasing added to an older plain piece) and **removed or altered marks**; specialists check the marks and the engraving against known patterns.
+- English **sterling is 925** parts per thousand; **Britannia silver is 958** (a higher standard, legally required between 1697 and 1720 and now optional) [12]. *The 1697–1720 dates are general history.*
+
 ---
 
 ## How it makes money (margins, fees, real figures with sources)
@@ -82,12 +104,12 @@ Support: restorers/conservators · polishers · upholsterers · silversmiths · 
 | Average turnover, decorative art / antiques / antiquities dealers | just under **$619,000**, +7% | [1] |
 | Average turnover, antiques and decorative-art specialists | just under **$784,000**, +3% | [1] |
 
-**Our reading:** the typical antiques business is **small**, with sales well under $1m a year. In the wider UK art market, **89% of businesses sell under £1m** [10].
+**Our reading:** the typical antiques business is **small**, with sales well under $1m a year. In the wider UK art market, **89% of businesses sell under £1m** [14].
 
 ### Auction economics
 
-- **Buyer's premium** at the majors is **27–28%** on lower bands. Regional houses typically charge **about 20–30%** including VAT *(Low: varies by house)* [10].
-- **Seller's commission** is about **10–25%** on low-value lots and negotiable for good consignments *(Low)* [10].
+- **Buyer's premium** at the majors is **27–28%** on lower bands. Regional houses typically charge **about 20–30%** including VAT *(Low: varies by house)* [14].
+- **Seller's commission** is about **10–25%** on low-value lots and negotiable for good consignments *(Low)* [14].
 - Online bidding platforms add their own fees (the-saleroom) [9].
 
 ### Dealer economics
@@ -97,10 +119,10 @@ Support: restorers/conservators · polishers · upholsterers · silversmiths · 
 - **Fair closures show the cost squeeze:** **Masterpiece London** was cancelled for 2023 over "escalating costs" and fewer international exhibitors. The **Art & Antiques Fair Olympia** cancelled its summer 2023 fair over costs and a "lack of dealer commitment" [6].
 
 ### A worked example: one Georgian chest of drawers *(illustrative; estimate)*
-- A dealer buys a plain mahogany chest at a regional sale: hammer plus a buyer's premium of about 20–30% [10].
+- A dealer buys a plain mahogany chest at a regional sale: hammer plus a buyer's premium of about 20–30% [14].
 - Restoration (re-polishing, handle replacement, veneer repairs), photography and transport add more.
 - It is offered at a fair or online. Because "brown" prices have fallen so far [2], the dealer's cash margin per piece is small, so dealers either move volume, sell to decorators, or trade up to rarer pieces where margins are larger.
-- **Our reading:** the economics now favour **fewer, better pieces**. That is why the top of the market (Badminton Cabinet, imperial Chinese art) behaves so differently from the middle [3][11].
+- **Our reading:** the economics now favour **fewer, better pieces**. That is why the top of the market (Badminton Cabinet, imperial Chinese art) behaves so differently from the middle [3][15].
 
 ### Price signals (what's up, what's down)
 
@@ -108,20 +130,41 @@ Support: restorers/conservators · polishers · upholsterers · silversmiths · 
 |---|---|---|
 | Brown furniture (average) | **Down sharply**. Index −45% from the 2002 peak by 2016 | [2] |
 | Masterpieces of furniture | **Strong**. Badminton Cabinet **£19,045,250** (2004) | [3] |
-| Chinese imperial works of art | **Spectacular at the top**. Qianlong vase hammered at **£43m** (2010) | [11] |
+| Chinese imperial works of art | **Spectacular at the top**. Qianlong vase hammered at **£43m** (2010) | [15] |
 | Silver | Underpinned by **bullion value** plus maker and design premiums *(general)* | — |
-| Antiques overall | "Enduring appeal". Christie's bought Dreweatts for the mid-market | [10] |
+| Antiques overall | "Enduring appeal". Christie's bought Dreweatts for the mid-market | [14] |
 
 ### Sustainability as a selling point
 
-- A UK lifecycle comparison found an **antique chest** had an annual footprint of **0.72 kg CO2e**, against **11.36 kg CO2e** for a new one, about **16 times** lower [12]. *(Medium: commissioned by an industry campaign.)*
+- A UK lifecycle comparison found an **antique chest** had an annual footprint of **0.72 kg CO2e**, against **11.36 kg CO2e** for a new one, about **16 times** lower [7]. *(Medium: commissioned by an industry campaign.)*
+
+### What gives silver and furniture their value (qualitative guide)
+
+| Factor | Effect on price |
+|---|---|
+| **Maker** | A recorded maker multiplies price over anonymous equivalents |
+| **Date** | Georgian is usually worth more than Victorian for the same form |
+| **Condition and originality** | Unrestored, with original surface and handles, commands a premium |
+| **Weight** | For silver, a floor price, plus a premium for design |
+| **Provenance** | A noted collection or a documented country-house history adds value |
+| **Fashion** | Strongly affects the decorative market; barely affects museum-grade pieces |
+
+*(Qualitative guide from standard trade practice; no sourced percentages.)*
+
+### Record prices and what they teach
+- The **Badminton Cabinet** (sold 2004 at Christie's for **£19,045,250**) remains the furniture record cited in the trade [3].
+- The **Ruislip vase** (Bainbridges, 2010) hammered at **£43m**, about **£51.6m** with fees, from a house clearance [15].
+- Together they show the two ways to make big money in antiques: **provenance and museum quality** (the Badminton Cabinet), or **an unrecognised sleeper** (the vase).
+
+### Cost of doing business for a dealer (illustrative; estimate)
+- A dealer's costs are premises (Mayfair or Chelsea rents), fair stand fees, insurance, restoration, shipping and the capital tied up in stock. After a third year of falling UK dealer turnover [1], the squeeze on margins is clear, though the actual margin is not published.
 
 ---
 
 ## Key players & famous names (UK and global)
 
 **Auction houses**
-- **Christie's** (with **Dreweatts**, acquired 2026), **Sotheby's**, **Bonhams** [10].
+- **Christie's** (with **Dreweatts**, acquired 2026), **Sotheby's**, **Bonhams** [14].
 - **Lyon & Turnbull** (Edinburgh), **Woolley & Wallis** (Salisbury), **Tennants** (Leyburn), **Mallams**, **Chiswick Auctions** *(examples)*.
 
 **Dealers and districts**
@@ -141,6 +184,13 @@ Support: restorers/conservators · polishers · upholsterers · silversmiths · 
 
 **Bodies:** **BADA** (1918, **about 350 members**) [8], **LAPADA** (1974, **550+ members**) [8], the **British Hallmarking Council** and the four **assay offices** [4], the **Antiques Trade Gazette** (the trade newspaper), and **CINOA** (international dealer confederation, *general knowledge*).
 
+**More on makers and trade bodies**
+- **Paul de Lamerie** (1688–1751): the leading Huguenot silversmith in London [10].
+- **Thomas Chippendale:** the cabinetmaker whose 1754 pattern book *The Gentleman and Cabinet-Maker's Director* spread his name *(general history)*.
+- **The four assay offices** (London, Birmingham, Sheffield, Edinburgh) and the **British Hallmarking Council** regulate hallmarking [4].
+- **Goldsmiths' Company**, whose Hall in London gave "hallmark" its name [4].
+- **Antiques Trade Gazette**: the trade newspaper used for auction results and news [2].
+
 ---
 
 ## Customers
@@ -150,12 +200,15 @@ Support: restorers/conservators · polishers · upholsterers · silversmiths · 
 | **HNW collectors** | Masterpieces, museum-quality pieces, specialist fields (English silver, Asian art). Value provenance and condition |
 | **Country-house owners and new estate buyers** | Furnish big rooms. "Instant inheritance" for new owners (see property files) |
 | **Interior designers** | The biggest channel for decorative pieces. Mix old with new and buy "statement" items |
-| **Young urban buyers** | Smaller pieces, mid-century, "brown" bargains as sustainable choices [12] |
-| **International buyers** | Asian art bought by Chinese collectors drives top-end records [11] |
+| **Young urban buyers** | Smaller pieces, mid-century, "brown" bargains as sustainable choices [7] |
+| **International buyers** | Asian art bought by Chinese collectors drives top-end records [15] |
 | **Institutions** | Museums, the National Trust and historic houses for acquisitions and loans |
 | **Film, TV and hospitality** | Props, hotels and clubs |
 
 **Trigger events:** probate and downsizing on the supply side, house purchases and renovations on the demand side, and weddings and anniversaries (silver gifts).
+
+- **On social:**
+  - A dealer's trade blog (so marketing, not research) describes how younger buyers discover antiques: Instagram for "taste" in styled rooms, TikTok for guessing games and polishing clips, Reddit for identification threads, and Substack for meaning. Typical video hooks are "I nearly walked past this" and "Most people would ignore this" [16].
 
 ---
 
@@ -177,13 +230,23 @@ Support: restorers/conservators · polishers · upholsterers · silversmiths · 
 - Civil sanctions and criminal penalties apply. The rules hit antique dealers in furniture inlays, objets, sculpture and silver handles [5].
 
 **Anti-money laundering**
-- "Art market participants" trading works of art at **£10,000+** must register with HMRC and do due diligence. The threshold has been set in pounds since **30 June 2026** [10].
+- "Art market participants" trading works of art at **£10,000+** must register with HMRC and do due diligence. The threshold has been set in pounds since **30 June 2026** [14].
 
 **Other rules**
 - **Cultural export licensing**: objects over 50 years old above value thresholds need a licence (Arts Council) (see file 30).
 - **CITES** for endangered materials (tortoiseshell, rosewoods, rhino horn).
 - **Consumer law:** accurate description; BADA and LAPADA codes add guarantees [8].
 - **Ring bidding** (dealers colluding not to bid against each other at auction) is illegal under the **Auctions (Bidding Agreements) Acts** *(general knowledge)*.
+
+### Hallmarking: the detail
+- A UK hallmark has **three compulsory marks**: the **sponsor's (maker's) mark**, the **standard mark** (metal and fineness) and the **assay office mark**. The **date letter** and the **traditional fineness symbols** (lion passant for sterling, Britannia figure for Britannia silver) are optional [12].
+- **Silver of 7.78 g or more** must be hallmarked if sold as silver (a weight threshold set by law) [12].
+- The 1973 Act's schedules list the legal fineness standards, for example 925 for sterling and 958 for Britannia silver [12].
+
+### The Ivory Act: the detail
+- Exemptions for **pre-1947 items with ivory under 10% by volume**, **pre-1975 musical instruments under 20%**, and **pre-1918 portrait miniatures up to 320 cm²**; plus sales or hire to qualifying museums, and **exemption certificates** for rare and important pre-1918 items [13].
+- Dealing without an exemption can lead to an **unlimited fine and up to five years' imprisonment** [13].
+- The effect on the trade is that every dealer must check for ivory in furniture inlays, silver handles, snuff boxes and carvings before selling.
 
 ---
 
@@ -205,31 +268,62 @@ Support: restorers/conservators · polishers · upholsterers · silversmiths · 
 | **Provenance** | History of ownership. Adds value and protects title |
 | **The trade** | Dealers selling to each other |
 | **Ring** | An illegal bidding cartel at auction |
-| **Sleeper** | An under-catalogued item that sells far above estimate (the Qianlong vase is the archetype) [11] |
-| **Buyer's premium / hammer** | Auction fee / winning bid [10] |
+| **Sleeper** | An under-catalogued item that sells far above estimate (the Qianlong vase is the archetype) [15] |
+| **Buyer's premium / hammer** | Auction fee / winning bid [14] |
 | **Exemption certificate** | Ivory Act permit for rare pre-1918 items [5] |
+
+| Term | Meaning |
+|---|---|
+| **Sponsor's mark** | The registered mark of the maker or the person who submitted the piece for hallmarking [12] |
+| **Date letter** | A letter showing the year of assay. Optional since 1999 [12] |
+| **Lion passant** | The traditional symbol for sterling silver (925) [12] |
+| **Britannia silver** | A higher standard of silver (958) [12] |
+| **Marriage** | Two pieces, or parts of different pieces, joined together and sold as one |
+| **Patina** | The surface colour and wear that come with age. Stripping it can destroy value |
+| **Cabriole leg** | A curving leg typical of 18th-century furniture |
+| **Provenance** | The documented ownership history |
+| **Brown furniture** | Traditional dark wood furniture, now unfashionable |
+| **Chinoiserie** | European decoration in an imagined Chinese style |
+| **Huguenot** | French Protestant refugees who strongly shaped English silver [10] |
+
+*(Furniture terms are standard usage; the hallmarking terms are sourced to [12].)*
+
+- **On social:**
+  - The trade's supply vocabulary is "probate, debt, downsizing and divorce": on BBC Radio 4's *The Bottom Line*, the episode notes list those as the usual sources of stock, with fierce competition to see homes first [17]. *(Listing on a podcast app; I have not heard the programme.)*
 
 ---
 
 ## Stories worth knowing
 
-1. **The Ruislip vase (2010).** A small family auction house in **Ruislip**, Bainbridges, sold a Qianlong-era Chinese vase from a house clearance. It hammered at **£43m**, about **£51.6m** with premium. The buyer **never paid**, and it later sold privately via Bonhams for a reported **£20–25m** (2013) [11]. *Lessons: sleepers exist, and bidder vetting matters.*
+1. **The Ruislip vase (2010).** A small family auction house in **Ruislip**, Bainbridges, sold a Qianlong-era Chinese vase from a house clearance. It hammered at **£43m**, about **£51.6m** with premium. The buyer **never paid**, and it later sold privately via Bonhams for a reported **£20–25m** (2013) [15]. *Lessons: sleepers exist, and bidder vetting matters.*
 2. **The Badminton Cabinet (2004).** Made in Florence for the 3rd Duke of Beaufort, it sold at Christie's for **£19,045,250** to the Prince of Liechtenstein's collection, a furniture record [3].
-3. **The great brown furniture crash.** The Antique Furniture Index fell **45%** from its 2002 peak by 2016. A Georgian chest of drawers can now cost less than a flat-pack one, which created today's "buy antique, it's greener" pitch [2][12].
+3. **The great brown furniture crash.** The Antique Furniture Index fell **45%** from its 2002 peak by 2016. A Georgian chest of drawers can now cost less than a flat-pack one, which created today's "buy antique, it's greener" pitch [2][7].
 4. **The fairs that vanished (2023).** Masterpiece London, a summer showcase in Chelsea, and the summer Olympia fair were both cancelled over costs and falling dealer commitment. That is the end of an era for the London season [6].
 5. **The ivory reckoning (2022).** One of the world's toughest ivory bans means a piano or a Georgian tea caddy with ivory parts now needs registering or a certificate before sale. Some pieces have become unsellable [5].
+
+6. **A family flees France and changes English silver.** The de Lamerie family left France after the 1685 Edict of Fontainebleau and reached England in 1689. Paul de Lamerie became the leading London silversmith, and the Huguenot wave is credited with raising the standard of English silver [10].
+7. **The Harewood Library Table's 1965 sale.** Made by Chippendale, it sold at Christie's for 41,000 guineas and was acquired for Temple Newsam, a sign that great pieces tend to end in public collections [11].
+
+- **On social:**
+  - **The price-guide shock.** In a UK house-clearance thread on r/CasualUK (Aug 2026), a poster says an old antiques price guide valued the family's furniture highly. "No one wanted any of it. Dealers weren't interested," and in the end it all went for a small fraction of that. The poster adds: "people who would buy this sort of stuff are dying, so there's loads of it about and practically zero demand" [18].
+  - **The attic lottery.** A viral post about a painting "appraised twice as a print" that turned out to be an original (reaching hundreds of thousands of views on X) is typical of the *Antiques Roadshow* clip genre [19]. These stories set public expectations that the UK saleroom for ordinary pieces does not meet.
 
 ---
 
 ## Trends now
 
 - **Dealer contraction:** UK dealer turnover down for a **third year** [1].
-- **Mid-market consolidation:** Christie's buying Dreweatts [10].
+- **Mid-market consolidation:** Christie's buying Dreweatts [14].
 - **Online first:** regional salerooms reach global bidders. Platforms such as **1stDibs** and **Vinterior** reach decorators *(industry observation)* [9].
-- **"Antiques are green":** sustainability messaging backed by lifecycle data [12].
+- **"Antiques are green":** sustainability messaging backed by lifecycle data [7].
 - **Decorative over academic:** buyers want the look (mixing old and modern), and the **"brown" revival** is talked up by younger decorators *(industry observation)*.
-- **Compliance creep:** AML in pounds, ivory, CITES [5][10].
+- **Compliance creep:** AML in pounds, ivory, CITES [5][14].
 - **Fair shake-out:** fewer, smaller, more decorative fairs [6].
+
+- **On social:**
+  - Specialist commentary now tells buyers where brown furniture still holds. A Nov 2026 trade-buyer blog says a Victorian mahogany sideboard sold in a Yorkshire saleroom for a small fraction of its estimate from the late 1990s. It blames size, the continuing supply from house clearances, and the end of the old container trade to America. It says small pieces, documented Arts and Crafts makers, campaign furniture and large sets of chairs have held up [20]. *(A named trade buyer's anecdote and opinion, not a price index.)*
+  - Instagram has produced a new kind of house-clearance seller. The *Observer* profiles one whose philosophy is "Every drawer you open has potential", says "chintzy granny chic" is popular again, along with brown furniture once destined for firewood, and names other women running similar Instagram clearance shops [21].
+  - The same listing's chapter titles include "A Coming Avalanche Of Inherited Stock", "Younger Buyers Seek Meaning And Sustainability" and "Expert Judgment Still Beats Image-Based AI". Guests are an auctioneer and TV valuer, a dealer-author and the founder of an antiques selling site [17].
 
 ---
 
@@ -238,7 +332,7 @@ Support: restorers/conservators · polishers · upholsterers · silversmiths · 
 *Reasoned outlook, not sourced forecasts.*
 
 - **Bifurcation persists:** the best (rare, fresh-to-market, great provenance) keeps setting records, while the middle stays cheap and the bottom goes to online clearance.
-- **Sustainability regulation could help:** if carbon or circular-economy policies tighten, antiques' low footprint becomes a commercial asset [12].
+- **Sustainability regulation could help:** if carbon or circular-economy policies tighten, antiques' low footprint becomes a commercial asset [7].
 - **Generational supply wave:** boomer downsizing releases stock, keeping prices down but supply plentiful.
 - **Dealers become curators and content creators:** Instagram, video and design-led presentation.
 - **Further regulation:** possible extension of the ivory rules to other species (hippo, narwhal and walrus have been debated), and tighter AML.
@@ -251,12 +345,16 @@ Support: restorers/conservators · polishers · upholsterers · silversmiths · 
 1. **Collapsed prices** for average furniture [2].
 2. **Shrinking dealer base** and turnover decline [1].
 3. **Costly fairs and premises** [6].
-4. **Regulation burden:** ivory registration and certificates, AML checks, CITES [5][10].
+4. **Regulation burden:** ivory registration and certificates, AML checks, CITES [5][14].
 5. **Fakes, marriages and fake hallmarks** [4].
-6. **Non-paying bidders** and bidder-vetting risk [11].
+6. **Non-paying bidders** and bidder-vetting risk [15].
 7. **Ageing customers and dealers**, and few young apprentices.
-8. **Shipping and Brexit friction** for EU sales: customs, import VAT of 5% on art [10].
+8. **Shipping and Brexit friction** for EU sales: customs, import VAT of 5% on art [14].
 9. **Storage:** big furniture needs space, and stock sits for years.
+
+- **On social:**
+  - **Nobody wants the free stuff either.** r/Antiques replies to a UK poster say furniture in the unfashionable style is "not worth the hassle of selling", and that charities may not take it because collecting and shelving it "costs them money" [22].
+  - Television flatters the trade. The notes say the guests discuss television's "polished portrayal" of antiques, and one chapter is titled "Television Makes Antiques Look Easier" [17].
 
 ---
 
@@ -270,10 +368,21 @@ Support: restorers/conservators · polishers · upholsterers · silversmiths · 
 | 4 | British Hallmarking Council, Annual Report and Accounts 2024: https://assets.publishing.service.gov.uk/media/6849a08438cd4b88e2c7db44/british-hallmarking-council-annual-report-and-accounts-for-the-year-ended-31-December-2024.pdf · Edinburgh Assay Office, "Complying with the Hallmarking Act": https://www.edinburghassayoffice.co.uk/complying-with-the-hallmarking-act | **High** |
 | 5 | legislation.gov.uk, Ivory Act 2018 (Commencement No. 2) Regulations 2022: https://www.legislation.gov.uk/uksi/2022/288/made · Ivory Act exemptions: https://www.legislation.gov.uk/ukpga/2018/30/crossheading/other-exemptions · GOV.UK, "Deal in items containing ivory": https://www.gov.uk/guidance/dealing-in-items-containing-ivory-or-made-of-ivory · BADA, "Antique ivory": https://www.bada.org/antique-ivory | **High** |
 | 6 | The Art Newspaper, "Art & Antiques Fair Olympia pulls summer event…", 20 Jan 2023: https://www.theartnewspaper.com/2023/01/20/londons-summer-art-antiques-fair-olympia-cancelled-over-escalating-costs-and-lack-of-dealer-commitment · ATG 2576 (Masterpiece cancelled): https://www.antiquestradegazette.com/media/88064/atg_2576.pdf | **High** |
+| 7 | Antiques Are Green, "Our green purpose": https://www.antiquesaregreen.org/our-green-purpose · "Product footprint comparison" (lifecycle study): https://www.antiquesaregreen.org/wp-content/uploads/2021/11/ProductFootprint.pdf | **Medium** (an industry campaign's commissioned study) |
 | 8 | BADA, "About BADA": https://www.bada.org/about-bada/what-bada · LAPADA, "About LAPADA": https://lapada.org/what-is-lapada/ | **High** (trade bodies) |
 | 9 | the-saleroom homepage: https://www.the-saleroom.com/en-gb | **Medium** (company claim) |
-| 10 | Reused from file 01 (rare items and auctions): The Art Newspaper on buyer's premiums (17 Feb 2026), UK art market report (28 Oct 2026), Christie's–Dreweatts (25 Nov 2026), GOV.UK AML for art market participants, HMRC IMPS05200, Estimonia fees. URLs in file 01 sources 2–7, 15–16 | **High**, except Estimonia **Low** |
-| 11 | Guinness World Records, "Most expensive vase": https://www.guinnessworldrecords.com/world-records/498915-most-expensive-vase · The Independent on the 2013 resale: https://www.independent.co.uk/news/uk/home-news/the-ps50m-vase-fairytale-sale-that-went-sour-finally-goes-through-but-for-a-bit-less-8455882.html | **High** |
-| 12 | Antiques Are Green, "Our green purpose": https://www.antiquesaregreen.org/our-green-purpose · "Product footprint comparison" (lifecycle study): https://www.antiquesaregreen.org/wp-content/uploads/2021/11/ProductFootprint.pdf | **Medium** (an industry campaign's commissioned study) |
+| 10 | Apollo Magazine, "The Huguenot refugees who were quick with silver": https://apollo-magazine.com/french-huguenot-refugees-silver/ | **High** (specialist art magazine) |
+| 11 | Antiques Trade Gazette / dealers' blog on the Harewood Library Table: https://antiquedealersblog.com/2019/07/06/year-of-the-dealer-antiques-trade-gazette/ · University research text on Chippendale sale history: https://bnu.repository.guildhe.ac.uk/id/eprint/10115/60/Chapter%205%20pt%202.pdf.txt | **Medium** |
+| 12 | GOV.UK, hallmarking guidance notes (Nov 2022): https://assets.publishing.service.gov.uk/media/63a333b9d3bf7f37654767e0/hallmarking-guidance-notes.pdf · Sheffield Assay Office, UK hallmarks: https://www.assayoffice.co.uk/our-services/uk-hallmarks · Hallmarking Act 1973, Schedule 2: https://www.legislation.gov.uk/ukpga/1973/43/schedule/2 | **High** |
+| 13 | GOV.UK, "Deal in items made of or containing ivory": https://www.gov.uk/guidance/dealing-in-items-containing-ivory-or-made-of-ivory · Ivory Act 2018 explanatory notes: https://www.legislation.gov.uk/ukpga/2018/30/pdfs/ukpgaen_20180030_en.pdf | **High** |
+| 14 | Reused from file 01 (rare items and auctions): The Art Newspaper on buyer's premiums (17 Feb 2026), UK art market report (28 Oct 2026), Christie's–Dreweatts (25 Nov 2026), GOV.UK AML for art market participants, HMRC IMPS05200, Estimonia fees. URLs in file 01 sources 2–7, 15–16 | **High**, except Estimonia **Low** |
+| 15 | Guinness World Records, "Most expensive vase": https://www.guinnessworldrecords.com/world-records/498915-most-expensive-vase · The Independent on the 2013 resale: https://www.independent.co.uk/news/uk/home-news/the-ps50m-vase-fairytale-sale-that-went-sour-finally-goes-through-but-for-a-bit-less-8455882.html | **High** |
+| 16 | PM Antiques & Collectables (dealer blog), "How social media is influencing antique collecting in 2026" (20 Mar 2026): https://pm-antiques.co.uk/blogs/news/how-social-media-is-influencing-antique-collecting-in-2026 | **Low** (dealer marketing; its view counts are not used) |
+| 17 | BBC Radio 4, *The Bottom Line*, "Antiques" (1 Oct 2026), episode notes and chapters on Snipd: https://share.snipd.com/episode/53fed528-7525-475f-8dc6-2db80f4c1fdf | **Medium** (BBC programme; chapters are an app listing) |
+| 18 | r/CasualUK, "I've done a house clearance for a dead relative…" (Aug 2026): https://www.reddit.com/r/CasualUK/comments/1vln4eu/ive_done_a_house_clearance_for_a_dead_relative/ | **Low** (single anecdote; amounts not relied on) |
+| 19 | X post on an *Antiques Roadshow* appraisal story, 10 Nov 2026: https://x.com/i/status/2120224510431404441 | **Low** (storytelling account; US programme) |
+| 20 | Dorothy Hale (founder and lead buyer), "Why Brown Furniture Is Cheap and Which Pieces Are Not", 19 Nov 2026: https://antiquesandperiodcollectibles.com/brown-furniture-market | **Medium** (named practitioner; anecdote) |
+| 21 | The Observer, "Meet Instagram's Steptoe": https://observer.co.uk/news/national/article/meet-instagrams-steptoe | **Medium** (reputable outlet; a profile of one seller; article date not shown on the page) |
+| 22 | r/Antiques, "Sell or donate? (UK)" (Mar 2026): https://www.reddit.com/r/Antiques/comments/1ririmb/sell_or_donate_uk/ | **Low** |
 
-*Weak-source areas: the brown-furniture index stopped in 2016, and no newer public index exists. Dealer mark-ups and fair costs are estimates. Regional buyer's premiums vary by house (Low). Names of historic makers, dealers and districts are general knowledge. The Antiques Roadshow start date and ring-bidding law were not re-verified this session.*
+*Weak-source areas: the brown-furniture index stopped in 2016, and no newer public index exists. Dealer mark-ups, fair costs and the "what drives price" table are estimates or qualitative trade practice with no sourced percentages. Regional buyer's premiums vary by house (Low). Names of historic makers, dealers and districts, the authentication steps for furniture, the Chippendale pattern-book date and the 1697–1720 Britannia-standard dates are general knowledge. The Harewood Library Table sale rests on a dealers' blog and a university text (Medium). The Antiques Roadshow start date and ring-bidding law were not re-verified this session. The social items (Reddit, X, creator pages) are anecdotal and rated Low (Medium only for named practitioners or a company's own pages); none supplies a hard figure, and several threads were read only as a question or search extract. The newer social items (an Observer profile of an Instagram seller, a dealer's blog and a podcast listing) show mood, not market data.*

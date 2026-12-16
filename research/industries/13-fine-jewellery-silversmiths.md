@@ -1,6 +1,6 @@
 # 13 · Fine jewellery and silversmiths (incl. antique jewellery)
 
-*Reading time: about 12 minutes · Researched 10 Dec 2026 · UK focus with global context · [n] = Sources list; "estimate" = weak number; "(background)" = well-known context not re-sourced here.*
+*Reading time: about 21 minutes · Researched 10 Dec 2026 · UK focus with global context · [n] = Sources list; "estimate" = weak number; "(background)" = well-known context not re-sourced here.*
 
 ## Quick picture (5 lines)
 
@@ -126,6 +126,8 @@
 
 ## Key players & famous names (UK and global)
 
+
+
 **UK houses**
 - **Graff** — London diamond house; famous for the Lesedi La Rona and historic stones (background) [6].
 - **Boodles** — Liverpool family house since 1798 [7].
@@ -141,9 +143,15 @@
 
 **Historic names:** Paul de Lamerie, Hester Bateman, Paul Storr (silver); Carl Fabergé (Wartski's speciality) (background).
 
+**On social:**
+- **Craft institutions on LinkedIn.** The Goldsmiths' Centre promoted its "Apprentice to Masterpiece" exhibition of apprentices' work on LinkedIn (per search summaries), a reminder that the livery company and its training arm publicise craft skills as part of the trade's identity [33].
+
+
 ---
 
 ## Customers
+
+
 
 | Segment | What they buy | Notes |
 |---|---|---|
@@ -153,6 +161,10 @@
 | **Antique buyers** | Georgian–Deco pieces; "heirloom" look | Sustainability and individuality appeal (background) |
 | **Gifting & corporate** | Silver, trophies, presentation pieces | Sports, livery companies, regiments (background) |
 | **International & tourists** | London flagship buying | Hit by end of tax-free shopping in 2021 (see file 12) |
+
+**On social:**
+- **Bespoke buyers reward repairs and restoration.** Per search summaries, Trustpilot reviews for a Hatton Garden bespoke jeweller are strongly positive and praise bespoke engagement rings, repairs and restoration [31]. Trustpilot reviews are unverified, so this shows what buyers talk about, not how good any firm is.
+
 
 ---
 
@@ -179,6 +191,8 @@
 ---
 
 ## Insider language (glossary)
+
+
 
 | Term | Meaning |
 |---|---|
@@ -215,9 +229,15 @@
 | **Sightholder** | Buyer licensed to purchase rough directly from De Beers |
 | **Allied trades** | Setters, polishers, engravers that serve makers [2] |
 
+**On social:**
+- **CAD, handmade and "secrecy".** The Hatton Garden Podcast's episode with a CAD designer at Ino Creative lists topics such as "CAD designed vs handmade jewellery", "Secrecy and transparency in jewellery manufacture" and "How the advent of lab diamonds has effected the trade" — the vocabulary the trade uses about itself (episode notes only; not listened to) [32].
+
+
 ---
 
 ## Stories worth knowing
+
+
 
 1. **Where "hallmark" comes from.** From 1478 every London maker carried work to Goldsmiths' Hall to be tested and struck — the word now means any mark of quality [4].
 2. **Thirty-five million to eight.** UK hallmarked items fell from 34.8m in 2001 to about 8m in 2024: austerity, Brexit, gold prices, changing tastes and online fraud [1].
@@ -231,9 +251,18 @@
 9. **The Reader sentence.** The Hatton Garden gang's "guv'nor" received six years and three months in March 2016 — for a raid that took about £14m of property [17].
 10. **Anchor by chance.** Birmingham's mark is said to have been decided by a coin toss, after Matthew Boulton lobbied for a Birmingham office [16].
 
+**On social:**
+- **"Basically worthless now."** A poster on r/jewelry trying to sell a lab-grown engagement ring said two jewellery shops told them the same thing: "lab diamonds are basically worthless now, zero resale value" and offered "I could buy the gold from you otherwise you can try to sell on eBay" [23].
+- **"Resale was never guaranteed."** A self-described gemologist on X said lab-grown stones are "chemically the same diamond", are "taking over engagement rings" and that their own prices keep falling as production grows; natural stones, "especially smaller sizes, are taking the hit" [24]. Another X user, replying to a jewellery-maker's results, wrote: "The question nobody at the US mall asks yet is resale. Gold sells in India because the buyback counter exists. LGD still doesn't have that counter" [25].
+
+
 ---
 
 ## Trends now
+
+
+
+
 
 - **Lab-grown takes bridal volume**; natural houses lean into rarity, provenance and big stones [8][9].
 - **Gold price surge** raises ticket values and pushes 9ct and lighter designs [5].
@@ -242,6 +271,15 @@
 - **Online fraud and fake hallmarks** a rising enforcement priority [1].
 - **Skills:** Goldsmiths' Institute at Aston University and Craft T-levels to rebuild the pipeline [13].
 - **Traceability:** origin tracking for stones and recycled metal (background).
+
+**On social:**
+- **The "real" argument (TikTok).** Axios reported that lab-grown stones are "dividing jewelry lovers", with sceptics comparing them to "carrying a knockoff designer bag" and opened with "Congratulations on your engagement — but is that a 'real' diamond?" Axios noted lab-grown diamonds "are just as real as mined ones"; the heat is about disclosure, with critics pressing owners to say if their stones are lab-grown [26].
+- **"Buy for love, not as an investment."** On X a self-described gemologist ended with "Buy for love, not as an investment" [24]. A Reddit thread asking lab-diamond owners if they regret "having overspent" drew, per search summaries, replies where some regret the price paid as prices fell, while most say they still love the stone and would choose lab again [27].
+
+**On social:**
+- **Hallmark awareness gap.** The Goldsmiths' Company's LinkedIn post on a YouGov survey commissioned by the UK Assay Offices says it found "a significant awareness gap, particularly among younger consumers", but that support for hallmarking rose once people were told what it guarantees [28].
+- **"Show the bench".** A US jewellery-marketing agency tells custom jewellers that "Buyers want to see how the piece is made. If you don't show the bench, they assume you're a reseller" [29]; on TikTok, jewellers post "making of" engagement-ring videos under tags such as #ringtok and #bespokedesign [30].
+
 
 ---
 
@@ -258,6 +296,8 @@
 
 ## Problems & pain points
 
+
+
 1. **Falling volumes** and assay office finances [1].
 2. **Lab-grown price deflation** hitting stock values and bridal margins [8][9].
 3. **Gold price volatility** squeezing affordability [5].
@@ -268,6 +308,10 @@
 8. **Provenance and ethics** scrutiny (conflict, labour, mercury in mining) (background).
 9. **Stock financing:** high inventory value ties up cash (Boodles notes stock investment rising) [7].
 10. **Succession** in family firms [7].
+
+**On social:**
+- **Explainers that are also sales pitches.** YouTube is full of "lab-grown vs natural" explainers, and some come from sellers of lab-grown stones, such as Fire & Brilliance's "Lab-Grown Diamonds vs. Natural Diamonds: Similarities, Pros & Cons and Misconceptions", whose description links to its own lab-grown range [34]. Buyers have to separate education from selling.
+
 
 ---
 
@@ -297,5 +341,17 @@
 | 20 | Rapaport, "Bringing the hammer down on a strong auction year": https://rapaport.com/magazine-article/bringing-the-hammer-down-on-a-strong-auction-year/ · JNA, "Jewellery auctions sparkle in 2025": https://news.jewellerynet.com/en/jnanews/news/26905/012126-Jewellery-auctions-sparkle-in-2025 | **Medium** (trade press) |
 | 21 | Christie's press, "Magnificent Jewels achieves $87.7 million": https://press.christies.com/christies-magnificent-jewels-achieves-877-million-100-sold-highest-total-ever-for-a-various-owner-jewelry-auction-at-christies-in-the-americas/ | **High** (auction house release; self-reported) |
 | 22 | Bonhams, "Global Jewellery Department continues strong performance in 2025": https://www.bonhams.com/press_release/40890/ | **High** (self-reported) |
+| 23 | Reddit r/jewelry, "Advice on selling lab diamond", Sep 2025: https://www.reddit.com/r/jewelry/comments/1nbdbbw/advice_on_selling_lab_diamond/ | **Low** (anonymous forum) |
+| 24 | X post by a self-described gemologist on lab-grown vs natural, Nov 2026: https://x.com/DiggsandCo/status/2120553630000419072 | **Low** |
+| 25 | X post on lab-grown lacking a buyback market, Nov 2026: https://x.com/veermishra0803/status/2122162557993570748 | **Low** |
+| 26 | Axios, "Lab-grown diamonds divide jewelry lovers", Dec 2024: https://www.axios.com/2024/12/24/lab-grown-natural-diamond-ring-tiktok | **Medium** (news coverage of social debate) |
+| 27 | Reddit r/Diamonds, lab diamond owners and regret, Nov 2024: https://www.reddit.com/r/Diamonds/comments/1gxilyv/thinking_of_buying_a_diamond_but_debating_between/ | **Low** (anonymous forum) |
+| 28 | LinkedIn, The Goldsmiths' Company, post on a YouGov survey on hallmarking: https://www.linkedin.com/posts/the-goldsmiths-company_new-yougov-survey-finds-consumers-place-activity-7486069864281923584-ysR6 | **Medium** (livery company; survey commissioned by the UK Assay Offices) |
+| 29 | H&CO, "Macro-Video Secrets: Why 'The Making Of' Sells Better than the Finished Product Photo", Apr 2026: https://www.itshco.com/blog/macro-video-secrets-jewelry-process-content | **Low** (agency marketing blog) |
+| 30 | TikTok, "The Process… making of an Emerald Bezel… Engagement Ring" (jeweller account): https://www.tiktok.com/@cullenjewellery/video/7322274668369530119 | **Low** (business post; read via search snippet) |
+| 31 | Trustpilot, HattonGardenJeweller reviews: https://uk.trustpilot.com/review/hattongardenjeweller.com | **Low** (unverified reviews; search summary only) |
+| 32 | The Hatton Garden Podcast, episode with Norman Belgherbi-Martus of Ino Creative, Aug 2024: https://hattongardenpodcast.podbean.com/e/norman-belgherbi-martus/ | **Low** (named guest; episode notes only) |
+| 33 | LinkedIn, The Goldsmiths' Centre, "Apprentice to Masterpiece" exhibition post: https://www.linkedin.com/posts/the-goldsmiths%27-centre_dont-miss-our-apprentice-to-masterpiece-activity-7431623879502094336-PV6U | **Medium** (trade body post; search snippet only) |
+| 34 | YouTube, Fire & Brilliance, "Lab-Grown Diamonds vs. Natural Diamonds: Similarities, Pros & Cons and Misconceptions", Apr 2026: https://www.youtube.com/watch?v=cYKcQBi6duQ | **Low** (retailer video; description read, video not watched) |
 
-*Weak spots: retail mark-ups (no filed industry figure — estimate); antique jewellery market size (none found); exemption weights, HVD rules, Kimberley and Hatton Garden details are background.*
+*Weak spots: retail mark-ups (no filed industry figure — estimate); antique jewellery market size (none found on a second attempt; auction-house totals used as a proxy); Kimberley Process and HVD rules are background.*

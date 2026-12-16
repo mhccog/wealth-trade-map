@@ -1,6 +1,6 @@
 # 26 · Private security
 
-*Reading time: about 16 minutes · Researched 10 Dec 2026 · UK focus*
+*Reading time: about 19 minutes · Researched 10 Dec 2026 · UK focus*
 *(This file is industry knowledge — how the trade is organised, paid and regulated — not security advice.)*
 
 ---
@@ -127,6 +127,9 @@
 - **Allied Universal** reported about **$22.6bn** revenue in 2025 and roughly **715,000** employees (about 750,000 including subcontractors) [23].
 - **Control Risks** had **£172.6m** revenue in FY2025 [3]. The gap shows two businesses: **mass guarding** (very low margin, huge headcount) and **specialist advice** (high price, small headcount).
 
+- **On social:**
+  - **From the door to the principal.** A Frontline Security Podcast episode, "From Door Supervisor to Bodyguard for VIPs", has a working bodyguard describe moving from door work into international close protection, the biggest surprises of the job and what separates good protection officers from great ones [32].
+
 ---
 
 ## Customers
@@ -143,6 +146,9 @@
 **Why demand is rising** *(with evidence)*
 - **Wrench attacks**: 72 verified in 2025 (+75%); **kidnapping** was the top method (25); **France** had 19 — more than double the US; Europe was **40%** of cases; losses **$40.9m+** [5].
 - **London watch robberies**: 5,180 watches worth over £3,000 stolen (Jan 2022–Jul 2025), though numbers fell sharply in 2024 [6].
+
+- **On social:**
+  - **Family offices hiring protection.** A recruiter's X post advertised a family-office role for "discreet close protection for the principal and their family at home, in transit, at events and on trips, including driving in a secure rotation" [33].
 
 ---
 
@@ -197,6 +203,9 @@
 | **K&R response consultant** | Specialist hired through the insurer after a kidnap [4] |
 | **Duty of care** | Employer's obligation to protect travelling staff |
 
+- **On social:**
+  - **"Level 3", "Level 4", "Level 5".** A bodyguard trade body's LinkedIn article complains of "all guns blazing" courses "advertised on social media" and of a "Level 3" certificate not listed on the Ofqual register; the lesson for newcomers is to check a course's exact qualification status [30].
+
 ---
 
 ## Stories worth knowing
@@ -206,6 +215,9 @@
 - **The Lindbergh effect.** Lloyd's underwriters began offering kidnap cover after the 1932 Lindbergh baby kidnapping in the US [4].
 - **Crypto's physical turn.** In 2025 France became the epicentre of crypto kidnappings, with high-profile cases against executives and their families [5].
 - **Martyn's Law.** A mother's campaign after the Manchester Arena attack turned into a law putting the SIA in charge of venue preparedness [7].
+- **On social:**
+  - **"Wrench attacks" in crypto circles.** Threads on r/Bitcoin and r/CryptoCurrency discuss home invasion and kidnapping of holders; a recurring theme is not publicly discussing holdings and using decoy wallets or duress options [26].
+  - **The selfie that gave away a city.** A security firm's guide says "a simple search of #bodyguardlife on Instagram will reveal who is in what gym on what day", and describes tracking a subject to Paris because one of his protection team posted a selfie that gave away only the city [31].
 
 ---
 
@@ -217,6 +229,8 @@
 4. **Martyn's Law preparation** creating consultancy work [7].
 5. **Consolidation** of global security services [8].
 6. **Technology**: AI-enabled CCTV analytics, drones, smart access *(trend)*.
+- **On social:**
+  - **Would-be officers ask how to start.** A would-be UK close-protection officer on r/securityguards said training providers stress "the pay, the clientele, the exciting training package" and asked if a newcomer can succeed without a military or police background, or face "a life of job to job" [27].
 
 ---
 
@@ -238,6 +252,9 @@
 4. **Burnout and long hours** in CP and residential roles *(general)*.
 5. **Thin public data**: no official figures on CP market size; day rates come from blogs [11].
 6. **Evolving threats** faster than training [5].
+- **On social:**
+  - **Gig-like work.** Reddit replies describe UK close protection as network-driven and irregular: newcomers often need other security work between jobs, and reputation drives repeat work [27][28].
+  - **Marketing that blurs the qualification.** The Professional Bodyguard Association posted on LinkedIn about an advert using "Level 3, Level 4 and Level 5" course titles and a "community vote" badge, saying "Learners should not be left to guess the status of the award" [29].
 
 ---
 
@@ -258,9 +275,8 @@
 | 11 | National Careers Service, bodyguard profile: https://nationalcareers.service.gov.uk/job-profiles/bodyguard · Security & Safety Solutions, "How much does a bodyguard cost in the UK? 2026": https://securityandsafetysolutions.co.uk/news/how-much-does-a-bodyguard-cost-in-the-uk/ | **High** / **Low** |
 | 12 | Morgan & Mallet, *Household Staff Annual Report 2025/26*: https://www.householdstaff.agency/household-staff-annual-report/ | **Medium** |
 | 13 | BSIA, *People, Property, Places: Professionally Protected*: https://www.bsia.co.uk/fileserver/bsia-front/people%20property%20places/people%20property%20places%20professionally%20protected%20-%20final%20report.pdf | **Medium/High** (trade body) |
-| 15 | Security Industry Authority, *Annual Report and Accounts 2024–25* (HC 1151, with Jan 2026 correction slip): https://assets.publishing.service.gov.uk/media/69774e71276692606c0137fe/sia-annual-report-2024-25.pdf | **High** |
 | 14 | Coredinate, "UK security workforce: 460k holders, 16% fewer entrants": https://coredinate.de/en/blog/uk-security-workforce-shortage | **Low** (vendor blog) |
-| 16 | GOV.UK (SIA), "Understanding Martyn's Law and the SIA's role as regulator", 17 Jul 2026, and Home Office statutory guidance (s.27, 15 Apr 2026): https://www.gov.uk/government/publications/the-terrorism-protection-of-premises-act-2025/terrorism-protection-of-premises-act-2025-statutory-guidance | **High** |
+| 15 | Security Industry Authority, *Annual Report and Accounts 2024–25* (HC 1151, with Jan 2026 correction slip): https://assets.publishing.service.gov.uk/media/69774e71276692606c0137fe/sia-annual-report-2024-25.pdf | **High** |
 | 16 | GOV.UK (SIA), "Understanding Martyn's Law and the SIA's role as regulator", 17 Jul 2026, and Home Office statutory guidance (s.27, 15 Apr 2026): https://www.gov.uk/government/publications/the-terrorism-protection-of-premises-act-2025/terrorism-protection-of-premises-act-2025-statutory-guidance | **High** |
 | 17 | G4S, "Our history": https://www.g4s.com/who-we-are/our-history · Reuters timeline of G4S: https://www.reuters.com/article/business/timeline-battle-for-the-security-specialist-a-look-at-g4s-long-history-idUSKBN2AM15P/ | **High/Medium** |
 | 18 | The Telegraph obituary of Arish Turle (4 Mar 2020): https://www.telegraph.co.uk/obituaries/2020/03/04/arish-turle-sas-officer-won-mc-oman-helped-build-control-risks/ · Control Risks, "Fifty years of looking forward" | **Medium/High** |
@@ -271,5 +287,13 @@
 | 23 | Allied Universal 2025 ESG report: https://aus.com/sites/default/files/2026-06/4378241271_esg_report_2025_06.29.26_final.pdf | **Medium/High** |
 | 24 | GOV.UK, "Terrorism (Protection of Premises) Act 2025: Overarching Factsheet" (updated 24 Jul 2026): https://www.gov.uk/government/publications/terrorism-protection-of-premises-act-2025-factsheets/terrorism-protection-of-premises-act-2025-overarching-factsheet · ProtectUK FAQ: https://www.protectuk.police.uk/martyns-law/martyns-law-frequently-asked-questions | **High** |
 | 25 | GOV.UK, "SIA strategic plan: 2026 to 2029": https://www.gov.uk/government/publications/sia-strategic-plan-2026-to-2029/sia-strategic-plan-2026-to-2029 | **High** |
+| 26 | Reddit r/Bitcoin, "The Total Paranoia Home Invasion/Kidnapping Security Post": https://www.reddit.com/r/Bitcoin/comments/1jhcgib/the_total_paranoia_home_invasionkidnapping/ · r/CryptoCurrency, "'Wrench Attacks' Are Shocking and Violent": https://www.reddit.com/r/CryptoCurrency/comments/1l7ezxd/wrench_attacks_are_shocking_and_violent_its_only/ | **Low** |
+| 27 | Reddit r/securityguards, "[UK] How difficult is it to get work as a Close Protection Officer?": https://www.reddit.com/r/securityguards/comments/uchchp/uk_how_difficult_is_it_to_get_work_as_a_close/ | **Low** |
+| 28 | Reddit r/securityguards, "Close protection is it worth it? UK": https://www.reddit.com/r/securityguards/comments/u9q1nb/close_protection_is_it_worth_it_uk/ | **Low** |
+| 29 | LinkedIn post, Professional Bodyguard Association, "Concerns over clarity in close protection training advertisement": https://www.linkedin.com/posts/the-pba_i-am-writing-this-post-to-raise-concerns-activity-7469267391282163712-pnsz | **Medium** |
+| 30 | LinkedIn article, Craig Knowles (Professional Bodyguard Association), "Is this decade going to be the rise or a further decline of our profession?" (25 Jul 2021): https://www.linkedin.com/pulse/decade-going-rise-further-decline-our-profession-craig-knowles-cas | **Medium** |
+| 31 | Sloane Risk Group, "Digital Profiling for Close Protection Officers" (7 Feb 2023): https://sloaneriskgroup.com/digital-profiling-for-close-protection-officers/ | **Medium** |
+| 32 | Frontline Security Podcast (Get Licensed), S2 E16, "From Door Supervisor to Bodyguard for VIPs" (9 Apr 2025): https://rss.com/podcasts/get-licensed/1976282/ | **Low** |
+| 33 | X post by a protection recruiter (26 Nov 2026): https://x.com/preferrdrecruit/status/2125756448202276914 | **Low** |
 
-*Weak spots: market size (IBISWorld estimate); CP day rates (Low); SIA fee and course prices from providers; K&R policy features are typical, not from a specific wording. Deliberately excludes operational security tactics.*
+*Weak spots: market size (IBISWorld estimate); CP day rates (Low); course prices from providers (the SIA licence fee is official); K&R policy features are typical, not from a specific wording. Deliberately excludes operational security tactics.*

@@ -1,6 +1,6 @@
 # 20 · Yachts: brokers, boatbuilders, superyacht build and refit
 
-*Reading time: about 16 minutes · Researched 10 Dec 2026 · UK focus, set inside a global market*
+*Reading time: about 19 minutes · Researched 10 Dec 2026 · UK focus, set inside a global market*
 
 ---
 
@@ -206,6 +206,9 @@
 | **Explorer yacht** | Built for long-range and remote cruising |
 | **Shoulder season** | The months before and after peak Mediterranean summer |
 
+- **On social:**
+  - **"Drop-off day" watches.** A deck-department crew member who also posts on Instagram told a Captain's Chat podcast that, on guest drop-off day, "the wiser crew, the older crew" volunteer for the watch so they are fresh for the next day off; the captain said he sometimes stays at anchor so tired crew are not tempted into a big night [37].
+
 ---
 
 ## Stories worth knowing
@@ -215,6 +218,9 @@
 - **Princess's turnaround.** After a **£65m pre-tax loss** in 2023, Princess cut its workforce by around a quarter, faced a pay dispute (a **6.5% pay rise** after a strike vote in 2025), and returned to a **£9.4m** profit on lower revenue — "fewer boats, more profit per boat" [4][16].
 - **Fairline and Oyster** both went into administration (2015 and 2018) and were rescued. UK boatbuilding is famous, but fragile [9][13].
 - **The covid boom and comedown.** Orders hit **1,203** in 2023, then fell to **1,093** by the 2026 count — yet average size kept rising [2].
+- **On social:**
+  - **"Greenie" is the trade word for a newcomer.** A crew-training account on X says smaller yachts are where "they'll take a greenie and give you the chance to prove yourself" [31].
+  - **The sheet-steaming TikTok.** A stewardess's TikTok said guest beds are steamed every morning and, when asked if they look like that daily, answered "Yes, we make them perfect again every time the guests sleep or lay in them"; on days off she said crew get them, but "when guests [are] on we work their whole trip" [41].
 
 ---
 
@@ -227,6 +233,10 @@
 5. **Private equity owns UK builders** and is pushing margin over volume [4][14].
 6. **Off-market deals** are growing for the biggest yachts [29].
 7. **Sanctions and compliance** now part of every deal; KYC and beneficial-ownership checks are standard [15][28].
+- **On social:**
+  - **Crew-first design.** Posts about a tech billionaire's support yacht said guest cabins were removed so the crew could have a cinema, gym and games room, and that the redesign "was shaped by feedback from the crew" [32].
+  - **Career transparency platforms.** Dockwalk (on X) covered a new platform for crew career records, certifications and reviews [33].
+  - **The pressure to look the part.** ONBOARD Magazine argues social media now asks crew to "look good doing it, post about it, hashtag it" and run a side hustle, taking "a toll on crew morale, expectations, and mental health" [38].
 
 ---
 
@@ -251,6 +261,11 @@
 6. **Sanctions risk and reputational risk**; frozen assets and legal fights [15].
 7. **Regulatory complexity** across flags, VAT regimes and crew rules [19].
 8. **Data opacity:** no UK superyacht-only official statistics since British Marine's KPI series paused; Maritime UK's **£420m** figure is the best public anchor [3].
+- **On social:**
+  - **Department respect.** A stewardess on r/yachting wrote that "interior is treated like scum" on three boats; replies said "crew culture comes from the top down" and is "unfortunately the norm" [34].
+  - **"Cowboy boat".** A chef on r/yachting described bullying by deck crew and the captain on a first boat, and asked whether to leave — a common phrase for badly run boats [35].
+  - **Owners' frustrations.** An X user listed "endless crew replacements" and oversized yachts that "can not go into the nice ports", advising "take something small" [36].
+  - **Posting versus the contract.** A yacht-law note on TikTok says posting can breach a crew agreement's confidentiality clause even when the yacht is not named [39]. Separately, a purser trainer said "a lot of green crew have no idea what they're signing" when NDAs are put in front of them [40].
 
 ---
 
@@ -288,5 +303,16 @@
 | 28 | Marshall Islands Registry, eligibility: https://www.register-iri.com/maritime/vessel-registration/eligibility/ | **High** |
 | 29 | Business Insider, "The secret superyacht sales network", Aug 2026: https://www.businessinsider.com/superyacht-boom-off-market-deals-ai-wealth-2026-8 | **Medium** (snippet) |
 | 30 | "Yacht broker commissions, retrocessions, and conflicts of interest" (First Owner's Reference; snippet via search) | **Low** |
+| 31 | X, Superyacht Sunday School account, post on small yachts taking "a greenie" (20 Nov 2026): https://x.com/SuprYachtSchool/status/2123779060165660849 | **Low** |
+| 32 | X, post on the *Indratus* crew-first refit (6 Dec 2026): https://x.com/CultFinance_/status/2129513679561302233 | **Low** |
+| 33 | X, Dockwalk, post on the Yacht Workers Council crew-records platform (13 Nov 2026): https://x.com/Dockwalk/status/2121164167730045260 | **Low** |
+| 34 | Reddit r/yachting, "Lack of respect towards interior" (May 2025): https://www.reddit.com/r/yachting/comments/1kobcfi/lack_of_respect_towards_interior/ | **Low** |
+| 35 | Reddit r/yachting, "At what point do you know it's time to leave a boat?" (Jul 2024): https://www.reddit.com/r/yachting/comments/1ecsisi/at_what_point_do_you_know_its_time_to_leave_a_boat/ | **Low** |
+| 36 | X, reply listing owner frustrations with large yachts (9 Dec 2026): https://x.com/TheTruth_PAC/status/2130471922370580929 | **Low** |
+| 37 | Yachting Channel, Captain's Chat podcast, "Yacht Crew Life, Superyacht Deck Careers & Leading From The Deck" (21 May 2026): https://exa.ai/library/podcast/dl9nbxk34kq/episode/f0ln5z8hsbs | **Low** |
+| 38 | ONBOARD Magazine, "The Social Media Pressure Cooker for Superyacht Crew" (30 Jun 2025): https://www.obmagazine.media/the-social-media-pressure-cooker-for-superyacht-crew/ | **Medium** |
+| 39 | Conventus Law, "Crew Contracts And Superyacht Confidentiality In TikTok Times" (Apr 2023): https://conventuslaw.com/report/crew-contracts-and-superyacht-confidentiality-in-tiktok-times/ | **Medium** |
+| 40 | El Crew Co, "Are NDAs Silencing Superyacht Crew?" (6 Aug 2025): https://elcrewco.com/yachting_articles/2025/08/06/are-ndas-silencing-superyacht-crew | **Medium** |
+| 41 | Nine.com.au, "10 things we've learned about life on a superyacht from a crew member" (26 Jul 2022; reports a crew member's TikTok): https://www.nine.com.au/travel/life-on-a-superyacht-crew-member-secrets-tiktok-20220726-p5nc85.html | **Medium** |
 
 *Weak spots: charter commission % (broker guides only); UK superyacht turnover is a single 2023 estimate; "10% a year" running cost is a rule of thumb. Pendennis and the GT total are from trade-press snippets.*

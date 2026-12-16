@@ -1,6 +1,6 @@
 # 25 · Specialist insurance: classic cars, collections and high-value homes
 
-*Reading time: about 16 minutes · Researched 10 Dec 2026 · UK focus*
+*Reading time: about 19 minutes · Researched 10 Dec 2026 · UK focus*
 
 ---
 
@@ -153,6 +153,9 @@ Profit = **premiums – claims – expenses + investment income**. The **combine
 - **Art Loss Register** (stolen art database) [7]
 - **Specialist fine art shippers and storage** (bonded warehouses, Geneva/London freeports) *(general)*
 
+- **On social:**
+  - **Hiscox on the art-insurance podcast.** An Insurtech Insider episode put a Hiscox art and private-clients underwriter alongside a fine-art insurance executive to discuss "why art insurance is so different from the rest of the insurance world" [46].
+
 ---
 
 ## Customers
@@ -167,6 +170,9 @@ Profit = **premiums – claims – expenses + investment income**. The **combine
 | **Landlords and second-home owners** | Holiday homes, rentals | Unoccupancy, flood |
 
 **Demand drivers:** rising asset values, inflation in rebuild costs, theft trends and life events (a purchase, inheritance, a new collection) *(Medium)*.
+
+- **On social:**
+  - **The "unknowingly underinsured" client.** In a Business TV video interview, the head of private client insurance at a UK broker explains "why so many people are unknowingly underinsured", and where off-the-shelf policies fall short [42].
 
 ---
 
@@ -212,6 +218,9 @@ Profit = **premiums – claims – expenses + investment income**. The **combine
 | **K&R** | Kidnap and ransom |
 | **Appraisal** | An insurer's valuation visit |
 
+- **On social:**
+  - **"Agreed value" and "unicorns".** On a Rolex collectors' forum thread on how to insure watches, one poster wrote that "Agreed value policies are key—appraisals or recent sales comps for discontinued pieces. Don't let insurers lowball you with MSRP on unicorns" ("unicorns" being hard-to-get watches); another with a broker background advised a separate policy rather than a home-policy add-on and said "all you are buying is the contract, so know the contract" [41].
+
 ---
 
 ## Stories worth knowing
@@ -221,6 +230,9 @@ Profit = **premiums – claims – expenses + investment income**. The **combine
 - **Gold rush thefts.** Allianz settled about **2,800 gold and jewellery claims** from 2021 to 2025, averaging about **£8,000** each; Aviva saw high-value jewellery theft claims rise **43%** in 2023 [6].
 - **Hagerty's switch.** The world's biggest classic-car insurer put its own UK book into run-off and partnered with Aviva instead [8][9].
 - **The 50% problem.** Chubb finds at least half of homes underinsured on first visit — the claim is then cut by the "average" clause [3].
+- **On social:**
+  - **Investigation-heavy claims.** Reddit threads describe watch-theft claims sent to investigators, with requests for tax, bank and phone records [38].
+  - **A classic-car insurer leaves the market.** On PistonHeads a long-standing policyholder wrote that his insurer had emailed to say it would stop selling classic cover, and that "you only know how good an insurer is when you make a claim"; replies traded recommendations and complaints about admin fees and claims handling [45].
 
 ---
 
@@ -233,6 +245,9 @@ Profit = **premiums – claims – expenses + investment income**. The **combine
 5. **Classic car market cooling** (traditional British classics weaker; see industry file 17 and sector brief 04) — values on policies need review.
 6. **Smart-home risk tech**: leak detectors, monitored alarms *(trend; Medium)*.
 7. **Climate risk** in pricing of flood and subsidence *(trend)*.
+- **On social:**
+  - **Owners compare cover details.** Rolex owner forums discuss whether a policy covers theft "from the person" and pays market value [39].
+  - **Brokers use LinkedIn to push revaluation.** A UK private-clients insurance broker's LinkedIn post said "many valuations become rapidly outdated" as jewellery, art and rebuild costs move [43].
 
 ---
 
@@ -255,6 +270,10 @@ Profit = **premiums – claims – expenses + investment income**. The **combine
 5. **Unoccupied homes** in multi-home portfolios.
 6. **Claims friction** over wording and values.
 7. **Thin public data**: no official UK HNW market statistics; GlobalData's estimate is paywalled [1].
+8. **Shrinking capacity.** Market exits and consolidation (Aviva took over Axa XL's private-client book in March 2021 and Azur's HNW home book in August 2022; Nationwide and Covéa left some HNW lines in 2023) left brokers saying a panel of eight to ten insurers may include only one willing to quote on acceptable terms; insurers are "choosier" and turnaround times have lengthened [25].
+- **On social:**
+  - **Renewal refusals.** Owners of listed or unusual homes on Reddit report insurers declining to renew [40].
+  - **Listed-home owners on forums.** On a period-property forum a listed-home owner wrote that the insurer was paying out for a water escape "but have refused to cover us again this year"; a reader replied that this was not unusual, citing "premiums increasing by multiples, or having cover pulled entirely" [44].
 
 ---
 
@@ -277,11 +296,11 @@ Profit = **premiums – claims – expenses + investment income**. The **combine
 | 13 | Hiscox Ltd annual financial report 2025 (FCA NSM): https://data.fca.org.uk/artefacts/NSM/DirectUpload/NI-000140815/reports/5493007JXOLJ0QCY2D70-2025-12-31-T01.html · Hiscox 2025 preliminary results: https://www.hiscoxgroup.com/news/press-releases/2026/25-02-26 | **High** |
 | 14 | Hagerty Inc., 2025 Annual Report (SEC): https://www.sec.gov/Archives/edgar/data/1840776/000162828026028923/hagertyinc2025-annualrepora.pdf | **High** (snippet) |
 | 15 | Ecclesiastical (as 5) | **Medium** |
+| 16 | Insurer names from their UK sites (Zurich, AXA XL, Allianz) | **Low** (names only) |
 | 17 | FBHVC, National Historic Vehicle Survey 2025: https://fbhvc.co.uk/survey | **Medium/High** (federation survey of 19,900 responses plus DVLA data) |
 | 18 | Historic England, Heritage Counts 2026, designated assets: https://historicengland.org.uk/content/heritage-counts/pub/2026/designated-assets-protected-areas-built-environment/ | **High** |
 | 19 | BCIS House Rebuilding Cost Index: https://www.bcis.co.uk/insight/index-bcis-house-rebuilding-cost-index/ · LPOC, *A guide to insuring your listed property* (Jan 2026): https://www.lpoc.co.uk/wp-content/uploads/Insurance-guide-20.01.26-LR.pdf · Provenance Insurance Brokers: https://www.provenanceinsurance.co.uk/are-you-underinsured-rebuild-costs-for-high-value-and-listed-homes/ | **High** (index) / **Low/Medium** (broker guides) |
 | 20 | GOV.UK, "Insurance Premium Tax": https://www.gov.uk/tax-on-shopping/insurance-premium-tax | **High** |
-| 16 | Insurer names from their UK sites (Zurich, AXA XL, Allianz) | **Low** (names only) |
 | 21 | AIG UK, "Individuals and Families" (Azur and Aviva): https://www.aig.co.uk/home/risk-solutions/individuals-and-families | **High** |
 | 22 | Insurance Journal, "AIG, Stone Point finalize deal to start MGA", 27 Apr 2023: https://www.insurancejournal.com/news/national/2023/04/27/718160.htm | **High** |
 | 23 | Flood Re, Transition Plan: https://www.floodre.co.uk/ara-2024/transition/ and GOV.UK: https://www.gov.uk/government/organisations/flood-re | **High** |
@@ -299,5 +318,14 @@ Profit = **premiums – claims – expenses + investment income**. The **combine
 | 35 | Insurance Act 2015, Part 2: https://www.legislation.gov.uk/ukpga/2015/4/part/2 · CMS summary: https://cms.law/en/gbr/publication/insurance-legislation-zone/insurance-act-2015/fair-presentation | **High / Medium** |
 | 36 | FCA, "Implementing the Consumer Duty in general insurance and pure protection": https://www.fca.org.uk/publication/correspondence/consumer-duty-letter-general-insurance-pure-protection-firms.pdf · FG22/5 | **High** |
 | 37 | FCA Handbook, ICOBS 6B.2 "Setting renewal prices": https://static-dr.dev.handbook.fca.org.uk/handbook/icobs6b/icobs6bs2/ | **High** |
+| 38 | Reddit r/rolex, "Hodinkee/chubb horrible!!!!!": https://www.reddit.com/r/rolex/comments/1ncn61a/hodinkeechubb_horrible/ · r/Insurance, "Claim Immediately Sent to Investigators": https://www.reddit.com/r/Insurance/comments/1fayne5/claim_immediately_sent_to_investigatorswhat/ | **Low** |
+| 39 | Rolex Forums, "Rolex & home insurance UK: Hiscox": https://www.rolexforums.com/showthread.php?t=836615 | **Low** |
+| 40 | Reddit r/UKPersonalFinance, "Insurer declined to renew...does this matter?": https://www.reddit.com/r/UKPersonalFinance/comments/1gge5ow/insurer_declined_to_renewdoes_this_matter/ · r/Edinburgh, "Home Insurance for Grade A Listed Buildings": https://www.reddit.com/r/Edinburgh/comments/1h85f2c/home_insurance_for_grade_a_listed_buildings/ | **Low** |
+| 41 | Rolex Forums, "Are you insuring to replacement cost?" (14 May 2025): https://www.rolexforums.com/showthread.php?t=983378 | **Low** |
+| 42 | Business TV, "Is it Time to Consider Private Client Insurance?" (6 Nov 2026; video interview with The Bartlett Group): https://www.businesstv.tv/is-it-time-to-consider-private-client-insurance/ | **Medium** |
+| 43 | LinkedIn post by Kerry London, "Private Clients Insurance: Avoid Underinsurance Risks with Regular Valuations": https://www.linkedin.com/posts/kerry-london-ltd_privateclientsinsurance-insuranceadvice-activity-7417558700472557568-k-nx | **Low** |
+| 44 | Period Property UK Forums, "Insurance brokers" (6 Oct 2024): https://www.periodproperty.co.uk/forum/threads/insurance-brokers.19167/ | **Low** |
+| 45 | PistonHeads, "Classic Car Insurance" (23 Jun 2022): https://www.pistonheads.com/gassing/topic.asp?f=140&h=0&t=1991973 | **Low** |
+| 46 | 11:FS, Insurtech Insider Episode 25, "Art Insurance" (3 Oct 2018): https://www.11fs.com/podcasts/insurtech-insider-episode-25-art-insurance | **Medium** |
 
-*Weak spots: GlobalData HNW market size (paywalled; quoted second-hand); broker commission levels not public; *
+*Weak spots: GlobalData HNW market size (paywalled; quoted second-hand); broker commission levels not public; fine-art market share is from a vendor report (Low); Insurance Times capacity comments are broker opinion.*

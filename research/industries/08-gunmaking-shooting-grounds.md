@@ -1,6 +1,6 @@
 # 08 · Gunmaking and shooting grounds
 
-*Reading time: about 14 minutes · Researched 10 Dec 2026 · UK focus · Covers "best" gunmakers, the shooting economy and shooting schools*
+*Reading time: about 14 minutes (~3,440 words incl. sources) · Researched, expanded and social-checked 10 Dec 2026 · UK focus · Covers "best" gunmakers, the shooting economy and shooting schools*
 
 ## Quick picture (5 lines)
 
@@ -26,6 +26,11 @@
 - **20th century:** wars, the end of empire and cheaper Belgian, Spanish and Italian guns shrink the trade; Purdey buys **James Woodward & Sons in 1949** [14].
 - **1990s–2021, luxury groups:** **Richemont** owns Purdey; Holland & Holland was owned by **Chanel** until **Beretta Holding** bought it in **February 2021** [3][15].
 - **2015:** Prince Philip opens Purdey's Hammersmith factory; in **2025** the Duke and Duchess of Edinburgh reopen Purdey's **Royal Berkshire** shooting grounds [16].
+
+### Proof, makers and law
+- **Proof:** the **London Proof House** dates from **1637** (the Gunmakers' Company's charter year) and Birmingham's from **1813**. Under the **Gun Barrel Proof Act 1868**, a small arm may not be sold, exchanged, exported, pawned or kept for sale unless every barrel has been proved and marked at a recognised proof house [27].
+- **The great makers:** **John Rigby (1775)**, **Boss & Co (1812, famed for Robertson's elegant 1909 over-and-under)**, **Westley Richards (1812, Birmingham)**, **James Purdey (1814)**, **Holland & Holland (1835)** [28]. Purdey acquired **James Woodward in 1948** and kept the Woodward over-and-under as its house model [28].
+- **Laws after tragedies:** the **Firearms (Amendment) Act 1988** followed the **1987 Hungerford** shootings and prohibited certain self-loading and pump-action rifles; after **Dunblane (1996)** the **1997 Act** banned handguns above .22 calibre and a second 1997 Act extended the ban to .22 handguns [29].
 
 ---
 
@@ -66,6 +71,11 @@
 - **Deer stalking:** seasons vary by species and sex.
 - A **driven day** involves a **shoot captain**, **gamekeeper(s)**, **beaters** who flush birds, **pickers-up** with dogs, and **Guns** (paying shooters) standing at **pegs**.
 
+### The shoot-day calendar (England and Wales, 2026)
+- **Red grouse:** season opened on the Glorious Twelfth, **12 August 2026**, and runs to **10 December**; **pheasant** is **1 October–1 February**; **partridge** is **1 September–1 February** [30].
+- **Driven grouse** supports about **1,500 FTE jobs** and about **£1m a week** of moorland spending; North Pennines moors planned **318 driven days** in 2026, with about **£1.06m** in direct shoot-day wages [30].
+- **Learning to shoot:** shooting schools such as the **West London Shooting School** (founded **1901**) offer grouse tuition and a simulated driven-grouse range [30].
+
 ---
 
 ## How it makes money (margins, fees, real figures with sources)
@@ -100,6 +110,9 @@
 
 **Worked example** *(our calculation from [6])*: a 250-bird driven pheasant day at **£51.60 + VAT** costs about **£15,480** including VAT, typically split among **8 Guns** (about **£1,935 each**), before tips, cartridges and travel.
 
+- **Consumables:** UK shotgun cartridges cost about **£73–£90 per 250** in 2025, with further **2–10%** increases expected from April 2026 *(retailer blog; Medium/Low)* [32]. For a keen shot using several hundred cartridges a week during the season, ammunition is a significant recurring cost.
+- **Trade exposure:** the Gun Trade Association has warned that tariffs and trade uncertainty affect UK exporters of guns and accessories [32].
+
 ---
 
 ## Key players & famous names (UK and global)
@@ -116,6 +129,12 @@
 | **Proof Houses** | London (1637 charter), Birmingham (1813) | Statutory testing [11] |
 | **BASC, Countryside Alliance, GWCT, Moorland Association, National Gamekeepers' Organisation, GTA** | | Bodies [5] |
 
+### Ownership and scale
+- **Holland & Holland** was acquired 100% by **Beretta** on **1 February 2021** [32]. **Purdey** is owned by **Richemont**, which acquired it through Vendôme in **1994** [32].
+- The Gun Trade Association has described the UK gun trade as worth **over £3bn a year** and supporting about **70,000 jobs** *(trade-association estimate; Medium)* [32].
+
+- **On social (Instagram):** the great houses now sell lifestyle as much as guns. James Purdey & Sons' bio promises "celebrating British craftsmanship & the great outdoors" and Holland & Holland 1835's reads "Authentic British craftsmanship, lifestyle & excellence" [38].
+
 ---
 
 ## Customers
@@ -127,6 +146,15 @@
 - **Competitive clay shooters** (Olympic trap and skeet, sporting clays; Olympic athletes have a lead-shot derogation) [9].
 - **Collectors** of vintage British guns (also sold at auction).
 - **Young and new shooters** through grounds and simulated game.
+
+### Who shoots (Value of Shooting 2024)
+- The research, by **Cognisense** and commissioned by **24 organisations**, collected **12,084 questionnaires** in the second half of 2022 (93% from participants, 6% from providers, 1% from traders) [31].
+- It estimates **620,000 people** actively involved, **293,000** in game shooting, **£3.3bn** GVA, **£9.3bn** wider economic activity, **67,000 FTE jobs**, **£4.4bn** annual UK supply-chain spending, **£500m** of conservation work (**14m workdays**, 26,000 FTE) and habitat management on **7.6m hectares** [31].
+- About **650,000** people hold a shotgun or firearm certificate (about 1% of the population) according to the Home Office, Police Scotland and PSNI [31].
+
+- **On social (YouTube):** gun fit is a way in for newcomers. A January 2026 creator video opens "I have never had a professional gun fit" and goes to a fitter at Barbury Shooting Ground to be measured (per search summary) [37].
+
+- **On social (Facebook groups):** shooting days and syndicate places are traded in public groups. One group is "dedicated to protecting the future of game shooting in the United Kingdom through honest conversation and evidence", while another exists "to advertise affordable Walked up, driven Game days & syndicate places available around the UK" [40].
 
 ---
 
@@ -142,6 +170,10 @@
 | **Game and wildlife law** | Seasons, General Licences for pest control, bird flu rules on releases |
 | **Countryside Alliance / BASC codes** | Code of good shooting practice |
 | **Export controls** | Licences for firearms exports |
+
+- **Certificates:** shotgun and firearm certificates last **five years** and are renewed by the local chief officer of police; police must follow the Home Office statutory guidance (in effect from **1 August 2025**) [29].
+- **Proof marks:** the 2006 Rules of Proof require definitive proof; nitro proof is marked **NP** (London) or **BNP** (Birmingham) [27].
+- **Legislation:** Firearms Act 1968 as amended (1988, 1997) [29].
 
 ---
 
@@ -167,6 +199,16 @@
 | **Simulated game** | Clay "birds" thrown to mimic driven game [18] |
 | **Muirburn** | Controlled heather burning [10] |
 | **The Glorious Twelfth** | 12 August, start of grouse season |
+| **Proof house / proof marks** | Bodies that test barrels; marks show a gun is legally proved (NP London, BNP Birmingham) [27] |
+| **Gun Barrel Proof Act 1868** | Law making proof compulsory before sale [27] |
+| **Glorious Twelfth** | 12 August, start of the red-grouse season [30] |
+| **Driven day** | A day when beaters drive birds over standing guns [30] |
+| **Certificate (SGC/FAC)** | Shotgun or Firearm Certificate, valid five years [29] |
+| **Woodward** | Over-and-under design Purdey took over in 1948 [28] |
+| **Simulated grouse** | A practice range replicating driven grouse [30] |
+| **Cartridge (250)** | Standard buying unit for shotgun cartridges (about £73–£90 in 2025) [32] |
+| **Richemont/Vendôme** | The luxury group that acquired Purdey in 1994 [32] |
+| **Beretta** | Italian gunmaker group that bought Holland & Holland in 2021 [32] |
 
 ---
 
@@ -179,6 +221,14 @@
 5. **US tech money.** American buyers boosted the London gunmakers' sales in 2024 [19].
 6. **Lead's end.** After years of debate, the UK set 2029 as the end date for lead shot [9].
 
+- **On social:** reputation fights run online: posts equate UK game shooting with "trophy hunting", while replies stress it is mostly reared birds on managed estates; shoot owners now face both licensing and public-opinion risk [26].
+
+- **A proof house from 1637.** London's proof house still tests barrels; compulsory proof was extended by the Gun Barrel Proof Act 1868 [27].
+- **Hungerford to Dunblane.** Two shootings (1987 and 1996) produced the 1988 and 1997 Acts that shaped what British gun owners may hold [29].
+- **Robertson's 1909 over-and-under at Boss.** A quiet design change became a defining look for the best English guns [28].
+
+- **On social (TikTok and Facebook):** keepers and beaters tell the shoot day from the inside. A TikTok clip shows a gamekeeper on a pheasant shoot taking a call: "When are you home?"; others are titled "Pheasant Shoot Day with a Grumpy Gamekeeper"; and Fieldsports Channel's post on a beaters' day calls it "the big day for all the people who have put hard work into the #pheasant season" (per search summaries) [36][39].
+
 ---
 
 ## Trends now
@@ -190,6 +240,10 @@
 - **Scottish licensing** of grouse moors [10].
 - **US and international demand** for best guns [19].
 - **Ownership by global groups** (Richemont, Beretta) [3].
+
+- **On social:** shooting media on YouTube and X lead with regulatory risk to shoot days, such as new bird-flu rules and Natural England's General Licences, and with lobbying for the conservation case for game shooting [25].
+
+- **On social (Pigeon Watch):** an October 2026 "Gun prices ??" thread reads like a turn in the second-hand English gun market. One poster says sellers are "asking far above what the things are selling for" and "it isn't a rising market anymore"; a long-time owner of English side-by-sides says his "current gun would likely lose me money in today's market", wryly adding he will not mind because he "will be dead when it is for sale" (per search summaries) [33].
 
 ## The future (5–10 yrs)
 
@@ -209,6 +263,10 @@
 6. **Rising costs** squeezing shoots' margins [6].
 7. **Export paperwork** and tariffs on guns.
 8. **Ageing customer base**.
+
+- **On social:** Pigeon Watch members describe standard second-hand English guns as slow sellers and "investing in shotguns" as doubtful; only exceptional pieces hold value, so price lists for new guns should not be read as resale values [24].
+
+- **On social (Instagram and X):** licensing is the live worry. Sporting Gun's Oct 2026 post warns that "the shooting you have booked for next season would be illegal unless a regulator said otherwise", BASC said the response to Defra's call for evidence on gamebird release and shooting "has been tremendous", and Fieldsports Channel posted that a "game shooting licensing decision [is] expected in spring" [34][35].
 
 ---
 
@@ -239,5 +297,22 @@
 | 21 | Hansard written answer, "Partridges and pheasants: gun sports", 14 Jan 2026: https://www.theyworkforyou.com/wrans/?id=2026-01-06.103633.h | **High** |
 | 22 | GOV.UK, "Firearm and shotgun certificates, April 2025 to March 2026": https://www.gov.uk/government/statistics/firearm-and-shotgun-certificates-april-2025-to-march-2026/firearm-and-shotgun-certificates-april-2025-to-march-2026 | **High** |
 | 23 | The Gentleman's Journal, "The Holy Trinity of British gunmakers": https://www.thegentlemansjournal.com/article/holy-trinity-british-gunmakers/ | **Low/Medium** |
+| 24 | Social (Pigeon Watch forum), "Gun prices ??": https://pigeonwatch.co.uk/topic/468596-gun-prices/ · "Investing in shotguns... is it viable", page 2: https://pigeonwatch.co.uk/topic/462798-investing-in-shotguns-is-it-viable/page/2/ | **Low** (anonymous enthusiast forum; sentiment only) |
+| 25 | Social (YouTube/X), Fieldsports News on bird flu rules and General Licences (Nov 2026): https://www.youtube.com/watch?v=hK3OmY2YWlo · https://x.com/i/status/2123161322187882754 | **Low/Medium** (campaigning media channel; interest-group view) |
+| 26 | Social (X), post comparing UK game shooting with "trophy hunting" and a reply disputing it (Nov 2026): https://x.com/i/status/2120827381627654209 | **Low** (single posts; shows the reputation debate, not facts) |
+| 27 | Birmingham Proof House, legislation: https://www.gunproof.com/legislation · Gun Barrel Proof Act 1868: https://www.legislation.gov.uk/ukla/Vict/31-32/113 · Gunmakers' Company, London Proof House: https://www.gunmakers.org/the-proof-house | **High** (statute; proof houses) |
+| 28 | Boss & Co history: https://bossguns.com/history/ · Purdey since 1814: https://purdey.com/pages/purdey-since-1814 · Holland & Holland, "London since 1835": https://www.hollandandholland.com/heritage/london-since-1835 · Shooting Sportsman, "Revisiting the London gun tour": https://shootingsportsman.com/revisiting-the-london-gun-tour/ | **Medium** (makers' own histories and a magazine) |
+| 29 | GOV.UK, Firearms licensing statutory guidance for chief officers of police: https://www.gov.uk/government/publications/statutory-guidance-for-police-on-firearms-licensing/firearms-licensing-statutory-guidance-for-chief-officers-of-police-accessible · Firearms Act 1968: https://www.legislation.gov.uk/ukpga/1968/27 · House of Commons Library, "Prohibiting Handguns" (1997): https://researchbriefings.files.parliament.uk/documents/RP97-77/RP97-77.pdf | **High** (official) |
+| 30 | BASC, "What can I shoot?": https://basc.org.uk/game-shooting/what-can-you-shoot/ · Moorland Association, grouse: https://www.moorlandassociation.org/grouse · North Pennines Moorland Group, 11 Aug 2026: https://npmg.org.uk/2026/08/11/the-glorious-12th-north-pennines-grouse-season-gets-underway-with-renewed-optimism/ | **Medium/High** (trade bodies, interest groups) |
+| 31 | Value of Shooting 2024 (Cognisense), main findings read via search extract (direct fetch failed): https://valueofshooting.co.uk/wp-content/uploads/2024/05/The-Value-of-Shooting-2024-.pdf · Countryside Alliance briefing (Aug 2024): https://www.countryside-alliance.org/hubfs/Website%20Documents/Briefing%20Notes%20(PDF)/COUNTRYSIDE%20ALLIANCE%20BRIEFING%20NOTE%20-%20GAME%20SHOOTING%20-%20August%202024%20Final%20V4.pdf | **Medium** (industry-commissioned, survey of 12,084 returns) |
+| 32 | RightGun, "The rising cost of shooting in 2026": https://www.rightgun.uk/blog/rising-cost-of-shooting · ShootingUK, "Beretta takes over Holland & Holland": https://www.shootinguk.co.uk/news/beretta-takes-over-holland-holland/ · Encyclopedia.com, "James Purdey & Sons Limited": https://www.encyclopedia.com/books/politics-and-business-magazines/james-purdey-sons-limited · Gun Trade Association, tariffs and the UK gun industry: https://www.gtaltd.co.uk/trade-uncertainty-how-tariffs-are-affecting-the-uk-gun-industry/ | **Medium** (retailer blog, trade press, company encyclopaedia, trade association) |
+| 33 | Social (Pigeon Watch forum), "Gun prices ??", General Shooting Matters, Oct 2026: https://pigeonwatch.co.uk/topic/468596-gun-prices/ (read via search summaries; the site blocked a direct fetch with a 403) | **Low** (anonymous forum posts by experienced owners; sentiment only) |
+| 34 | Social (Instagram), Sporting Gun magazine, 26 Oct 2026 (per search summary): https://www.instagram.com/p/De9IZCYGzzm/ | **Medium** (reputable trade magazine's account; caption only) |
+| 35 | Social (X), BASC, 2 Nov 2026: https://x.com/i/status/2117269995411435868 · Fieldsports Channel, 26 Nov 2026: https://x.com/i/status/2125839470813417698 | **Medium** (an advocacy body and a specialist channel; campaigning voices, headline posts only) |
+| 36 | Social (TikTok), gamekeeper clips: https://www.tiktok.com/@jameschilterngame/video/7664363170970094870 · https://www.tiktok.com/@grumpygamekeeperdaughter/video/7700307202317290774 (descriptions via search summaries, which appear auto-generated) | **Low** (anonymous creators; descriptions only) |
+| 37 | Social (YouTube), "THIS BLEW MY MIND!! EVERYTHING YOU NEED TO KNOW ABOUT GUN FIT", 27 Jan 2026 (description via search summary): https://www.youtube.com/watch?v=tN0w1E3ruO8 | **Low** (individual creator; description only) |
+| 38 | Social (Instagram), James Purdey & Sons: https://www.instagram.com/jamespurdeyandsons/ · Holland & Holland 1835: https://www.instagram.com/hollandandholland1835/ (profile bios via search summaries) | **Medium** (the makers' own accounts; marketing voice) |
+| 39 | Social (Facebook), Fieldsports Channel, beaters' day video: https://www.facebook.com/fieldsportschannel/videos/dan_thor_shootings-beaters-day-the-big-day-for-all-the-people-who-have-put-hard-/945034790205604/ (caption via search summary) | **Medium** (specialist channel's own post) |
+| 40 | Social (Facebook groups), "UK Game Shooting": https://www.facebook.com/groups/764399136952497/ · a group advertising walked-up and driven days and syndicate places: https://www.facebook.com/groups/303340690262937/ (group descriptions via search summaries) | **Low** (public group descriptions; unverified membership) |
 
-*Weak spots: gunmakers' profits (not found), the Telegraph US-sales figures (snippet, attribution between Purdey and H&H should be checked against filings), hours per gun (estimate), the Value of Shooting figures (industry-commissioned), historic technical dates such as Anson & Deeley 1875 and Beesley 1880 (general gun history), and Rigby's 1775 founding (general knowledge).*
+*Weak spots: gunmakers' profits (not found), the Telegraph US-sales figures (snippet, attribution between Purdey and H&H should be checked against filings), hours per gun (estimate), the Value of Shooting figures (industry-commissioned by 24 bodies; main findings and method read from a search extract of the original PDF because direct fetch failed again; still a survey), historic technical dates such as Anson & Deeley 1875 and Beesley 1880 (general gun history), and Rigby's 1775 founding (general knowledge).*
