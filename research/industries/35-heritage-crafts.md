@@ -1,8 +1,10 @@
 # 35 · Heritage crafts: hatters, umbrellas, cutlery, pottery, bell foundries and craft galleries
 
-*Reading time: about 18 minutes · Researched 10 Dec 2026 · UK focus*
+*Reading time: about 16 minutes · Researched 10 Dec 2026 · UK focus*
 
 ## Quick picture (5 lines)
+
+**The point:** Heritage crafts are a patchwork of small, old, skilled trades, many of them single family firms.
 
 1. A patchwork of **small, old, skill-intensive trades**. Many are single family firms that are world-famous in their niche: **Lock & Co (hats, 1676)**, **James Smith & Sons (umbrellas, 1830)**, **Sheffield cutlers**, **Stoke-on-Trent potters**, and **Taylor's bell foundry (Loughborough)** [1][2][3][4].
 2. They sell **heritage + hand skill + provenance** to HNW buyers, tourists, institutions (churches and cathedrals) and luxury brands. Many hold **Royal Warrants**, of which there are **800+** [5].
@@ -13,6 +15,8 @@
 ---
 
 ## Origins & history
+
+**The point:** Many crafts grew from City guilds that trained apprentices and set standards.
 
 **Guilds and the City**
 - London's **livery companies** (Cutlers, Feltmakers, Turners, Founders and others) regulated crafts from the Middle Ages, controlling apprenticeships and quality. Many still fund craft training today *(general history)*.
@@ -44,7 +48,7 @@
 - The **Crafts Council** (from 1971) professionalised studio craft. **Heritage Crafts** (founded **2009**) began the **Red List** of endangered crafts [6][13].
 
 **Two bell foundries, two endings**
-- **Whitechapel.** Bell-founding around Aldgate and Whitechapel can be traced back to at least 1360, and the Whitechapel company dates itself from 1570. It moved into its Whitechapel Road premises in 1739 and was family-owned throughout; the Hughes family's line began when Alan Hughes's grandfather bought it in 1904. It cast the Liberty Bell (1752, which cracked on its first ring) and Big Ben (cast 1858, 13½ tons, which also cracked and was retuned). It closed on 12 June 2017, after the last bell was cast on 22 March 2017 and given to the Museum of London. A US investor bought the site for a hotel plan, which the government called in for a public inquiry in January 2020 [14].
+- **Whitechapel.** Bell-founding around Aldgate and Whitechapel can be traced back to at least 1360, and the Whitechapel company dates itself from 1570. It moved into its Whitechapel Road premises in 1739 and was family-owned throughout. The Hughes family's line began when Alan Hughes's grandfather bought it in 1904. It cast the Liberty Bell (1752, which cracked on its first ring) and Big Ben (cast 1858, 13½ tons, which also cracked and was retuned). It closed on 12 June 2017, after the last bell was cast on 22 March 2017 and given to the Museum of London. A US investor bought the site for a hotel plan, which the government called in for a public inquiry in January 2020 [14].
 - **Taylor's.** The firm describes a line of founders from the 14th century, with the Taylor family arriving in 1784, a foundry in Loughborough from 1839 and the present Freehold Street site (Grade II* listed) from 1859. In 1881 it cast Great Paul for St Paul's, at 17 tonnes the largest bell cast in Britain. It went into administration on 18 September 2009 and reopened on 19 October under a consortium of ringers and industry investors. In 2016 the directors set up the Loughborough Bellfoundry Trust and transferred the buildings, equipment, intellectual property and museum into it, to protect them. The building was listed as "at risk", and Historic England made emergency grants [15].
 - The pattern is worth noting: the survivor is the one that put its **assets in a charitable trust** and kept a museum and visitor income, while the foundry business still had to be rescued once *(our reading)* [15].
 
@@ -54,6 +58,8 @@
 ---
 
 ## How it works (value chain, day-to-day, who does what)
+
+**The point:** Each craft has its own process, often using tools and methods from centuries ago.
 
 ### Typical business models
 
@@ -86,6 +92,8 @@ Clay → forming (throwing, jiggering, slip-casting) → biscuit firing (kiln) �
 ---
 
 ## How it makes money (margins, fees, real figures with sources)
+
+**The point:** Heritage brands survive on small numbers, high skill and loyal customers.
 
 | Revenue line | How it works | Figures |
 |---|---|---|
@@ -131,6 +139,8 @@ Clay → forming (throwing, jiggering, slip-casting) → biscuit firing (kiln) �
 
 ## Key players & famous names (UK and global)
 
+**The point:** Famous hatters, umbrella makers and cutlers keep these trades alive.
+
 **Hatters**
 - **Lock & Co** (St James's, 1676) [1].
 - **Christys' London** (founded 1773, *general knowledge*).
@@ -169,6 +179,8 @@ Clay → forming (throwing, jiggering, slip-casting) → biscuit firing (kiln) �
 
 ## Customers
 
+**The point:** Buyers want craft, heritage and objects that last, and many find makers online.
+
 | Segment | Buys |
 |---|---|
 | **HNW and heritage-minded men and women** | Hats for Ascot, umbrellas and canes, cutlery sets, tableware. Royal Warrant brands as signals of quality [5] |
@@ -187,6 +199,8 @@ Clay → forming (throwing, jiggering, slip-casting) → biscuit firing (kiln) �
 
 ## Rules, regulation & bodies
 
+**The point:** Royal Warrants and craft bodies give recognition and help set standards.
+
 - **Royal Warrants:** granted by the King, Queen and Prince of Wales to firms supplying the household (a minimum supply period applies; general knowledge). There are **800+ holders**. **386 new warrants** were granted in December 2024 after **152** in May [5].
 - **Hallmarking:** silver cutlery and silver-collared umbrellas must be hallmarked (see file 32).
 - **"Made in Sheffield":** a protected mark for cutlery whose making happens in Sheffield, policed by the Cutlers' Company *(general knowledge, not re-verified)*.
@@ -199,6 +213,8 @@ Clay → forming (throwing, jiggering, slip-casting) → biscuit firing (kiln) �
 ---
 
 ## Insider language (glossary)
+
+**The point:** These words come straight from the workshops.
 
 | Term | Meaning |
 |---|---|
@@ -226,9 +242,24 @@ Clay → forming (throwing, jiggering, slip-casting) → biscuit firing (kiln) �
 - **On social:**
   - Craft videos teach the vocabulary. In the Lock & Co. film a hatter fits a customer with a "conformateur" (the head-shape device) and a "formillion" (the adjustable sizing tool), and hats are shaped on a wooden "block" [22].
 
+### Words to own
+
+- **Red List:** the list of UK crafts at risk of dying out. *Say it:* "Is that craft on the Red List?"
+- **Conformateur:** an old device that maps the shape of your head for a hat. *Say it:* "Do you still use a conformateur?"
+- **Block / blocking:** shaping a hat over a wooden form. *Say it:* "Is it blocked by hand?"
+- **Little Mester:** a self-employed Sheffield cutlery craftsman. *Say it:* "Are there still Little Mesters working in Sheffield?"
+
+### Say it better
+
+- **Quick version:** how can i help save crafts
+- **Clearer version:** What's the most useful thing someone can do for an endangered craft: buy from makers, fund training, or spread the word?
+- **Why:** Clean contrast. Offering options gets a specific, practical answer.
+
 ---
 
 ## Stories worth knowing
+
+**The point:** The stories show how practical needs created iconic objects like the bowler hat.
 
 1. **The bowler hat (1849).** A customer ordered a hard, low-crowned hat to protect gamekeepers from branches. Lock & Co designed the "Coke", which the world calls the bowler [11].
 2. **The bells fall silent at Whitechapel (2017).** The foundry that cast Big Ben closed after centuries. A developer won approval for a boutique hotel in **2021**, despite the Factum Foundation's plan to keep casting bells there [10].
@@ -250,6 +281,8 @@ Clay → forming (throwing, jiggering, slip-casting) → biscuit firing (kiln) �
 
 ## Trends now
 
+**The point:** The list of endangered crafts keeps getting worse.
+
 - **Red List worsening:** critically endangered crafts went from 62 to **72** [6].
 - **Energy-cost closures** in ceramics [7][8].
 - **Royal Warrant renewal under King Charles:** **538 new grants in 2024**, a reset that matters for heritage brands [5].
@@ -265,6 +298,8 @@ Clay → forming (throwing, jiggering, slip-casting) → biscuit firing (kiln) �
 
 ## The future (5–10 yrs)
 
+**The point:** This is a reasoned outlook, not a sourced forecast.
+
 *Reasoned outlook, not sourced forecasts.*
 
 - **More extinctions unless apprenticeships scale:** the Red List shows a steady slide [6].
@@ -277,6 +312,8 @@ Clay → forming (throwing, jiggering, slip-casting) → biscuit firing (kiln) �
 ---
 
 ## Problems & pain points
+
+**The point:** Skills and succession are the core problem, with many crafts endangered.
 
 1. **Skills and succession:** 165 crafts endangered or critically endangered [6].
 2. **Energy costs** in kiln and furnace crafts [7][8].

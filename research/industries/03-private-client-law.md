@@ -1,11 +1,13 @@
 # 03 · Private client law
 
-*Reading time: about 15 minutes (~3,780 words incl. sources) · Researched, expanded and social-checked 10 Dec 2026 · England and Wales focus (Scotland has its own succession law) · Not legal advice*
+*Reading time: about 16 minutes (~3,753 words incl. sources) · Researched, expanded and social-checked 10 Dec 2026 · England and Wales focus (Scotland has its own succession law) · Not legal advice*
 
 ## Quick picture (5 lines)
 
+**The point:** Private client lawyers look after families, not companies: wills, trusts, tax and passing wealth on.
+
 1. **Private client lawyers** look after people and families rather than companies: **wills, trusts, probate, inheritance tax (IHT), powers of attorney, tax residence, family wealth disputes and divorce money**.
-2. The UK wills, probate and trusts market reached about **£3.2bn**, even though the number of firms in it **fell 12% in five years**; firms doing *contentious* (dispute) work rose **20%+** [1].
+2. The UK wills, probate and trusts market reached about **£3.2bn**, even though the number of firms in it **fell 12% in five years**. Firms doing *contentious* (dispute) work rose **20%+** [1].
 3. It is driven by **death, tax and family change**. IHT raised a record **£8.47bn in 2025/26**, yet only **4.72% of estates (30,400 of 644,000 deaths)** paid it [2][3].
 4. The top end is a London club of specialist firms: **Withers** (about **£130.7m UK private-client fees**), **Mishcon de Reya** (£62.9m), **Macfarlanes** (£51.7m), **Forsters** (£49.8m) [4].
 5. 2025–27 brought the **biggest rule changes in a generation**: non-dom regime abolished (April 2025), farm and business relief capped (April 2026), and unused pensions brought into IHT (April 2027) [5][6][7].
@@ -14,12 +16,14 @@
 
 ## Origins & history
 
+**The point:** The trust started in medieval England as a way for one person to hold land for another.
+
 - **Medieval roots:** the **trust** grew out of the medieval "use", where land was held by one person for the benefit of another (for example while a knight was on crusade). Courts of **Equity** (the Court of Chancery) enforced these arrangements when the common law would not *(standard legal history)*.
-- **Ecclesiastical probate:** until **1858**, wills were proved in **church courts**. The Court of Probate Act 1857 moved probate to a civil court; today grants come from the **Probate Registry** (HMCTS) *(standard legal history)*.
-- **The "family solicitor":** the great landed estates were run through family solicitors and trusts for centuries. **Farrer & Co** dates to **1701** and has long acted for the Royal Family [8]. **Withers** was founded in London in **1896** [9]; **Boodle Hatfield** and **Payne Hicks Beach** are similarly old West End/Lincoln's Inn firms.
+- **Ecclesiastical probate:** until **1858**, wills were proved in **church courts**. The Court of Probate Act 1857 moved probate to a civil court. Today grants come from the **Probate Registry** (HMCTS) *(standard legal history)*.
+- **The "family solicitor":** the great landed estates were run through family solicitors and trusts for centuries. **Farrer & Co** dates to **1701** and has long acted for the Royal Family [8]. **Withers** was founded in London in **1896** [9]. **Boodle Hatfield** and **Payne Hicks Beach** are similarly old West End/Lincoln's Inn firms.
 - **Inheritance tax lineage:** estate duty (1894) → capital transfer tax (1975) → **inheritance tax (1986)** *(standard tax history)*.
 - **1975:** the **Inheritance (Provision for Family and Dependants) Act** lets spouses, children, cohabitants and dependants ask the court for "reasonable financial provision" from an estate. Claims must normally be made **within six months of the grant of probate** [10].
-- **1991:** **STEP**, the Society of Trust and Estate Practitioners, founded by George Tasker; it is now the global professional body, with **over 23,000 members and students** [11].
+- **1991:** **STEP**, the Society of Trust and Estate Practitioners, founded by George Tasker. It is now the global professional body, with **over 23,000 members and students** [11].
 - **2000: White v White.** The House of Lords set the **"yardstick of equality"** in divorce asset division, a check that courts must justify departing from [12]. It, and later "big money" cases, made London known as the **"divorce capital of the world"**.
 - **2017: Ilott v Mitson.** The Supreme Court ruled that an estranged adult daughter's award should be limited, confirming that for independent adult children "reasonable provision" generally means **maintenance, not a share** [13].
 - **2017–22:** transparency era: the **Trust Registration Service** (TRS) and the **Register of Overseas Entities** (Economic Crime Act 2022).
@@ -34,6 +38,8 @@
 ---
 
 ## How it works (value chain, day-to-day, who does what)
+
+**The point:** Different advisers split the work: solicitors, barristers, tax advisers and will writers each have a lane.
 
 ### The service lines
 
@@ -69,6 +75,8 @@
 ---
 
 ## How it makes money (margins, fees, real figures with sources)
+
+**The point:** Firms mostly charge by the hour, with fixed fees for simpler jobs like basic wills.
 
 ### Billing models
 - **Hourly rates** for advice, trusts and disputes. Court **guideline hourly rates** (a benchmark for recoverable costs, not a cap) for a Grade A solicitor (8+ years) in **London 1** were **£566/hour from 1 Jan 2025** [16]. Top West End partners bill well above the guideline *(estimate: no public rate cards)*.
@@ -112,6 +120,8 @@
 
 ## Key players & famous names (UK and global)
 
+**The point:** A small group of elite London firms lead, with strong regional firms and big general firms behind them.
+
 - **Elite London private-wealth firms:** Withers (stands "above the pack" in London per Legal 500, with **41 ranked individuals including 14 Hall of Famers**) [19], Farrer & Co, Charles Russell Speechlys, Macfarlanes, Forsters, Boodle Hatfield, Payne Hicks Beach, Mishcon de Reya, Maurice Turnor Gardner, Wedlake Bell, Hunters.
 - **National and regional:** Burges Salmon (Bristol), Birketts (East Anglia), Mills & Reeve, Womble Bond Dickinson, Irwin Mitchell (32 lawyers ranked in Chambers HNW 2025) [20], Penningtons Manches Cooper.
 - **Scotland:** Turcan Connell, Brodies, Gillespie Macandrew.
@@ -123,12 +133,14 @@
 
 ## Customers
 
+**The point:** Clients range from ordinary homeowners writing wills to very wealthy families with complex estates.
+
 - **Older homeowners and their families**: the mass market for wills, LPAs and probate. Demand is driven by an older population [1].
 - **HNW and UHNW families** with business, land, art and international assets.
 - **Entrepreneurs** around a sale (the liquidity event).
 - **Landowners and farmers** (APR/BPR planning) [6].
 - **International families**: former non-doms, new arrivals using the FIG regime, US-connected families [5].
-- **Blended families**: second marriages and stepchildren; more exclusions in wills [14].
+- **Blended families**: second marriages and stepchildren. More exclusions in wills [14].
 - **Trustees, executors and beneficiaries** (including charities as residuary beneficiaries).
 - **People losing capacity** and their deputies.
 
@@ -137,6 +149,8 @@
 ---
 
 ## Rules, regulation & bodies
+
+**The point:** Some legal work is tightly regulated, but plain will writing is not, which surprises most people.
 
 | Rule or body | What it does |
 |---|---|
@@ -152,15 +166,17 @@
 | **Bodies** | **STEP** [11], **Law Society** Private Client Section, **Society of Will Writers**, **Resolution** (family lawyers), **ACTAPS** (contentious trusts and probate), **CIOT** (tax) |
 
 ### More detail on the rules
-- **Will writing is not a reserved legal activity** in England and Wales, so anyone can offer it; unregulated writers fall under consumer law but not SRA rules, and the Lord Chancellor rejected the Legal Services Board's 2013 recommendation to regulate it [29].
-- **Client money and the regulator:** Axiom Ince collapsed in October 2023 with about **£60m** of client money missing; in May 2025 the LSB found the SRA had failed to act adequately and directed it to tighten risk, client-money and intervention controls [28].
+- **Will writing is not a reserved legal activity** in England and Wales, so anyone can offer it. Unregulated writers fall under consumer law but not SRA rules, and the Lord Chancellor rejected the Legal Services Board's 2013 recommendation to regulate it [29].
+- **Client money and the regulator:** Axiom Ince collapsed in October 2023 with about **£60m** of client money missing. In May 2025 the LSB found the SRA had failed to act adequately and directed it to tighten risk, client-money and intervention controls [28].
 - **Law Commission reform (2025):** a new Wills Act that expressly allows **electronic wills** with safeguards (a reliable system linking signer and witnesses, identifying the original and preventing alteration; "presence" could be remote), and replacing the *Banks v Goodfellow* test of capacity with the **Mental Capacity Act 2005** test, while keeping the presumption of capacity [25].
-- **IHT residence rules (from 6 April 2025):** overseas assets are within IHT if the person is a **long-term UK resident**: resident in 10 consecutive years or 10 of the previous 20; after leaving, the "tail" runs 3–10 years [30].
-- **IHT and business/farm relief:** from 6 April 2026 the combined APR/BPR allowance gives **100% relief on the first £2.5m per estate** (up from the £1m first announced) and **50%** above that; unused allowance can pass to a surviving spouse or civil partner, so a couple can potentially shelter up to £5m [33]. **Unused pensions** enter the estate from **6 April 2027** [31].
+- **IHT residence rules (from 6 April 2025):** overseas assets are within IHT if the person is a **long-term UK resident**: resident in 10 consecutive years or 10 of the previous 20. After leaving, the "tail" runs 3–10 years [30].
+- **IHT and business/farm relief:** from 6 April 2026 the combined APR/BPR allowance gives **100% relief on the first £2.5m per estate** (up from the £1m first announced) and **50%** above that. Unused allowance can pass to a surviving spouse or civil partner, so a couple can potentially shelter up to £5m [33]. **Unused pensions** enter the estate from **6 April 2027** [31].
 
 ---
 
 ## Insider language (glossary)
+
+**The point:** These words make wills, probate and trusts easy to talk about.
 
 | Term | Meaning |
 |---|---|
@@ -195,49 +211,70 @@
 
 - **On social (YouTube):** jargon is being translated for the public. A Lawdit Solicitors podcast episode on YouTube has a solicitor and a probate specialist "break down the probate process in England and Wales in plain English" (per search summary) [37].
 
+### Words to own
+
+- **Testator:** the person who makes a will. *Say it:* "Was the testator clear about who gets what?"
+- **Executor / personal representative (PR):** the person who carries out a will and settles the estate. *Say it:* "Who's the executor, so I know who to speak to?"
+- **Grant of probate / letters of administration:** the court paper that lets someone deal with a dead person's estate. *Say it:* "Has the grant of probate come through yet?"
+- **Intestacy:** dying without a valid will, so the law decides who inherits. *Say it:* "What happens on intestacy if there's no will at all?"
+
+### Say it better
+
+- **Quick version:** what happens to money when someone dies
+- **Clearer version:** If someone dies with a will, what are the steps to pass on their estate, and how long does probate usually take?
+- **Why:** Name the specific thing. Saying 'with a will' and 'how long' gets a practical answer, not a lecture.
+
 ---
 
 ## Stories worth knowing
 
-1. **Ilott v Mitson (2017).** Melita Jackson left her estate to animal charities and nothing to her estranged daughter. A district judge awarded the daughter £50,000; the Court of Appeal raised it to about £163,000; the Supreme Court restored the original £50,000, settling how far adult children can claim [13]. *(Award amounts from case reports; check the judgment.)*
+**The point:** Court cases over who inherits show how family, fairness and law collide.
+
+1. **Ilott v Mitson (2017).** Melita Jackson left her estate to animal charities and nothing to her estranged daughter. A district judge awarded the daughter £50,000. The Court of Appeal raised it to about £163,000. The Supreme Court restored the original £50,000, settling how far adult children can claim [13]. *(Award amounts from case reports; check the judgment.)*
 2. **White v White (2000).** A farming couple's divorce created the "yardstick of equality" and reshaped big-money divorce [12].
 3. **The Garrick connection.** Many senior judges and Chancery lawyers belonged to men-only clubs (see file 02), a reminder of how small and networked this world is.
 4. **The "Great Wealth Transfer".** Industry research expects about **£7tn** to pass between generations over three decades, with more complex estates and more disputes [1]. *(Estimate from a market-research report.)*
-5. **Rising family fights.** The Economist reported in July 2026 that Britons are "increasingly tussling over inheritance" [23]; the STEP Barometer 2026 found contentious probate rising, with **77%** of practitioners seeing the wealth transfer at work [24].
+5. **Rising family fights.** The Economist reported in July 2026 that Britons are "increasingly tussling over inheritance" [23]. The STEP Barometer 2026 found contentious probate rising, with **77%** of practitioners seeing the wealth transfer at work [24].
 
 7. **A solicitor to the Crown, by 1936 (Farrer & Co).** A firm founded in 1701 is said to have been involved when Edward VIII abdicated, a reminder that private-client law is built on discretion and family trust [26].
 8. **Three centuries with one landlord (Boodle Hatfield).** Advising the Grosvenor family since 1722 shows how an estate's lawyers can outlive generations of owners [27].
 9. **£60m missing (Axiom Ince, 2023).** A firm's collapse with about £60m of client money missing led the LSB to order the SRA to change its practices in 2025, which now shapes how clients ask about client-money safeguards [28].
-10. **The will that is not a will.** Because will writing is unregulated, anyone can sell one; GOV.UK advises buyers on what to check, and the Law Commission's 2025 reform aims to modernise the rules for everyone [29][25].
+10. **The will that is not a will.** Because will writing is unregulated, anyone can sell one. GOV.UK advises buyers on what to check, and the Law Commission's 2025 reform aims to modernise the rules for everyone [29][25].
 
-- **On social:** a viral X thread on a pop star's estate argued that unsigned intentions leave families unprotected, a shareable lesson on wills; a separate post on a BBC power-of-attorney investigation shows public worry about attorneys' powers [36].
+- **On social:** a viral X thread on a pop star's estate argued that unsigned intentions leave families unprotected, a shareable lesson on wills. a separate post on a BBC power-of-attorney investigation shows public worry about attorneys' powers [36].
 
 ---
 
 ## Trends now
 
+**The point:** Tax changes are driving most new demand right now.
+
 - **Tax-driven demand**: APR/BPR cap, pensions in IHT, frozen thresholds, non-dom abolition [5][6][7].
-- **Contentious work booming**: firms doing will disputes **301**, probate disputes **330**, each up **20%+** [1]; the STEP Barometer confirms the rise [24].
+- **Contentious work booming**: firms doing will disputes **301**, probate disputes **330**, each up **20%+** [1]. The STEP Barometer confirms the rise [24].
 - **Trusts back in fashion**: 36.2% of wills include a trust [14].
-- **Consolidation**: fewer firms, more revenue (−12% firms, market £3.2bn) [1]; private equity buying regional firms.
-- **Digital**: online probate (faster grants) [15]; a digital LPA platform still being built by the Office of the Public Guardian [1].
-- **AI**: clients arriving with AI-drafted documents; practitioners say it "feels like it's devaluing our profession" (Law Gazette roundtable) [1].
+- **Consolidation**: fewer firms, more revenue (−12% firms, market £3.2bn) [1]. Private equity buying regional firms.
+- **Digital**: online probate (faster grants) [15]. a digital LPA platform still being built by the Office of the Public Guardian [1].
+- **AI**: clients arriving with AI-drafted documents. Practitioners say it "feels like it's devaluing our profession" (Law Gazette roundtable) [1].
 - **International mobility**: wealthy families leaving or arriving after the non-dom reforms (data disputed; see file 07 of the sector series).
 
 - **On social (X and Facebook):** pensions and trusts dominate firms' feeds. Rubin Lewis O'Brien's post on unused pensions counting towards the estate for inheritance tax asks "Are you prepared?", Keystone Law shared its private client specialist's call for "a complete overhaul of the rules" after a party pledge on family homes, and a public Facebook group says trusts are "increasingly used" ahead of "upcoming changes to IHT rules set to affect pensions" [39][40].
 
 ## The future (5–10 yrs)
 
+**The point:** Expect reform of wills law and more digital tools, while tax rules keep shifting.
+
 - **Wills law reform** following the Law Commission's 2025 proposals: possible electronic wills and court power to dispense with formalities *(proposal, not law)* [1].
 - **Bigger, more cross-border estates** with pensions, crypto and overseas assets *(inference)*.
 - **More disputes** as blended families and longevity complicate estates [1][24].
 - **Automation of the volume end** (wills, LPAs, probate) and **premium advice at the top**.
 - **Further consolidation** and multi-disciplinary firms (law + tax + wealth) *(inference)*.
-- **Continued tax change** under fiscal pressure; frozen thresholds mean more estates pay IHT [5b].
+- **Continued tax change** under fiscal pressure. Frozen thresholds mean more estates pay IHT [5b].
 
 ## Problems & pain points
 
-1. **Constant rule changes** and short notice; advice can be overtaken by a Budget [5][6][7].
+**The point:** The biggest pain is constant rule changes, which can overtake advice almost overnight.
+
+1. **Constant rule changes** and short notice. Advice can be overtaken by a Budget [5][6][7].
 2. **Unregulated competition** at the volume end (will writers) and poor DIY wills leading to disputes.
 3. **Capacity and undue influence** cases are slow, emotional and costly.
 4. **Probate delays** and lost original wills [15].
@@ -246,7 +283,7 @@
 7. **Fee pressure** and price transparency at the lower end.
 8. **AI disruption** of drafting work [1].
 
-- **On social:** executors complain that solicitor-run probate drags: one r/AskUK estate was still open after 15 months, with a five-month wait for bank statements and paper-based tax returns; replies suspect hourly billing rewards delay and note executors can take the work back or use the firm's complaints procedure [34].
+- **On social:** executors complain that solicitor-run probate drags: one r/AskUK estate was still open after 15 months, with a five-month wait for bank statements and paper-based tax returns. Replies suspect hourly billing rewards delay and note executors can take the work back or use the firm's complaints procedure [34].
 - **On social:** on r/UKPersonalFinance families ask what is fair, and the common advice is to get several quotes, prefer fixed fees to hourly or percentage-of-estate fees, and consider doing simple estates themselves [35].
 
 - **On social (Mumsnet):** executors find the quotes opaque. A poster comparing probate quotes says they "seem quite high", and a reply notes that "some solicitors may charge a percentage of the estate, which obviously isn't good for a simple high value estate" [41].

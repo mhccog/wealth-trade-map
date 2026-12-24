@@ -1,38 +1,44 @@
 # 28 · Education consultants, tutors, school and university placement
 
-*Reading time: about 19 minutes · Researched 10 Dec 2026 · UK focus, with the US admissions industry for comparison*
+*Reading time: about 14 minutes · Researched 10 Dec 2026 · UK focus, with the US admissions industry for comparison*
 *(Nannies and governess agencies are in file 29. Independent schools themselves are covered in sector brief 09.)*
 
 ---
 
 ## Quick picture (5 lines)
 
+**The point:** This trade helps families choose, get into and succeed at schools and universities.
+
 1. This trade helps families **choose, get into and succeed at** schools and universities: **education consultants** (school search and admissions strategy), **tutors and tutoring agencies**, **university admissions advisers** (Oxbridge, US Ivy League), **guardianship agencies** for international boarders, and **live-in "super-tutors"**.
-2. It is **largely unregulated**: there is no licence to tutor or advise; the **Tutors' Association** (2013) is a voluntary professional body requiring an **enhanced DBS check** and references [1].
+2. It is **largely unregulated**: there is no licence to tutor or advise. The **Tutors' Association** (2013) is a voluntary professional body requiring an **enhanced DBS check** and references [1].
 3. Demand is huge and unequal: **29% of secondary pupils** in England and Wales have been tutored, **45% in London** [2]. The UK tutoring market was estimated at **£1–2bn a year** (an older Sutton Trust estimate) [3].
-4. Prices span a wide range: independent tutors' median is **£30/hr (London £40)** [4]; premium consultancies such as **Bonas MacFarlane charge £86–£180/hr plus £192 registration** [5]; live-in tutors via Tutors International are advertised at **£180,000 a year** [6].
+4. Prices span a wide range: independent tutors' median is **£30/hr (London £40)** [4]. Premium consultancies such as **Bonas MacFarlane charge £86–£180/hr plus £192 registration** [5]. Live-in tutors via Tutors International are advertised at **£180,000 a year** [6].
 5. The backdrop is a **shrinking independent-school market** after **VAT (20% from Jan 2025)**: ISC pupils **−3.5%**, new pupils **−5.6%**, boarders **−8.2%** [7][8] — so advisers now help families **re-plan** as much as get in.
 
 ---
 
 ## Origins & history
 
-- **Gabbitas & Thring** was founded in **1873** to place schoolmasters in private schools; **Evelyn Waugh and John Betjeman** were among those who found teaching jobs through it (Waugh satirised it in *Decline and Fall*) [9]. Today **Gabbitas Educational Consultants** advises families on schools; its registered controllers are private individuals [9].
+**The point:** Placing people in schools is an old business, with agencies dating back generations.
+
+- **Gabbitas & Thring** was founded in **1873** to place schoolmasters in private schools. **Evelyn Waugh and John Betjeman** were among those who found teaching jobs through it (Waugh satirised it in *Decline and Fall*) [9]. Today **Gabbitas Educational Consultants** advises families on schools. Its registered controllers are private individuals [9].
 - **The Victorian "crammer"**: private establishments coaching boys for army, civil-service and university exams were the ancestors of today's tutorial colleges *(general history)*.
 - **The 11+ and Common Entrance**: grammar-school selection (from 1944) and the 13+ **Common Entrance** for public schools created a permanent exam-prep market *(general history)*.
-- **The 2000s–2010s boom**: London tutoring agencies multiplied; Sutton Trust's *Shadow Schooling* (2016) put the market at **£1–2bn** [3].
+- **The 2000s–2010s boom**: London tutoring agencies multiplied. Sutton Trust's *Shadow Schooling* (2016) put the market at **£1–2bn** [3].
 - **US admissions consulting** grew into a global industry — and its dark side was exposed in **Operation Varsity Blues** (2019): consultant **Rick Singer took in over $25m**, paid **$7m+ in bribes**, and was sentenced in **January 2023 to 3½ years** [10].
-- **2025**: VAT on private school fees reshaped demand; the **High Court rejected the challenge in June 2025** and the **Supreme Court heard appeals on 1–2 Dec 2026** (judgment awaited) [8].
+- **2025**: VAT on private school fees reshaped demand. The **High Court rejected the challenge in June 2025** and the **Supreme Court heard appeals on 1–2 Dec 2026** (judgment awaited) [8].
 
 ### More history: guides, boards and bell curves
-- **The Good Schools Guide (1983–86).** Harpers & Queen's publishers saw readers devouring schools features; journalist **Sarah Drummond** and **Amanda Atha** assembled writers who toured schools for three years. The first Guide appeared in **November 1986** with **253 school reviews**, serialised in *The Times*. The Independent Schools Joint Council told members **not to cooperate**; two schools refused entry, and the team sometimes turned up to open days with fictitious applicants. A consultancy service followed, and when Atha died in **2000** her husband **Ralph, Lord Lucas** took over; the company says it now holds **1,600+ reviews** from a team of **90 writers** [17].
-- **Modern consultancies.** **Bonas MacFarlane** traces its start to **Charles Bonas**, who began tutoring after Oxford in **1992**; **Keystone Tutors** was founded in **2007** by **Will Orr-Ewing**; **Carfax Education** was founded by **Alexander Nikitich** *(company and conference bios; Medium)* [19].
+- **The Good Schools Guide (1983–86).** Harpers & Queen's publishers saw readers devouring schools features. Journalist **Sarah Drummond** and **Amanda Atha** assembled writers who toured schools for three years. The first Guide appeared in **November 1986** with **253 school reviews**, serialised in *The Times*. The Independent Schools Joint Council told members **not to cooperate**. Two schools refused entry, and the team sometimes turned up to open days with fictitious applicants. A consultancy service followed, and when Atha died in **2000** her husband **Ralph, Lord Lucas** took over. The company says it now holds **1,600+ reviews** from a team of **90 writers** [17].
+- **Modern consultancies.** **Bonas MacFarlane** traces its start to **Charles Bonas**, who began tutoring after Oxford in **1992**. **Keystone Tutors** was founded in **2007** by **Will Orr-Ewing**. **Carfax Education** was founded by **Alexander Nikitich** *(company and conference bios; Medium)* [19].
 - **Common Pre-Test.** The ISEB's **Common Pre-Test** is an online adaptive test in English, maths, verbal and non-verbal reasoning, typically taken in Year 6 or 7, used by roughly **75–80** senior schools (ISEB does not publish an exact list; counts vary by guide) and shared across schools the child applies to [22]. It moved the first hurdle of senior-school entry from age 13 to age 10–11, which in turn pulled the tutoring market down the age range *(our reading)*.
-- **International recruitment as a parallel industry.** At university level, agents recruit overseas students and are typically paid a **commission of about 15% of the first-year fee**, with reports of 20–25% and occasionally 30%; universities rarely disclose rates, citing commercial sensitivity [20].
+- **International recruitment as a parallel industry.** At university level, agents recruit overseas students and are typically paid a **commission of about 15% of the first-year fee**, with reports of 20–25% and occasionally 30%. Universities rarely disclose rates, citing commercial sensitivity [20].
 
 ---
 
 ## How it works (value chain, day-to-day, who does what)
+
+**The point:** Good consultants know the schools, the people who run admissions, and the timing.
 
 ### The segments
 
@@ -69,6 +75,8 @@
 
 ## How it makes money (margins, fees, real figures with sources)
 
+**The point:** Agencies earn the gap between what families pay and what tutors receive.
+
 | Item | Figure | Source |
 |---|---|---|
 | Independent tutor, UK median | **£30/hr**; a quarter ≤£25, a quarter ≥£40 | Tutorperch analysis of 24,183 profiles [4] *(Medium/Low)* |
@@ -99,7 +107,7 @@
 ### The university end: the Oxbridge numbers
 - **Oxford (2025 admissions):** Oxford's own report says the state-school share of UK-domiciled undergraduates admitted was **66.5%** (down from **68.2%** in 2021) [13]. The other **33.5%** is simply the remainder (independent schools and other categories) — the 33.5% is our subtraction, not a published headline. Of 3,302 students admitted in 2025, 79% were from the UK [13].
 - **Cambridge (2025 cycle):** about **72.5% maintained / 27.5% independent** among UK-school acceptances [14].
-- Independent schools educate about **6%** of UK pupils (**6.6%** in England on ISC's measure; **6.3%** of England's school population in January 2026 on DfE's count, down from 6.4% a year earlier) [15][16] — so private pupils remain over-represented, but less than a decade ago; consultancies now also market to **state-school** families *(trend; Medium)*.
+- Independent schools educate about **6%** of UK pupils (**6.6%** in England on ISC's measure; **6.3%** of England's school population in January 2026 on DfE's count, down from 6.4% a year earlier) [15][16] — so private pupils remain over-represented, but less than a decade ago. Consultancies now also market to **state-school** families *(trend; Medium)*.
 - The pull of the **US**: consultancies like Crimson sell multi-year packages for Ivy League entry [11].
 
 **How a school-placement engagement actually runs** *(synthesis of GSG and consultancy descriptions; our reading)*
@@ -114,6 +122,8 @@
 ---
 
 ## Key players & famous names (UK and global)
+
+**The point:** UK consultancies and tutoring firms lead, with a big US admissions industry for comparison.
 
 **UK consultancies and tutoring firms**
 - **Gabbitas** (1873) [9]
@@ -141,6 +151,8 @@
 
 ## Customers
 
+**The point:** Tutoring is far more common in London than in the rest of the country.
+
 | Family type | What they buy |
 |---|---|
 | **London HNW families** | 7+/11+/13+ tutoring, school strategy [2] |
@@ -151,14 +163,16 @@
 | **SEND families** | Assessments and specialist tutoring [7] |
 | **VAT-hit families** | Advice on moving to state, grammar or day schools *(trend; Medium)* |
 
-**Who gets tutored:** **45% of London pupils** vs **27%** in the rest of England and **24%** in Wales; **33% urban vs 19% rural** [2].
+**Who gets tutored:** **45% of London pupils** vs **27%** in the rest of England and **24%** in Wales. **33% urban vs 19% rural** [2].
 
-- **On social:** In a 2011 Netmums thread on grammar-school tutoring, one parent wrote that they felt "my child is at an unfair advantage if they are not tutored"; another said it is "better to be top at a secondary school than bottom at a grammar" — a split that, in our reading, still runs through parent forums today [30].
+- **On social:** In a 2011 Netmums thread on grammar-school tutoring, one parent wrote that they felt "my child is at an unfair advantage if they are not tutored". Another said it is "better to be top at a secondary school than bottom at a grammar" — a split that, in our reading, still runs through parent forums today [30].
 - **On social:** On r/UniUK, per search summaries, most commenters on a thread asking if "Oxbridge Admission Courses" are "getting predatory" said paid courses are largely unnecessary, with free official resources enough, though some said real interview coaching can help for maths and science [27].
 
 ---
 
 ## Rules, regulation & bodies
+
+**The point:** Overseas boarders often need a UK guardian, and safeguarding rules apply.
 
 | Rule | What it means | Source |
 |---|---|---|
@@ -171,13 +185,15 @@
 | **US admissions** | Varsity Blues led to prosecutions for bribery and fraud — a reminder that "side door" schemes are crimes [10] | [10] |
 
 ### Guardianship, tutors' safeguarding and the legal detail
-- **Boarding guardians.** Many overseas boarders need a UK-based **guardian** for exeats, half-terms and emergencies. In England the Department for Education's **National Minimum Standards for Boarding Schools** require a school to make sure guardianship arrangements promote the boarder's welfare; **AEGIS** (the Association for the Education and Guardianship of International Students) accredits guardianship organisations against its Quality Standards on safeguarding, safer recruitment and homestay suitability, and the DfE has confirmed an **AEGIS-accredited guardian meets Standard 22.3** [21].
-- **DBS and private tutors.** A self-employed tutor is **not legally required** to hold an enhanced DBS certificate. Parents may ask to see one, but the tutor must apply through a DBS umbrella body and chooses whether to share the result. A tutor teaching children **more than three days in any 30-day period** may be eligible for an enhanced check with the Children's Barred List; less frequent tutors may qualify for enhanced without it [23]. This is why reputable agencies make a check a **condition of listing** *(our reading)*.
+- **Boarding guardians.** Many overseas boarders need a UK-based **guardian** for exeats, half-terms and emergencies. In England the Department for Education's **National Minimum Standards for Boarding Schools** require a school to make sure guardianship arrangements promote the boarder's welfare. **AEGIS** (the Association for the Education and Guardianship of International Students) accredits guardianship organisations against its Quality Standards on safeguarding, safer recruitment and homestay suitability, and the DfE has confirmed an **AEGIS-accredited guardian meets Standard 22.3** [21].
+- **DBS and private tutors.** A self-employed tutor is **not legally required** to hold an enhanced DBS certificate. Parents may ask to see one, but the tutor must apply through a DBS umbrella body and chooses whether to share the result. A tutor teaching children **more than three days in any 30-day period** may be eligible for an enhanced check with the Children's Barred List. Less frequent tutors may qualify for enhanced without it [23]. This is why reputable agencies make a check a **condition of listing** *(our reading)*.
 - **No professional licence.** Nothing in English law requires qualifications to tutor, to call yourself an "education consultant", or to run a guardianship agency (accreditation is voluntary) [1][21].
 
 ---
 
 ## Insider language (glossary)
+
+**The point:** These words help you follow the school admissions timetable.
 
 | Term | Meaning |
 |---|---|
@@ -205,20 +221,38 @@
 | **Shadow schooling** | Private tutoring alongside school [3] |
 | **Side door** | Singer's term for his bribery route [10] |
 
+### Words to own
+
+- **Pre-test:** an early assessment some schools use before main entry. *Say it:* "When does the pre-test happen for that school?"
+- **Common Entrance (CE):** the traditional entry exam for many independent schools. *Say it:* "Does that school still use Common Entrance?"
+- **Registration list:** the list you join to be considered for a place. *Say it:* "When does the registration list close?"
+- **Deferred / waiting list:** a maybe: no place yet, but still in the running. *Say it:* "We're on the waiting list. What usually happens next?"
+- **Confirmed place:** a firm offer, usually secured with a deposit. *Say it:* "When do we need to pay to secure a confirmed place?"
+
+### Say it better
+
+- **Quick version:** which school should we go for
+- **Clearer version:** Which schools fit our child best, and what are the key dates we can't miss for each one?
+- **Why:** One ask at a time, linked. Fit first, then dates, gives you a plan.
+
 ---
 
 ## Stories worth knowing
 
+**The point:** The stories show how an agency once found a famous writer a teaching job.
+
 - **Waugh's agency.** The firm that found Evelyn Waugh a schoolmaster's job in the 1920s — which he turned into *Decline and Fall* — is still advising families 150 years later [9].
-- **The $400,000 tutor.** Live-in tutors for globe-trotting families can earn more than most head teachers; Tutors International says some earn up to **$400,000** [6].
+- **The $400,000 tutor.** Live-in tutors for globe-trotting families can earn more than most head teachers. Tutors International says some earn up to **$400,000** [6].
 - **Varsity Blues.** A US consultant's "side door" — fake athletic profiles and rigged tests — sent parents including Hollywood actors to court and Singer to prison [10].
 - **From NZ to a unicorn.** Crimson Education, started by a teenager, grew to a ~NZ$1bn valuation selling Ivy League admissions guidance [11].
 - **The VAT re-plan.** After January 2025, consultants spent as much time helping families leave or switch schools as getting them in [7][8].
-- **On social:** Parents on r/HENRYUK ask how much to spend on tutors and at what age to start; some began in primary years but reported mixed benefit, saying exam practice at home was often more valuable [24].
+- **On social:** Parents on r/HENRYUK ask how much to spend on tutors and at what age to start. Some began in primary years but reported mixed benefit, saying exam practice at home was often more valuable [24].
 
 ---
 
 ## Trends now
+
+**The point:** Private school numbers are shrinking, especially boarding.
 
 1. **Shrinking private-school numbers**, especially boarding [7].
 2. **US and global university demand** — UK schools add US counselling (sector brief 09).
@@ -227,7 +261,7 @@
 5. **Price polarisation**: cheap online tutors vs premium London agencies [4][5].
 6. **Grammar and state-school routes** gaining interest after VAT *(trend; Medium)*.
 7. **Fewer Chinese boarders** (−11%) (sector brief 09).
-- **On social:** HENRYUK parents compare tutoring agencies and look for tutors with a record of getting children into target schools; London 11+ tutors are described as much in demand [25].
+- **On social:** HENRYUK parents compare tutoring agencies and look for tutors with a record of getting children into target schools. London 11+ tutors are described as much in demand [25].
 - **On social:** Study content on TikTok and Instagram (#studytok) now shapes how children revise. A tutoring-tech firm's guide for 11+ parents says "a technique looking satisfying on video is not the same as it working", rating "blurting" and spaced repetition as backed by research and aesthetic highlighting as low use [29].
 - **On social:** Tutoring firms use Facebook and podcasts to reach parents: a 7+/11+ tutoring company's post promoting a podcast interview carried tags such as #elevenplus, #sevenplus, #grammarschool and #mumsnet [31].
 
@@ -235,7 +269,9 @@
 
 ## The future (5–10 yrs)
 
-- **AI tutors** compress basic tutoring prices; human tutors move to mentoring and exam strategy *(trend)*.
+**The point:** AI tutors may push down basic tutoring prices, while humans move to mentoring.
+
+- **AI tutors** compress basic tutoring prices. Human tutors move to mentoring and exam strategy *(trend)*.
 - **Pressure for regulation** of tutoring safeguarding *(possible; unconfirmed)*.
 - **Supreme Court VAT ruling** will shape demand from 2027 [8].
 - **Global mobility** — families moving to Dubai, Switzerland or the US need international-school advice *(trend; see file 22)*.
@@ -245,6 +281,8 @@
 
 ## Problems & pain points
 
+**The point:** Anyone can call themselves a tutor, so quality varies widely.
+
 1. **No barrier to entry**, variable quality [1].
 2. **Safeguarding risk** with unregulated tutors [1].
 3. **Price opacity** at consultancies [12].
@@ -252,7 +290,7 @@
 5. **Inequality** criticism — tutoring entrenches advantage [2][3].
 6. **Demand shock** from VAT and falling boarding [7][8].
 7. **Old data**: the only market-size estimate is from 2016 [3].
-- **On social:** Tutors on r/TutorsHelpingTutors and r/tutor complain about platform cuts, with one post saying they have "had it" with tutoring sites' commissions; tutors describe using platforms to build reviews, then moving repeat clients direct where allowed [26].
+- **On social:** Tutors on r/TutorsHelpingTutors and r/tutor complain about platform cuts, with one post saying they have "had it" with tutoring sites' commissions. Tutors describe using platforms to build reviews, then moving repeat clients direct where allowed [26].
 
 ---
 

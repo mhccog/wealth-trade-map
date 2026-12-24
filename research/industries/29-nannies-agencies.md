@@ -1,8 +1,10 @@
 # 29 · Nannies and nanny agencies
 
-*Reading time: about 18 minutes · Researched 10 Dec 2026 · UK focus (England rules unless stated)*
+*Reading time: about 17 minutes · Researched 10 Dec 2026 · UK focus (England rules unless stated)*
 
 ## Quick picture (5 lines)
+
+**The point:** A nanny looks after children from one or two families, mainly in the family's home.
 
 1. A nanny is a childcarer who looks after children from **no more than two families**, mainly in the children's own home. That legal definition is what keeps nannies outside compulsory Ofsted registration [1].
 2. Families are the **employer**: they run PAYE, pay employer NICs and pension, and usually agree a **gross** salary. The average London live-out nanny now costs **£56,238 gross a year** for 50 hours a week, and outer London and the Home Counties are now dearer at **£58,864** [2].
@@ -13,6 +15,8 @@
 ---
 
 ## Origins & history
+
+**The point:** Nannying became a trained profession when childcare started being seen as a skill.
 
 **Before training: the "untutored" nursemaid**
 - In Victorian and Edwardian households, young children were cared for by nursemaids and nurses who were domestic servants with no formal training. Norland's own history says children were cared for by "untutored housemaids" before school [10].
@@ -33,6 +37,8 @@
 ---
 
 ## How it works (value chain, day-to-day, who does what)
+
+**The point:** Nannies work in a few set ways: live-out, live-in, rota, or shared between families.
 
 ### The people in the chain
 
@@ -76,6 +82,8 @@
 ---
 
 ## How it makes money (margins, fees, real figures with sources)
+
+**The point:** Families pay gross wages plus tax, and agencies earn a placement fee.
 
 ### What families pay the nanny (the base everything is priced on)
 
@@ -135,12 +143,14 @@
 
 ## Key players & famous names (UK and global)
 
+**The point:** A few training colleges and agencies set the premium end of the market.
+
 **Training and premium brand**
 - **Norland University of Early Childhood** (Bath), founded **1892**, with its own **Norland Agency** [10][3].
 
 **London and international agencies** *(examples, not a ranking)*
-- **Morgan & Mallet International**: household staff, including nannies; it publishes fees and an annual report [4].
-- **Tinies**: a franchise-style childcare agency with local offices; fees are set locally [17].
+- **Morgan & Mallet International**: household staff, including nannies. It publishes fees and an annual report [4].
+- **Tinies**: a franchise-style childcare agency with local offices. Fees are set locally [17].
 - **Koru Kids**: a tech-led platform, strong in nanny shares and after-school nannies, with **£10.15–£11.75 per hour per family** for shared shifts [19].
 - Many boutique Mayfair, Chelsea and Fulham agencies serve UHNW and rota work *(sector knowledge; no market-share data exists)*.
 
@@ -161,6 +171,8 @@
 
 ## Customers
 
+**The point:** Families hire when life changes: a new baby, a return to work or a move.
+
 | Segment | What they buy | Notes |
 |---|---|---|
 | **Dual-career professional families** (London, Home Counties) | Daily live-out nanny, nanny share, after-school nanny | The core market. Price-sensitive at the margin, so shares grow when budgets squeeze [2][7] |
@@ -174,11 +186,13 @@
 **Demand signals:** the shift of families out of inner London is visible in pay. Outer London and Home Counties rates overtook inner London in 2025/26, as Nannytax says, because "demand grows for flexible childcare from families migrating further out of the capital" [2].
 
 - **On social:**
-  - Parents often start out unsure what an agency actually does. A 2018 Netmums thread opens with agency fees that "seem extortionate". One reply says the fee exists because "the agency is the employer"; a later reply corrects it: "Vast majority of nanny agencies in the UK are recruitment agencies - they won’t employ the nanny, they match you with a suitable candidate" [24]. *(Anonymous forum posts: read for the confusion, not for the rules.)*
+  - Parents often start out unsure what an agency actually does. A 2018 Netmums thread opens with agency fees that "seem extortionate". One reply says the fee exists because "the agency is the employer". a later reply corrects it: "Vast majority of nanny agencies in the UK are recruitment agencies - they won’t employ the nanny, they match you with a suitable candidate" [24]. *(Anonymous forum posts: read for the confusion, not for the rules.)*
 
 ---
 
 ## Rules, regulation & bodies
+
+**The point:** Nannies aren't always regulated, so families need to know which checks apply.
 
 **Is a nanny regulated?**
 - In England, care in the child's own home is **exempt** from compulsory registration. Nannies **may** join the **voluntary part of the Childcare Register (VCR)** [1].
@@ -210,6 +224,8 @@
 
 ## Insider language (glossary)
 
+**The point:** These words help you talk to agencies and nannies clearly.
+
 | Term | Meaning |
 |---|---|
 | **Daily / live-out** | Commutes in. The benchmark role is 50 hours a week [2] |
@@ -235,9 +251,25 @@
   - The gross-versus-net habit shows up in parent forums. On a 2013 East Dulwich thread, one parent likes agencies that quote pay "as a gross figure rather than the ridiculous net figures that some nannies use", and another says they negotiated that no second fee would be due if the nanny left soon after starting [27].
   - Contract jargon travels on YouTube too. An agency-run nanny-tips channel (Canadian, so not UK law) explains "guaranteed hours" and warns against "banking hours", because "the nanny gets into debt with the family" if unused time has to be paid back later [28].
 
+### Words to own
+
+- **Daily / live-out:** a nanny who comes in each day and goes home. *Say it:* "Are you looking for a live-out or live-in role?"
+- **Sole charge:** looking after the children alone, without a parent there. *Say it:* "Are you happy with sole charge?"
+- **Nanny share:** two families sharing one nanny. *Say it:* "Would a nanny share work for us?"
+- **Gross vs net:** pay before tax, versus what the nanny takes home. *Say it:* "Is that salary gross or net?"
+- **NQN:** a newly trained nanny with little experience yet (**newly qualified nanny**). *Say it:* "Would an NQN suit a newborn, or do we need more experience?"
+
+### Say it better
+
+- **Quick version:** how much is a nanny
+- **Clearer version:** For a live-out nanny, around fifty hours a week, what's the gross salary, and what will it cost us all in with tax?
+- **Why:** Name the specific thing. Gross versus all-in cost is where families get caught out.
+
 ---
 
 ## Stories worth knowing
+
+**The point:** The stories show how one woman turned childcare into a profession.
 
 1. **The birth of a profession (1892).** Emily Ward's insight was that childcare was a skill, not a servant's job. The uniform was a *status* device, so that Norland Nurses would not be "mistaken for housemaids". A 130-year brand grew from that decision [10].
 2. **Skid pans and tae kwon do.** Norland trainees learn evasive driving at Castle Combe circuit and self-defence from a 7th-dan black belt, adapted to "protect your charges in buggies and prams". The driving instructor normally trains bodyguards [11][12]. It shows the job's UHNW and celebrity edge: security is part of childcare.
@@ -252,12 +284,14 @@
 
 ## Trends now
 
+**The point:** Nanny pay has risen sharply, especially around London.
+
 - **Pay inflation:** live-out pay is up **53% in inner London** and **71% in outer London and the Home Counties** over five years [2].
 - **The part-time and flexible shift:** **61%** of surveyed nannies see more part-time or ad-hoc work (up from **50%** in 2025). **65%** say full-time roles are in short supply. **34%** say long-term permanent roles have declined [7]. *(Medium: a self-selected survey of about 400 nannies.)*
 - **Nanny shares and platforms:** tech-led agencies such as Koru Kids price shares per family per hour, making a nanny viable for more families [19].
 - **The cost squeeze on employers:** the NIC rise to 15% with no Employment Allowance [9], and NLW rises [16].
 - **A shrinking register:** Ofsted-registered home childcarers fell by **500** in a year to **6,860** [5][25].
-- **Security and privacy expectations** at the top end: NDAs, social-media rules, evasive driving and safeguarding training [11]; see also file 05.
+- **Security and privacy expectations** at the top end: NDAs, social-media rules, evasive driving and safeguarding training [11]. See also file 05.
 - **Professionalisation:** Norland became a university in 2026 [12]. Families increasingly want early-years qualifications and development knowledge, not just care.
 
 - **On social:**
@@ -267,6 +301,8 @@
 ---
 
 ## The future (5–10 yrs)
+
+**The point:** This outlook is reasoned from the trends, not forecast by a source.
 
 *Forward-looking; reasoned from the trends above, not forecasts from a source.*
 
@@ -279,6 +315,8 @@
 ---
 
 ## Problems & pain points
+
+**The point:** Families struggle with cost and trust, and nannies struggle with fair treatment.
 
 **For families**
 - **Cost:** about **£56k–£59k gross plus about £7.7k employer NIC** for a London-area full-timer (our calculation) [2][9].

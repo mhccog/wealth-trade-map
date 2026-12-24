@@ -1,8 +1,10 @@
 # 34 · Textile mills: tweed, cashmere, cloth and linen
 
-*Reading time: about 17 minutes · Researched 10 Dec 2026 · UK focus (Scotland, Yorkshire, Northern Ireland)*
+*Reading time: about 16 minutes · Researched 10 Dec 2026 · UK focus (Scotland, Yorkshire, Northern Ireland)*
 
 ## Quick picture (5 lines)
+
+**The point:** Britain's surviving heritage mills make the cloth behind much of world luxury.
 
 1. Britain's surviving **heritage mills** make the cloth behind luxury: **Harris Tweed** (Outer Hebrides), **Scottish cashmere knitwear** (Borders and Elgin), **worsted and woollen suiting** (Huddersfield, Leeds and the Pennines), and **linen** (Northern Ireland, now mainly finishing and weaving imported yarn).
 2. They are mostly **B2B suppliers** to tailors (Savile Row), fashion houses (Chanel, Hermès and others), interiors, uniforms and their own retail brands. Margins come from **provenance and quality**, not volume.
@@ -13,6 +15,8 @@
 ---
 
 ## Origins & history
+
+**The point:** Wool built Britain's wealth, and mills shaped whole regions.
 
 **Wool built Britain**
 - Medieval England's wealth rested on wool exports. The Lord Speaker still sits on the **Woolsack** *(general history)*.
@@ -45,12 +49,14 @@
 
 **Family firms and brand rescues**
 - **Fox Brothers** (Wellington, Somerset) dates its cloth-making to 1772. Its Fox mark was introduced by Thomas Fox, who became sole proprietor in 1796 and gave his name to the firm. The firm says it created the flannel used in suits, and has won Queen's Awards for export (1966) and for ultra-light flannel (2006). Its customers have included Savile Row houses and Ralph Lauren. The businesswoman Deborah Meaden took a majority stake in 2009 *(Wikipedia; ownership details may have changed)* [11].
-- **Pringle** was founded in 1815 in the Borders and has made cashmere since 1870. Otto Weisz, its first full-time designer, shaped the twinset and Argyle pattern in the 1930s. Dawson bought it in 1967; in 2000 it was sold to the Hong Kong group S.C. Fang & Sons for £6m while losing around £4.5m a year. By 2005 sales were nearly £25m with losses near £8m, after more than £35m of investment. Wikipedia reports that the owner of Crew Clothing and Moss Bros bought it in 2023 [12].
+- **Pringle** was founded in 1815 in the Borders and has made cashmere since 1870. Otto Weisz, its first full-time designer, shaped the twinset and Argyle pattern in the 1930s. Dawson bought it in 1967. In 2000 it was sold to the Hong Kong group S.C. Fang & Sons for £6m while losing around £4.5m a year. By 2005 sales were nearly £25m with losses near £8m, after more than £35m of investment. Wikipedia reports that the owner of Crew Clothing and Moss Bros bought it in 2023 [12].
 - **Johnstons of Elgin** passed from the Johnston family to ES Harrison in 1920, and is now co-chaired by his great-grandchildren. It bought Eastfield Mill in Hawick (built in 1882) in 1980 and began knitting there. It has won the Queen's Award for Export three times (1978, 1997, 2002) [13].
 
 ---
 
 ## How it works (value chain, day-to-day, who does what)
+
+**The point:** Cloth is made in stages: fibre, spinning, weaving or knitting, then finishing.
 
 ### The cloth value chain
 
@@ -96,6 +102,8 @@ Customers: cloth merchants & bunch books ─► tailors; fashion houses; interio
 
 ## How it makes money (margins, fees, real figures with sources)
 
+**The point:** Mills charge a premium for provenance, backed by origin rules and famous names.
+
 ### Key figures
 
 | Company / sector | Figure | Source |
@@ -138,6 +146,8 @@ Customers: cloth merchants & bunch books ─► tailors; fashion houses; interio
 
 ## Key players & famous names (UK and global)
 
+**The point:** Scotland, Yorkshire and Northern Ireland hold the best-known mills.
+
 **Scotland**
 - **Johnstons of Elgin** (1797, cashmere, vertical, £89m) [2][7].
 - **Barrie Knitwear** (Hawick, owned by **Chanel** since 2012) [9].
@@ -170,6 +180,8 @@ Customers: cloth merchants & bunch books ─► tailors; fashion houses; interio
 
 ## Customers
 
+**The point:** Buyers include luxury fashion houses, tailors and makers, plus fans online.
+
 | Customer | What they buy | Why British |
 |---|---|---|
 | **Savile Row tailors and bespoke shirtmakers** | Worsteds, flannels, tweeds, by the metre via merchants | Quality, heritage, client expectation (see file 18) |
@@ -187,6 +199,8 @@ Customers: cloth merchants & bunch books ─► tailors; fashion houses; interio
 
 ## Rules, regulation & bodies
 
+**The point:** Some cloth names are protected by law, so where and how it's made really matters.
+
 - **Harris Tweed Act 1993:** Harris Tweed must be **hand-woven by islanders at their homes in the Outer Hebrides**, from **pure virgin wool dyed and spun in the Outer Hebrides**. It is policed by the **Harris Tweed Authority**, which stamps the **Orb** [1].
 - **Irish Linen Guild** certification marks for Irish linen [5].
 - **Textile labelling:** UK Textile Products (Labelling and Fibre Names) Regulations require fibre-content labels. "Cashmere" claims are a known fraud area *(general knowledge)*.
@@ -198,6 +212,8 @@ Customers: cloth merchants & bunch books ─► tailors; fashion houses; interio
 ---
 
 ## Insider language (glossary)
+
+**The point:** These words help you talk cloth like a mill or a tailor.
 
 | Term | Meaning |
 |---|---|
@@ -222,9 +238,25 @@ Customers: cloth merchants & bunch books ─► tailors; fashion houses; interio
 - **On social:**
   - A Titleist-backed documentary and photo story give the cloth's own slogans. Harris Tweed Hebrides' creative director says "You have to have one loom, one croft, one weaver", and calls the Orb "the oldest trademark in continuous use" and "the only fabric in the world that has its own act of parliament" [25].
 
+### Words to own
+
+- **Woollen vs worsted:** fluffy, soft-spun cloth, versus smooth, tightly spun cloth. *Say it:* "Is this woollen or worsted?"
+- **Super 100s, 120s:** a scale for how fine the wool fibre is. *Say it:* "What Super number is this cloth?"
+- **Bunch / bunch book:** a sample book of cloths tailors show clients. *Say it:* "Can I see the bunch book?"
+- **Cut length:** a piece of cloth sold to make one garment. *Say it:* "Can I buy a single cut length?"
+- **Vertical mill:** a mill that does every stage in-house. *Say it:* "Is it a vertical mill, or do they buy in yarn?"
+
+### Say it better
+
+- **Quick version:** where's this cloth from
+- **Clearer version:** Which mill wove this cloth, and is it made start to finish in the UK?
+- **Why:** Name the specific thing. Provenance is what you're paying for, so ask about it directly.
+
 ---
 
 ## Stories worth knowing
+
+**The point:** The stories show how cutting the range nearly sank Harris Tweed.
 
 1. **Four patterns that nearly killed Harris Tweed (2006).** A new owner of the biggest mill cut thousands of patterns to four and targeted only men's jackets. Production collapsed to **under 200,000 metres** by 2009. Islanders reopened a mothballed mill at **Shawbost**, went after fashion buyers, and brought output back to about **1.5m metres** by 2017 [1].
 2. **The cloth with its own Act of Parliament.** Harris Tweed is the only fabric protected by an Act of Parliament: every metre is woven in a home on the islands [1].
@@ -240,6 +272,8 @@ Customers: cloth merchants & bunch books ─► tailors; fashion houses; interio
 
 ## Trends now
 
+**The point:** Knitwear is reportedly enjoying a revival.
+
 - **Knitwear revival:** Borders knitwear exports reportedly at their highest real level since the late 1980s [3] *(Low; verify)*.
 - **Luxury houses integrating supply:** brands buying or locking in mills [9].
 - **Sustainability:** wool and linen as natural, biodegradable fibres. **British Wool** prices are still too low to cover shearing [15].
@@ -254,11 +288,13 @@ Customers: cloth merchants & bunch books ─► tailors; fashion houses; interio
 - **On social:**
   - An American poster on r/Scotland, hunting for a vintage Harris Tweed overcoat, wrote: "I hope Scots fight to the death to keep their wool cloth industry alive" [29]. Outside Scotland, tweed forums such as r/Tweed discuss the Orb mark as the check on authenticity, and one thread asks about a jacket sold with a missing label The mark itself (protected by the 1993 Act) is what buyers look for.
   - Cashmere buyers now compare mills in public. A r/Scotland poster weighing a costly Johnstons of Elgin scarf cites the mill's work for Burberry and asks whether it "actually lasts a lifetime" [30]. *(Only the question was read; replies were not visible.)*
-  - Brands now name the mill on X. A New Balance post announces its third collaboration with Harris Tweed on "Made in UK" models [31]; Sunspel says its overcoat cloth is "woven exclusively for Sunspel by the renowned Yorkshire mill Abraham Moon" [32].
+  - Brands now name the mill on X. A New Balance post announces its third collaboration with Harris Tweed on "Made in UK" models [31]. Sunspel says its overcoat cloth is "woven exclusively for Sunspel by the renowned Yorkshire mill Abraham Moon" [32].
 
 ---
 
 ## The future (5–10 yrs)
+
+**The point:** This is a reasoned outlook, not a sourced forecast.
 
 *Reasoned outlook, not sourced forecasts.*
 
@@ -272,6 +308,8 @@ Customers: cloth merchants & bunch books ─► tailors; fashion houses; interio
 ---
 
 ## Problems & pain points
+
+**The point:** Ageing weavers and technicians make skills and succession the big worry.
 
 1. **Skills and succession:** ageing weavers and technicians [1].
 2. **Weaver pay:** commission rates may not provide a livelihood [1].

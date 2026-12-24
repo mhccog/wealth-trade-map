@@ -13,6 +13,8 @@
 
 ## 1. How the industry works
 
+**The point:** Bespoke makers run on a few business models, from solo crafts to famous houses.
+
 **Three business models**
 
 | Model | Examples | How the work flows |
@@ -31,6 +33,8 @@
 
 ## 2. Who the clients are
 
+**The point:** Clients are wealthy people who want things made just for them.
+
 - **UHNW and HNW individuals** commissioning clothing, guns, cars (coachbuilt specs), yachts and homes.
 - **Homeowners in fit-out mode:** after buying or renovating, they need joinery, kitchens, panelling, furniture and textiles. This is the largest commission pipeline for interiors crafts.
 - **International clients**, served through **trunk shows** in the US, the Gulf and Asia. Exports are about 70% of the luxury total [1].
@@ -39,6 +43,8 @@
 - **US demand:** 2.5m New Yorkers and 1.7m Angelenos had bought UK craft, and 6.9m more said they would [4]. That is an export opportunity.
 
 ## 3. How it makes money
+
+**The point:** Price is built from hours, materials and overheads, so time is the real product.
 
 **Pricing logic.** Price = hours × an hourly rate + materials + overheads (premises, insurance, tools, marketing) + margin. Furniture-school guides tell makers to cost every line honestly, "even when you'd prefer a smaller total" [10]. *(Low: training blog.)*
 
@@ -59,6 +65,8 @@
 
 ## 4. Pain points and problems
 
+**The point:** The skills pipeline is the biggest worry: too few people are learning the crafts.
+
 1. **Skills pipeline.**
    - The **2025 Red List** covers **285 crafts**: **72 critically endangered (up from 62 in 2023)**, **93 endangered (up from 84)** and **115 viable**. No new crafts have become extinct since 2023 [3].
    - Only **5% of creative-industry employers have apprentices** [9].
@@ -73,7 +81,15 @@
 6. **Rising costs:** materials, premises (Mayfair rents), energy (cited by craftspeople in the Red List research) [3], and the **employer National Insurance rise to 15% from April 2025** [13].
 7. **Counterfeits and "heritage-washing":** non-bespoke goods marketed as bespoke.
 
+### Say it better
+
+- **Quick version:** why is it so expensive
+- **Clearer version:** How many hours go into this piece, and what part of the price is materials versus skilled time?
+- **Why:** Name the specific thing. Asking about hours shows you understand how bespoke is priced.
+
 ## 5. Insider terms (glossary)
+
+**The point:** These words come from the workshops and fitting rooms.
 
 | Term | Meaning |
 |---|---|
@@ -93,7 +109,16 @@
 | **Heritage craft** | A traditional craft passed between generations |
 | **Fit-out** | Finishing a property's interior: joinery, kitchens, panelling |
 
+### Words to own
+
+- **Bespoke:** made from scratch for one person. *Say it:* "Is it fully bespoke, or made to measure?"
+- **Made-to-measure (MTM):** an existing pattern adjusted to fit you. *Say it:* "How is made-to-measure different from bespoke here?"
+- **Forward fitting:** a later fitting when the garment is nearly done. *Say it:* "Is the next one a forward fitting?"
+- **Cutter:** the person who measures you and cuts the pattern. *Say it:* "Who will be my cutter?"
+
 ## 6. Trends for 2025–26
+
+**The point:** Buyers want fewer, better things that last and can be repaired.
 
 - **"Quiet luxury" and longevity:** interest in buying fewer, better and repairable things, which supports bespoke and repair *(general trend, Medium)*.
 - **Policy pressure:** Walpole and the British Fashion Council are campaigning for tax-free shopping. The British Fashion Council says Paris sees "an uptick of over 20% in VAT-free shopping" during Fashion Week [1].
@@ -104,7 +129,9 @@
 
 ## 7. What makes an introduction valuable to this business
 
-**What they want most:** qualified, patient, wealthy clients; long commissions paid on time; successors and apprentices; and capital without losing control.
+**The point:** Makers value introductions to patient, wealthy clients who come back.
+
+**What they want most:** qualified, patient, wealthy clients. Long commissions paid on time; successors and apprentices. And capital without losing control.
 
 | Partner type (file) | Problem it solves for bespoke makers | Why the intro is credible |
 |---|---|---|

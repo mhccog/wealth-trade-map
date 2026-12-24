@@ -1,14 +1,16 @@
 # 21 · Private aviation and private airports
 
-*Reading time: about 19 minutes · Researched 10 Dec 2026 · UK focus, set inside a global market*
+*Reading time: about 14 minutes · Researched 10 Dec 2026 · UK focus, set inside a global market*
 
 ---
 
 ## Quick picture (5 lines)
 
-1. Private (business) aviation flew a **record 3.88 million jet departures worldwide in 2025 (+4.6%)**. The US is two-thirds of that; **Europe was flat at 555,254 (+1%)** and still below its 2022 peak [1].
+**The point:** Private aviation is flying more than ever, led by the US, with London a key hub.
+
+1. Private (business) aviation flew a **record 3.88 million jet departures worldwide in 2025 (+4.6%)**. The US is two-thirds of that. **Europe was flat at 555,254 (+1%)** and still below its 2022 peak [1].
 2. London is Europe's biggest business-aviation city: about **94,700 business-aviation movements in 2025**, with **Farnborough, Luton and Biggin Hill** handling around three-quarters [2] *(Low/Medium: broker summary of CAA/WingX data)*.
-3. You can **own, share (fractional), prepay (jet card), subscribe or charter**. Charter must be flown by an operator holding an **Air Operator Certificate (AOC)**; anything else is illegal "**grey charter**" [3][4].
+3. You can **own, share (fractional), prepay (jet card), subscribe or charter**. Charter must be flown by an operator holding an **Air Operator Certificate (AOC)**. Anything else is illegal "**grey charter**" [3][4].
 4. The money is in **aircraft management, charter margins, FBO fuel and handling, maintenance and airport infrastructure**. Infrastructure investors own the airports and FBOs: **Macquarie bought Farnborough in 2019**, and Blackstone/GIP/Cascade took **Signature Aviation private for $4.73bn** in 2021 [5][6].
 5. Pressure points: **tax** (UK private-jet APD rates up an extra **50% from April 2026**), **noise and movement caps**, **climate criticism** (private jets emit **5–14× more CO2 per passenger** than airliners), and pilot and engineer shortages [7][9][17].
 
@@ -16,20 +18,24 @@
 
 ## Origins & history
 
-- **Farnborough** is the site of **Britain's first powered flight (1908, Samuel Cody)**. After decades as a military and research airfield, the government earmarked it for business aviation in **1994**; **TAG Aviation took it over in 1997**, got a **99-year lease**, and opened it as a dedicated business airport [10].
+**The point:** Britain's aviation story started at Farnborough, now a major private jet airport.
+
+- **Farnborough** is the site of **Britain's first powered flight (1908, Samuel Cody)**. After decades as a military and research airfield, the government earmarked it for business aviation in **1994**. **TAG Aviation took it over in 1997**, got a **99-year lease**, and opened it as a dedicated business airport [10].
 - **Fractional ownership** was invented when **Richard Santulli bought Executive Jet Aviation (1984) and launched NetJets' fractional programme in 1986** — selling shares of a jet instead of whole aircraft [11].
-- **VistaJet** (founded by Swiss entrepreneur **Thomas Flohr**) pushed a "subscription, not ownership" model with a fleet painted silver and red; it reports roughly **$3bn of revenue** and more than 200 aircraft, alongside heavy debt of around **$4bn** *(reported in press; Medium)* [12].
+- **VistaJet** (founded by Swiss entrepreneur **Thomas Flohr**) pushed a "subscription, not ownership" model with a fleet painted silver and red. It reports roughly **$3bn of revenue** and more than 200 aircraft, alongside heavy debt of around **$4bn** *(reported in press; Medium)* [12].
 - **2021:** **Signature Aviation**, the London-listed FBO giant (once BBA Aviation), was **taken private by Blackstone, Global Infrastructure Partners and Cascade (Bill Gates' investment vehicle)** for **$4.73bn (£3.46bn)** after a bidding war [6].
-- **Covid (2020–22):** first-time flyers fled airline queues; global departures jumped from **2.33m (2020) to 3.76m (2022)** [1].
+- **Covid (2020–22):** first-time flyers fled airline queues. Global departures jumped from **2.33m (2020) to 3.76m (2022)** [1].
 - **2026:** UK higher-rate APD for large private jets rose by an extra 50% [7].
 
 ### More history: a Gatwick flying school that became a charter giant
-- **Air Partner** began in **1961** at Gatwick as **Airways Training**, a school converting military pilots to civil flying; it became Air London, moved from air-taxi flying to **aircraft broking in 1983**, and took the Air Partner name in **1999** [27]. **Wheels Up** completed its purchase in **April 2022** at **125p a share**, about **$109m** enterprise value, with the Gatwick headquarters kept [27][26].
+- **Air Partner** began in **1961** at Gatwick as **Airways Training**, a school converting military pilots to civil flying. It became Air London, moved from air-taxi flying to **aircraft broking in 1983**, and took the Air Partner name in **1999** [27]. **Wheels Up** completed its purchase in **April 2022** at **125p a share**, about **$109m** enterprise value, with the Gatwick headquarters kept [27][26].
 - **Why it matters:** the UK charter broker industry grew out of pilot-training and air-taxi firms that learned **brokering other operators' aircraft** was less risky than owning planes *(our reading)*.
 
 ---
 
 ## How it works (value chain, day-to-day, who does what)
+
+**The point:** A trip starts with the mission: airports, dates, passengers and bags, then the right aircraft.
 
 ### Ways to fly
 
@@ -61,7 +67,7 @@
 3. Check **positioning**: which aircraft is already nearby.
 4. Confirm **slots, handling hours, curfews and parking** (Farnborough and Biggin Hill require prior permission for all movements).
 5. Price flying time, positioning, airport fees, crew, catering, taxes.
-6. Contract with the operator; the passenger learns the operator's name before flying. [16] *(Low/Medium: broker guide, consistent with CAA advice)*
+6. Contract with the operator. The passenger learns the operator's name before flying. [16] *(Low/Medium: broker guide, consistent with CAA advice)*
 
 ### London's private airports
 
@@ -77,6 +83,8 @@
 ---
 
 ## How it makes money (margins, fees, real figures with sources)
+
+**The point:** Money comes from charters, jet cards, ownership shares and airport services.
 
 | Business | Revenue model | Figures |
 |---|---|---|
@@ -98,7 +106,7 @@
 **What's growing:** super-midsize (**+57% globally vs 2019**) and ultra-long-range jets (**+56%**) — people are flying bigger aircraft. Entry-level jets fell **8%** [1].
 
 **Tax costs passed to customers**
-- UK **APD higher rate** (private jets ≥20 tonnes or <19 seats, per government definitions) rose an **extra 50%** from 1 Apr 2026; the domestic/Band A rate is **£142** per passenger [7]. A broker guide puts Bands B and C at **£1,097 and £1,141** [20] *(Low; check gov.uk table)*.
+- UK **APD higher rate** (private jets ≥20 tonnes or <19 seats, per government definitions) rose an **extra 50%** from 1 Apr 2026. The domestic/Band A rate is **£142** per passenger [7]. A broker guide puts Bands B and C at **£1,097 and £1,141** [20] *(Low; check gov.uk table)*.
 
 ### What it costs the customer (price anchors)
 
@@ -119,20 +127,22 @@
 
 ### Airport economics: the Farnborough example
 
-- Planning permission (2011) allows **50,000 flights a year**; Farnborough expects to **hit 50,000 by 2034** [25].
+- Planning permission (2011) allows **50,000 flights a year**. Farnborough expects to **hit 50,000 by 2034** [25].
 - The **non-weekday cap is 8,900 (18%)**, yet **27% of flights** naturally fall at weekends and bank holidays, and **40% of aircraft rotations** have at least one non-weekday leg. In 2025 it used **8,605** of the 8,900 [17][25].
 - In 2025 it consulted on raising the weekend/bank-holiday cap to **13,500**, arguing that operators such as **Gulfstream, VistaJet and Flexjet** have based themselves there and need seven-day access [25].
 - **Lesson:** private airports sell *permission to fly*. Planning caps, not runways, are often the scarce asset.
 
 ### How UK rules treat a private owner versus a charter operator (more detail)
-- **Private owner, not for hire:** an owner of a complex motor-powered aircraft flying non-commercially must make a **Part-NCC declaration to the UK CAA**, completed by the accountable manager. The owner is the "operator" if they control airworthiness, insurance, flight planning, pilot qualifications and records; if a management company runs those things, the **management company declares instead**. Part-NCC requires an operations manual, a management system and an approved minimum equipment list; owners of turboprops of **5,700 kg or less** may use the lighter **Part-NCO** [28].
+- **Private owner, not for hire:** an owner of a complex motor-powered aircraft flying non-commercially must make a **Part-NCC declaration to the UK CAA**, completed by the accountable manager. The owner is the "operator" if they control airworthiness, insurance, flight planning, pilot qualifications and records. If a management company runs those things, the **management company declares instead**. Part-NCC requires an operations manual, a management system and an approved minimum equipment list. Owners of turboprops of **5,700 kg or less** may use the lighter **Part-NCO** [28].
 - **Operator for hire:** needs an **AOC** (see above), a much heavier regime.
-- **Emissions trading.** **UK ETS** covers **UK domestic and UK-to-EEA** flights, including business jets, unless the aircraft's maximum take-off mass is under **5,700 kg**; non-commercial operators are exempt unless annual emissions reach **1,000 tonnes of CO2**. **Free allowances ended in 2026.** The **SAF Mandate** required **2%** sustainable fuel in total jet fuel supplied in 2025, and applies to **fuel suppliers**, not directly to operators [29].
+- **Emissions trading.** **UK ETS** covers **UK domestic and UK-to-EEA** flights, including business jets, unless the aircraft's maximum take-off mass is under **5,700 kg**. Non-commercial operators are exempt unless annual emissions reach **1,000 tonnes of CO2**. **Free allowances ended in 2026.** The **SAF Mandate** required **2%** sustainable fuel in total jet fuel supplied in 2025, and applies to **fuel suppliers**, not directly to operators [29].
 - **Practical result (our reading):** a family office with its own jet carries safety-management duties, emissions-reporting risk and APD, which is why **aircraft management companies** (a role large operators and brokers sell) are valuable.
 
 ---
 
 ## Key players & famous names (UK and global)
+
+**The point:** UK-based operators, brokers and airports sit inside a global market.
 
 **UK-centred**
 - **Farnborough Airport** (Macquarie) [5]
@@ -148,14 +158,16 @@
 - **VistaJet / Vista Global** (subscription) [12]
 - **Flexjet, Wheels Up, Luxaviation, Jet Aviation** *(names)*
 - **OEMs:** Gulfstream, Bombardier, Dassault, Embraer, Textron [13]
-- **Data:** WingX, Argus, JetNet *(trade data)*; **EBAA** (European Business Aviation Association)
+- **Data:** WingX, Argus, JetNet *(trade data)*. **EBAA** (European Business Aviation Association)
 
 - **On social:**
-  - **A broker that runs on TikTok.** The founder of Amalfi Jets says "a lot of the companies in this industry are dinosaurs" and that his strategy is "Better known beats best", posting several times a day and working with non-aviation micro-influencers; he also says the TikTok audience is only a small slice of the clients who actually book [35][36].
+  - **A broker that runs on TikTok.** The founder of Amalfi Jets says "a lot of the companies in this industry are dinosaurs" and that his strategy is "Better known beats best", posting several times a day and working with non-aviation micro-influencers. He also says the TikTok audience is only a small slice of the clients who actually book [35][36].
 
 ---
 
 ## Customers
+
+**The point:** The US dominates flying, while Europe and the Gulf matter for UK clients.
 
 | Segment | Why they fly private | Typical product |
 |---|---|---|
@@ -170,23 +182,27 @@
 - **Europe is weaker:** WingX ties sluggish European demand to stagnant economies [1].
 
 - **On social:**
-  - **Jet imagery as a prop.** Instagram and TikTok influencers were caught posing in a Los Angeles studio set built to look like a jet cabin; Dazed wrote that "the jet doesn't exist at all". Our reading: the public image of private flying is far more visible than its quiet, discreet customer base [37].
+  - **Jet imagery as a prop.** Instagram and TikTok influencers were caught posing in a Los Angeles studio set built to look like a jet cabin. Dazed wrote that "the jet doesn't exist at all". Our reading: the public image of private flying is far more visible than its quiet, discreet customer base [37].
 
 ---
 
 ## Rules, regulation & bodies
 
+**The point:** Aviation regulators license operators, pilots and engineers, and illegal charters are a real risk.
+
 - **UK Civil Aviation Authority (CAA):** issues AOCs, licenses pilots and engineers, oversees safety [3].
-- **AOC rule:** a paid flight is commercial air transport. The operator must hold an **AOC** with the aircraft listed on it, plus insurance. Otherwise it's an **illegal "grey charter"**: passengers may be uninsured and could themselves be breaking the law. Ask for the AOC number; report to the CAA [3][4].
-- **Brokers** are not required to hold an AOC but must contract with an AOC holder; the ACA runs a code of conduct *(Medium)* [4].
-- **Tax:** Air Passenger Duty higher rates for private jets [7]; VAT on charter rules vary; **Scotland** proposed the "world's highest private jet tax" [22].
+- **AOC rule:** a paid flight is commercial air transport. The operator must hold an **AOC** with the aircraft listed on it, plus insurance. Otherwise it's an **illegal "grey charter"**: passengers may be uninsured and could themselves be breaking the law. Ask for the AOC number. Report to the CAA [3][4].
+- **Brokers** are not required to hold an AOC but must contract with an AOC holder. The ACA runs a code of conduct *(Medium)* [4].
+- **Tax:** Air Passenger Duty higher rates for private jets [7]. VAT on charter rules vary. **Scotland** proposed the "world's highest private jet tax" [22].
 - **Airport planning:** movement caps, weekend limits and noise action plans (Farnborough 50,000; Biggin Hill 50,000 voluntary) [17][18].
 - **Sanctions:** aircraft linked to sanctioned persons may be detained or banned from UK airspace *(post-2022 regime; general)*.
-- **EU "Part NCC":** non-commercial complex aircraft rules; abuse of private-flight rules is a grey-charter risk [23].
+- **EU "Part NCC":** non-commercial complex aircraft rules. Abuse of private-flight rules is a grey-charter risk [23].
 
 ---
 
 ## Insider language (glossary)
+
+**The point:** These words are how operators, brokers and flyers talk about private jets.
 
 | Term | Meaning |
 |---|---|
@@ -216,23 +232,41 @@
 | **Owner flying / charter revenue offset** | Chartering an owned jet out to cut costs |
 
 - **On social:**
-  - **"Empty leg" as a hook.** On the VIP Seat podcast, the founder of an empty-leg listing tool called repositioning flights "the standby of private aviation" and said they are "a great marketing hook" more than a reliable product; operators told him the payoff was new jet-card customers, not empty-leg sales [38][39].
+  - **"Empty leg" as a hook.** On the VIP Seat podcast, the founder of an empty-leg listing tool called repositioning flights "the standby of private aviation" and said they are "a great marketing hook" more than a reliable product. Operators told him the payoff was new jet-card customers, not empty-leg sales [38][39].
+
+### Words to own
+
+- **AOC:** the licence an operator needs to fly paying passengers (**air operator certificate**). *Say it:* "Does the operator hold its own AOC?"
+- **Grey charter:** an illegal charter flown without the right licence. *Say it:* "How do I make sure this isn't a grey charter?"
+- **FBO:** the private terminal that handles jets and passengers. *Say it:* "Which FBO will we use?"
+- **Jet card:** prepaid flying hours at set rates. *Say it:* "Is a jet card cheaper than chartering for my hours?"
+- **Empty leg:** a flight going back empty, often sold cheaply. *Say it:* "Are there any empty legs on that route?"
+
+### Say it better
+
+- **Quick version:** is this charter legit
+- **Clearer version:** Who is the actual operator flying this trip, and can you show me their air operator certificate?
+- **Why:** Name the specific thing. Asking for the operator and licence protects you from illegal flights.
 
 ---
 
 ## Stories worth knowing
 
+**The point:** The stories show how a historic airfield became a billionaire's runway.
+
 - **Cody's kite to a billionaire's runway.** Farnborough went from the UK's first powered flight in 1908 to a military research centre, and then to a dedicated business airport run by TAG and later Macquarie [5][10].
-- **The Signature bidding war.** In 2021, Blackstone and Bill Gates' Cascade fought GIP for Signature before joining forces; the Telegraph called private equity the "real winner" [6].
+- **The Signature bidding war.** In 2021, Blackstone and Bill Gates' Cascade fought GIP for Signature before joining forces. The Telegraph called private equity the "real winner" [6].
 - **NetJets' share idea.** Selling a 1/16 share of a jet turned private flying into a recurring-revenue business that Warren Buffett later bought [11].
 - **Records in the US, stagnation in Europe.** 2025 broke the global record set in 2022, yet Europe stayed below its 2022 high [1].
 - **The grey-charter crackdown.** The ACA and CAA repeatedly warn passengers that a cheap "private" flight may leave them uninsured [3][4].
 - **On social:**
-  - **The fractional debate.** An r/fatFIRE thread asked "why the hell are people using NetJets?" after a quote locked the poster into a five-year share; replies split between those wary of committing hours up front and an owner who said "we tried to run our own airline, and we sucked" [30].
+  - **The fractional debate.** An r/fatFIRE thread asked "why the hell are people using NetJets?" after a quote locked the poster into a five-year share. Replies split between those wary of committing hours up front and an owner who said "we tried to run our own airline, and we sucked" [30].
 
 ---
 
 ## Trends now
+
+**The point:** Global flying is at a record, led by the US.
 
 1. **Record global flying**, led by the US [1].
 2. **Bigger aircraft:** super-midsize and long-range jets are the growth segments [1].
@@ -242,12 +276,14 @@
 6. **Tax and climate pressure** in the UK and Scotland [7][22].
 7. **Subscription models** grow vs outright ownership [12].
 - **On social:**
-  - **Broker vs membership.** In r/fatFIRE discussions, several people said they left jet cards for brokers because "the booking experience is better and there's no commitment"; others valued guaranteed availability [30][31].
+  - **Broker vs membership.** In r/fatFIRE discussions, several people said they left jet cards for brokers because "the booking experience is better and there's no commitment". Others valued guaranteed availability [30][31].
   - **COP31 jet counts.** X posts amplified CNN/Oxfam counts of private jets landing in the host city, with the line "rules for thee but not for me" [32].
 
 ---
 
 ## The future (5–10 yrs)
+
+**The point:** Cleaner fuel and emissions rules are coming for private jets.
 
 - **Sustainable aviation fuel and emissions disclosure** — T&E wants private jets to lead zero-emission aviation [9].
 - **Electric/hybrid short-hop aircraft and eVTOLs** for city-to-airport hops *(early stage; Medium)*.
@@ -260,6 +296,8 @@
 
 ## Problems & pain points
 
+**The point:** Illegal 'grey' charters undercut legal operators and create safety risks.
+
 1. **Grey charter** undercuts legal operators and creates safety and insurance risk [3][4].
 2. **Thin operator margins**: Gama's revenue was flat in 2025 [14].
 3. **Taxes and political risk:** APD rises, Scottish proposals [7][22].
@@ -269,8 +307,8 @@
 7. **Debt-heavy business models** (VistaJet's reported debt) [12].
 8. **Opaque pricing:** broker margins aren't disclosed [19].
 - **On social:**
-  - **Broker opacity.** An r/PrivateJetCharters post asked why brokers are "allowed to operate like this"; commenters describe very low barriers to entry and wide price differences [33].
-  - **"Empty legs" caveats.** Reddit users ask whether empty-leg deals are "legit or just marketing hype"; replies say they are real but can be cancelled when the main trip changes [34].
+  - **Broker opacity.** An r/PrivateJetCharters post asked why brokers are "allowed to operate like this". Commenters describe very low barriers to entry and wide price differences [33].
+  - **"Empty legs" caveats.** Reddit users ask whether empty-leg deals are "legit or just marketing hype". Replies say they are real but can be cancelled when the main trip changes [34].
   - **Why empty legs stay a phone-call market.** A commentator on X argued that "the market still runs on phone calls", and that "a cheap empty leg competes with the operator's full-price charter, so the same company has a reason to keep the discount quiet" [40].
 
 ---

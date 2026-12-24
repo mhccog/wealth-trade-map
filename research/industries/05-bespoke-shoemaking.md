@@ -1,11 +1,13 @@
 # 05 · Bespoke shoemaking
 
-*Reading time: about 15 minutes (~3,650 words incl. sources) · Researched, expanded and social-checked 10 Dec 2026 · London's West End and the Northampton cluster*
+*Reading time: about 15 minutes (~3,682 words incl. sources) · Researched, expanded and social-checked 10 Dec 2026 · London's West End and the Northampton cluster*
 
 ## Quick picture (5 lines)
 
+**The point:** Bespoke shoes are made by hand, from scratch, around a wooden model of one person's foot.
+
 1. **Bespoke shoes** are made by hand, from scratch, on a **wooden last carved to one customer's feet**. A first pair in London now costs roughly **£4,000–5,000+** and takes **6–12 months** with several fittings [1][2].
-2. The trade is tiny. The West End Master Bootmakers' Association had about **50 member firms in 1908**; today it has **four** (John Lobb, G.J. Cleverley, Foster & Son [bespoke now trades as Canons since 2022; see Stories], James Taylor & Son), and one maker guessed there are **"fewer than a hundred"** bespoke shoemakers left in London [3].
+2. The trade is tiny. The West End Master Bootmakers' Association had about **50 member firms in 1908**. Today it has **four** (John Lobb, G.J. Cleverley, Foster & Son [bespoke now trades as Canons since 2022; see Stories], James Taylor & Son), and one maker guessed there are **"fewer than a hundred"** bespoke shoemakers left in London [3].
 3. Heritage Crafts lists hand-sewn shoe and boot making as **Endangered**, with only **21–50** people earning their main income from it [4].
 4. Bespoke sits on top of a **ready-to-wear (RTW) industry** in **Northamptonshire** (Church's, Crockett & Jones, Edward Green, John Lobb RTW, Tricker's), which **exports more than half** of what it makes [5][6].
 5. The economics are fragile: outworkers can spend **30–35 hours** making a pair yet be paid about **£350** for it [3].
@@ -14,28 +16,32 @@
 
 ## Origins & history
 
+**The point:** The craft goes back to medieval guilds, and a few famous London houses kept it alive.
+
 - **Medieval guilds:** London's **Cordwainers' Company** (cordwain = fine goat leather from Córdoba) regulated shoemaking from the Middle Ages *(standard history)*. Northampton's shoemakers' guild is dated to **1401** by local histories [7] *(Low/Medium)*.
 - **Northampton's rise:** cattle for leather, oak bark for tanning, and water made Northampton the shoemaking centre. Local histories say **King John bought Northampton boots in 1213** [7] *(Low: popular history)*. The town supplied army boots for the Civil War, the Napoleonic Wars and both World Wars.
-- **The 1840s peak in London:** Henry Mayhew estimated **28,574 shoemakers** in London in the 1840s; by about 1900 there were perhaps **3,000** [3].
+- **The 1840s peak in London:** Henry Mayhew estimated **28,574 shoemakers** in London in the 1840s. By about 1900 there were perhaps **3,000** [3].
 - **The great RTW houses** were founded in Northampton in the Victorian boom: **Tricker's (1829)**, **Church's (1873)**, **Crockett & Jones (1879)**, **Loake (1880)**, **Cheaney (1886)**, **Edward Green (1890)** [8][9][10][11]. **Goodyear welting** machines (late 19th century) let factories copy hand-welted construction at scale.
 - **The West End houses:**
   - **Foster & Son**, founded **1840** in St James's near the Royal Household [12].
   - **John Lobb**: John Lobb (1829–1895), a Cornish farm boy, made boots for gold prospectors in **Sydney (1854)**, returned to London, became bootmaker to the Prince of Wales in **1863** and opened in Regent Street in **1866** [13][14]. The London firm is at **9 St James's Street** and is **still independent and family-run** [13].
   - **G.J. Cleverley** (George Cleverley, from 1958), famous for its chiselled toes.
-- **1976, the split:** William Hunter Lobb, the founder's son, opened a branch in **Paris** (Rue du 29 Juillet) [13]. In **1976 Hermès bought the Paris business and the John Lobb brand rights** outside the London shop; Hermès-owned John Lobb started RTW collections in **1982** and makes them in Northampton [13][14]. So there are **two John Lobbs**: the family bespoke house in London and the Hermès brand.
+- **1976, the split:** William Hunter Lobb, the founder's son, opened a branch in **Paris** (Rue du 29 Juillet) [13]. In **1976 Hermès bought the Paris business and the John Lobb brand rights** outside the London shop. Hermès-owned John Lobb started RTW collections in **1982** and makes them in Northampton [13][14]. So there are **two John Lobbs**: the family bespoke house in London and the Hermès brand.
 - **1960s, the American market:** by the early 1960s **over 65% of English bespoke shoes were exported to the US** [3].
-- **1970s–2000s, decline and revival:** imports and glued shoes gutted Northampton; more than 100 small firms still existed in the 1970s, but many closed [10]. Then a revival in welted RTW and a new generation of makers: **Gaziano & Girling** (founded 2006 by Tony Gaziano and Dean Girling) built a modern bespoke brand in Kettering; online forums and blogs created global enthusiasts [3].
+- **1970s–2000s, decline and revival:** imports and glued shoes gutted Northampton. More than 100 small firms still existed in the 1970s, but many closed [10]. Then a revival in welted RTW and a new generation of makers: **Gaziano & Girling** (founded 2006 by Tony Gaziano and Dean Girling) built a modern bespoke brand in Kettering. Online forums and blogs created global enthusiasts [3].
 - **1999:** Prada buys **Church's** (holding company renamed **1913 Group** in 2026) [9].
 
 ### Guild and factory roots
 - The **Worshipful Company of Cordwainers** received its first ordinances in **1272** and its first charter from Henry VI in **1439**, which is why it describes itself as 750 years old [20].
-- **Goodyear welting** came from James Hanan's **1869** patent, which Charles Goodyear Jr acquired in **1871**; the resulting welting machine was patented in **1875**, enabling factory-made welted shoes [21].
+- **Goodyear welting** came from James Hanan's **1869** patent, which Charles Goodyear Jr acquired in **1871**. The resulting welting machine was patented in **1875**, enabling factory-made welted shoes [21].
 - Northampton's industrial makers followed: **Church's (1873, Thomas Church)** and **Crockett & Jones (1879, James Crockett and Charles Jones)** [21].
-- **Cordwainers College** merged into London College of Fashion in **2000**; its specialist handsewn course ended in **2006** [22].
+- **Cordwainers College** merged into London College of Fashion in **2000**. Its specialist handsewn course ended in **2006** [22].
 
 ---
 
 ## How it works (value chain, day-to-day, who does what)
+
+**The point:** A first pair takes months, because the foot model, a fitting shoe and the final pair all come in stages.
 
 ### The bespoke process (typical)
 
@@ -51,8 +57,8 @@
 | **8. Finishing** | Edges, waist, polishing, the "glacé" toe shine | Finisher |
 | **9. Shoe trees** | Bespoke trees copied from the last | Tree maker |
 
-- **Time**: 6–12 months for a first pair; later pairs are faster because the last exists [1][2].
-- **Outworkers**: many makers are self-employed outworkers paid per pair; at **£350** for **30–35 hours**, earnings can fall below minimum-wage levels [3]. Quality can slip when makers cut corners (wider welt stitching, "**shark's teeth**") [3].
+- **Time**: 6–12 months for a first pair. Later pairs are faster because the last exists [1][2].
+- **Outworkers**: many makers are self-employed outworkers paid per pair. At **£350** for **30–35 hours**, earnings can fall below minimum-wage levels [3]. Quality can slip when makers cut corners (wider welt stitching, "**shark's teeth**") [3].
 
 ### Bespoke vs the alternatives
 
@@ -64,16 +70,16 @@
 | **Mid-price welted** | Factory-made | **£250–350** | Loake [15] |
 
 ### The trade's structure
-- **West End houses**: shop, fitting rooms and some workshop in St James's or Jermyn Street; lasts stored for decades (John Lobb's wall of customer lasts is famous).
-- **Northampton factories**: often 100–400 staff, making welted RTW and MTO; **Edward Green** completes only about **250 pairs a week** [11]; Edward Green **exports 80%** of production [6].
+- **West End houses**: shop, fitting rooms and some workshop in St James's or Jermyn Street. Lasts stored for decades (John Lobb's wall of customer lasts is famous).
+- **Northampton factories**: often 100–400 staff, making welted RTW and MTO. **Edward Green** completes only about **250 pairs a week** [11]. Edward Green **exports 80%** of production [6].
 - **Wider UK footwear**: about **4,000 employees**, around **30 large manufacturers and 80 specialist businesses**, mainly in Northamptonshire [5].
-- **Training**: **Cordwainers** at London College of Fashion; private courses (e.g. Carreducker); a **footwear manufacturer apprenticeship** standard [16]; most bespoke skills are still passed on one-to-one [3].
+- **Training**: **Cordwainers** at London College of Fashion. Private courses (e.g. Carreducker). a **footwear manufacturer apprenticeship** standard [16]. Most bespoke skills are still passed on one-to-one [3].
 
 ### The bespoke process and timings
 1. **Consultation, measurements and outline of the foot** (often several measurements and tracings).
 2. **Last making:** a wooden (or plastic) foot-shaped form is carved to the client's measurements.
 3. **Pattern cutting and closing:** the upper is cut and stitched.
-4. **Fitting or trial stage:** some houses make a trial shoe; **John Lobb London normally does not make a trial pair** [19].
+4. **Fitting or trial stage:** some houses make a trial shoe. **John Lobb London normally does not make a trial pair** [19].
 5. **Making (lasting, welting, sole) and finishing.**
 
 Quoted lead times for a first pair are **6–9 months** (Foster & Son), **about six months** (George Cleverley) and **6–7 months** (John Lobb London) [19]. One Gaziano & Girling report describes **roughly 100 hours of hands-on work** per pair *(enthusiast source; Low/Medium)* [19].
@@ -81,6 +87,8 @@ Quoted lead times for a first pair are **6–9 months** (Foster & Son), **about 
 ---
 
 ## How it makes money (margins, fees, real figures with sources)
+
+**The point:** Prices are high but so is the labour, so the margin depends on skill, time and repeat customers.
 
 ### Price points (bespoke, London)
 
@@ -98,9 +106,9 @@ Quoted lead times for a first pair are **6–9 months** (Foster & Son), **about 
 ### Unit economics (illustrative)
 - Revenue per pair: about **£4,000–5,000** (first pair) [1][2].
 - Labour: **~£350** to an outworker for making [3], plus last making, pattern cutting, clicking, closing and finishing (each a separate craftsperson).
-- Materials: top calf, shell cordovan or exotic skins; oak-bark-tanned soles.
+- Materials: top calf, shell cordovan or exotic skins. Oak-bark-tanned soles.
 - Overheads: **St James's rent**, fittings, decades of last storage, and long lead times that tie up cash.
-- **First pairs are often loss-leaders**: the last is costly to make; profit comes on **repeat pairs** on the same last *(industry explanation; see [1])*.
+- **First pairs are often loss-leaders**: the last is costly to make. Profit comes on **repeat pairs** on the same last *(industry explanation; see [1])*.
 - **Bespoke as brand halo**: for firms with RTW lines (Gaziano & Girling, Hermès's John Lobb, Foster & Son), bespoke builds prestige that sells RTW, belts, leather goods and shoe care *(Low/Medium: [17] analysis)*.
 
 ### RTW economics (context)
@@ -114,6 +122,8 @@ Quoted lead times for a first pair are **6–9 months** (Foster & Son), **about 
 ---
 
 ## Key players & famous names (UK and global)
+
+**The point:** A small circle of London and European makers set the standard everyone else is judged by.
 
 | Name | Type | Notes |
 |---|---|---|
@@ -136,6 +146,8 @@ Quoted lead times for a first pair are **6–9 months** (Foster & Son), **about 
 
 ## Customers
 
+**The point:** Customers are traditional gentlemen, collectors and enthusiasts who often stay for decades.
+
 - **Traditional British gentlemen** and families with **decades-long accounts**.
 - **International clients**, historically Americans (65% of exports in the early 1960s [3]), now also Japan, China, the Gulf.
 - **Enthusiasts** from online forums and blogs who care about **stitch density, waist shaping and heel pitch** [3].
@@ -151,6 +163,8 @@ Quoted lead times for a first pair are **6–9 months** (Foster & Son), **about 
 
 ## Rules, regulation & bodies
 
+**The point:** No licence or regulator exists here; standards come from the trade, guilds and reputation.
+
 | Rule or body | Relevance |
 |---|---|
 | **Royal Warrants** (Royal Warrant Holders Association) | Prestige mark for supplying the Royal Household |
@@ -162,12 +176,14 @@ Quoted lead times for a first pair are **6–9 months** (Foster & Son), **about 
 | **Trade and tariffs** | Post-Brexit rules of origin; US tariffs affect exports |
 | **Consumer law** | Bespoke goods are exempt from the 14-day distance-selling cancellation right *(Consumer Contracts Regulations 2013, personalised goods)* |
 
-- **No licence or statutory regulator exists** for bespoke shoemaking; its standards are set by guilds, the **Cordwainers' Company** (education and charity) and **Heritage Crafts**, whose 2025 Red List classes handsewn shoe and boot making as **Endangered** with an estimated **21–50** professionals who earn their main income from it [22].
-- **Training pathways:** Northampton College offers a Level 2 Footwear Manufacturer apprenticeship; LCF suspended its specialist Cordwainers Footwear BA for new entrants in 2025, replaced from September 2026 by a broader BA in Cordwainers Footwear and Accessories [22].
+- **No licence or statutory regulator exists** for bespoke shoemaking. Its standards are set by guilds, the **Cordwainers' Company** (education and charity) and **Heritage Crafts**, whose 2025 Red List classes handsewn shoe and boot making as **Endangered** with an estimated **21–50** professionals who earn their main income from it [22].
+- **Training pathways:** Northampton College offers a Level 2 Footwear Manufacturer apprenticeship. LCF suspended its specialist Cordwainers Footwear BA for new entrants in 2025, replaced from September 2026 by a broader BA in Cordwainers Footwear and Accessories [22].
 
 ---
 
 ## Insider language (glossary)
+
+**The point:** These words are the shoemaker's own language, from the foot model to the stitching.
 
 | Term | Meaning |
 |---|---|
@@ -200,9 +216,25 @@ Quoted lead times for a first pair are **6–9 months** (Foster & Son), **about 
 
 - **On social (podcast):** craft podcasts use the trade's own terms. The Stitchdown Shoecast's episode with a London bespoke shoemaker is titled "...on West-End Outwork", the system in which self-employed makers are paid per pair (see the outworker entry above) [29].
 
+### Words to own
+
+- **Last:** the wooden model of your foot that the shoe is built around. *Say it:* "Do you keep my last, so the next pair is faster?"
+- **Clicker:** the person who cuts the leather pieces. *Say it:* "Who's your clicker, and how do they choose the hide?"
+- **Closer:** the person who stitches the upper together. *Say it:* "Is the closing done in-house or sent out?"
+- **Welt:** a strip of leather that joins the upper to the sole. *Say it:* "Is it hand-welted or machine-welted?"
+- **Fiddleback waist:** a shaped, narrow arch under the shoe, a sign of hand work. *Say it:* "Can you do a fiddleback waist on this pair?"
+
+### Say it better
+
+- **Quick version:** how long for shoes
+- **Clearer version:** How long will my first pair take from measuring to collection, and how many fittings should I plan for?
+- **Why:** Name the specific thing. Asking about fittings shows you know how bespoke works.
+
 ---
 
 ## Stories worth knowing
+
+**The point:** The stories show how a single maker can build a name that lasts for generations.
 
 1. **From the goldfields to St James's.** John Lobb made boots for Australian gold prospectors (with hollow heels for hiding nuggets, by legend), won prizes, and walked into Royal patronage in London [13][14].
 2. **Two Lobbs.** Hermès bought the Paris branch and brand in 1976, but the London bespoke shop stayed with the Lobb family, so the same name stands for two different businesses [13].
@@ -214,7 +246,7 @@ Quoted lead times for a first pair are **6–9 months** (Foster & Son), **about 
 6. **A course that closed.** The specialist handsewn course at Cordwainers College ended in 2006 and LCF suspended its Cordwainers Footwear BA for new entrants in 2025, a pipeline problem for a craft with 21–50 professionals left [22].
 7. **Hanan's patent, Goodyear's machine.** The famous "Goodyear welt" was a patent purchase and a later machine, not a single inventor's moment: Hanan's 1869 patent, acquired in 1871 and turned into a welting machine patented in 1875 [21].
 
-- **On social (expert blog and comments):** Foster & Son's Jermyn Street shop closed after its lease ended in 2020 following a failed Northampton factory project; its former managing director bought the business in 2022 and relaunched the bespoke side as **Canons** in north London, which a leading menswear writer says produces about twice as many bespoke pairs, with delivery cut from around 18 months to nine [24]. This updates the older picture of Foster & Son as one of four West End houses.
+- **On social (expert blog and comments):** Foster & Son's Jermyn Street shop closed after its lease ended in 2020 following a failed Northampton factory project. Its former managing director bought the business in 2022 and relaunched the bespoke side as **Canons** in north London, which a leading menswear writer says produces about twice as many bespoke pairs, with delivery cut from around 18 months to nine [24]. This updates the older picture of Foster & Son as one of four West End houses.
 
 - **On social (X):** the same writer cites, as his source on a point of shoe construction, a bespoke shoemaker who "formerly worked as a lastmaker at John Lobb of St James Street", one example of independent makers who trained inside the big houses and then set up alone [27].
 
@@ -222,38 +254,44 @@ Quoted lead times for a first pair are **6–9 months** (Foster & Son), **about 
 
 ## Trends now
 
+**The point:** Enthusiasts and social media are bringing new attention to the craft.
+
 - **Enthusiast-driven demand** and social media showcasing makers [3].
 - **Younger, international makers** entering the trade (many trained at Gaziano & Girling or Cordwainers) [3].
 - **Japan as a bespoke powerhouse**.
-- **Northampton investment**: Hermès's John Lobb moving to a new manufacturing site in Northampton (reports say by about 2027–29) [18]; Royal visit to Edward Green [6].
+- **Northampton investment**: Hermès's John Lobb moving to a new manufacturing site in Northampton (reports say by about 2027–29) [18]. Royal visit to Edward Green [6].
 - **Rising prices** (first pairs now often over **£5,000**) [2].
 - **Repairs and sustainability**: "buy once, resole for 20 years" [15].
 - **Wage and skills pressure** [3][4].
 
 - **On social:** craft-versus-automation is a recurring online theme, with posts naming "a bespoke shoemaker" as work AI cannot replace, though these are generic commentary rather than trade evidence [26].
 
-- **Craft-led brands in a slow sector:** Northamptonshire's welted cluster is reported at about 1.3m pairs and £146m turnover, over half exported [23]; the bespoke tip stays tiny and depends on a handful of London houses [19][22].
+- **Craft-led brands in a slow sector:** Northamptonshire's welted cluster is reported at about 1.3m pairs and £146m turnover, over half exported [23]. The bespoke tip stays tiny and depends on a handful of London houses [19][22].
 
 ## The future (5–10 yrs)
 
+**The point:** The big risk is a shortage of skilled hands as older makers retire.
+
 - **Skills cliff**: unless apprenticeships grow, last making and hand-welting could disappear in the UK [4] *(Heritage Crafts risk rating)*.
 - **3D foot scanning** and digital lasts may speed fittings, while handwork stays the selling point *(inference)*.
-- **Brand groups** (Hermès, Prada) consolidating RTW; bespoke stays independent and small *(inference)*.
+- **Brand groups** (Hermès, Prada) consolidating RTW. Bespoke stays independent and small *(inference)*.
 - **Asia** as both market and competitor.
 - **Price escalation** and longer waits for the best makers.
 
 ## Problems & pain points
 
-1. **Too few skilled craftspeople**; ageing workforce [3][4].
+**The point:** Too few skilled craftspeople and an ageing workforce are the core problem.
+
+1. **Too few skilled craftspeople**. Ageing workforce [3][4].
 2. **Low pay** for outworkers relative to hours [3].
 3. **Expensive premises** in St James's.
-4. **Long lead times** tie up cash; first pairs barely profitable.
+4. **Long lead times** tie up cash. First pairs barely profitable.
 5. **Quality control** when work is outsourced [3].
 6. **Material supply**: fewer tanneries (oak-bark soles, top calf) and CITES rules for exotics.
 7. **Export risks**: tariffs and currency [6].
 8. **Customer confusion** between bespoke, MTO and RTW.
 
-- **On social:** fit is the risk. The same writer argues bespoke is bought "largely for the aesthetics rather than the fit" and suggests made-to-order as the fit shortcut [24]. On r/goodyearwelt, a buyer of second-hand bespoke says such pairs are rarely standard enough to fit another wearer, with left and right shoes sometimes sized differently; another reviewer of a Cleverley pair found them too long despite matching measurements [25].
+- **On social:** fit is the risk. The same writer argues bespoke is bought "largely for the aesthetics rather than the fit" and suggests made-to-order as the fit shortcut [24]. On r/goodyearwelt, a buyer of second-hand bespoke says such pairs are rarely standard enough to fit another wearer, with left and right shoes sometimes sized differently. Another reviewer of a Cleverley pair found them too long despite matching measurements [25].
 
 ### The pipeline problem (new detail)
 - **Few makers, few trainers:** Heritage Crafts estimates only **21–50** professionals earn their main living from handsewn shoe and boot making [22]. The only specialist higher-education route changed shape when LCF suspended its Cordwainers Footwear BA for new entrants in 2025 and replaced it from September 2026 with a broader design-and-making degree [22].

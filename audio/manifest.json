@@ -30,111 +30,6 @@
 "bm_george"
 ]
 },
-"182b7a1e07af66": {
-"k": "learn:rare:how",
-"n": {
-"bf_emma": "11f72c7d752f0e",
-"bm_george": "103450b1a73c42"
-},
-"d": {
-"bf_emma": 188.0,
-"bm_george": 218.6
-},
-"v": [
-"bf_emma",
-"bm_george"
-]
-},
-"1052248275d7b0": {
-"k": "learn:rare:clients",
-"n": {
-"bf_emma": "c314deb71738a",
-"bm_george": "60f6c5a48af9f"
-},
-"d": {
-"bf_emma": 92.3,
-"bm_george": 104.7
-},
-"v": [
-"bf_emma",
-"bm_george"
-]
-},
-"ccd97cf510887": {
-"k": "learn:rare:money",
-"n": {
-"bf_emma": "18004896d4a631",
-"bm_george": "257c521765c7c"
-},
-"d": {
-"bf_emma": 145.1,
-"bm_george": 165.6
-},
-"v": [
-"bf_emma",
-"bm_george"
-]
-},
-"363275e6bf1de": {
-"k": "learn:rare:problems",
-"n": {
-"bf_emma": "1412cb0e917532",
-"bm_george": "19e2d498a4338a"
-},
-"d": {
-"bf_emma": 132.2,
-"bm_george": 149.6
-},
-"v": [
-"bf_emma",
-"bm_george"
-]
-},
-"b795b5dd080dd": {
-"k": "learn:rare:terms",
-"n": {
-"bf_emma": "1f15342b0bee8e",
-"bm_george": "494831f3eceb5"
-},
-"d": {
-"bf_emma": 93.4,
-"bm_george": 109.5
-},
-"v": [
-"bf_emma",
-"bm_george"
-]
-},
-"149dd785598c04": {
-"k": "learn:rare:trends",
-"n": {
-"bf_emma": "1096296a8278b1",
-"bm_george": "12edee7dbd7915"
-},
-"d": {
-"bf_emma": 55.4,
-"bm_george": 65.4
-},
-"v": [
-"bf_emma",
-"bm_george"
-]
-},
-"7c866dfbd37b9": {
-"k": "learn:rare:say",
-"n": {
-"bf_emma": "e577756f3dd49",
-"bm_george": "1dc94a3b83ef84"
-},
-"d": {
-"bf_emma": 29.5,
-"bm_george": 34.3
-},
-"v": [
-"bf_emma",
-"bm_george"
-]
-},
 "1b19170898d17b": {
 "k": "learn:rare:links",
 "n": {
@@ -159,111 +54,6 @@
 "d": {
 "bf_emma": 60.9,
 "bm_george": 70.1
-},
-"v": [
-"bf_emma",
-"bm_george"
-]
-},
-"4b52d1634d5f5": {
-"k": "learn:bespoke:how",
-"n": {
-"bf_emma": "7d22d584c289f",
-"bm_george": "12d7ac4ba12e89"
-},
-"d": {
-"bf_emma": 111.5,
-"bm_george": 128.9
-},
-"v": [
-"bf_emma",
-"bm_george"
-]
-},
-"18f9d3f86dc7f6": {
-"k": "learn:bespoke:clients",
-"n": {
-"bf_emma": "aae3e9e3dcd24",
-"bm_george": "11c00e4d74c718"
-},
-"d": {
-"bf_emma": 59.8,
-"bm_george": 69.8
-},
-"v": [
-"bf_emma",
-"bm_george"
-]
-},
-"1f3a511ab24f1b": {
-"k": "learn:bespoke:money",
-"n": {
-"bf_emma": "2bf25e4f8c5fa",
-"bm_george": "bc73dc12dc341"
-},
-"d": {
-"bf_emma": 131.2,
-"bm_george": 149.0
-},
-"v": [
-"bf_emma",
-"bm_george"
-]
-},
-"15e154f3bc8d7c": {
-"k": "learn:bespoke:problems",
-"n": {
-"bf_emma": "68cc53badf5ce",
-"bm_george": "658e9b482bf2"
-},
-"d": {
-"bf_emma": 90.6,
-"bm_george": 105.3
-},
-"v": [
-"bf_emma",
-"bm_george"
-]
-},
-"1781fa88d6004": {
-"k": "learn:bespoke:terms",
-"n": {
-"bf_emma": "1b53b7f109428f",
-"bm_george": "bf92132ab6240"
-},
-"d": {
-"bf_emma": 64.0,
-"bm_george": 74.4
-},
-"v": [
-"bf_emma",
-"bm_george"
-]
-},
-"1c9a72a36239b5": {
-"k": "learn:bespoke:trends",
-"n": {
-"bf_emma": "feb0d62e7d273",
-"bm_george": "30a52e9b11d71"
-},
-"d": {
-"bf_emma": 52.2,
-"bm_george": 61.3
-},
-"v": [
-"bf_emma",
-"bm_george"
-]
-},
-"1a1b05a30d3541": {
-"k": "learn:bespoke:say",
-"n": {
-"bf_emma": "15c5678855399b",
-"bm_george": "15e23b38550b95"
-},
-"d": {
-"bf_emma": 31.8,
-"bm_george": 37.5
 },
 "v": [
 "bf_emma",
@@ -300,111 +90,6 @@
 "bm_george"
 ]
 },
-"19403137bb038b": {
-"k": "learn:property:how",
-"n": {
-"bf_emma": "158bdb3ef7ad71",
-"bm_george": "300800e234e19"
-},
-"d": {
-"bf_emma": 137.1,
-"bm_george": 156.1
-},
-"v": [
-"bf_emma",
-"bm_george"
-]
-},
-"16cd87af8d5520": {
-"k": "learn:property:clients",
-"n": {
-"bf_emma": "518a716b3af7b",
-"bm_george": "ebecddf64607e"
-},
-"d": {
-"bf_emma": 41.7,
-"bm_george": 48.4
-},
-"v": [
-"bf_emma",
-"bm_george"
-]
-},
-"a8e59c47737c7": {
-"k": "learn:property:money",
-"n": {
-"bf_emma": "e7fb404c78cf8",
-"bm_george": "136b9d9cb08610"
-},
-"d": {
-"bf_emma": 117.3,
-"bm_george": 132.6
-},
-"v": [
-"bf_emma",
-"bm_george"
-]
-},
-"872bc9b257d06": {
-"k": "learn:property:problems",
-"n": {
-"bf_emma": "96a6be99604d2",
-"bm_george": "1eba25792fadb2"
-},
-"d": {
-"bf_emma": 145.6,
-"bm_george": 168.5
-},
-"v": [
-"bf_emma",
-"bm_george"
-]
-},
-"1669efd779c3f": {
-"k": "learn:property:terms",
-"n": {
-"bf_emma": "1645ab51841c71",
-"bm_george": "ad8490525cc4f"
-},
-"d": {
-"bf_emma": 84.7,
-"bm_george": 98.7
-},
-"v": [
-"bf_emma",
-"bm_george"
-]
-},
-"642cb048ca8b7": {
-"k": "learn:property:trends",
-"n": {
-"bf_emma": "c9e7be25a365",
-"bm_george": "12c444de6b782e"
-},
-"d": {
-"bf_emma": 46.4,
-"bm_george": 54.7
-},
-"v": [
-"bf_emma",
-"bm_george"
-]
-},
-"1dd3711e10a582": {
-"k": "learn:property:say",
-"n": {
-"bf_emma": "1927e4c507feee",
-"bm_george": "10315c19991c4e"
-},
-"d": {
-"bf_emma": 33.3,
-"bm_george": 39.4
-},
-"v": [
-"bf_emma",
-"bm_george"
-]
-},
 "94d3a011fb0d7": {
 "k": "learn:property:links",
 "n": {
@@ -429,111 +114,6 @@
 "d": {
 "bf_emma": 67.4,
 "bm_george": 76.9
-},
-"v": [
-"bf_emma",
-"bm_george"
-]
-},
-"6f9b9dfe453a3": {
-"k": "learn:toys:how",
-"n": {
-"bf_emma": "f5f7273f7e6ba",
-"bm_george": "ab9ed1ac27029"
-},
-"d": {
-"bf_emma": 202.9,
-"bm_george": 232.0
-},
-"v": [
-"bf_emma",
-"bm_george"
-]
-},
-"1621999bb81a38": {
-"k": "learn:toys:clients",
-"n": {
-"bf_emma": "16ceace5f4686a",
-"bm_george": "1244ffe795809e"
-},
-"d": {
-"bf_emma": 27.9,
-"bm_george": 32.7
-},
-"v": [
-"bf_emma",
-"bm_george"
-]
-},
-"cad84898975dd": {
-"k": "learn:toys:money",
-"n": {
-"bf_emma": "1f94dc1ef38b57",
-"bm_george": "b9cb7e4aac511"
-},
-"d": {
-"bf_emma": 80.2,
-"bm_george": 91.0
-},
-"v": [
-"bf_emma",
-"bm_george"
-]
-},
-"2e9997b5e5cc4": {
-"k": "learn:toys:problems",
-"n": {
-"bf_emma": "966fed7873e07",
-"bm_george": "105be1b1f4ed7c"
-},
-"d": {
-"bf_emma": 107.4,
-"bm_george": 119.9
-},
-"v": [
-"bf_emma",
-"bm_george"
-]
-},
-"d213c9e15e443": {
-"k": "learn:toys:terms",
-"n": {
-"bf_emma": "41821c55689e2",
-"bm_george": "16e3115a2e6115"
-},
-"d": {
-"bf_emma": 84.4,
-"bm_george": 97.7
-},
-"v": [
-"bf_emma",
-"bm_george"
-]
-},
-"7bb5f97f0bec4": {
-"k": "learn:toys:trends",
-"n": {
-"bf_emma": "1f187b5d8beaec",
-"bm_george": "13391a881f4ca2"
-},
-"d": {
-"bf_emma": 52.2,
-"bm_george": 60.9
-},
-"v": [
-"bf_emma",
-"bm_george"
-]
-},
-"13d19bc51e4ce8": {
-"k": "learn:toys:say",
-"n": {
-"bf_emma": "1f15c353338a5",
-"bm_george": "1326da538df86d"
-},
-"d": {
-"bf_emma": 32.2,
-"bm_george": 37.6
 },
 "v": [
 "bf_emma",
@@ -570,111 +150,6 @@
 "bm_george"
 ]
 },
-"1acb09e0efe9a4": {
-"k": "learn:time:how",
-"n": {
-"bf_emma": "11bd9bb0f99e55",
-"bm_george": "1c43dd655daa3f"
-},
-"d": {
-"bf_emma": 112.9,
-"bm_george": 130.0
-},
-"v": [
-"bf_emma",
-"bm_george"
-]
-},
-"8e7e34cdf6e4d": {
-"k": "learn:time:clients",
-"n": {
-"bf_emma": "10f8970350d85a",
-"bm_george": "1518447b6fb38b"
-},
-"d": {
-"bf_emma": 27.3,
-"bm_george": 32.2
-},
-"v": [
-"bf_emma",
-"bm_george"
-]
-},
-"1d75eeb055b715": {
-"k": "learn:time:money",
-"n": {
-"bf_emma": "1bb7e4d6508c4b",
-"bm_george": "2ba006d2e011a"
-},
-"d": {
-"bf_emma": 221.7,
-"bm_george": 253.2
-},
-"v": [
-"bf_emma",
-"bm_george"
-]
-},
-"fc67b9a2ca32b": {
-"k": "learn:time:problems",
-"n": {
-"bf_emma": "e4e0debcd76f6",
-"bm_george": "9b05d78b8c601"
-},
-"d": {
-"bf_emma": 103.6,
-"bm_george": 118.9
-},
-"v": [
-"bf_emma",
-"bm_george"
-]
-},
-"5afb8c1543d61": {
-"k": "learn:time:terms",
-"n": {
-"bf_emma": "1909b1f42530aa",
-"bm_george": "7fafbcbdada5b"
-},
-"d": {
-"bf_emma": 67.0,
-"bm_george": 78.9
-},
-"v": [
-"bf_emma",
-"bm_george"
-]
-},
-"9542636ed2aef": {
-"k": "learn:time:trends",
-"n": {
-"bf_emma": "106c092d7508eb",
-"bm_george": "102f9393ce975a"
-},
-"d": {
-"bf_emma": 42.4,
-"bm_george": 49.0
-},
-"v": [
-"bf_emma",
-"bm_george"
-]
-},
-"625d93b8cebc6": {
-"k": "learn:time:say",
-"n": {
-"bf_emma": "11fd522b426b53",
-"bm_george": "6b8c8b568119c"
-},
-"d": {
-"bf_emma": 34.1,
-"bm_george": 39.2
-},
-"v": [
-"bf_emma",
-"bm_george"
-]
-},
 "94745ae35ecfb": {
 "k": "learn:time:links",
 "n": {
@@ -699,111 +174,6 @@
 "d": {
 "bf_emma": 94.0,
 "bm_george": 104.2
-},
-"v": [
-"bf_emma",
-"bm_george"
-]
-},
-"153b9ce6846a7e": {
-"k": "learn:access:how",
-"n": {
-"bf_emma": "d15e51a908773",
-"bm_george": "e86617cf82e38"
-},
-"d": {
-"bf_emma": 192.3,
-"bm_george": 218.8
-},
-"v": [
-"bf_emma",
-"bm_george"
-]
-},
-"1364f5f1fa73f7": {
-"k": "learn:access:clients",
-"n": {
-"bf_emma": "1f5a8c24ba3fd5",
-"bm_george": "33484bf9eaf20"
-},
-"d": {
-"bf_emma": 39.4,
-"bm_george": 45.0
-},
-"v": [
-"bf_emma",
-"bm_george"
-]
-},
-"64e015d2ba0c0": {
-"k": "learn:access:money",
-"n": {
-"bf_emma": "1adb2c208c4413",
-"bm_george": "b26176e37fe97"
-},
-"d": {
-"bf_emma": 311.4,
-"bm_george": 341.8
-},
-"v": [
-"bf_emma",
-"bm_george"
-]
-},
-"81b902a1e2f18": {
-"k": "learn:access:problems",
-"n": {
-"bf_emma": "11ae67a0137881",
-"bm_george": "9748a736a5d99"
-},
-"d": {
-"bf_emma": 103.3,
-"bm_george": 119.1
-},
-"v": [
-"bf_emma",
-"bm_george"
-]
-},
-"a182b4c19345b": {
-"k": "learn:access:terms",
-"n": {
-"bf_emma": "61656bc52a47b",
-"bm_george": "da2560ffadb38"
-},
-"d": {
-"bf_emma": 91.0,
-"bm_george": 105.2
-},
-"v": [
-"bf_emma",
-"bm_george"
-]
-},
-"232799374053a": {
-"k": "learn:access:trends",
-"n": {
-"bf_emma": "90c0aa603fad2",
-"bm_george": "1183e255b4c6e0"
-},
-"d": {
-"bf_emma": 44.9,
-"bm_george": 52.4
-},
-"v": [
-"bf_emma",
-"bm_george"
-]
-},
-"6075c4d828009": {
-"k": "learn:access:say",
-"n": {
-"bf_emma": "4cc3193aabd09",
-"bm_george": "13d3ab7009ac64"
-},
-"d": {
-"bf_emma": 125.0,
-"bm_george": 143.0
 },
 "v": [
 "bf_emma",
@@ -840,111 +210,6 @@
 "bm_george"
 ]
 },
-"87535ff1b58e2": {
-"k": "learn:wealth:how",
-"n": {
-"bf_emma": "1dce2ea47ff8bd",
-"bm_george": "18d3ba84ccee56"
-},
-"d": {
-"bf_emma": 99.1,
-"bm_george": 114.1
-},
-"v": [
-"bf_emma",
-"bm_george"
-]
-},
-"1887c4df6b2da1": {
-"k": "learn:wealth:clients",
-"n": {
-"bf_emma": "3277aed5a044",
-"bm_george": "197474287dd64d"
-},
-"d": {
-"bf_emma": 19.7,
-"bm_george": 23.2
-},
-"v": [
-"bf_emma",
-"bm_george"
-]
-},
-"1eee37f9f0f19f": {
-"k": "learn:wealth:money",
-"n": {
-"bf_emma": "2fa8a66a546d",
-"bm_george": "129e3869f89556"
-},
-"d": {
-"bf_emma": 110.0,
-"bm_george": 125.9
-},
-"v": [
-"bf_emma",
-"bm_george"
-]
-},
-"1df8ebd7b8b71e": {
-"k": "learn:wealth:problems",
-"n": {
-"bf_emma": "be3d66c939521",
-"bm_george": "573dc1d65d38b"
-},
-"d": {
-"bf_emma": 90.9,
-"bm_george": 103.8
-},
-"v": [
-"bf_emma",
-"bm_george"
-]
-},
-"8a2ee15637632": {
-"k": "learn:wealth:terms",
-"n": {
-"bf_emma": "11322f5cf676ce",
-"bm_george": "3cf5049387ff3"
-},
-"d": {
-"bf_emma": 80.7,
-"bm_george": 94.8
-},
-"v": [
-"bf_emma",
-"bm_george"
-]
-},
-"56eebc44d55d8": {
-"k": "learn:wealth:trends",
-"n": {
-"bf_emma": "bd0e0f1242c7d",
-"bm_george": "12394063ce7807"
-},
-"d": {
-"bf_emma": 44.1,
-"bm_george": 52.3
-},
-"v": [
-"bf_emma",
-"bm_george"
-]
-},
-"1efcf1aaf4ae34": {
-"k": "learn:wealth:say",
-"n": {
-"bf_emma": "11f2a4a02d8dcc",
-"bm_george": "b57f39ed6529d"
-},
-"d": {
-"bf_emma": 44.8,
-"bm_george": 52.2
-},
-"v": [
-"bf_emma",
-"bm_george"
-]
-},
 "153a91c39505bb": {
 "k": "learn:wealth:links",
 "n": {
@@ -969,111 +234,6 @@
 "d": {
 "bf_emma": 94.6,
 "bm_george": 105.2
-},
-"v": [
-"bf_emma",
-"bm_george"
-]
-},
-"185d303b99b125": {
-"k": "learn:health:how",
-"n": {
-"bf_emma": "1fac611648add4",
-"bm_george": "1be5c36aa06774"
-},
-"d": {
-"bf_emma": 176.4,
-"bm_george": 201.2
-},
-"v": [
-"bf_emma",
-"bm_george"
-]
-},
-"1fec4a93cf8a2b": {
-"k": "learn:health:clients",
-"n": {
-"bf_emma": "19e6a1c8f77d3b",
-"bm_george": "f196aaaf3c55b"
-},
-"d": {
-"bf_emma": 41.1,
-"bm_george": 47.3
-},
-"v": [
-"bf_emma",
-"bm_george"
-]
-},
-"1ff4314b6872da": {
-"k": "learn:health:money",
-"n": {
-"bf_emma": "ff522644ab5e1",
-"bm_george": "cb17d26e878d1"
-},
-"d": {
-"bf_emma": 324.5,
-"bm_george": 365.8
-},
-"v": [
-"bf_emma",
-"bm_george"
-]
-},
-"182cbd365fb54e": {
-"k": "learn:health:problems",
-"n": {
-"bf_emma": "fd159b0bb6137",
-"bm_george": "ad47061d65868"
-},
-"d": {
-"bf_emma": 97.6,
-"bm_george": 113.7
-},
-"v": [
-"bf_emma",
-"bm_george"
-]
-},
-"15dfc925aeb795": {
-"k": "learn:health:terms",
-"n": {
-"bf_emma": "639e966a8abed",
-"bm_george": "17003992093879"
-},
-"d": {
-"bf_emma": 88.8,
-"bm_george": 102.8
-},
-"v": [
-"bf_emma",
-"bm_george"
-]
-},
-"1bf2d860da2ed6": {
-"k": "learn:health:trends",
-"n": {
-"bf_emma": "20eecaa2459d8",
-"bm_george": "1409f2cf103713"
-},
-"d": {
-"bf_emma": 36.6,
-"bm_george": 43.8
-},
-"v": [
-"bf_emma",
-"bm_george"
-]
-},
-"19709aec79577d": {
-"k": "learn:health:say",
-"n": {
-"bf_emma": "1bc8797f035e48",
-"bm_george": "11eec232caa704"
-},
-"d": {
-"bf_emma": 138.9,
-"bm_george": 158.9
 },
 "v": [
 "bf_emma",
@@ -1110,111 +270,6 @@
 "bm_george"
 ]
 },
-"169e87a3f0bd07": {
-"k": "learn:kids:how",
-"n": {
-"bf_emma": "aebddd565af6b",
-"bm_george": "19b5af2d9b125b"
-},
-"d": {
-"bf_emma": 208.1,
-"bm_george": 241.1
-},
-"v": [
-"bf_emma",
-"bm_george"
-]
-},
-"13de2dfe31e940": {
-"k": "learn:kids:clients",
-"n": {
-"bf_emma": "188cfde609fa6f",
-"bm_george": "13e2b8ddbef9d4"
-},
-"d": {
-"bf_emma": 44.9,
-"bm_george": 51.6
-},
-"v": [
-"bf_emma",
-"bm_george"
-]
-},
-"122eb19f1395fb": {
-"k": "learn:kids:money",
-"n": {
-"bf_emma": "14d6ca6348dc7a",
-"bm_george": "d56f9d525ba7c"
-},
-"d": {
-"bf_emma": 244.7,
-"bm_george": 275.5
-},
-"v": [
-"bf_emma",
-"bm_george"
-]
-},
-"5aa7088e28a17": {
-"k": "learn:kids:problems",
-"n": {
-"bf_emma": "97434c2c8cebd",
-"bm_george": "1523bd66e46bef"
-},
-"d": {
-"bf_emma": 85.4,
-"bm_george": 97.5
-},
-"v": [
-"bf_emma",
-"bm_george"
-]
-},
-"e023a1109a043": {
-"k": "learn:kids:terms",
-"n": {
-"bf_emma": "1e6e92fb07b4ae",
-"bm_george": "d4eb11fd12128"
-},
-"d": {
-"bf_emma": 84.4,
-"bm_george": 100.4
-},
-"v": [
-"bf_emma",
-"bm_george"
-]
-},
-"4ddfeb37c4856": {
-"k": "learn:kids:trends",
-"n": {
-"bf_emma": "a25bfe2d11197",
-"bm_george": "8d9a9368b8c40"
-},
-"d": {
-"bf_emma": 31.6,
-"bm_george": 37.3
-},
-"v": [
-"bf_emma",
-"bm_george"
-]
-},
-"15e5d1b97f2506": {
-"k": "learn:kids:say",
-"n": {
-"bf_emma": "14555cbd442b82",
-"bm_george": "e9d0f5232c5e2"
-},
-"d": {
-"bf_emma": 126.4,
-"bm_george": 145.1
-},
-"v": [
-"bf_emma",
-"bm_george"
-]
-},
 "109412bb6663be": {
 "k": "learn:kids:links",
 "n": {
@@ -1239,111 +294,6 @@
 "d": {
 "bf_emma": 79.8,
 "bm_george": 92.1
-},
-"v": [
-"bf_emma",
-"bm_george"
-]
-},
-"14e9f9d167b327": {
-"k": "learn:travel:how",
-"n": {
-"bf_emma": "112593861c0497",
-"bm_george": "d2b75107da25b"
-},
-"d": {
-"bf_emma": 170.6,
-"bm_george": 197.8
-},
-"v": [
-"bf_emma",
-"bm_george"
-]
-},
-"19e4756d13c963": {
-"k": "learn:travel:clients",
-"n": {
-"bf_emma": "1a084d44461ec",
-"bm_george": "1d20b4a5ffff1b"
-},
-"d": {
-"bf_emma": 37.5,
-"bm_george": 43.6
-},
-"v": [
-"bf_emma",
-"bm_george"
-]
-},
-"5a3c867a329c": {
-"k": "learn:travel:money",
-"n": {
-"bf_emma": "cc25a5f8e0e06",
-"bm_george": "192fd7a45f4d8"
-},
-"d": {
-"bf_emma": 247.9,
-"bm_george": 276.8
-},
-"v": [
-"bf_emma",
-"bm_george"
-]
-},
-"476f04c7c73bf": {
-"k": "learn:travel:problems",
-"n": {
-"bf_emma": "52360ea24130b",
-"bm_george": "119de03066a2e7"
-},
-"d": {
-"bf_emma": 122.6,
-"bm_george": 140.5
-},
-"v": [
-"bf_emma",
-"bm_george"
-]
-},
-"1f07f1386756c1": {
-"k": "learn:travel:terms",
-"n": {
-"bf_emma": "1df559cb310b7a",
-"bm_george": "be0f1701b3bfd"
-},
-"d": {
-"bf_emma": 87.0,
-"bm_george": 101.3
-},
-"v": [
-"bf_emma",
-"bm_george"
-]
-},
-"1efe277ac05fc5": {
-"k": "learn:travel:trends",
-"n": {
-"bf_emma": "1131bf72a2a75f",
-"bm_george": "142b219dc5ca8"
-},
-"d": {
-"bf_emma": 31.5,
-"bm_george": 36.8
-},
-"v": [
-"bf_emma",
-"bm_george"
-]
-},
-"168885fae7cd06": {
-"k": "learn:travel:say",
-"n": {
-"bf_emma": "10a379420b7944",
-"bm_george": "1143d7c2a6c8bf"
-},
-"d": {
-"bf_emma": 128.7,
-"bm_george": 147.9
 },
 "v": [
 "bf_emma",
@@ -1380,21 +330,6 @@
 "bm_george"
 ]
 },
-"782c695706c96": {
-"k": "hub:types",
-"n": {
-"bf_emma": "f786ef9ee738b",
-"bm_george": "17c00b29a8ac79"
-},
-"d": {
-"bf_emma": 23.9,
-"bm_george": 29.1
-},
-"v": [
-"bf_emma",
-"bm_george"
-]
-},
 "1d0a73a73e53e8": {
 "k": "hub:path",
 "n": {
@@ -1419,21 +354,6 @@
 "d": {
 "bf_emma": 121.1,
 "bm_george": 136.0
-},
-"v": [
-"bf_emma",
-"bm_george"
-]
-},
-"1dd7401652518a": {
-"k": "hub:playbook",
-"n": {
-"bf_emma": "40a0fede66cf9",
-"bm_george": "ff20f093fcedc"
-},
-"d": {
-"bf_emma": 112.9,
-"bm_george": 130.7
 },
 "v": [
 "bf_emma",
@@ -1584,6 +504,1086 @@
 "d": {
 "bf_emma": 53.0,
 "bm_george": 60.9
+},
+"v": [
+"bf_emma",
+"bm_george"
+]
+},
+"1aac0de1687446": {
+"k": "learn:rare:how",
+"n": {
+"bf_emma": "1933dd089e7c0e",
+"bm_george": "1eb3befcbf5c28"
+},
+"d": {
+"bf_emma": 193.5,
+"bm_george": 225.1
+},
+"v": [
+"bf_emma",
+"bm_george"
+]
+},
+"1969811e379eab": {
+"k": "learn:rare:clients",
+"n": {
+"bf_emma": "bcffebda51729",
+"bm_george": "e6e7956c2e4cb"
+},
+"d": {
+"bf_emma": 98.1,
+"bm_george": 111.8
+},
+"v": [
+"bf_emma",
+"bm_george"
+]
+},
+"50380ea491202": {
+"k": "learn:rare:money",
+"n": {
+"bf_emma": "fd5dcc01f62c9",
+"bm_george": "260f57fe86c61"
+},
+"d": {
+"bf_emma": 151.6,
+"bm_george": 173.1
+},
+"v": [
+"bf_emma",
+"bm_george"
+]
+},
+"3a308e6b716dc": {
+"k": "learn:rare:problems",
+"n": {
+"bf_emma": "49c6efc7609ea",
+"bm_george": "650b163aa4999"
+},
+"d": {
+"bf_emma": 152.1,
+"bm_george": 173.5
+},
+"v": [
+"bf_emma",
+"bm_george"
+]
+},
+"34a1f657356d4": {
+"k": "learn:rare:terms",
+"n": {
+"bf_emma": "fdcf05cb13fd1",
+"bm_george": "127d374736d19b"
+},
+"d": {
+"bf_emma": 133.2,
+"bm_george": 155.1
+},
+"v": [
+"bf_emma",
+"bm_george"
+]
+},
+"10173507cebe08": {
+"k": "learn:rare:trends",
+"n": {
+"bf_emma": "be42c9a89412e",
+"bm_george": "174502d6aa5041"
+},
+"d": {
+"bf_emma": 58.6,
+"bm_george": 69.2
+},
+"v": [
+"bf_emma",
+"bm_george"
+]
+},
+"3a62ecbd5278d": {
+"k": "learn:rare:say",
+"n": {
+"bf_emma": "1143ad510b0a65",
+"bm_george": "448e8dd8b545e"
+},
+"d": {
+"bf_emma": 35.0,
+"bm_george": 41.3
+},
+"v": [
+"bf_emma",
+"bm_george"
+]
+},
+"88379c3680731": {
+"k": "learn:bespoke:how",
+"n": {
+"bf_emma": "1e67305da37c1c",
+"bm_george": "17f2cba97403f3"
+},
+"d": {
+"bf_emma": 117.3,
+"bm_george": 135.5
+},
+"v": [
+"bf_emma",
+"bm_george"
+]
+},
+"b0e403e478a73": {
+"k": "learn:bespoke:clients",
+"n": {
+"bf_emma": "144a2adc616cda",
+"bm_george": "1da9d204a5c5a8"
+},
+"d": {
+"bf_emma": 63.6,
+"bm_george": 74.4
+},
+"v": [
+"bf_emma",
+"bm_george"
+]
+},
+"10480eb1897858": {
+"k": "learn:bespoke:money",
+"n": {
+"bf_emma": "18bfab0e33074b",
+"bm_george": "1adc3b338eac3e"
+},
+"d": {
+"bf_emma": 136.9,
+"bm_george": 155.8
+},
+"v": [
+"bf_emma",
+"bm_george"
+]
+},
+"e671b75558bf8": {
+"k": "learn:bespoke:problems",
+"n": {
+"bf_emma": "a75516c149f0e",
+"bm_george": "10d7e72fe77681"
+},
+"d": {
+"bf_emma": 112.1,
+"bm_george": 130.8
+},
+"v": [
+"bf_emma",
+"bm_george"
+]
+},
+"e17296e73c27b": {
+"k": "learn:bespoke:terms",
+"n": {
+"bf_emma": "1cfba059d867e3",
+"bm_george": "16b51b94e26c07"
+},
+"d": {
+"bf_emma": 93.8,
+"bm_george": 108.4
+},
+"v": [
+"bf_emma",
+"bm_george"
+]
+},
+"9b754e5e33533": {
+"k": "learn:bespoke:trends",
+"n": {
+"bf_emma": "b3e5cd4619449",
+"bm_george": "cedbf3cd1b3fc"
+},
+"d": {
+"bf_emma": 56.5,
+"bm_george": 66.6
+},
+"v": [
+"bf_emma",
+"bm_george"
+]
+},
+"4743416adc039": {
+"k": "learn:bespoke:say",
+"n": {
+"bf_emma": "162bbb9b27f6ed",
+"bm_george": "1510060924e9a5"
+},
+"d": {
+"bf_emma": 36.9,
+"bm_george": 43.4
+},
+"v": [
+"bf_emma",
+"bm_george"
+]
+},
+"109fe089fff66e": {
+"k": "learn:property:how",
+"n": {
+"bf_emma": "1a36ac03672529",
+"bm_george": "19d74910718faa"
+},
+"d": {
+"bf_emma": 142.4,
+"bm_george": 162.6
+},
+"v": [
+"bf_emma",
+"bm_george"
+]
+},
+"1390bfa3b9552": {
+"k": "learn:property:clients",
+"n": {
+"bf_emma": "100c68e2b1625e",
+"bm_george": "a820c3c356d2"
+},
+"d": {
+"bf_emma": 47.8,
+"bm_george": 55.8
+},
+"v": [
+"bf_emma",
+"bm_george"
+]
+},
+"682cc4c5ef0d5": {
+"k": "learn:property:money",
+"n": {
+"bf_emma": "48ea33c8e5f35",
+"bm_george": "1687237fe4dd5f"
+},
+"d": {
+"bf_emma": 120.9,
+"bm_george": 137.1
+},
+"v": [
+"bf_emma",
+"bm_george"
+]
+},
+"952c972ee276f": {
+"k": "learn:property:problems",
+"n": {
+"bf_emma": "12050632a50a6a",
+"bm_george": "8dcb65a066f0b"
+},
+"d": {
+"bf_emma": 165.1,
+"bm_george": 191.6
+},
+"v": [
+"bf_emma",
+"bm_george"
+]
+},
+"1061454ef2776": {
+"k": "learn:property:terms",
+"n": {
+"bf_emma": "7d16bc015f5b4",
+"bm_george": "1319a668652436"
+},
+"d": {
+"bf_emma": 122.8,
+"bm_george": 141.7
+},
+"v": [
+"bf_emma",
+"bm_george"
+]
+},
+"1bfd9f3d8bb439": {
+"k": "learn:property:trends",
+"n": {
+"bf_emma": "136bc5cd6f1342",
+"bm_george": "52495fa09a226"
+},
+"d": {
+"bf_emma": 50.0,
+"bm_george": 59.0
+},
+"v": [
+"bf_emma",
+"bm_george"
+]
+},
+"1e6cc6499e7ce9": {
+"k": "learn:property:say",
+"n": {
+"bf_emma": "1078a7d74eb83e",
+"bm_george": "6d9f04290b9fa"
+},
+"d": {
+"bf_emma": 38.5,
+"bm_george": 45.7
+},
+"v": [
+"bf_emma",
+"bm_george"
+]
+},
+"1b805e4ba95eab": {
+"k": "learn:toys:how",
+"n": {
+"bf_emma": "123f9d58ff5213",
+"bm_george": "37d600f9ba348"
+},
+"d": {
+"bf_emma": 208.8,
+"bm_george": 239.1
+},
+"v": [
+"bf_emma",
+"bm_george"
+]
+},
+"86e2ddf2c937d": {
+"k": "learn:toys:clients",
+"n": {
+"bf_emma": "d1357bd313401",
+"bm_george": "1fc85cf8b82bc1"
+},
+"d": {
+"bf_emma": 32.8,
+"bm_george": 38.9
+},
+"v": [
+"bf_emma",
+"bm_george"
+]
+},
+"624ca08ec44b6": {
+"k": "learn:toys:money",
+"n": {
+"bf_emma": "1746e9aa5e6c98",
+"bm_george": "1f1544b1f9b3d6"
+},
+"d": {
+"bf_emma": 85.8,
+"bm_george": 97.6
+},
+"v": [
+"bf_emma",
+"bm_george"
+]
+},
+"82bb01e685c26": {
+"k": "learn:toys:problems",
+"n": {
+"bf_emma": "4cd77ef690a98",
+"bm_george": "1ed0ba1275211a"
+},
+"d": {
+"bf_emma": 127.6,
+"bm_george": 143.6
+},
+"v": [
+"bf_emma",
+"bm_george"
+]
+},
+"14bbb2e334c845": {
+"k": "learn:toys:terms",
+"n": {
+"bf_emma": "1dcbe4b5e9802d",
+"bm_george": "14877e79f6379"
+},
+"d": {
+"bf_emma": 115.2,
+"bm_george": 133.7
+},
+"v": [
+"bf_emma",
+"bm_george"
+]
+},
+"1fdbdb871e9df0": {
+"k": "learn:toys:trends",
+"n": {
+"bf_emma": "1ca2fbca55940f",
+"bm_george": "6cbbb8657c5b3"
+},
+"d": {
+"bf_emma": 55.1,
+"bm_george": 64.3
+},
+"v": [
+"bf_emma",
+"bm_george"
+]
+},
+"5afe6c8b76277": {
+"k": "learn:toys:say",
+"n": {
+"bf_emma": "1d53b7c62e2a42",
+"bm_george": "98b2f9c6a5e9"
+},
+"d": {
+"bf_emma": 37.0,
+"bm_george": 43.7
+},
+"v": [
+"bf_emma",
+"bm_george"
+]
+},
+"1d52319aa9bd47": {
+"k": "learn:time:how",
+"n": {
+"bf_emma": "a536585addea3",
+"bm_george": "b90b1ceb97622"
+},
+"d": {
+"bf_emma": 119.0,
+"bm_george": 137.3
+},
+"v": [
+"bf_emma",
+"bm_george"
+]
+},
+"1d6f4118798017": {
+"k": "learn:time:clients",
+"n": {
+"bf_emma": "10bf44734f75fa",
+"bm_george": "1d8389d93b4941"
+},
+"d": {
+"bf_emma": 32.6,
+"bm_george": 38.6
+},
+"v": [
+"bf_emma",
+"bm_george"
+]
+},
+"c86e814e5095d": {
+"k": "learn:time:money",
+"n": {
+"bf_emma": "1ad1c6e05208bc",
+"bm_george": "1d5c4e88f707f9"
+},
+"d": {
+"bf_emma": 226.1,
+"bm_george": 258.7
+},
+"v": [
+"bf_emma",
+"bm_george"
+]
+},
+"1ec4083eaccd45": {
+"k": "learn:time:problems",
+"n": {
+"bf_emma": "1f926f263e470b",
+"bm_george": "13958df1b4020d"
+},
+"d": {
+"bf_emma": 124.1,
+"bm_george": 142.6
+},
+"v": [
+"bf_emma",
+"bm_george"
+]
+},
+"1d3bcaff169ac8": {
+"k": "learn:time:terms",
+"n": {
+"bf_emma": "4e26b7c843460",
+"bm_george": "a8b6b9885f0a"
+},
+"d": {
+"bf_emma": 97.3,
+"bm_george": 113.3
+},
+"v": [
+"bf_emma",
+"bm_george"
+]
+},
+"e4ea712a253b1": {
+"k": "learn:time:trends",
+"n": {
+"bf_emma": "485d7b3036f1e",
+"bm_george": "f7a487deee73d"
+},
+"d": {
+"bf_emma": 46.7,
+"bm_george": 54.5
+},
+"v": [
+"bf_emma",
+"bm_george"
+]
+},
+"1c522db6157d92": {
+"k": "learn:time:say",
+"n": {
+"bf_emma": "bffd98cfe6ec0",
+"bm_george": "ee7c5de956a49"
+},
+"d": {
+"bf_emma": 38.8,
+"bm_george": 45.2
+},
+"v": [
+"bf_emma",
+"bm_george"
+]
+},
+"806e6fcd474dc": {
+"k": "learn:access:how",
+"n": {
+"bf_emma": "1f04d89e6a2ed2",
+"bm_george": "1667162cdfdf1c"
+},
+"d": {
+"bf_emma": 197.1,
+"bm_george": 224.4
+},
+"v": [
+"bf_emma",
+"bm_george"
+]
+},
+"161580b3bd2f6c": {
+"k": "learn:access:clients",
+"n": {
+"bf_emma": "26cae5c59ac86",
+"bm_george": "117e724110b459"
+},
+"d": {
+"bf_emma": 43.5,
+"bm_george": 50.0
+},
+"v": [
+"bf_emma",
+"bm_george"
+]
+},
+"12653107982447": {
+"k": "learn:access:money",
+"n": {
+"bf_emma": "18623e4c7faef1",
+"bm_george": "e4e4b7cafa1c5"
+},
+"d": {
+"bf_emma": 316.6,
+"bm_george": 348.2
+},
+"v": [
+"bf_emma",
+"bm_george"
+]
+},
+"12dbcdc7ee9f52": {
+"k": "learn:access:problems",
+"n": {
+"bf_emma": "17717819c9d72f",
+"bm_george": "1df4db642f4a66"
+},
+"d": {
+"bf_emma": 121.5,
+"bm_george": 140.3
+},
+"v": [
+"bf_emma",
+"bm_george"
+]
+},
+"1106558511a5a4": {
+"k": "learn:access:terms",
+"n": {
+"bf_emma": "eaa410328ae62",
+"bm_george": "8c4cfac3c4a51"
+},
+"d": {
+"bf_emma": 118.7,
+"bm_george": 137.7
+},
+"v": [
+"bf_emma",
+"bm_george"
+]
+},
+"a614a61e05b45": {
+"k": "learn:access:trends",
+"n": {
+"bf_emma": "1c7f13a907c2b3",
+"bm_george": "1c89fbb8afd179"
+},
+"d": {
+"bf_emma": 49.7,
+"bm_george": 57.9
+},
+"v": [
+"bf_emma",
+"bm_george"
+]
+},
+"a04d25584fc01": {
+"k": "learn:access:say",
+"n": {
+"bf_emma": "348e75b4ccadd",
+"bm_george": "1a7a9447ed879e"
+},
+"d": {
+"bf_emma": 130.2,
+"bm_george": 149.3
+},
+"v": [
+"bf_emma",
+"bm_george"
+]
+},
+"7b913d99fe49b": {
+"k": "learn:wealth:how",
+"n": {
+"bf_emma": "dce717b3e3ee8",
+"bm_george": "19592539186704"
+},
+"d": {
+"bf_emma": 105.1,
+"bm_george": 121.2
+},
+"v": [
+"bf_emma",
+"bm_george"
+]
+},
+"1be33a3aa67f2d": {
+"k": "learn:wealth:clients",
+"n": {
+"bf_emma": "104e74f8553c90",
+"bm_george": "172d46eb1bd4d5"
+},
+"d": {
+"bf_emma": 24.7,
+"bm_george": 29.2
+},
+"v": [
+"bf_emma",
+"bm_george"
+]
+},
+"a6aacc91f12c5": {
+"k": "learn:wealth:money",
+"n": {
+"bf_emma": "15f6484652b13b",
+"bm_george": "e572669eac51"
+},
+"d": {
+"bf_emma": 115.3,
+"bm_george": 132.2
+},
+"v": [
+"bf_emma",
+"bm_george"
+]
+},
+"8a3c601b73131": {
+"k": "learn:wealth:problems",
+"n": {
+"bf_emma": "381d21825ba97",
+"bm_george": "6d587e570866d"
+},
+"d": {
+"bf_emma": 109.4,
+"bm_george": 126.2
+},
+"v": [
+"bf_emma",
+"bm_george"
+]
+},
+"b82b25416c392": {
+"k": "learn:wealth:terms",
+"n": {
+"bf_emma": "f58381275996c",
+"bm_george": "1d5d996796bfc2"
+},
+"d": {
+"bf_emma": 114.7,
+"bm_george": 134.8
+},
+"v": [
+"bf_emma",
+"bm_george"
+]
+},
+"b51967431748e": {
+"k": "learn:wealth:trends",
+"n": {
+"bf_emma": "ed6212d8a6f8b",
+"bm_george": "1cac0c87d968b"
+},
+"d": {
+"bf_emma": 48.5,
+"bm_george": 57.9
+},
+"v": [
+"bf_emma",
+"bm_george"
+]
+},
+"19684ea03a5b81": {
+"k": "learn:wealth:say",
+"n": {
+"bf_emma": "18ad6723af17b2",
+"bm_george": "627591d6e33fb"
+},
+"d": {
+"bf_emma": 48.8,
+"bm_george": 57.3
+},
+"v": [
+"bf_emma",
+"bm_george"
+]
+},
+"16bfcd87453b2": {
+"k": "learn:health:how",
+"n": {
+"bf_emma": "4a101d8d3ea23",
+"bm_george": "1f9f3f70b41fcc"
+},
+"d": {
+"bf_emma": 182.9,
+"bm_george": 208.6
+},
+"v": [
+"bf_emma",
+"bm_george"
+]
+},
+"e20ec00e99e9e": {
+"k": "learn:health:clients",
+"n": {
+"bf_emma": "18a8388592894c",
+"bm_george": "fab7e9f57626d"
+},
+"d": {
+"bf_emma": 45.9,
+"bm_george": 53.0
+},
+"v": [
+"bf_emma",
+"bm_george"
+]
+},
+"a2895eb67d88a": {
+"k": "learn:health:money",
+"n": {
+"bf_emma": "a647f2f0c0273",
+"bm_george": "14207fe7fac376"
+},
+"d": {
+"bf_emma": 328.5,
+"bm_george": 370.9
+},
+"v": [
+"bf_emma",
+"bm_george"
+]
+},
+"180661cdaecdb2": {
+"k": "learn:health:problems",
+"n": {
+"bf_emma": "775577e6f78c2",
+"bm_george": "15313da229cc46"
+},
+"d": {
+"bf_emma": 116.3,
+"bm_george": 135.6
+},
+"v": [
+"bf_emma",
+"bm_george"
+]
+},
+"8aa5520639627": {
+"k": "learn:health:terms",
+"n": {
+"bf_emma": "145cd6f851f65e",
+"bm_george": "b96cfb490d33e"
+},
+"d": {
+"bf_emma": 119.2,
+"bm_george": 137.0
+},
+"v": [
+"bf_emma",
+"bm_george"
+]
+},
+"6550591185303": {
+"k": "learn:health:trends",
+"n": {
+"bf_emma": "1a4b568e1009cd",
+"bm_george": "f2eb921b24cb0"
+},
+"d": {
+"bf_emma": 39.8,
+"bm_george": 47.6
+},
+"v": [
+"bf_emma",
+"bm_george"
+]
+},
+"2eab084ba2847": {
+"k": "learn:health:say",
+"n": {
+"bf_emma": "3e7eb2e690713",
+"bm_george": "827f2e3423303"
+},
+"d": {
+"bf_emma": 144.1,
+"bm_george": 165.4
+},
+"v": [
+"bf_emma",
+"bm_george"
+]
+},
+"1de629ef450f81": {
+"k": "learn:kids:how",
+"n": {
+"bf_emma": "1e103fa02af1be",
+"bm_george": "19301dc97fe20c"
+},
+"d": {
+"bf_emma": 212.9,
+"bm_george": 246.9
+},
+"v": [
+"bf_emma",
+"bm_george"
+]
+},
+"12bd54ed4f7c91": {
+"k": "learn:kids:clients",
+"n": {
+"bf_emma": "1861d0bbe48469",
+"bm_george": "3678da81bf8aa"
+},
+"d": {
+"bf_emma": 49.5,
+"bm_george": 57.0
+},
+"v": [
+"bf_emma",
+"bm_george"
+]
+},
+"14775f8650a9c1": {
+"k": "learn:kids:money",
+"n": {
+"bf_emma": "1da196fa76b67c",
+"bm_george": "6abfa7e9cf083"
+},
+"d": {
+"bf_emma": 248.8,
+"bm_george": 280.1
+},
+"v": [
+"bf_emma",
+"bm_george"
+]
+},
+"1c1e264d8f32ea": {
+"k": "learn:kids:problems",
+"n": {
+"bf_emma": "d947baec052a5",
+"bm_george": "c6247e37c03a8"
+},
+"d": {
+"bf_emma": 101.2,
+"bm_george": 115.7
+},
+"v": [
+"bf_emma",
+"bm_george"
+]
+},
+"f36d313ab2a24": {
+"k": "learn:kids:terms",
+"n": {
+"bf_emma": "1e9aec7d6c1a3b",
+"bm_george": "11b4ecc94bcd2"
+},
+"d": {
+"bf_emma": 115.3,
+"bm_george": 135.8
+},
+"v": [
+"bf_emma",
+"bm_george"
+]
+},
+"18db4afde3fe4": {
+"k": "learn:kids:trends",
+"n": {
+"bf_emma": "15e8e62187e2e2",
+"bm_george": "1a15468e7a09c1"
+},
+"d": {
+"bf_emma": 35.1,
+"bm_george": 41.6
+},
+"v": [
+"bf_emma",
+"bm_george"
+]
+},
+"165f6b5a031ac8": {
+"k": "learn:kids:say",
+"n": {
+"bf_emma": "6b03b3765cbbd",
+"bm_george": "b55dee10b9b79"
+},
+"d": {
+"bf_emma": 132.2,
+"bm_george": 151.8
+},
+"v": [
+"bf_emma",
+"bm_george"
+]
+},
+"f7d96116ff21d": {
+"k": "learn:travel:how",
+"n": {
+"bf_emma": "18a38b36c5ad04",
+"bm_george": "1dd40a0a56c7cf"
+},
+"d": {
+"bf_emma": 176.1,
+"bm_george": 204.5
+},
+"v": [
+"bf_emma",
+"bm_george"
+]
+},
+"44bafb665da41": {
+"k": "learn:travel:clients",
+"n": {
+"bf_emma": "a4a12fd8a7dd8",
+"bm_george": "27414bdc8e673"
+},
+"d": {
+"bf_emma": 42.4,
+"bm_george": 49.5
+},
+"v": [
+"bf_emma",
+"bm_george"
+]
+},
+"66ecee5c9862": {
+"k": "learn:travel:money",
+"n": {
+"bf_emma": "4711062ab47c7",
+"bm_george": "1d3e89f97010db"
+},
+"d": {
+"bf_emma": 252.4,
+"bm_george": 282.3
+},
+"v": [
+"bf_emma",
+"bm_george"
+]
+},
+"1f2a5146da1e8f": {
+"k": "learn:travel:problems",
+"n": {
+"bf_emma": "d458bf1504474",
+"bm_george": "17135deffe0a99"
+},
+"d": {
+"bf_emma": 144.7,
+"bm_george": 166.3
+},
+"v": [
+"bf_emma",
+"bm_george"
+]
+},
+"76494dc7784ff": {
+"k": "learn:travel:terms",
+"n": {
+"bf_emma": "13baa5ade940b3",
+"bm_george": "1ad9a87cdeb540"
+},
+"d": {
+"bf_emma": 117.6,
+"bm_george": 136.6
+},
+"v": [
+"bf_emma",
+"bm_george"
+]
+},
+"cef2519ef2f8f": {
+"k": "learn:travel:trends",
+"n": {
+"bf_emma": "107b3cafffd69c",
+"bm_george": "1cd3b5e1fcc66e"
+},
+"d": {
+"bf_emma": 35.9,
+"bm_george": 42.3
+},
+"v": [
+"bf_emma",
+"bm_george"
+]
+},
+"929c3ba73afe4": {
+"k": "learn:travel:say",
+"n": {
+"bf_emma": "19d559dbc7e324",
+"bm_george": "146fed9c356db7"
+},
+"d": {
+"bf_emma": 133.9,
+"bm_george": 154.6
+},
+"v": [
+"bf_emma",
+"bm_george"
+]
+},
+"1e490b9d648791": {
+"k": "hub:types",
+"n": {
+"bf_emma": "9c118fb0dfec1",
+"bm_george": "1eea703d38fba9"
+},
+"d": {
+"bf_emma": 24.0,
+"bm_george": 29.6
+},
+"v": [
+"bf_emma",
+"bm_george"
+]
+},
+"bd2c3e653a08f": {
+"k": "hub:playbook",
+"n": {
+"bf_emma": "b4c159e633a88",
+"bm_george": "4525c7adf5113"
+},
+"d": {
+"bf_emma": 143.5,
+"bm_george": 165.8
 },
 "v": [
 "bf_emma",

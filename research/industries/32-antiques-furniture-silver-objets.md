@@ -1,8 +1,10 @@
 # 32 · Antiques, antique furniture, silver and objets d'art
 
-*Reading time: about 19 minutes · Researched 10 Dec 2026 · UK focus*
+*Reading time: about 17 minutes · Researched 10 Dec 2026 · UK focus*
 
 ## Quick picture (5 lines)
+
+**The point:** Antiques is the trade in old decorative objects: furniture, silver, ceramics, glass, clocks and more.
 
 1. The trade in **old decorative objects**: furniture, silver, ceramics, glass, clocks, objets d'art (snuff boxes, enamels, carvings), sculpture, textiles and Asian art. It is sold by **dealers, auction houses and fairs**.
 2. The UK is the world's **#2 art and antiques market: $10.5bn of sales in 2025**. But UK dealer turnover **fell 1%, a third straight annual decline** [1].
@@ -13,6 +15,8 @@
 ---
 
 ## Origins & history
+
+**The point:** The trade grew from Grand Tour souvenirs and country house collections.
 
 **The Grand Tour and the country house (18th century)**
 - British aristocrats on the Grand Tour brought back classical sculpture, Italian pictures and objets. The great Georgian cabinetmakers (**Chippendale, Hepplewhite, Sheraton**) and silversmiths (**Paul de Lamerie, Paul Storr**) created what later became "English antiques" *(general history)*.
@@ -45,6 +49,8 @@
 ---
 
 ## How it works (value chain, day-to-day, who does what)
+
+**The point:** Pieces flow from houses and estates through auctions and dealers to new homes and collectors.
 
 ### The chain
 
@@ -87,12 +93,14 @@ Support: restorers/conservators · polishers · upholsterers · silversmiths · 
 
 ### The silver trade in practice
 - Antique silver is sold for its **maker, date, quality and condition**, not its metal weight. Scrap value is a floor.
-- A common restoration issue is **later decoration** (chasing added to an older plain piece) and **removed or altered marks**; specialists check the marks and the engraving against known patterns.
-- English **sterling is 925** parts per thousand; **Britannia silver is 958** (a higher standard, legally required between 1697 and 1720 and now optional) [12]. *The 1697–1720 dates are general history.*
+- A common restoration issue is **later decoration** (chasing added to an older plain piece) and **removed or altered marks**. Specialists check the marks and the engraving against known patterns.
+- English **sterling is 925** parts per thousand. **Britannia silver is 958** (a higher standard, legally required between 1697 and 1720 and now optional) [12]. *The 1697–1720 dates are general history.*
 
 ---
 
 ## How it makes money (margins, fees, real figures with sources)
+
+**The point:** The typical antiques business is small, with modest sales and tight margins.
 
 ### Market size
 
@@ -163,6 +171,8 @@ Support: restorers/conservators · polishers · upholsterers · silversmiths · 
 
 ## Key players & famous names (UK and global)
 
+**The point:** Auction houses, dealers and fairs are the key players.
+
 **Auction houses**
 - **Christie's** (with **Dreweatts**, acquired 2026), **Sotheby's**, **Bonhams** [14].
 - **Lyon & Turnbull** (Edinburgh), **Woolley & Wallis** (Salisbury), **Tennants** (Leyburn), **Mallams**, **Chiswick Auctions** *(examples)*.
@@ -195,6 +205,8 @@ Support: restorers/conservators · polishers · upholsterers · silversmiths · 
 
 ## Customers
 
+**The point:** Supply comes from probate and downsizing; demand comes from house moves and renovation.
+
 | Segment | Buying behaviour |
 |---|---|
 | **HNW collectors** | Masterpieces, museum-quality pieces, specialist fields (English silver, Asian art). Value provenance and condition |
@@ -213,6 +225,8 @@ Support: restorers/conservators · polishers · upholsterers · silversmiths · 
 ---
 
 ## Rules, regulation & bodies
+
+**The point:** Hallmarking and ivory rules control what can be sold.
 
 **Hallmarking (Hallmarking Act 1973)**
 - It is an offence to describe an article as gold, silver, platinum or palladium unless it is hallmarked, subject to exemptions. **Silver under 7.78g** is exempt [4].
@@ -235,7 +249,7 @@ Support: restorers/conservators · polishers · upholsterers · silversmiths · 
 **Other rules**
 - **Cultural export licensing**: objects over 50 years old above value thresholds need a licence (Arts Council) (see file 30).
 - **CITES** for endangered materials (tortoiseshell, rosewoods, rhino horn).
-- **Consumer law:** accurate description; BADA and LAPADA codes add guarantees [8].
+- **Consumer law:** accurate description. BADA and LAPADA codes add guarantees [8].
 - **Ring bidding** (dealers colluding not to bid against each other at auction) is illegal under the **Auctions (Bidding Agreements) Acts** *(general knowledge)*.
 
 ### Hallmarking: the detail
@@ -244,13 +258,15 @@ Support: restorers/conservators · polishers · upholsterers · silversmiths · 
 - The 1973 Act's schedules list the legal fineness standards, for example 925 for sterling and 958 for Britannia silver [12].
 
 ### The Ivory Act: the detail
-- Exemptions for **pre-1947 items with ivory under 10% by volume**, **pre-1975 musical instruments under 20%**, and **pre-1918 portrait miniatures up to 320 cm²**; plus sales or hire to qualifying museums, and **exemption certificates** for rare and important pre-1918 items [13].
+- Exemptions for **pre-1947 items with ivory under 10% by volume**, **pre-1975 musical instruments under 20%**, and **pre-1918 portrait miniatures up to 320 cm²**. Plus sales or hire to qualifying museums, and **exemption certificates** for rare and important pre-1918 items [13].
 - Dealing without an exemption can lead to an **unlimited fine and up to five years' imprisonment** [13].
 - The effect on the trade is that every dealer must check for ivory in furniture inlays, silver handles, snuff boxes and carvings before selling.
 
 ---
 
 ## Insider language (glossary)
+
+**The point:** These words help you judge an antique like a dealer.
 
 | Term | Meaning |
 |---|---|
@@ -291,9 +307,25 @@ Support: restorers/conservators · polishers · upholsterers · silversmiths · 
 - **On social:**
   - The trade's supply vocabulary is "probate, debt, downsizing and divorce": on BBC Radio 4's *The Bottom Line*, the episode notes list those as the usual sources of stock, with fierce competition to see homes first [17]. *(Listing on a podcast app; I have not heard the programme.)*
 
+### Words to own
+
+- **Brown furniture:** ordinary old wooden furniture that has fallen out of fashion. *Say it:* "Is brown furniture coming back yet?"
+- **Period / "right":** genuinely from the time it claims, with nothing faked. *Say it:* "Is that piece right, or has it been altered?"
+- **Marriage:** parts from two different pieces joined into one. *Say it:* "Is the top a marriage to the base?"
+- **Patina:** the surface built up by age and use. *Say it:* "Don't polish it, the patina is part of the value."
+- **Veneer / marquetry:** thin decorative wood, laid flat or in patterns. *Say it:* "Is the marquetry original?"
+
+### Say it better
+
+- **Quick version:** is it real
+- **Clearer version:** Is this piece all from one period, or has anything been replaced, added or married to it?
+- **Why:** Name the specific thing. Asking about alterations gets a precise, honest answer.
+
 ---
 
 ## Stories worth knowing
+
+**The point:** The stories show how one overlooked vase changed a small auction house's fortunes.
 
 1. **The Ruislip vase (2010).** A small family auction house in **Ruislip**, Bainbridges, sold a Qianlong-era Chinese vase from a house clearance. It hammered at **£43m**, about **£51.6m** with premium. The buyer **never paid**, and it later sold privately via Bonhams for a reported **£20–25m** (2013) [15]. *Lessons: sleepers exist, and bidder vetting matters.*
 2. **The Badminton Cabinet (2004).** Made in Florence for the 3rd Duke of Beaufort, it sold at Christie's for **£19,045,250** to the Prince of Liechtenstein's collection, a furniture record [3].
@@ -312,6 +344,8 @@ Support: restorers/conservators · polishers · upholsterers · silversmiths · 
 
 ## Trends now
 
+**The point:** UK dealers are shrinking, with turnover falling for years in a row.
+
 - **Dealer contraction:** UK dealer turnover down for a **third year** [1].
 - **Mid-market consolidation:** Christie's buying Dreweatts [14].
 - **Online first:** regional salerooms reach global bidders. Platforms such as **1stDibs** and **Vinterior** reach decorators *(industry observation)* [9].
@@ -329,6 +363,8 @@ Support: restorers/conservators · polishers · upholsterers · silversmiths · 
 
 ## The future (5–10 yrs)
 
+**The point:** This is a reasoned outlook, not a sourced forecast.
+
 *Reasoned outlook, not sourced forecasts.*
 
 - **Bifurcation persists:** the best (rare, fresh-to-market, great provenance) keeps setting records, while the middle stays cheap and the bottom goes to online clearance.
@@ -341,6 +377,8 @@ Support: restorers/conservators · polishers · upholsterers · silversmiths · 
 ---
 
 ## Problems & pain points
+
+**The point:** Prices for average furniture have collapsed.
 
 1. **Collapsed prices** for average furniture [2].
 2. **Shrinking dealer base** and turnover decline [1].

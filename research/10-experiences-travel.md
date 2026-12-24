@@ -13,6 +13,8 @@
 
 ## 1. How the industry works
 
+**The point:** Luxury travel advisers design trips and earn from suppliers as well as clients.
+
 ### 1.1 The players (with named UK examples)
 
 | Player | Role | How it is paid |
@@ -28,17 +30,19 @@
 ### 1.2 Deal mechanics (how a trip is built and paid)
 
 1. **The adviser designs** a trip and quotes the client one price or a fee plus supplier prices.
-2. **Deposits and balances** are paid to suppliers; many suppliers pay agent commission **after the guest travels** (the Beaumont Mayfair now pays agents within **24 hours of departure**; Crystal Cruises pays commission **50 days before departure** on standard bookings) [3].
+2. **Deposits and balances** are paid to suppliers. Many suppliers pay agent commission **after the guest travels** (the Beaumont Mayfair now pays agents within **24 hours of departure**; Crystal Cruises pays commission **50 days before departure** on standard bookings) [3].
 3. **Consortium perks** (upgrades, credits, breakfast) and **override commissions** reward volume. Simpson Travel's terms are a clear example: **10% on invoice, 12% for a "gold" agent with 10 bookings a year** [2].
 4. **Package or not?** If an adviser combines flights, hotels and services, it can become the **organiser of a package** and must provide **insolvency protection** and accept liability [6]. **ATOL-holders must update agency agreements by 1 Apr 2027** [7].
 5. **DMC pricing:** a DMC buys at volume discounts and adds costs and margin: **$100,000 of net supplier costs becomes a quote of roughly $123,000–$130,000** [8].
 
 ### 1.3 The consortium model
 
-- **Virtuoso's Luxe Report** is an annual survey of **2,200+ advisers**; Virtuoso says it has about **$35bn** of normalised annual sales [10].
-- Advisers join a consortium for **preferred partner terms**; the consortium takes a fee or share *(terms not public)*.
+- **Virtuoso's Luxe Report** is an annual survey of **2,200+ advisers**. Virtuoso says it has about **$35bn** of normalised annual sales [10].
+- Advisers join a consortium for **preferred partner terms**. The consortium takes a fee or share *(terms not public)*.
 
 ## 2. Who the clients are
+
+**The point:** Clients are wealthy families, and multigenerational trips are popular.
 
 - **HNW and UHNW families:** multigenerational trips rank **third** among Virtuoso's 2025 trends, ahead of spending time with loved ones, cultural immersion and health and wellness [10].
 - **Corporates:** incentive trips (average incentive spend **$5,500 per person, up 7.8%**) [8].
@@ -47,6 +51,8 @@
 - **Price expectations:** **54%** of Virtuoso advisers predict a modest rise in spend per trip, **28%** expect it steady [10].
 
 ## 3. How it makes money (with UK numbers)
+
+**The point:** Money comes from commissions, mark-ups, fees and partner perks.
 
 ### 3.1 Filed accounts (upgraded)
 
@@ -71,10 +77,12 @@
 
 1. **A £100,000 family trip.** Suppose £40,000 of it is hotels at 10% (£4,000) and £60,000 is a tour operator at 10% (£6,000). Gross commission is **£10,000 (10%)**, often paid after travel [2][3].
 2. **Operator margins.** A&K UK's pre-tax profit as a share of turnover: **1.7% (2023), 0.5% (2024), 4.1% (2025)** (1.5÷90.0; 0.505÷98.9; 4.5÷111.0) [4]. Scott Dunn's profit after tax ÷ turnover: **32% (FY2023), 40% (FY2024), 29% (FY2025)** [5]. **Not comparable:** Scott Dunn's filed turnover equals its gross profit, so it appears to report revenue net of trip costs, while A&K's turnover is far larger per employee. Treat the gap as an accounting-presentation difference, not proof one is "more profitable".
-3. **DMC mark-up.** $100,000 of net costs quoted at $123,000–$130,000 gives a gross uplift of **23–30%** on cost; an 8–10% net margin target is **after** the 15–20% running costs [8].
-4. **The Langham example.** A room at £800 a night for 4 nights at 10% pays **£320**; a suite at £2,000 a night for 4 nights at 40% would pay **£3,200** (illustrative; check the programme's terms) [3].
+3. **DMC mark-up.** $100,000 of net costs quoted at $123,000–$130,000 gives a gross uplift of **23–30%** on cost. An 8–10% net margin target is **after** the 15–20% running costs [8].
+4. **The Langham example.** A room at £800 a night for 4 nights at 10% pays **£320**. a suite at £2,000 a night for 4 nights at 40% would pay **£3,200** (illustrative; check the programme's terms) [3].
 
 ## 4. Pain points and problems
+
+**The point:** World events can cancel trips overnight, which hurts the whole chain.
 
 1. **Geopolitical risk:** **51%** of incentive programme owners were hit by last-minute restrictions (2025 index), and **60.5%** say instability is disrupting destinations (2026 index) [8]. *(Context: the 2026 Middle East conflict and energy shock.)*
 2. **Legal liability:** a combined trip can make the adviser a **package organiser** with insolvency-protection duties [6]. **ATOL agency terms change on 1 Apr 2027**, and the CAA gave a five-month transition [7].
@@ -85,9 +93,17 @@
 7. **Inbound frictions:** the **UK ETA costs £20** [15]. **Tax-free shopping for visitors ended on 1 Jan 2021** and analysts argue it costs the West End sales [16].
 8. **Supplier failure and force majeure** around conflict and weather *(general risk; ATOL and package rules address it)* [6].
 9. **Peak capacity and staffing** at destinations during school holidays and events.
-10. **Climate shifts:** **47%** of advisers say climate change is changing how their clients travel; among them, **78%** cite travelling in shoulder or off-peak season [10].
+10. **Climate shifts:** **47%** of advisers say climate change is changing how their clients travel. Among them, **78%** cite travelling in shoulder or off-peak season [10].
+
+### Say it better
+
+- **Quick version:** plan a trip
+- **Clearer version:** Please plan a family trip for the summer holidays: private guides, one big experience, and a budget I'll confirm after your first draft.
+- **Why:** One ask at a time. Dates, people and must-haves get a real draft.
 
 ## 5. Insider terms (glossary)
+
+**The point:** These words are how advisers talk about rates and deals.
 
 | Term | Meaning |
 |---|---|
@@ -108,7 +124,16 @@
 | **Net revenue reporting** | Showing only the margin as turnover (Scott Dunn's filed turnover equals gross profit) [5] |
 | **Suite commission** | Higher commission some hotels pay on suites (Langham: 40%) [3] |
 
+### Words to own
+
+- **DMC:** a local company running the trip on the ground. *Say it:* "Which DMC do you use?"
+- **Consortium:** a network that gets advisers better rates and perks. *Say it:* "Which consortium are you part of?"
+- **Override:** an extra bonus commission from a supplier. *Say it:* "Do you get an override on that hotel?"
+- **Net rate / rack rate:** the trade price, versus the public price. *Say it:* "Is that net or rack rate?"
+
 ## 6. Trends for 2025–26
+
+**The point:** Wealthy people are spending more on experiences than on things.
 
 - **Experiences over goods** in luxury spend [1].
 - **Multigenerational and family travel,** solo travel, set-jetting and cool-cations [10].
@@ -116,9 +141,11 @@
 - **AI planning tools** entering the market [8].
 - **London hotel supply growth and value pressure** at the top end [9].
 - **Faster commission payment** promises from hotels and cruise lines [3].
-- **Regulatory updates:** ATOL agreements from 2027 [7]; ETA fee £20 [15].
+- **Regulatory updates:** ATOL agreements from 2027 [7]. ETA fee £20 [15].
 
 ## 7. What makes an introduction valuable to this business
+
+**The point:** Travel firms value introductions to wealthy clients who travel again and again.
 
 **What they want:** **HNW clients with repeat trips**, **unique access** (private homes, collections, makers, events), and **trusted partners for complex trips** (aviation, yachts, security, health). Operators with thin margins value **repeat clients and referrals** more than one-off sales.
 

@@ -1,39 +1,45 @@
 # 07 · Scotch whisky collecting and casks
 
-*Reading time: about 14 minutes (~3,390 words incl. sources) · Researched, expanded and social-checked 10 Dec 2026 · Scotland and the UK secondary market*
+*Reading time: about 14 minutes (~3,434 words incl. sources) · Researched, expanded and social-checked 10 Dec 2026 · Scotland and the UK secondary market*
 
 ## Quick picture (5 lines)
+
+**The point:** Scotch is a huge export trade, and collecting bottles and casks is a small, risky corner of it.
 
 1. Scotch whisky is a **£5.36bn export industry** (2025, about **1.34bn bottles**) made in **152 distilleries** [1]. Collectors play in two niche side-markets: **rare bottles** (auction and dealers) and **whole casks** (privately owned barrels maturing in bonded warehouses).
 2. Rare bottles had a decade-long boom: Knight Frank's rare whisky index rose **191.7% over 10 years**, despite a **9% fall in 2024** [2]. The record bottle is the **Macallan 1926 "Adami"** at **£2,187,500** (Sotheby's, 2023) [3].
 3. Since 2022 the market has **corrected hard**: UK secondary auction value fell **48%** in the year to July 2025, with the average bottle down **29% to £263** [4].
-4. Casks are **not a regulated investment**: the Scotch Whisky Association (SWA) warns there is **"no regulated market"** and **no published price list** for casks [5]. Scams are common; one firm sold casks for **£97,249** to 17 customers, of whom **only four** had valid ownership papers [6].
+4. Casks are **not a regulated investment**: the Scotch Whisky Association (SWA) warns there is **"no regulated market"** and **no published price list** for casks [5]. Scams are common. One firm sold casks for **£97,249** to 17 customers, of whom **only four** had valid ownership papers [6].
 5. The industry itself is in a **supply glut**: about **22 million casks** are maturing [7], US tariffs hit exports, and Diageo **paused distilling** at Teaninich in 2025 [8].
 
 ---
 
 ## Origins & history
 
+**The point:** Scotch has centuries of history, from early tax records to smuggling and then a legal boom.
+
 - **15th century:** the first written record of Scotch, in **1494**, of malt "to make aqua vitae" for the King (Exchequer Rolls) *(standard history; SWA says "more than 500 years")* [5].
 - **1700s–1823, smuggling era:** high taxes made illicit Highland distilling widespread. The **Excise Act 1823** licensed distilling for a fee and per-gallon duty, turning smugglers into legal distillers [9]. Many famous distilleries date from the following decades.
-- **1830s–1900, blending:** the **Coffey (continuous) still** (1830) made grain whisky; merchants such as Johnnie Walker, Chivas, Dewar's and Buchanan's created **blends**, which still make up most sales [5]. The phylloxera blight in French vineyards (1870s–80s) helped whisky replace brandy.
+- **1830s–1900, blending:** the **Coffey (continuous) still** (1830) made grain whisky. Merchants such as Johnnie Walker, Chivas, Dewar's and Buchanan's created **blends**, which still make up most sales [5]. The phylloxera blight in French vineyards (1870s–80s) helped whisky replace brandy.
 - **1900s:** the **Pattison crash** (1899) and Prohibition in the US (1920–33) caused closures. The **Distillers Company Ltd (DCL)** consolidated the industry (later part of Diageo).
 - **1983, the "whisky loch":** overproduction and weak demand led DCL to close **11 malt distilleries in 1983**, including **Port Ellen** and **Brora** [10]. Their surviving stocks became today's most collectable "**closed distillery**" bottles.
-- **1990s–2000s, single malt rises:** brands such as Glenfiddich and Macallan promoted single malts; auctions began (Christie's held Scotland's first whisky-only auction in **1989**; see file 01).
-- **2009: Scotch Whisky Regulations** define Scotch and its categories; from **23 Nov 2012**, single malt must be **bottled in Scotland** [11].
-- **2010s–2022, the collector boom:** online auction houses (e.g. Whisky Auctioneer, Scotch Whisky Auctions) and Asian demand drove prices up; cask investment marketing exploded.
+- **1990s–2000s, single malt rises:** brands such as Glenfiddich and Macallan promoted single malts. Auctions began (Christie's held Scotland's first whisky-only auction in **1989**; see file 01).
+- **2009: Scotch Whisky Regulations** define Scotch and its categories. From **23 Nov 2012**, single malt must be **bottled in Scotland** [11].
+- **2010s–2022, the collector boom:** online auction houses (e.g. Whisky Auctioneer, Scotch Whisky Auctions) and Asian demand drove prices up. Cask investment marketing exploded.
 - **2023:** the Macallan Adami sells for **£2.19m**, the most expensive bottle of any wine or spirit [3].
-- **2023–26, the correction:** auction values fall [4]; US tariffs (10% from 2025) cut exports; Diageo and others cut production [8][12]; Brora and Port Ellen have been **rebuilt and reopened** by Diageo *(Medium: industry press)* [10].
+- **2023–26, the correction:** auction values fall [4]. US tariffs (10% from 2025) cut exports. Diageo and others cut production [8][12]. Brora and Port Ellen have been **rebuilt and reopened** by Diageo *(Medium: industry press)* [10].
 
 ### Key dates
-- **1823 Excise Act:** legal distilling for a **£10 annual licence** laid the foundation of the modern industry; **George Smith** took the first licence in **1824**, founding Glenlivet [18].
-- **1898 Pattison crash:** the Pattison brothers' speculative blending business collapsed, triggering an industry-wide crisis; blended brands such as Dewar's and Johnnie Walker later flourished [18].
+- **1823 Excise Act:** legal distilling for a **£10 annual licence** laid the foundation of the modern industry. **George Smith** took the first licence in **1824**, founding Glenlivet [18].
+- **1898 Pattison crash:** the Pattison brothers' speculative blending business collapsed, triggering an industry-wide crisis. Blended brands such as Dewar's and Johnnie Walker later flourished [18].
 - **2009 Regulations:** the Scotch Whisky Regulations 2009 now define Scotch (see Rules) [21].
 - **2023 record:** the Macallan Valerio Adami 60-year-old (1926) sold for **£2,187,500** (see file 01) [18].
 
 ---
 
 ## How it works (value chain, day-to-day, who does what)
+
+**The point:** Most casks never change hands in public; blenders and distilleries trade them quietly.
 
 ### From grain to bottle
 
@@ -49,8 +55,8 @@
 ### How the cask trade really works
 - **Most casks never change hands publicly.** Blenders contract distilleries years ahead and sometimes **swap casks without money changing hands** [5].
 - **Private cask buyers** buy from distilleries (new-fill programmes), brokers or other owners.
-- **Proof of ownership:** the **warehousekeeper must record you as owner**. A **delivery order** is the traditional transfer document; make evidence of registration a condition of the contract [13].
-- **Costs while maturing:** storage and insurance fees to the warehouse; **regauging** (measuring remaining volume and strength); sampling.
+- **Proof of ownership:** the **warehousekeeper must record you as owner**. A **delivery order** is the traditional transfer document. Make evidence of registration a condition of the contract [13].
+- **Costs while maturing:** storage and insurance fees to the warehouse. **regauging** (measuring remaining volume and strength); sampling.
 - **Exit routes:** sell back to a distillery or blender (often below retail-implied prices), sell via a broker or an auction (e.g. cask sales at Whisky Hammer, Whisky Auctioneer), or **bottle it** (then pay duty and VAT and follow labelling rules) *(market practice; Medium)*.
 
 ### The rare bottle market
@@ -59,13 +65,15 @@
 - **Typical scale:** one Whisky Auctioneer monthly sale in Oct 2025 had **6,473 lots, £2.39m hammer, £389 average hammer, 15% buyer's fee** [14]. Across Oct–Dec 2025, aggregated auctions traded **31,467 lots** for **£5.96m** hammer (average **£190**), with **63% of tracked expressions down** over 12 months [15].
 
 ### How casks are owned in practice
-- A cask investment means buying whisky held **under HMRC duty suspension in an approved Scottish bonded warehouse**. The buyer should check the warehouse is HMRC-approved and that the **warehousekeeper's records show them as legal owner**, traditionally via a **delivery order (DO)**; a "certificate of ownership" alone is not enough [19].
+- A cask investment means buying whisky held **under HMRC duty suspension in an approved Scottish bonded warehouse**. The buyer should check the warehouse is HMRC-approved and that the **warehousekeeper's records show them as legal owner**, traditionally via a **delivery order (DO)**. a "certificate of ownership" alone is not enough [19].
 - Details to confirm: exact **distillery, distillation year, cask number, cask type, volume**, and **storage and insurance fees**. The SWA guide cites roughly **2% annual loss** from evaporation (the angel's share) [19].
-- **Cask sales are not FCA-regulated**, so buyers have no FSCS protection; trading standards and consumer groups warn against promised returns, unverified casks and sellers who will not confirm ownership [20].
+- **Cask sales are not FCA-regulated**, so buyers have no FSCS protection. Trading standards and consumer groups warn against promised returns, unverified casks and sellers who will not confirm ownership [20].
 
 ---
 
 ## How it makes money (margins, fees, real figures with sources)
+
+**The point:** Cask money is made by buying young spirit, ageing it, and hoping it's worth more later, after costs.
 
 ### Who earns what
 
@@ -93,13 +101,15 @@
 
 ### Worked example: why cask "returns" are slippery *(illustrative; our assumptions)*
 - Buy a new-fill ex-bourbon barrel (about 200 litres at 63.5%) from a broker.
-- Each year: pay storage and insurance; lose about 2% of volume to evaporation *(estimate)*.
+- Each year: pay storage and insurance. Lose about 2% of volume to evaporation *(estimate)*.
 - After 10 years: the cask is worth only what a **real buyer** (a blender, independent bottler or private buyer) will pay. The SWA warns casks are "**not a regularly traded commodity**" [5].
 - If you bottle it yourself, you pay **duty and VAT**, bottling, labelling and design costs, and must comply with Scotch labelling law [11].
 
 ---
 
 ## Key players & famous names (UK and global)
+
+**The point:** A few big drinks groups own most distilleries, with brokers and auctioneers around the edges.
 
 | Name | Role |
 |---|---|
@@ -116,8 +126,8 @@
 | **Scotch Whisky Association (SWA)** | Trade body; cask investment guidance [5][13] |
 
 ### Who owns the distilleries (2026)
-- **Diageo** owns about **31** Scottish distilleries; **Chivas Brothers (Pernod Ricard)** owns Glenlivet and Glen Moray; **Edrington** owns **The Macallan** [22] *(blog compilation; Low/Medium)*.
-- **Edrington:** The Macallan's core revenue fell **10%** in the year to March 2025 amid weaker consumer confidence and weaker premium sales [23]; workers at The Macallan and Glenrothes voted on strike action amid industry turbulence [23].
+- **Diageo** owns about **31** Scottish distilleries. **Chivas Brothers (Pernod Ricard)** owns Glenlivet and Glen Moray. **Edrington** owns **The Macallan** [22] *(blog compilation; Low/Medium)*.
+- **Edrington:** The Macallan's core revenue fell **10%** in the year to March 2025 amid weaker consumer confidence and weaker premium sales [23]. Workers at The Macallan and Glenrothes voted on strike action amid industry turbulence [23].
 - **Distillery pauses:** Glenglassaugh halted production in January 2026 while Annandale remained operational [23].
 
 - **On social (podcast):** platforms use podcasts as marketing. The Whisky Wealth Warrior Podcast's episode with the founder of cask-trading platform Cask Trade promises "an in-depth look behind the scenes of the whisky cask marketplace" (per listing) [28].
@@ -125,6 +135,8 @@
 ---
 
 ## Customers
+
+**The point:** Buyers range from drinkers chasing rare bottles to investors buying casks they'll never open.
 
 - **Drinkers and enthusiasts** buying limited releases.
 - **Collectors** chasing complete series, closed distilleries and vintages.
@@ -142,6 +154,8 @@
 ---
 
 ## Rules, regulation & bodies
+
+**The point:** Strict rules say what counts as Scotch, and casks must be stored and taxed properly.
 
 | Rule or body | What it does |
 |---|---|
@@ -161,6 +175,8 @@
 ---
 
 ## Insider language (glossary)
+
+**The point:** These words are how distillers, brokers and collectors talk about casks and bottles.
 
 | Term | Meaning |
 |---|---|
@@ -190,25 +206,44 @@
 | **SWA** | Scotch Whisky Association, the trade body [21] |
 | **Pattison crash** | 1898 collapse of a major blending firm [18] |
 
+### Words to own
+
+- **New make:** fresh spirit straight off the still, before ageing. *Say it:* "Is this new make, or has it already spent time in the cask?"
+- **Angel's share:** the spirit that evaporates from the cask each year. *Say it:* "How much have you lost to the angel's share?"
+- **First-fill / refill:** a cask used for Scotch for the first time, or one used again. *Say it:* "Is it first-fill or refill? That changes the flavour a lot."
+- **Regauge:** re-measuring a cask to see how much spirit is left. *Say it:* "When was the last regauge done?"
+- **Delivery order:** the paper that proves you own a cask in a warehouse. *Say it:* "Can I see the delivery order before I pay?"
+- **Dunnage warehouse:** an old-style, low, earth-floored warehouse for ageing casks. *Say it:* "Is it stored in a dunnage warehouse or a racked one?"
+
+### Say it better
+
+- **Quick version:** is cask whisky worth it
+- **Clearer version:** If I bought a cask now, how would I sell it later, and what costs come off before I see any profit?
+- **Why:** Name the specific thing. Asking about the exit and the costs gets past the sales pitch.
+
 ---
 
 ## Stories worth knowing
 
+**The point:** The stories show how Scotch went from smugglers to a global giant, with scams along the way.
+
 1. **From smugglers to an export giant.** The 1823 Excise Act made legal distilling viable and created the modern industry [9].
-2. **The 1983 cull.** DCL shut 11 malt distilleries in one go; whisky from those "ghost" distilleries became collectors' gold [10].
+2. **The 1983 cull.** DCL shut 11 malt distilleries in one go. Whisky from those "ghost" distilleries became collectors' gold [10].
 3. **The £2.19m bottle.** One of 12 Macallan 1926 bottles with labels by pop artist Valerio Adami set the all-time record [3].
-4. **Casks that didn't exist.** Cask Spirits Global promised one customer returns of **120–150%**; the warehouse named on his certificate denied any connection [6].
+4. **Casks that didn't exist.** Cask Spirits Global promised one customer returns of **120–150%**. The warehouse named on his certificate denied any connection [6].
 5. **The glut returns.** In 2025–26 producers cut output and paused distilleries as sales fell and US tariffs bit, echoing the 1980s [8][12].
 
-- **A £10 licence that made an industry (1823–24).** The Excise Act turned illicit distillers into licensed ones; George Smith's Glenlivet took the first licence in 1824 [18].
+- **A £10 licence that made an industry (1823–24).** The Excise Act turned illicit distillers into licensed ones. George Smith's Glenlivet took the first licence in 1824 [18].
 - **The Pattison collapse (1898).** A speculative blending boom ended in a crash that reshaped the industry [18].
-- **A cask with no paperwork.** The SWA and trading standards repeatedly warn that a "certificate" is not a delivery order; ownership must be recorded by the warehousekeeper [19][20].
+- **A cask with no paperwork.** The SWA and trading standards repeatedly warn that a "certificate" is not a delivery order. Ownership must be recorded by the warehousekeeper [19][20].
 
 ---
 
 ## Trends now
 
-- **Correction after the boom**: values and volumes down; top-end Macallan and closed distilleries still find buyers [4].
+**The point:** After the boom, prices and volumes have corrected, though the very top still sells.
+
+- **Correction after the boom**: values and volumes down. Top-end Macallan and closed distilleries still find buyers [4].
 - **Supply glut and production cuts** (some producers cutting 30–50%, per Noble & Co) [4][8].
 - **US tariffs**: exports to the US **down 15%** since tariffs [12].
 - **Scam crackdown**: wind-ups, BBC investigations, SWA guidance [6][13][16].
@@ -228,6 +263,8 @@
 
 ## The future (5–10 yrs)
 
+**The point:** Expect a buyer's market for casks while there's so much stock sitting in warehouses.
+
 - **A buyer's market for casks** while inventories are high *(inference from [7][8])*.
 - **More transparency**: pressure for cask registries or regulation of cask sales *(speculative)*.
 - **Collectors narrow to blue chips** (Macallan, closed distilleries, Springbank), with long-tail bottles stagnating [4].
@@ -240,6 +277,8 @@
 
 ## Problems & pain points
 
+**The point:** Casks are hard to sell quickly and their pricing is hard to see.
+
 1. **Illiquidity and opaque pricing** for casks [5].
 2. **Fraud and mis-selling** [6][16][17].
 3. **Falling secondary prices** hurting investors and auctioneers [4].
@@ -249,11 +288,11 @@
 7. **Ownership proof** depends on warehouse records [13].
 8. **Duty and VAT** on bottling make DIY exits costly.
 
-- **On social:** whisky enthusiasts on r/Scotch circulate "red flags" lists for cask offers: cold calls, guaranteed returns, certificates in place of a delivery order, and no direct confirmation from the bonded warehouse; BBC stories of buyers losing life savings are widely reshared there as warnings [24].
+- **On social:** whisky enthusiasts on r/Scotch circulate "red flags" lists for cask offers: cold calls, guaranteed returns, certificates in place of a delivery order, and no direct confirmation from the bonded warehouse. BBC stories of buyers losing life savings are widely reshared there as warnings [24].
 
 ### Fraud and failures
-- UK whisky-cask fraud losses topped **£50m over four years**; Action Fraud recorded **333 reports in 2025** and **more than 400 in 2026** [26].
-- **Cask Spirits Global** was shut down by the authorities after customers were left out of pocket [26]; an **$80m** cask-investment firm went into administration in May 2025 [26].
+- UK whisky-cask fraud losses topped **£50m over four years**. Action Fraud recorded **333 reports in 2025** and **more than 400 in 2026** [26].
+- **Cask Spirits Global** was shut down by the authorities after customers were left out of pocket [26]. An **$80m** cask-investment firm went into administration in May 2025 [26].
 - Victims are advised to **report to Action Fraud** and seek independent valuation and ownership advice [26].
 
 - **On social (TikTok):** promotion and warning sit side by side. One finance account calls whisky casks "an underrated alternative investment" with "potential tax advantages", while another post says "the whisky cask market has exploded in recent years, but scammers are exploiting the lack of regulation" (both per search summaries) [29].

@@ -1,11 +1,13 @@
 # 27 · Spas, wellness retreats and longevity clinics
 
-*Reading time: about 19 minutes · Researched 10 Dec 2026 · UK focus, with the European destination clinics that set the benchmark*
+*Reading time: about 14 minutes · Researched 10 Dec 2026 · UK focus, with the European destination clinics that set the benchmark*
 *(Private hospitals and private GPs are in file 11. This file covers spas, destination retreats and longevity/performance clinics.)*
 
 ---
 
 ## Quick picture (5 lines)
+
+**The point:** This is three overlapping businesses: spas, wellness retreats and longevity clinics.
 
 1. Three overlapping businesses: **spas** (treatments, thermal facilities, hotel and day spas), **destination wellness retreats** (residential programmes for weight, sleep, stress, detox) and **longevity clinics** (diagnostics-led memberships promising more healthy years).
 2. They sit in a huge market: globally **wellness tourism was $893.9bn and spas $157.4bn in 2024** [1]. In the UK, the Global Wellness Institute measured **wellness tourism at $15.6bn and spas at $3.2bn (2022)** [2].
@@ -17,9 +19,11 @@
 
 ## Origins & history
 
+**The point:** Spas began with people 'taking the waters' at natural springs, and Bath is the classic example.
+
 **Taking the waters**
-- **Bath** (Roman *Aquae Sulis*) is Britain's only natural hot-spring city; its spa culture peaked in the Georgian era. Public spa baths closed in the **1970s**, and **Thermae Bath Spa** reopened bathing in **August 2006** — **5 million+ visitors** since, about **230,000 a year** now [5].
-- Britain's **spa towns** (Bath, Harrogate, Buxton, Leamington, Cheltenham) declined from the late 19th century as seaside holidays rose and medicine moved on; **Harrogate** held on longest [9].
+- **Bath** (Roman *Aquae Sulis*) is Britain's only natural hot-spring city. Its spa culture peaked in the Georgian era. Public spa baths closed in the **1970s**, and **Thermae Bath Spa** reopened bathing in **August 2006** — **5 million+ visitors** since, about **230,000 a year** now [5].
+- Britain's **spa towns** (Bath, Harrogate, Buxton, Leamington, Cheltenham) declined from the late 19th century as seaside holidays rose and medicine moved on. **Harrogate** held on longest [9].
 
 **Nature cure to destination spa**
 - **Champneys** was founded in **1925** by naturopath **Stanley Lief** as a "Nature Cure Resort" at Tring. The **Purdew family** bought it in **2002** [6].
@@ -31,13 +35,15 @@
 - London clinics such as **HOOKE** now publish membership prices [4].
 
 ### More history: the stories behind the brands
-- **Bath's long wait.** The Roman baths (*Aquae Sulis*) date from about AD 43; the Cross Bath was rebuilt in 1783; public bathing was suspended in **1978**. The modern **Thermae Bath Spa** finally opened on **7 August 2006**, after a project **budgeted at about £13m ended up costing £45m** following contractor disputes, building defects and repeated delays [15][16].
-- **Champneys, step by step.** Stanley Lief bought the Tring estate from the Rothschild family and opened it as Britain's **first health farm** in 1925; he ran it until about the 1950s, then it changed hands several times. **Dorothy Purdew** (who started a slimming class with **£60** at 38, and built **70+ slimming clubs** by the late 1970s) bought **Henlow Grange in 1981** with her husband Bob and son Stephen, then Springs (**1990**) and Forest Mere (**1995**); Stephen Purdew bought Tring in **2002**, and the four resorts became one brand. She received an **OBE in 2008** [6][17]. Champneys now has four resorts, two hotels (Eastwell Manor, Mottram Hall) and two city spas [6][17].
-- **Switzerland's cell-therapy origin.** Clinique La Prairie dates its beginnings to **1931**, when physician **Paul Niehans** injected a dying patient with calf parathyroid cells and called the result "cellular therapy"; the clinic became Montreux's rejuvenation destination, and in **2020** opened its first urban **Longevity Hubs** (Madrid and Bangkok) [20]. Modern medicine does not accept "fresh-cell therapy"; treat the founding story as brand history, not clinical evidence *(our reading)*.
+- **Bath's long wait.** The Roman baths (*Aquae Sulis*) date from about AD 43. The Cross Bath was rebuilt in 1783. Public bathing was suspended in **1978**. The modern **Thermae Bath Spa** finally opened on **7 August 2006**, after a project **budgeted at about £13m ended up costing £45m** following contractor disputes, building defects and repeated delays [15][16].
+- **Champneys, step by step.** Stanley Lief bought the Tring estate from the Rothschild family and opened it as Britain's **first health farm** in 1925. He ran it until about the 1950s, then it changed hands several times. **Dorothy Purdew** (who started a slimming class with **£60** at 38, and built **70+ slimming clubs** by the late 1970s) bought **Henlow Grange in 1981** with her husband Bob and son Stephen, then Springs (**1990**) and Forest Mere (**1995**). Stephen Purdew bought Tring in **2002**, and the four resorts became one brand. She received an **OBE in 2008** [6][17]. Champneys now has four resorts, two hotels (Eastwell Manor, Mottram Hall) and two city spas [6][17].
+- **Switzerland's cell-therapy origin.** Clinique La Prairie dates its beginnings to **1931**, when physician **Paul Niehans** injected a dying patient with calf parathyroid cells and called the result "cellular therapy". The clinic became Montreux's rejuvenation destination, and in **2020** opened its first urban **Longevity Hubs** (Madrid and Bangkok) [20]. Modern medicine does not accept "fresh-cell therapy". Treat the founding story as brand history, not clinical evidence *(our reading)*.
 
 ---
 
 ## How it works (value chain, day-to-day, who does what)
+
+**The point:** Longevity clinics sell memberships with tests, doctors and ongoing support.
 
 ### The four business models
 
@@ -52,7 +58,7 @@
 ### Inside a longevity membership (HOOKE, as published) [4]
 - **Healthspan** (£14,550/yr): ongoing medical support, unlimited consultations, care coordination — **tests excluded**.
 - **Healthspan+** (£28,500/yr): adds the **HOOKE Investigation** (**300+ health markers**) plus nutrition and fitness programmes.
-- **One-off Investigation**: **£7,900**; Investigation+ **£13,500**; first consultation **£300**; children **£2,700** each.
+- **One-off Investigation**: **£7,900**; Investigation+ **£13,500**; first consultation **£300**. Children **£2,700** each.
 - Extra tests (biological-age clocks, microbiome, whole-genome sequencing) are sold separately — where the **evidence debate** lives.
 
 ### Inside a destination retreat *(typical structure)*
@@ -74,6 +80,8 @@
 ---
 
 ## How it makes money (margins, fees, real figures with sources)
+
+**The point:** Money comes from treatments, memberships and programmes, and the clinics charge premium prices.
 
 | Item | Figure | Source |
 |---|---|---|
@@ -115,11 +123,13 @@
 
 ## Key players & famous names (UK and global)
 
+**The point:** UK clinics and spas compete with famous European destination clinics.
+
 **UK**
 - **Champneys** (Tring, Forest Mere, Henlow, Eastwell) [6]
 - **Thermae Bath Spa** [5]
 - **Grayshott**, **Chewton Glen**, **Lime Wood**, **Pennyhill Park**, **Gleneagles**, **Coworth Park** *(spa hotels; names; Chewton Glen's spa opened 1990 [19]; Sanctuary, Covent Garden, 1977, is credited as Britain's first women-only day spa [18])*
-- **HOOKE** (Mayfair) [4]; **Lanserhof at The Arts Club** [10]; Harley Street diagnostic clinics
+- **HOOKE** (Mayfair) [4]; **Lanserhof at The Arts Club** [10]. Harley Street diagnostic clinics
 - Bodies: **UK Spa Association**, **Good Spa Guide** (ratings) [9]
 
 **Global benchmarks**
@@ -131,7 +141,7 @@
 
 **More named players and what they show**
 - **Lanserhof Group:** two German clinics (Lake Tegernsee, Sylt), Austria (Lans), and the London club venture. Lanserhof Tegernsee reported about **€17.3m revenue in 2024 and €23.2m in 2025**, and the group raised **€95m** from AltamarCAM and King Street to expand, with a **Marbella** property due in **2027** [22][23] *(German filings and press via aggregators: Medium)*.
-- **Champneys Tring Ltd:** about **£11.2m** revenue at the flagship entity [6]; the Purdew family still owns the group.
+- **Champneys Tring Ltd:** about **£11.2m** revenue at the flagship entity [6]. The Purdew family still owns the group.
 - **Thermae Bath Spa:** council-owned, about **230,000 visitors** a year [5].
 - **Clinique La Prairie:** **Longevity Hubs** in cities (Madrid, Bangkok and others), selling short programmes to people who cannot take a week off [20].
 - **HOOKE London:** published membership tiers (£14,550 and £28,500) [4].
@@ -139,6 +149,8 @@
 ---
 
 ## Customers
+
+**The point:** Clients are getting younger, with more men and families buying memberships.
 
 | Client | What they buy |
 |---|---|
@@ -158,6 +170,8 @@
 
 ## Rules, regulation & bodies
 
+**The point:** When a spa starts treating illness, it needs to register with the health regulator.
+
 | Rule / body | What it means | Source |
 |---|---|---|
 | **CQC registration** | Any provider of a **regulated activity** in England (e.g. diagnostics, treatment by doctors) must register | [12] |
@@ -169,14 +183,16 @@
 | **Hotel and licensing law** | Retreats are also hospitality businesses | *General* |
 
 ### How the rules bite in practice (extra detail)
-- **When a spa needs the CQC.** CQC's guidance says "treatment of disease, disorder or injury" is a regulated activity for providers delivering healthcare; **purely cosmetic interventions are excluded**. A longevity clinic that gives prescription-only products (including IV fluids) under a clinician, or diagnoses and treats, will usually need registration; a treatment that is only beauty or relaxation will not [12][24].
-- **Advertising.** The **ASA** has ruled that IV-drip clinics must hold **robust, directly relevant evidence** for benefit claims; claims about energy, immunity, skin, recovery, weight loss and detox were found **unsubstantiated** in rulings against operators including The IV Clinic and Get A Drip [24][25].
-- **Medicines law and peptides.** The **MHRA** says that if clinics make **medicinal claims** for peptide injections, the products become medicines under the **Human Medicines Regulations 2012**. In **April 2026** a Guardian investigation prompted the MHRA to investigate UK clinics advertising BPC-157, Cortexin and Thymosin Alpha; the regulator says "research only" labels are **disregarded** where the material shows human use. One clinic advertised peptides at **£350 a month** (one) and **£450 a month** (two) [26]. In 2025 the MHRA had also acted against seven clinics promoting **NAD+** for addiction treatment [27].
-- **What this means (our reading):** the legal line runs through **claims**. A clinic can sell diagnostics and lifestyle coaching; the moment it says an injection treats, prevents or reverses something, it enters medicines law.
+- **When a spa needs the CQC.** CQC's guidance says "treatment of disease, disorder or injury" is a regulated activity for providers delivering healthcare. **purely cosmetic interventions are excluded**. A longevity clinic that gives prescription-only products (including IV fluids) under a clinician, or diagnoses and treats, will usually need registration. a treatment that is only beauty or relaxation will not [12][24].
+- **Advertising.** The **ASA** has ruled that IV-drip clinics must hold **robust, directly relevant evidence** for benefit claims. Claims about energy, immunity, skin, recovery, weight loss and detox were found **unsubstantiated** in rulings against operators including The IV Clinic and Get A Drip [24][25].
+- **Medicines law and peptides.** The **MHRA** says that if clinics make **medicinal claims** for peptide injections, the products become medicines under the **Human Medicines Regulations 2012**. In **April 2026** a Guardian investigation prompted the MHRA to investigate UK clinics advertising BPC-157, Cortexin and Thymosin Alpha. The regulator says "research only" labels are **disregarded** where the material shows human use. One clinic advertised peptides at **£350 a month** (one) and **£450 a month** (two) [26]. In 2025 the MHRA had also acted against seven clinics promoting **NAD+** for addiction treatment [27].
+- **What this means (our reading):** the legal line runs through **claims**. A clinic can sell diagnostics and lifestyle coaching. The moment it says an injection treats, prevents or reverses something, it enters medicines law.
 
 ---
 
 ## Insider language (glossary)
+
+**The point:** These words help you separate real health science from hype.
 
 | Term | Meaning |
 |---|---|
@@ -205,9 +221,25 @@
 
 - **On social:** "Biohacker" versus "longevity expert": the chief executive of a longevity skincare brand told Business of Fashion that "the biohackers are the ones that are more aggressive on self-experimentation. The longevity experts wait a little bit more to see the evidence" [34].
 
+### Words to own
+
+- **Healthspan:** the years you live in good health. *Say it:* "Is this about lifespan, or healthspan?"
+- **Biological age:** how old your body seems, compared with your real age. *Say it:* "How do you measure biological age, and how reliable is it?"
+- **Biomarker panel:** a set of blood tests that track health. *Say it:* "What's in your biomarker panel?"
+- **VO2 max:** how much oxygen your body can use during hard exercise. *Say it:* "What's a good VO2 max for my age?"
+- **CGM:** a sensor that tracks blood sugar all day (**continuous glucose monitor**). *Say it:* "Is a CGM useful if I'm not diabetic?"
+
+### Say it better
+
+- **Quick version:** does this test work
+- **Clearer version:** What evidence shows this test changes health outcomes, rather than just giving me more numbers?
+- **Why:** Name the specific thing. Asking about outcomes separates real value from hype.
+
 ---
 
 ## Stories worth knowing
+
+**The point:** The stories show how Bath brought its hot springs back to life.
 
 - **Bath's comeback.** After public bathing ended in the 1970s, Thermae Bath Spa reopened the hot springs in 2006 and has had 5m+ visitors [5].
 - **From nature cure to Champneys.** A 1925 naturopath's resort became Britain's best-known health-spa brand under the Purdew family [6].
@@ -215,14 +247,16 @@
 - **Swiss longevity at CHF 32,000 a week.** Clinique La Prairie reports record growth by turning a 1930s cell-therapy clinic into a global longevity brand [3].
 - **The scan dilemma.** Whole-body MRI sells peace of mind, but radiologists warn of false alarms and cascades of follow-up tests [7].
 
-- **The Mayfair wellness bet that did not work (so far).** Lanserhof at The Arts Club opened in 2019 as a joint venture. In its **2024 accounts** the club took a **£6.4m write-down** on the venture, swung to a **£3.8m pre-tax loss** (from a £360,000 profit) on turnover of **£30.9m**, and owed shareholders close to **£20m** in loans; after a settlement the club became **sole owner of the venture in 2025** and said it was exploring new partners [28]. Lesson: **a luxury clinic is a fixed-cost business that needs high occupancy from day one** *(our reading)*.
-- **The peptide gold rush.** A Guardian investigation found clinics selling experimental peptides with benefit claims; the regulator confirmed such claims are not permitted, and the clinic involved deleted them after being approached [26].
-- **On social:** r/longevity users ask if clinics are "ahead of their time or just packaged really well"; replies say monitoring is useful but speculative protocols are a warning sign [29].
-- **On social:** A make-up artist posted an Instagram story from Neko Health saying "I always said the next phase of beauty ideals would be displaying your DNA"; a trend analyst told Dazed that sharing lab results "acts as a subtle flex" and that "clean data" is now doing for health what "clean eating" did on Instagram [35].
+- **The Mayfair wellness bet that did not work (so far).** Lanserhof at The Arts Club opened in 2019 as a joint venture. In its **2024 accounts** the club took a **£6.4m write-down** on the venture, swung to a **£3.8m pre-tax loss** (from a £360,000 profit) on turnover of **£30.9m**, and owed shareholders close to **£20m** in loans. After a settlement the club became **sole owner of the venture in 2025** and said it was exploring new partners [28]. Lesson: **a luxury clinic is a fixed-cost business that needs high occupancy from day one** *(our reading)*.
+- **The peptide gold rush.** A Guardian investigation found clinics selling experimental peptides with benefit claims. The regulator confirmed such claims are not permitted, and the clinic involved deleted them after being approached [26].
+- **On social:** r/longevity users ask if clinics are "ahead of their time or just packaged really well". Replies say monitoring is useful but speculative protocols are a warning sign [29].
+- **On social:** A make-up artist posted an Instagram story from Neko Health saying "I always said the next phase of beauty ideals would be displaying your DNA". a trend analyst told Dazed that sharing lab results "acts as a subtle flex" and that "clean data" is now doing for health what "clean eating" did on Instagram [35].
 
 ---
 
 ## Trends now
+
+**The point:** Wellness is becoming medical, with doctors, tests and memberships.
 
 1. **Medicalisation of wellness**: doctors, diagnostics and memberships [3][4].
 2. **Longevity clinics expanding** (12.5% growth forecast, Low/Medium) [14].
@@ -238,6 +272,8 @@
 
 ## The future (5–10 yrs)
 
+**The point:** Tests with proven value are likely to separate from speculative ones.
+
 - **Evidence sorting**: tests with proven value (blood pressure, lipids, fitness) separate from speculative ones *(trend)*.
 - **Prescription longevity drugs** (if trials succeed) could move longevity into mainstream medicine *(speculative)*.
 - **Family and corporate memberships** for longevity [4].
@@ -248,12 +284,14 @@
 
 ## Problems & pain points
 
+**The point:** The evidence behind some tests and scans is a real ethical problem.
+
 1. **Evidence and ethics** of tests and scans [7].
 2. **Regulatory exposure**: CQC registration, cosmetics licensing [8][12].
 3. **Labour intensity and staffing** for therapists *(general)*.
 4. **Churn** in memberships after year one *(industry concern; unsourced)*.
 5. **Seasonality and gift-voucher dependence** for UK spas *(general)*.
-6. **Thin public financials**: most players are private; only entity-level filings exist [6].
+6. **Thin public financials**: most players are private. Only entity-level filings exist [6].
 7. **Trust**: "detox" and anti-ageing claims attract scepticism.
 - **On social:** r/PeterAttia users warn whole-body MRI mainly adds incidental findings and anxiety unless tied to proven interventions [31].
 - **On social:** A dietitian and influencer, quoted by Business of Fashion from a video, said "True longevity advice works precisely because it's boring, repeatable, and grounded in a lot of evidence. It just doesn't lend itself to viral clips…" [34].

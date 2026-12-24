@@ -13,6 +13,8 @@
 
 ## 1. How the industry works
 
+**The point:** Rare items flow from sellers, through auction houses and dealers, to collectors.
+
 **The basic chain**
 
 | Step | What happens | Who is involved |
@@ -39,6 +41,8 @@
 
 ## 2. Who the clients are
 
+**The point:** Sellers usually come from life events, and buyers are collectors, dealers and the very rich.
+
 **Sellers (consignors)**
 - **Estates and executors** are the biggest steady source. Probate and inheritance tax often force a sale.
 - **Families downsizing** or selling country houses, which leads to whole-contents sales.
@@ -57,6 +61,8 @@
 - **Classic cars are softer in the UK.** Hagerty reported that nearly **80% of values fell or stayed flat** in 2025, and its "Best of British" index was at its lowest [14]. *(Medium: a specialist insurer's index.)*
 
 ## 3. How it makes money
+
+**The point:** Auction houses earn mostly from the fee the buyer pays on top of the winning bid (**buyer's premium**).
 
 **Fees at the top houses (London, 2026)**
 
@@ -79,6 +85,8 @@ Source: The Art Newspaper [3]. Before Sept 2025 Christie's charged 26%, 21% and 
 
 ## 4. Pain points and problems
 
+**The point:** Supply is the bottleneck: houses fight hard to win things worth selling.
+
 1. **Winning consignments.** Supply is the bottleneck. Houses compete on fees, guarantees and marketing, which erodes margin.
 2. **Compliance load.**
    - **AML:** "art market participants" must register with HMRC and do customer due diligence [6]. The threshold moved from **€10,000 to £10,000 on 30 June 2026** under the Money Laundering and Terrorist Financing (Amendment) Regulations 2026 [7]. *(Medium: compliance-firm summaries; check the gov.uk text.)*
@@ -92,7 +100,15 @@ Source: The Art Newspaper [3]. Before Sept 2025 Christie's charged 26%, 21% and 
 6. **Talent.** Specialist expertise was lost when mid-market salerooms closed. Critics said closing South Kensington "haemorrhaged valuable strongholds of specialist knowledge" [4].
 7. **Logistics and risk:** shipping, storage, condition, insurance and fraud.
 
+### Say it better
+
+- **Quick version:** how do auctions work
+- **Clearer version:** When I sell through an auction house, what fees come off, and roughly how long until I'm paid?
+- **Why:** Name the specific thing. Fees and timing are what a seller really needs to know.
+
 ## 5. Insider terms (glossary)
+
+**The point:** These words let you follow any saleroom conversation.
 
 | Term | Meaning |
 |---|---|
@@ -117,7 +133,17 @@ Source: The Art Newspaper [3]. Before Sept 2025 Christie's charged 26%, 21% and 
 | **Brown furniture** | Traditional antique furniture, long out of fashion |
 | **Country-house sale** | A single-owner sale of a house's contents |
 
+### Words to own
+
+- **Hammer price:** the winning bid when the hammer falls, before fees. *Say it:* "What was the hammer price, before the premium?"
+- **Buyer's premium (BP):** the extra fee the buyer pays on top. *Say it:* "What's the buyer's premium, so I know the real price?"
+- **Seller's commission:** the fee taken from the seller's money. *Say it:* "Is the seller's commission negotiable on a big consignment?"
+- **Consignment / consignor:** something handed over to sell, and the person selling it. *Say it:* "Who's the consignor on this lot?"
+- **Estimate:** the house's low-to-high guess at the price. *Say it:* "Did it sell above the high estimate?"
+
 ## 6. Trends for 2025–26
+
+**The point:** The market is recovering, but modestly.
 
 - **Recovery, but modest.** Global sales were up 4% in 2025 after two down years [1]. UK public auction sales were up 8% [2].
 - **The mid-market is back in favour.** Christie's bought Dreweatts. Antiques and older collectibles show "enduring appeal" while margins elsewhere are squeezed [4].
@@ -129,6 +155,8 @@ Source: The Art Newspaper [3]. Before Sept 2025 Christie's charged 26%, 21% and 
 - **Sustainability and "buying old" narratives** support the antiques mid-market *(general industry narrative, no single source)*.
 
 ## 7. What makes an introduction valuable to this business
+
+**The point:** Auction houses value introductions that bring them things to sell and serious buyers.
 
 **What they want most:** consignments, buyers, and lower-cost compliance and logistics.
 

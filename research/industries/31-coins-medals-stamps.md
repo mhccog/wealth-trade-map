@@ -1,8 +1,10 @@
 # 31 · Coins, medals and stamps
 
-*Reading time: about 20 minutes · Researched 10 Dec 2026 · UK focus*
+*Reading time: about 18 minutes · Researched 10 Dec 2026 · UK focus*
 
 ## Quick picture (5 lines)
+
+**The point:** Coins, medals and stamps are three linked collecting fields, often sold by the same houses.
 
 1. Three linked collecting fields, often sold by the same houses: **numismatics** (coins, tokens, banknotes), **orders, decorations and medals (ODM)**, and **philately** (stamps and postal history).
 2. London is the historic centre. **Spink (founded 1666)**, **Baldwin's (1872)**, **Stanley Gibbons (1856)** and **Noonans (1990)** are global names, and most auction revenue comes from a **buyer's premium of about 20–24%** [1][2][3][4].
@@ -13,6 +15,8 @@
 ---
 
 ## Origins & history
+
+**The point:** Each field has its own long history, from early coinage to the first postage stamps.
 
 **Coins**
 - Collecting coins goes back to Renaissance princes. In Britain, gentlemen's "cabinets" of Greek and Roman coins were a mark of learning *(general history)*.
@@ -47,6 +51,8 @@
 ---
 
 ## How it works (value chain, day-to-day, who does what)
+
+**The point:** Items move from finders and estates, through dealers, graders and auctions, to collectors.
 
 ### The chain
 
@@ -100,6 +106,8 @@ Collectors · investors · museums · regimental museums · families buying back
 ---
 
 ## How it makes money (margins, fees, real figures with sources)
+
+**The point:** Auction houses earn commissions from both sides, and dealers earn on the gap between buying and selling.
 
 ### Auction houses
 
@@ -157,6 +165,8 @@ Source: Royal Mint Trading Fund accounts 2024–25 [8].
 
 ## Key players & famous names (UK and global)
 
+**The point:** A few UK auction houses and dealers lead, alongside grading firms.
+
 **Auction houses and dealers (UK)**
 - **Spink & Son** (1666): coins, medals, stamps, banknotes and bonds. It holds Royal Warrants and has US arms (Shreves Philatelic, R.M. Smythe) [1].
 - **Noonans Mayfair** (formerly DNW): the leading medals house, plus coins and jewellery [4].
@@ -191,6 +201,8 @@ Source: Royal Mint Trading Fund accounts 2024–25 [8].
 
 ## Customers
 
+**The point:** Sales are triggered by probate, gold price spikes and anniversaries.
+
 | Segment | Buys | Motivation |
 |---|---|---|
 | **Traditional collectors** (often older men) | Hammered and milled English coins, GB stamps, campaign medals | Completion, history, community |
@@ -208,6 +220,8 @@ Source: Royal Mint Trading Fund accounts 2024–25 [8].
 ---
 
 ## Rules, regulation & bodies
+
+**The point:** Treasure law decides what happens to old finds, and some items need export licences.
 
 **Treasure and finds**
 - **Treasure Act 1996**, with a **Code of Practice revised in 2023**. It added a new class: metal objects or coins **over 200 years old** that provide "**exceptional insight**" into national or regional history. There is no money threshold [6].
@@ -242,6 +256,8 @@ Source: Royal Mint Trading Fund accounts 2024–25 [8].
 ---
 
 ## Insider language (glossary)
+
+**The point:** These words help you talk condition and rarity like a collector.
 
 | Term | Meaning |
 |---|---|
@@ -281,9 +297,25 @@ Source: Royal Mint Trading Fund accounts 2024–25 [8].
 - **On social:**
   - Forum shorthand: the Royal Mint is "the RM", coins are bought "direct from the RM" or on "the secondary market", and a "gold stack" is a holder's bullion-style holdings [25]. In stamp circles, "topical" collecting (by theme) is set against collecting by country [26].
 
+### Words to own
+
+- **Numismatics / philately / phaleristics:** collecting coins, stamps, and medals. *Say it:* "Are you more into numismatics or philately?"
+- **Hammered vs milled:** old hand-struck coins, versus machine-made ones. *Say it:* "Is it a hammered coin or milled?"
+- **Proof:** a specially struck coin with a mirror finish. *Say it:* "Is that a proof or a circulating coin?"
+- **Pattern:** a trial coin made before a design was approved. *Say it:* "Is it a pattern, or did it go into circulation?"
+- **Slab / TPG:** a sealed plastic case from an independent grading company. *Say it:* "Has it been slabbed by a grading firm?"
+
+### Say it better
+
+- **Quick version:** is my coin worth anything
+- **Clearer version:** Which coin is it exactly, what grade is it in, and have similar ones sold at auction lately?
+- **Why:** One ask at a time. Identity, grade and recent sales set the price.
+
 ---
 
 ## Stories worth knowing
+
+**The point:** The stories show how one rare coin can make headlines.
 
 1. **The million-pound coin that never was (2020).** A **1937 Edward VIII gold sovereign**, a pattern struck before his abdication, sold privately for **£1m**, then a record for a British coin. Because it was never legal tender, it is a chattel for tax [21][7].
 2. **The world's rarest stamp and a company's crisis.** **Stanley Gibbons** bought the **British Guiana 1c Magenta** in 2021 for **$8.3m**, funded by a **£6.5m loan from its owner Phoenix**, and sold fractional shares to the public. In **December 2023** the company entered administration, and Phoenix rescued it through a pre-pack. It is a lesson in mixing hobby retail with investment products [3][9].
@@ -303,6 +335,8 @@ Source: Royal Mint Trading Fund accounts 2024–25 [8].
 
 ## Trends now
 
+**The point:** Investors are buying gold coins, partly for their tax advantages.
+
 - **Gold rush to coins:** Royal Mint gold purchases were **up 142%**, as investors chose CGT-free legal tender [20][7].
 - **Collector-coin softening:** the Royal Mint's Consumer revenue fell from **£135.8m to £97.5m** [8].
 - **Slabbing spreads to UK and European coins.** Grading increases liquidity but divides traditional collectors [10].
@@ -320,6 +354,8 @@ Source: Royal Mint Trading Fund accounts 2024–25 [8].
 
 ## The future (5–10 yrs)
 
+**The point:** This is a reasoned outlook, not a sourced forecast.
+
 *Reasoned outlook, not sourced forecasts.*
 
 - **Generational handover:** large stamp collections from older collectors will flood the market, pressing mid-range prices. Coins should hold better thanks to the investment link.
@@ -332,6 +368,8 @@ Source: Royal Mint Trading Fund accounts 2024–25 [8].
 ---
 
 ## Problems & pain points
+
+**The point:** Fakes and altered items are the biggest threat to trust.
 
 1. **Counterfeits and altered items:** fake coins, re-perforated stamps, renamed medals [10].
 2. **Ageing collector base** in stamps and traditional coins [11].

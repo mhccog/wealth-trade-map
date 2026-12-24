@@ -1,28 +1,32 @@
 # 12 · Bespoke luxury travel and private tours
 
-*Reading time: about 22 minutes · Researched 10 Dec 2026 · UK focus with global context · [n] = Sources list; "estimate" = weak number; "(background)" = well-known context not re-sourced here.*
+*Reading time: about 15 minutes · Researched 10 Dec 2026 · UK focus with global context · [n] = Sources list; "estimate" = weak number; "(background)" = well-known context not re-sourced here.*
 
 ## Quick picture (5 lines)
+
+**The point:** Bespoke travel is a design-and-access business: experts build one-off trips you couldn't book yourself.
 
 1. Bespoke travel is a **design-and-access business**: specialists build one-off itineraries from hotels, guides, jets, villas and "money-can't-buy" moments, and earn **supplier commission (about 10%) plus mark-ups and fees** [2][3].
 2. Margins are thin in the books: **Abercrombie & Kent's UK company made £4.5m pre-tax on £111.0m turnover (2025)** and just £0.5m the year before [4].
 3. The UK is a big outbound market — **99.9m trips abroad and £86.2bn spent by UK residents in 2025** [17] — and London is a global inbound luxury hub (VisitBritain's final 2025 survey: **40.8m visits and £29.8bn** spend, below its earlier **£33.7bn** forecast) [12][35].
-4. Liability is the hidden core: combine a flight and a hotel and you may be a **package organiser** under the 2018 Regulations, with ATOL and insolvency duties; ATOL agency agreements change **1 April 2027** [6][7].
+4. Liability is the hidden core: combine a flight and a hotel and you may be a **package organiser** under the 2018 Regulations, with ATOL and insolvency duties. ATOL agency agreements change **1 April 2027** [6][7].
 5. The mood in 2026: **crowd-avoidance, slow travel, wellness and longevity trips, private all-inclusive "Unlimited Luxe"** (Virtuoso), with AI booking agents circling [18][8].
 
 ---
 
 ## Origins & history
 
+**The point:** Luxury travel grew from the Grand Tour to modern specialist firms that started small.
+
 **The Grand Tour (17th–19th c.)** — young British aristocrats spent months or years touring France and Italy with a tutor ("bear-leader"), buying art and antiquities. It is the ancestor of the escorted, cultured private tour (background).
 
 **Organised travel is born**
 - **1758:** Richard Cox founds what becomes **Cox & Kings**, long billed as the world's oldest travel company [20].
-- **1841:** Thomas Cook runs his first excursion, Leicester to Loughborough; by the late 1800s Cook's tours of Egypt and the Nile defined upper-middle-class travel (background).
+- **1841:** Thomas Cook runs his first excursion, Leicester to Loughborough. By the late 1800s Cook's tours of Egypt and the Nile defined upper-middle-class travel (background).
 
 **Safari luxury and the specialist operator**
 - **1962:** **Abercrombie & Kent** is founded in Nairobi by Geoffrey Kent and his parents, with **one Land Rover** and a "shoot with a camera, not with a gun" safari — then pioneers **luxury mobile tented camps** with refrigeration and fresh provisions [19].
-- **1986:** **Scott Dunn** starts in ski chalets; Flight Centre buys it in **2023** [21].
+- **1986:** **Scott Dunn** starts in ski chalets. Flight Centre buys it in **2023** [21].
 - **2005:** **Black Tomato** is founded by Tom Marchant, James Merrett and Matt Smith, pushing "experience-led" design (e.g. "Get Lost" trips) [21].
 
 **Protection arrives**
@@ -30,9 +34,9 @@
 - **2018:** the **Package Travel Regulations** update EU-derived rules for the internet age, defining packages and linked travel arrangements [6].
 
 **Collapses that shaped the trade**
-- **Sept 2019:** **Thomas Cook** collapses; the CAA flies **140,000+ people home on 746 flights from 54 airports**, at an estimated **£152m**, including **£83m** of government money for non-ATOL customers [22].
+- **Sept 2019:** **Thomas Cook** collapses. The CAA flies **140,000+ people home on 746 flights from 54 airports**, at an estimated **£152m**, including **£83m** of government money for non-ATOL customers [22].
 - **2019–21:** **Cox & Kings** defaults and is ordered into liquidation in India [20].
-- **2020–21:** COVID shut the industry; luxury rebounded first, with "revenge travel" (background).
+- **2020–21:** COVID shut the industry. Luxury rebounded first, with "revenge travel" (background).
 
 ### More history worth knowing
 - **1855:** Cook led his first **continental tour**: Harwich, Antwerp, Brussels, Cologne, Heidelberg and Strasbourg to Paris for the International Exhibition [33]. The shape of the modern package — fixed price, transport, guide, itinerary — is already there.
@@ -41,6 +45,8 @@
 ---
 
 ## How it works (value chain, day-to-day, who does what)
+
+**The point:** A trip starts with a discovery call, then a design, bookings, and support while you travel.
 
 ### The cast
 
@@ -57,17 +63,17 @@
 
 ### A bespoke trip, step by step
 1. **Discovery call:** who travels, past trips, "moments" wanted, budget, dates, mobility, security.
-2. **Proposal:** a narrative itinerary; often a **design or planning fee** (not standardised) [14].
+2. **Proposal:** a narrative itinerary. Often a **design or planning fee** (not standardised) [14].
 3. **Holds and deposits:** lodges, villas and peak-season suites go first; deposits to suppliers.
 4. **Contracting:** if flights + accommodation are bundled, the seller may be the **organiser** of a package, with insolvency protection and liability for performance [6].
 5. **Balance and documents** (typically 8–12 weeks before; background); **pre-departure briefing**.
 6. **In-trip:** 24/7 support line, DMC on the ground, fixes for missed flights, weather, illness [8].
-7. **After:** commission often arrives **after travel**; some suppliers now pay faster (Beaumont Mayfair within 24 hours of departure) [3].
+7. **After:** commission often arrives **after travel**. Some suppliers now pay faster (Beaumont Mayfair within 24 hours of departure) [3].
 
 ### Private tours (inbound UK)
-- Private guides (Blue Badge in London; **about 500** in Guide London) plus a chauffeur in an executive vehicle; full day = up to nine hours [23].
+- Private guides (Blue Badge in London; **about 500** in Guide London) plus a chauffeur in an executive vehicle. Full day = up to nine hours [23].
 - Specialist inbound operators sell "Downton Abbey" country-house days, Cotswolds, whisky and golf trips in Scotland, Oxbridge, royal and literary tours (background).
-- **Pricing:** guide fee + vehicle/driver + entry + operator margin; extra for after-hours or private-house access.
+- **Pricing:** guide fee + vehicle/driver + entry + operator margin. Extra for after-hours or private-house access.
 
 ### Who holds the money: package, linked arrangement and the 2027 changes
 The legal label on a trip decides who carries the risk.
@@ -81,7 +87,7 @@ The legal label on a trip decides who carries the risk.
 **A change is coming.** The Package Travel and Linked Travel Arrangements Regulations (Amendment) Regulations 2026 **commence on 6 April 2027**. They reclassify "Type A" linked arrangements — separate selection and payment through a single point of sale in one visit — **as packages**, and remove "Type B" arrangements (additional services procured within 24 hours of a first booking) from the regime [29]. For a bespoke designer who "just adds" a villa and a private transfer to a client's flights, more trips will be packages, with fuller liability and security duties. This lands in the same month as the ATOL agency-agreement change [7].
 
 **How big is the ATOL world?**
-- **1,616 businesses** held ATOLs on 1 April 2025; **1,606** after the September 2025 renewal [28].
+- **1,616 businesses** held ATOLs on 1 April 2025. **1,606** after the September 2025 renewal [28].
 - Authorised passenger capacity hit a record **34.2m** in March 2025 and **about 34.76m** by September 2025 [28].
 - **Concentration:** the top 10 holders held **82%** of capacity in 2025, up from **65%** in October 2019. Jet2holidays, TUI, loveholidays, easyJet Holidays and On the Beach are the top five [28].
 
@@ -91,6 +97,8 @@ HMRC's TOMS applies when a business **buys in travel services and resells them a
 ---
 
 ## How it makes money (margins, fees, real figures with sources)
+
+**The point:** Margins are thin, so firms rely on commissions, mark-ups and partner perks.
 
 ### Commission and mark-up mechanics
 
@@ -115,7 +123,7 @@ HMRC's TOMS applies when a business **buys in travel services and resells them a
 
 ### Market size (weak)
 - Market-research sites put the UK luxury travel market around **US$93–101bn** — **Low / estimate**, definitions unclear [16]. A second research site gives **US$2.81bn for 2025** [25] — a gap of roughly 35 times. Both cannot be right, so **neither should be quoted as a market size** [25][26].
-- More solid anchors: UK residents' **£86.2bn** spend abroad (all travel) [17]; Virtuoso network **~$35bn** of annual sales [10].
+- More solid anchors: UK residents' **£86.2bn** spend abroad (all travel) [17]. Virtuoso network **~$35bn** of annual sales [10].
 
 ### Deal and peer numbers (added)
 | Data point | Figure | Source |
@@ -133,12 +141,14 @@ HMRC's TOMS applies when a business **buys in travel services and resells them a
 
 ## Key players & famous names (UK and global)
 
+**The point:** UK specialist operators lead, alongside global luxury networks and consortia.
+
 
 
 **UK-based specialist operators**
-- **Abercrombie & Kent** — Geoffrey Kent's group; safari heritage; UK arm £111m turnover [4][19].
-- **Scott Dunn** — ski and family luxury; Flight Centre-owned since 2023 [21].
-- **Black Tomato** — experience design; EOT-owned since 2026 [21].
+- **Abercrombie & Kent** — Geoffrey Kent's group; safari heritage. UK arm £111m turnover [4][19].
+- **Scott Dunn** — ski and family luxury. Flight Centre-owned since 2023 [21].
+- **Black Tomato** — experience design. EOT-owned since 2026 [21].
 - **Jacada, Original Travel, Cazenove+Loyd, Steppes Travel, Audley, Kuoni (owned by Unique)** — background; bespoke specialists.
 - **Inbound UK:** private-tour firms (e.g. Bespoke England Tours) and DMCs (background).
 
@@ -146,9 +156,9 @@ HMRC's TOMS applies when a business **buys in travel services and resells them a
 - **Virtuoso** (Fort Worth; ~$35bn sales; publishes the Luxe Report from 2,200+ advisers) [10][18].
 - **Elite Travel Group** (UK independent agents) [2]; Signature, Serandipians (background).
 
-**Supply brands that shape the trade:** Aman, Four Seasons, Belmond (LVMH), Rosewood, Six Senses, Singita, &Beyond; in London the Langham, Claridge's, the Beaumont (background except Langham/Beaumont [3]).
+**Supply brands that shape the trade:** Aman, Four Seasons, Belmond (LVMH), Rosewood, Six Senses, Singita, &Beyond. In London the Langham, Claridge's, the Beaumont (background except Langham/Beaumont [3]).
 
-**Famous names:** Thomas Cook; Geoffrey Kent; Tom Marchant [19][21].
+**Famous names:** Thomas Cook; Geoffrey Kent. Tom Marchant [19][21].
 
 **On social:**
 - **The founders talk in public.** Black Tomato's co-founder Tom Marchant, posting on LinkedIn after a Condé Nast Traveller conference panel, wrote "Tech should empower people, not replace them" and described human creativity and relationships as "irreplaceable" [43]. He has also been interviewed on a luxury-business podcast (The Luxury Item, S08 E05) [44].
@@ -157,6 +167,8 @@ HMRC's TOMS applies when a business **buys in travel services and resells them a
 ---
 
 ## Customers
+
+**The point:** Clients are wealthy travellers who want experiences, and they expect spend per trip to keep rising.
 
 
 
@@ -180,6 +192,8 @@ HMRC's TOMS applies when a business **buys in travel services and resells them a
 
 ## Rules, regulation & bodies
 
+**The point:** Package travel law and financial protection schemes guard customers' money.
+
 | Rule / body | What it means |
 |---|---|
 | **Package Travel and Linked Travel Arrangements Regulations 2018** | Defines a **package**; organiser is liable for performance and must provide **insolvency protection**; **LTAs** carry lighter duties [6] |
@@ -195,6 +209,8 @@ HMRC's TOMS applies when a business **buys in travel services and resells them a
 ---
 
 ## Insider language (glossary)
+
+**The point:** These words are how travel designers talk about rates, deals and protection.
 
 | Term | Meaning |
 |---|---|
@@ -223,16 +239,32 @@ HMRC's TOMS applies when a business **buys in travel services and resells them a
 | **Supplier failure insurance (SFI)** | Cover against a supplier going bust before delivering a service in a package [29] |
 | **Ultraluxe** | Virtuoso's label for exclusive-use, private or exceptionally high-end trips [27] |
 
+### Words to own
+
+- **Travel designer:** the expert who plans and books your trip. *Say it:* "Can your travel designer build this around my dates?"
+- **DMC:** a local company that handles the trip on the ground (**destination management company**). *Say it:* "Which DMC do you use there?"
+- **Net rate / rack rate:** the trade price, versus the full public price. *Say it:* "Is that the net rate, or are you quoting rack rate?"
+- **Override:** an extra bonus commission for selling a lot with one supplier. *Say it:* "Do you get an override for booking that hotel?"
+- **ATOL certificate:** proof your flight package money is protected. *Say it:* "Will I get an ATOL certificate with this booking?"
+
+### Say it better
+
+- **Quick version:** plan me a trip
+- **Clearer version:** Please plan a ten-day trip for two in the spring: private guides, one big experience, and a budget I'll confirm after your first draft.
+- **Why:** One ask at a time. Giving dates, people and must-haves gets a real draft, not a brochure.
+
 ---
 
 ## Stories worth knowing
+
+**The point:** The stories show how big travel brands were built from one vehicle and one guide.
 
 
 
 
 
 1. **One Land Rover.** A&K started with a single vehicle and Geoffrey Kent as guide — and turned safari from hunting into photography and champagne under canvas [19].
-2. **The biggest peacetime repatriation.** Thomas Cook's collapse saw 140,000+ people flown home on 746 flights; 94% returned on their original date [22]. It is why advisers obsess over who holds ATOL.
+2. **The biggest peacetime repatriation.** Thomas Cook's collapse saw 140,000+ people flown home on 746 flights. 94% returned on their original date [22]. It is why advisers obsess over who holds ATOL.
 3. **The oldest name falls.** Cox & Kings, founded 1758, ended in liquidation and a jailed promoter [20].
 4. **Selling to the staff.** Black Tomato's founders sold 75% to an Employee Ownership Trust in 2026 but kept control — a template for founder-led agencies [21].
 5. **The commission chase.** The Langham built a platform so agents can track unpaid commission, calling late payment an industry-wide issue [3].
@@ -251,6 +283,8 @@ HMRC's TOMS applies when a business **buys in travel services and resells them a
 
 ## Trends now
 
+**The point:** Wealthy people are spending more on experiences than on things.
+
 
 
 
@@ -259,14 +293,14 @@ HMRC's TOMS applies when a business **buys in travel services and resells them a
 - **Virtuoso 2026 Luxe trends:** Crowd Control, Main Character Synergy, FOMO to Slow-mo, Unlimited Luxe, The Healthy Wealthy [18].
 - **Climate reshaping the calendar:** 47% of advisers say climate change is altering client travel [10].
 - **Geopolitical disruption:** 60.5% of incentive planners report instability disrupting destinations [8].
-- **AI agents:** Booking Holdings' **Vayo** AI agent in beta (Oct 2026) [8]; advisers shift toward fees [14].
+- **AI agents:** Booking Holdings' **Vayo** AI agent in beta (Oct 2026) [8]. Advisers shift toward fees [14].
 - **Consolidation and ownership change:** Flight Centre/Scott Dunn; EOTs [21].
 - **London luxury hotels:** high occupancy (87.5% Q3 2025) but weakest ADR growth at the top [9].
 
 ### More from the 2026 reports
-- **Ultraluxe is rising:** **45%** of Virtuoso advisers reported more requests for exclusive-use, private or exceptionally high-end trips; the leading types were all-inclusive, celebration travel, privacy, active/adventure and hyper-personalised experiences [27].
-- **Climate:** **45%** say clients are altering trips because of climate change; of those, **76%** choose shoulder season, **75%** want moderate-weather destinations and **43%** buy insurance [27].
-- **UK holidaymaker mood (ABTA, 2026–27):** **63%** booked their holiday abroad as a package; **32%** plan to spend more next year (34% last year) and **15%** less [24].
+- **Ultraluxe is rising:** **45%** of Virtuoso advisers reported more requests for exclusive-use, private or exceptionally high-end trips. The leading types were all-inclusive, celebration travel, privacy, active/adventure and hyper-personalised experiences [27].
+- **Climate:** **45%** say clients are altering trips because of climate change. Of those, **76%** choose shoulder season, **75%** want moderate-weather destinations and **43%** buy insurance [27].
+- **UK holidaymaker mood (ABTA, 2026–27):** **63%** booked their holiday abroad as a package. **32%** plan to spend more next year (34% last year) and **15%** less [24].
 
 **On social:**
 - **Backlash against "TikTok travel agents".** An X user wrote: "Everyone with a social media handle is now a luxury travel advisor with their only experience being all inclusives in mexico" [39]. A luxury-travel adviser on X argued the job is to be "your ultimate safety net when things go wrong", not just booking [40].
@@ -280,17 +314,21 @@ HMRC's TOMS applies when a business **buys in travel services and resells them a
 
 ## The future (5–10 yrs)
 
+**The point:** These are projections, not facts, so treat them as educated guesses about where luxury travel is heading.
+
 *Projections, not facts.*
-- **Fees become normal** as AI commoditises simple bookings; human designers sell access, judgement and crisis handling [8][14].
+- **Fees become normal** as AI commoditises simple bookings. Human designers sell access, judgement and crisis handling [8][14].
 - **Regulatory tightening** on who holds the money (ATOL reforms from 2027 are a signal) [7].
 - **Wellness and longevity travel** linking to clinics and retreats [18].
-- **Off-season and cooler destinations** grow; summer Mediterranean peaks soften [10].
+- **Off-season and cooler destinations** grow. Summer Mediterranean peaks soften [10].
 - **Security and duty-of-care** become standard in proposals as instability persists [8].
 - **Inbound UK** depends on visa/ETA friction and the return (or not) of tax-free shopping [15][16].
 
 ---
 
 ## Problems & pain points
+
+**The point:** Thin margins are the biggest problem in the trade.
 
 
 

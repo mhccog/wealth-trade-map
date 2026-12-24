@@ -13,6 +13,8 @@
 
 ## 1. How the industry works
 
+**The point:** Clubs sell access: belonging, privacy and the right people in the room.
+
 ### 1.1 The types of club (with named UK examples)
 
 | Type | Examples | Model |
@@ -42,6 +44,8 @@
 
 ## 2. Who the clients are
 
+**The point:** Members are wealthy residents and international visitors.
+
 - **London UHNW and HNW residents and international visitors** (Mayfair, Belgravia, Chelsea).
 - **Founders, finance and creative professionals** (networking clubs). Soho House had about **271,500 members, including 212,400 Soho House members**, at the end of 2024 [1].
 - **Families**, increasingly: new clubs add children's spaces and weekend stays [9][11].
@@ -49,6 +53,8 @@
 - **Golfers**: in members' clubs the average club has **about 630 members** and **81 joiners a year** [3].
 
 ## 3. How it makes money (with UK numbers)
+
+**The point:** Money comes from joining fees, yearly subscriptions, food, drink and rooms.
 
 ### 3.1 Filed and audited evidence (upgraded)
 
@@ -82,6 +88,8 @@
 
 ## 4. Pain points and problems
 
+**The point:** Clubs struggle to grow without losing the exclusive feel.
+
 1. **Exclusivity vs growth:** Soho House temporarily closed applications in key cities, then refocused on refurbishment and food and drink [8]. A club that grows too fast loses what members pay for.
 2. **Thin margins on large payrolls:** the Birley group earned about 1.9% on £81m [2]. Soho House's in-house revenue was flat while membership revenue grew [1].
 3. **Capital fragility:** the Soho House take-private was nearly derailed by funding [5]. Members' clubs carry **net liabilities** too (Birley group: £19m) [2].
@@ -93,7 +101,15 @@
 9. **Waiting-list governance:** a longer list is an asset only if it is managed. Most golf clubs (97%) keep applicants informed [3].
 10. **Reciprocal-club dependence:** traditional clubs rely on partner clubs abroad, so a partner's closure or rule change hits members *(convention; unsourced)*.
 
+### Say it better
+
+- **Quick version:** can i join
+- **Clearer version:** What does joining involve: who proposes me, what does it cost, and how long is the wait?
+- **Why:** One ask at a time. Three clear parts give you the whole picture.
+
 ## 5. Insider terms (glossary)
+
+**The point:** These words help you sound like you've been inside before.
 
 | Term | Meaning |
 |---|---|
@@ -115,9 +131,18 @@
 | **Reciprocal clubs** | Partner clubs abroad that members can use |
 | **Under-35 tier** | Discounted membership for younger members |
 
+### Words to own
+
+- **Proposer / seconder:** the two members who vouch for you. *Say it:* "Who could propose and second me?"
+- **Joining / entrance fee:** a one-off fee when you join. *Say it:* "What's the joining fee on top of subs?"
+- **Subscription ("subs"):** the yearly membership fee. *Say it:* "How much are the subs?"
+- **Debenture:** an upfront payment that buys a long-term place. *Say it:* "Do you offer debentures?"
+
 ## 6. Trends for 2025–26
 
-- **Ownership change and capital from the Gulf and private equity:** Soho House private; Annabel's group majority sold to DIAFA [5][6].
+**The point:** Ownership is changing, with money from the Gulf and private equity.
+
+- **Ownership change and capital from the Gulf and private equity:** Soho House private. Annabel's group majority sold to DIAFA [5][6].
 - **Fee rises:** golf clubs plan about 5% rises, and 95% of proprietary clubs planned increases in the prior survey [3].
 - **Waiting lists and joining fees returning** in golf [3][17].
 - **Wellness and family clubs:** Soho Health Clubs, The Pembroke, 45 London [8][11].
@@ -126,6 +151,8 @@
 - **Younger and international members:** under-35 tiers and, at Soho House, a UK membership revenue line of **$122.4m** [1].
 
 ## 7. What makes an introduction valuable to this business
+
+**The point:** Clubs value introductions to high-quality new members through people they trust.
 
 **What clubs want:** **high-quality new members** through trusted introducers, **programming partners** (talks, tastings, trunk shows), **member perks**, and **sponsors**. **What partners want:** a warm room. Most clubs forbid selling to members, so intros must be **programming-led, not sales-led**.
 
@@ -142,7 +169,7 @@
 
 ### Intro scenarios
 
-1. **The art-week evening.** *Trigger:* a club's autumn programme has a gap. *Intro:* an auction house's private client team (01) plus a travel firm (10) host a "collecting abroad" evening. *Value:* the club gets a talk and canapés sponsored; the partners meet 40 relevant members without selling. *Check:* the club approves the guest list and bans on-site sales.
+1. **The art-week evening.** *Trigger:* a club's autumn programme has a gap. *Intro:* an auction house's private client team (01) plus a travel firm (10) host a "collecting abroad" evening. *Value:* the club gets a talk and canapés sponsored. The partners meet 40 relevant members without selling. *Check:* the club approves the guest list and bans on-site sales.
 2. **The wealth-event dinner.** *Trigger:* new inheritance-tax rules (see 07). *Intro:* a wealth manager and a private-client lawyer sponsor a closed dinner on pensions and estates. *Check:* FCA rules on financial promotions and no unsolicited follow-up.
 3. **The golf-club capital project.** *Trigger:* a members' club needs to fund a clubhouse refit while keeping fees at about the £1,760 average [3]. *Intro:* a private bank or specialist lender (07) and a bespoke joinery firm (02). *Value:* finance and a fit-out partner in one conversation.
 4. **The relocation arrival.** *Trigger:* a family moves to London under the new-arrivals tax regime (see 07). *Intro:* a buying agent (03) introduces them to a family-friendly club, and the club introduces a concierge (05). *Check:* no fee for the introduction unless disclosed.

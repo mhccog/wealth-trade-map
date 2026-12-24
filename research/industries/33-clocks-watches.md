@@ -1,8 +1,10 @@
 # 33 · Clocks and watches (including clockmaking)
 
-*Reading time: about 19 minutes · Researched 10 Dec 2026 · UK focus*
+*Reading time: about 17 minutes · Researched 10 Dec 2026 · UK focus*
 
 ## Quick picture (5 lines)
+
+**The point:** Clocks and watches is four businesses under one roof: retail, pre-owned, British makers and repair.
 
 1. Four businesses under one roof: **retailing Swiss luxury watches**, the **pre-owned and collector market**, a **reviving British watchmaking scene**, and **clockmaking and restoration** (antique, turret and public clocks).
 2. The UK is the **5th-largest market for Swiss watches**, with **CHF 1.72bn** of Swiss exports in 2025. **Watches of Switzerland** alone took **£901m of UK revenue** in FY26 [1][2].
@@ -13,6 +15,8 @@
 ---
 
 ## Origins & history
+
+**The point:** England had a golden age of clockmaking, and its makers shaped how the world keeps time.
 
 **The English golden age (1650–1800)**
 - London was the world's horological capital. **Thomas Tompion**, with **Edward Booth (Barlow)** and **Daniel Quare**, is regarded as a father of English clockmaking [7].
@@ -44,6 +48,8 @@
 ---
 
 ## How it works (value chain, day-to-day, who does what)
+
+**The point:** Swiss brands sell through authorised dealers, and supply is tightly controlled.
 
 ### 1. Luxury retail (the biggest money)
 - Swiss brands (Rolex, Patek Philippe, Omega, Cartier, AP) sell through **authorised dealers (ADs)** and their own boutiques.
@@ -93,6 +99,8 @@
 ---
 
 ## How it makes money (margins, fees, real figures with sources)
+
+**The point:** British watch brands mostly buy movements in and earn on design and brand.
 
 ### Market size and flows
 
@@ -151,6 +159,8 @@
 
 ## Key players & famous names (UK and global)
 
+**The point:** Big retailers, pre-owned specialists and a few British makers are the key players.
+
 **Retail**
 - **Watches of Switzerland Group** (UK and US) [2].
 - **Rolex, Patek Philippe, Omega, Cartier** boutiques in London.
@@ -191,6 +201,8 @@
 
 ## Customers
 
+**The point:** Buyers range from first-time luxury buyers to collectors, with lots of chatter online.
+
 | Segment | Buying behaviour |
 |---|---|
 | **HNW collectors** | Patek, AP, independents (Smith, F.P. Journe). Collect references, provenance and box-and-papers |
@@ -208,6 +220,8 @@
 
 ## Rules, regulation & bodies
 
+**The point:** 'Swiss Made' is a legal standard, and selling rules protect buyers.
+
 - **"Swiss Made"** is a legal standard in Switzerland (at least 60% of manufacturing costs Swiss). There is **no UK equivalent** for "British made" watches, so marketing claims are policed by consumer law and the ASA [3].
 - **Hallmarking:** precious-metal watch cases sold in the UK must be hallmarked above exemption weights (Hallmarking Act 1973; see file 32).
 - **Consumer law:** the Consumer Rights Act, distance-selling rules, and accurate descriptions of pre-owned and modified parts.
@@ -224,6 +238,8 @@
 ---
 
 ## Insider language (glossary)
+
+**The point:** These words help you talk watches like a dealer or collector.
 
 | Term | Meaning |
 |---|---|
@@ -259,9 +275,25 @@
 
 *(Items without a source are standard trade usage.)*
 
+### Words to own
+
+- **Movement / calibre:** the engine inside the watch. *Say it:* "What calibre is inside it?"
+- **Complication:** any feature beyond telling the time. *Say it:* "What complications does it have?"
+- **AD:** a shop officially allowed to sell a brand (**authorised dealer**). *Say it:* "Did you buy it from an AD?"
+- **Grey market:** new watches sold outside the official dealer network. *Say it:* "Is it from the grey market, or an AD?"
+- **Full set / box and papers:** the watch with its original box and documents. *Say it:* "Is it a full set, with box and papers?"
+
+### Say it better
+
+- **Quick version:** is this watch legit
+- **Clearer version:** Does it come with box and papers, and has it been checked or serviced by an authorised dealer?
+- **Why:** Name the specific thing. Papers and service history are the proof that protects you.
+
 ---
 
 ## Stories worth knowing
+
+**The point:** The stories show how a self-taught carpenter solved one of history's great science problems.
 
 1. **Harrison and the longitude prize.** A carpenter with no formal training solved the greatest scientific problem of his age with H4, then fought the scientific establishment for his reward [7]. It is the founding myth of British horology.
 2. **George Daniels and the co-axial.** Daniels hand-built complete watches and invented an escapement that needs less lubrication. After years of pitching, Omega adopted it. Roger W. Smith carries on his work, making about 10 watches a year [6].
@@ -283,6 +315,8 @@
 
 ## Trends now
 
+**The point:** Certified pre-owned watches are going mainstream.
+
 - **Certified pre-owned goes mainstream:** WOSG pre-owned **+22%**, with Rolex CPO rolling out [2].
 - **Secondary prices stabilising**, still about 28% below the 2022 peak [2].
 - **British watchmaking growth:** about £206m sector revenue, **+65%**, and more in-house assembly [3].
@@ -293,11 +327,13 @@
 
 - **On social:**
   - The "AD game" is fading for lower-demand references: in that thread, replies say gold and two-tone models can be walk-ins, while steel sports models still need relationships [28]. The same threads show buyers weighing grey-market premiums against "games" at the AD [26].
-  - Sceptics on X say the scarcity is staged. A markets-focused account (10 Dec 2026) writes that "The sales pitch that there is a 'multi-year' waitlist is all fake" and "Shortages by definition CANNOT allow for grey markets to exist" [29]; another says "Rolex doesn't sell timepieces. It sells artificial scarcity backed by a non-profit foundation" [30]. These are opinions, and the first borrows its argument from a chip-shortage comparison.
+  - Sceptics on X say the scarcity is staged. A markets-focused account (10 Dec 2026) writes that "The sales pitch that there is a 'multi-year' waitlist is all fake" and "Shortages by definition CANNOT allow for grey markets to exist" [29]. Another says "Rolex doesn't sell timepieces. It sells artificial scarcity backed by a non-profit foundation" [30]. These are opinions, and the first borrows its argument from a chip-shortage comparison.
 
 ---
 
 ## The future (5–10 yrs)
+
+**The point:** This is a reasoned outlook, not a sourced forecast.
 
 *Reasoned outlook, not sourced forecasts.*
 
@@ -311,6 +347,8 @@
 ---
 
 ## Problems & pain points
+
+**The point:** Too few clockmakers and restorers are left, and more are retiring than joining.
 
 1. **Skills shortage:** about **250** clock makers and restorers left, with more retiring than joining (a 2022 figure) [8].
 2. **Theft and robbery** in London, with near-zero recovery [9].

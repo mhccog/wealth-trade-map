@@ -1,8 +1,10 @@
 # 15 · Bespoke furniture makers and handmade rugs
 
-*Reading time: about 21 minutes · Researched 10 Dec 2026 · UK focus with global rug context · [n] = Sources list; "estimate" = weak number; "(background)" = well-known context not re-sourced here.*
+*Reading time: about 14 minutes · Researched 10 Dec 2026 · UK focus with global rug context · [n] = Sources list; "estimate" = weak number; "(background)" = well-known context not re-sourced here.*
 
 ## Quick picture (5 lines)
+
+**The point:** People spend a lot on furniture, but most of it is imported; handmade work is a small, skilled niche.
 
 1. UK households spent **£20.15bn** on furniture and furnishings in 2025, but UK factories sold only **£7.34bn** — imports (**£10.45bn**, 40% from China) fill the gap [1].
 2. Bespoke makers are the craft tip of that market: micro-workshops and a few known names (**LINLEY**, founded 1985) selling **time, design and wood** — e.g. LINLEY desks reported from **£12,000** and marquetry screens at **£75,000–£125,000** [2][3].
@@ -14,34 +16,38 @@
 
 ## Origins & history
 
+**The point:** Britain's golden age of furniture produced names still famous today.
+
 ### Furniture
 - **The golden age (18th c.)** — **Thomas Chippendale** published *The Gentleman and Cabinet-Maker's Director* in **1754**, the first big furniture pattern book by a cabinet-maker [9]. The **Earl of Dumfries bought 50+ pieces in 1759**, with bills surviving — the only fully documented Director-period Chippendale set [9]. Harewood House holds his later neoclassical work (1767–69) [9].
 - Contemporaries: **Gillows of Lancaster**, Hepplewhite and Sheraton (pattern books) (background).
 - **Industrialisation (19th c.)** — steam-powered machining in High Wycombe (chairs) and London's East End made furniture affordable (background).
-- **Arts and Crafts (1860s–1920s)** — William Morris (Morris & Co., 1861) and later Ernest Gimson and the Barnsley brothers in the Cotswolds revived hand-making and honest construction; the **Edward Barnsley Workshop** continues today (background).
-- **20th-century studio furniture** — Robert "Mouseman" Thompson carved a mouse on every piece; **John Makepeace** ran Parnham College (from 1977) training a generation of designer-makers (background).
+- **Arts and Crafts (1860s–1920s)** — William Morris (Morris & Co., 1861) and later Ernest Gimson and the Barnsley brothers in the Cotswolds revived hand-making and honest construction. The **Edward Barnsley Workshop** continues today (background).
+- **20th-century studio furniture** — Robert "Mouseman" Thompson carved a mouse on every piece. **John Makepeace** ran Parnham College (from 1977) training a generation of designer-makers (background).
 - **1985:** David Linley founds **LINLEY**, making bespoke marquetry and furniture a luxury brand [2].
 - **Livery:** the **Furniture Makers' Company** (a City livery company) runs awards and bursaries, e.g. the New Furniture Makers Awards [10].
 
 ### Rugs and carpets
-- Knotted pile carpets go back to Central Asian nomads; the **Pazyryk carpet** (c. 5th century BC) is the oldest known (background).
-- **Safavid Persia (16th–17th c.)** produced court carpets such as the Ardabil (now in the V&A, background); Ottoman Turkey and Mughal India had their own court workshops (background).
-- **Britain:** hand-knotted "Turkey work" in the 1600s; **Axminster** (Thomas Whitty, 1755) and Wilton made English carpets famous, later machine-made (background).
-- **1950s–60s:** **Tibetan refugees in Nepal** established hand-knotting there; Nepal became the source for contemporary designer rugs [4][11].
+- Knotted pile carpets go back to Central Asian nomads. The **Pazyryk carpet** (c. 5th century BC) is the oldest known (background).
+- **Safavid Persia (16th–17th c.)** produced court carpets such as the Ardabil (now in the V&A, background). Ottoman Turkey and Mughal India had their own court workshops (background).
+- **Britain:** hand-knotted "Turkey work" in the 1600s. **Axminster** (Thomas Whitty, 1755) and Wilton made English carpets famous, later machine-made (background).
+- **1950s–60s:** **Tibetan refugees in Nepal** established hand-knotting there. Nepal became the source for contemporary designer rugs [4][11].
 - **1997:** Christopher and Suzanne Sharp found **The Rug Company** in London, pairing Nepalese weaving with designer collaborations [11].
 - **2007:** The Rug Company becomes a **GoodWeave** licensee (successor to RugMark), with unannounced inspections against child labour [11].
-- **2018:** the US reimposes sanctions including a ban on Iranian rugs; Iran's exports collapse [6].
+- **2018:** the US reimposes sanctions including a ban on Iranian rugs. Iran's exports collapse [6].
 
 ### More furniture history
-- **Gillows of Lancaster** was founded by **Robert Gillow in the 1730s**; it supplied Windsor chairs from the 1750s, first buying them in and later employing makers directly. **Waring & Gillow Ltd** was formed in **1897** [15].
+- **Gillows of Lancaster** was founded by **Robert Gillow in the 1730s**. It supplied Windsor chairs from the 1750s, first buying them in and later employing makers directly. **Waring & Gillow Ltd** was formed in **1897** [15].
 - **High Wycombe** became Britain's chair capital in the 19th century: Chiltern **"bodgers"** turned beech legs and spindles in woodland workshops while Wycombe framers assembled Windsor chairs [15].
-- **Edward Barnsley** took over **Geoffrey Lupton's Froxfield workshop in 1923**, kept most of the staff and carried on Cotswold Arts and Crafts furniture; his first apprentice, Herbert "Bert" Upton, started in 1924. The workshop stayed at Froxfield until Barnsley died in **1987** [16].
-- **Robert "Mouseman" Thompson's** Kilburn workshop began in **1894**; the mouse trademark dates from **1919** [16].
-- **The Furniture Makers' Company** became the City of London's **83rd livery company on 29 March 1963**. Its charity dates from 1903 and merged into the Company in 2011; it funds apprenticeships, bursaries and scholarships [17].
+- **Edward Barnsley** took over **Geoffrey Lupton's Froxfield workshop in 1923**, kept most of the staff and carried on Cotswold Arts and Crafts furniture. His first apprentice, Herbert "Bert" Upton, started in 1924. The workshop stayed at Froxfield until Barnsley died in **1987** [16].
+- **Robert "Mouseman" Thompson's** Kilburn workshop began in **1894**. The mouse trademark dates from **1919** [16].
+- **The Furniture Makers' Company** became the City of London's **83rd livery company on 29 March 1963**. Its charity dates from 1903 and merged into the Company in 2011. It funds apprenticeships, bursaries and scholarships [17].
 
 ---
 
 ## How it works (value chain, day-to-day, who does what)
+
+**The point:** Makers range from solo designer-makers to small workshops and larger firms.
 
 ### Bespoke furniture
 
@@ -54,7 +60,7 @@
 | **Making** | Cabinet-makers, marquetarians, polishers, upholsterers | Weeks to months; client sign-off at stages |
 | **Delivery & install** | Workshop team | Fitted joinery, panelling, libraries |
 
-- **Types of maker:** solo designer-makers; small workshops (5–20 staff); larger "luxury joinery" firms doing whole-house fit-outs for super-prime homes and yachts; heritage brands (LINLEY) that design in-house and use partner workshops (background).
+- **Types of maker:** solo designer-makers. Small workshops (5–20 staff). Larger "luxury joinery" firms doing whole-house fit-outs for super-prime homes and yachts. Heritage brands (LINLEY) that design in-house and use partner workshops (background).
 - **Deposits:** 30–50% up front is common — **industry convention, unsourced** (see file 02).
 
 ### Handmade rugs
@@ -68,16 +74,18 @@
 | **Import & sale** | London showroom, interior designers, trade | Lead times commonly 12–16 weeks (background) |
 | **Antique & decorative rugs** | Dealers (often Mayfair/Kensington), auctions | Value by age, origin, condition, dyes |
 
-- **Hand-knotted vs hand-tufted:** knotted rugs are tied knot by knot (lasting generations); **hand-tufted** are gun-punched into a backing and glued — far cheaper and quicker [4][13].
+- **Hand-knotted vs hand-tufted:** knotted rugs are tied knot by knot (lasting generations). **hand-tufted** are gun-punched into a backing and glued — far cheaper and quicker [4][13].
 
 ### Handmade rugs: the trade by the numbers
 - **Imports:** the UK imported about **US$55m of knotted carpets (HS 5701) in 2024**: **India about $20–22m, Turkey about $5m, Nepal about $5m** — trade-data aggregators, so treat as an **estimate** [18]. At roughly $1.30 to the pound that is **about £42m** in total (our conversion). It suggests the luxury hand-knotted import trade is small compared with the £10.45bn of furniture imports in [1].
 - **Child labour:** GoodWeave estimates **about 200,000 children worked in South Asia's handmade carpet industry in 2024**, down from about **1 million in 1995**. GoodWeave certified **1.15 million rugs and home textiles** in 2024 [19].
-- **Collapse of supply in Iran:** see [6]; the vacuum favours Nepal and India.
+- **Collapse of supply in Iran:** see [6]. The vacuum favours Nepal and India.
 
 ---
 
 ## How it makes money (margins, fees, real figures with sources)
+
+**The point:** No reliable figure exists for profits in this niche, so treat any number as an estimate.
 
 ### Market anchors
 
@@ -102,12 +110,12 @@
 | Hand-knotted, 100 knots/sq in | **~£1,180–£1,500 per m²** | Knots Rugs [5] **Medium** |
 | Hand-knotted, 150 knots/sq in | **~£1,600–£2,350 per m²** | Knots/Blackpop [5] **Medium** |
 
-**Worked example (our calculation):** a 3m × 4m (12 m²) hand-knotted rug at £1,500/m² = **£18,000**; at the silk-rich top end (£2,350/m²) = **£28,200** [5].
+**Worked example (our calculation):** a 3m × 4m (12 m²) hand-knotted rug at £1,500/m² = **£18,000**. At the silk-rich top end (£2,350/m²) = **£28,200** [5].
 
 ### Where the margin sits
-- **Furniture:** labour is the main cost; the maker's hourly rate × hours sets price. A master cabinet-maker's time is the bottleneck, so margins depend on accurate hours estimates [12]. **Interior designers** may add a mark-up or take a trade discount (often 10–20% — **estimate**, background).
-- **Rugs:** London studios design and sell; weaving partners are paid per square metre; the studio's margin covers design, showrooms, stock and designer commissions (background). Import duties and freight are smaller than people assume; time and knot density dominate cost [5].
-- **Antique rugs:** dealer buy-sell spread; condition and natural dyes drive value (background).
+- **Furniture:** labour is the main cost. The maker's hourly rate × hours sets price. A master cabinet-maker's time is the bottleneck, so margins depend on accurate hours estimates [12]. **Interior designers** may add a mark-up or take a trade discount (often 10–20% — **estimate**, background).
+- **Rugs:** London studios design and sell. Weaving partners are paid per square metre. The studio's margin covers design, showrooms, stock and designer commissions (background). Import duties and freight are smaller than people assume. Time and knot density dominate cost [5].
+- **Antique rugs:** dealer buy-sell spread. Condition and natural dyes drive value (background).
 
 ### More ways to size the market
 - **Walpole (2022):** the luxury sector's "Interior Design, Home & Craftsmanship" group had turnover of about **£916m** [20]. That is the nearest official-style figure for the UK luxury home and craft trade.
@@ -118,6 +126,8 @@
 
 ## Key players & famous names (UK and global)
 
+**The point:** Well-known furniture makers and rug houses lead the handmade end.
+
 
 
 **Furniture**
@@ -125,13 +135,13 @@
 - **Edward Barnsley Workshop**, **Robert Thompson's Craftsmen ("Mouseman")** — living traditions (background).
 - **Designer-makers:** Gareth Neal, Sebastian Cox, Marc Fish, Tom Faulkner (metal), Silverlining (luxury yachts/residences) (background).
 - **Luxury joinery** firms fitting out super-prime London homes (background).
-- **Institutions:** The Furniture Makers' Company [10]; **FIRA** (Furniture Industry Research Association) [1]; Heritage Crafts [7]; QEST (see file 02).
+- **Institutions:** The Furniture Makers' Company [10]. **FIRA** (Furniture Industry Research Association) [1]; Heritage Crafts [7]. QEST (see file 02).
 - **Historic names:** Chippendale, Gillows, Hepplewhite, Sheraton, Morris, Gimson [9].
 
 **Rugs**
 - **The Rug Company** (1997, Nepal-woven, designer collaborations) [11].
 - **Christopher Farr**, **Deirdre Dyson**, **Knots Rugs**, Front, Tim Page (background except [4][5]).
-- **Antique rug dealers:** a handful in London; auction departments at Christie's, Sotheby's and Bonhams (background).
+- **Antique rug dealers:** a handful in London. Auction departments at Christie's, Sotheby's and Bonhams (background).
 - **Standards:** **GoodWeave** (child-labour-free certification) [11].
 - **Producer centres:** Kathmandu (Nepal), Jaipur and Bhadohi (India), Iran (Tabriz, Kashan, Isfahan), Turkey, Afghanistan [6].
 
@@ -142,6 +152,8 @@
 ---
 
 ## Customers
+
+**The point:** Buyers are homeowners, designers and collectors who want something made for them.
 
 
 
@@ -163,6 +175,8 @@
 
 ## Rules, regulation & bodies
 
+**The point:** Timber rules require proof that wood is legally sourced.
+
 | Rule / body | What it means |
 |---|---|
 | **UK Timber Regulation (UKTR)** | Illegal timber banned; first placers must do due diligence (background) |
@@ -176,12 +190,14 @@
 
 ### Timber, CITES and the Red List: the detail
 - **UKTR:** an operator placing timber or timber products on the GB market for the first time must carry out **due diligence** to show it was legally harvested — unless the timber has a valid **CITES permit**, which is accepted as proof [22].
-- **Rosewoods (*Dalbergia*)** are CITES Appendix II species, so raw timber normally needs a permit. **Finished furniture** is exempt only where the listed-wood content is up to **10 kg per shipment**; above that a permit is needed. **Finished musical instruments** are exempt [22].
-- **Red List 2025:** Heritage Crafts classes general **weaving, marquetry, chair making and carpentry/joinery as currently viable**; the three critically endangered furniture crafts are the narrow ones listed in [7][8]. Check the list entry by craft rather than assuming "furniture" is endangered [23].
+- **Rosewoods (*Dalbergia*)** are CITES Appendix II species, so raw timber normally needs a permit. **Finished furniture** is exempt only where the listed-wood content is up to **10 kg per shipment**. Above that a permit is needed. **Finished musical instruments** are exempt [22].
+- **Red List 2025:** Heritage Crafts classes general **weaving, marquetry, chair making and carpentry/joinery as currently viable**. The three critically endangered furniture crafts are the narrow ones listed in [7][8]. Check the list entry by craft rather than assuming "furniture" is endangered [23].
 
 ---
 
 ## Insider language (glossary)
+
+**The point:** These words describe how fine furniture is built and finished.
 
 
 
@@ -222,20 +238,36 @@
 **On social:**
 - **"Hand knotted", "hand-loomed", "hand-tufted".** Brand posts on LinkedIn use the terms precisely — for example a rug designer's post describing a collection that "features hand knotted and hand-loomed rugs" [32] — while TikTok "rug-making" content is mostly about tufting, a different, faster method [33]. Buyers who mix the words up are the ones the r/orientalrugs "flip the rug" advice is for.
 
+### Words to own
+
+- **Carcass:** the main body or frame of a piece of furniture. *Say it:* "Is the carcass solid wood or board?"
+- **Veneer:** a thin layer of fine wood laid over a base. *Say it:* "Is that solid walnut or veneer?"
+- **Marquetry / parquetry:** patterns or pictures made from pieces of wood. *Say it:* "Who did the marquetry on this?"
+- **French polish:** a traditional, hand-built glossy finish. *Say it:* "Is it French polished by hand?"
+- **Book-matched:** veneers cut so the grain mirrors like an open book. *Say it:* "Look how the doors are book-matched."
+
+### Say it better
+
+- **Quick version:** can you make me a table
+- **Clearer version:** Could you make a dining table for eight, in a solid hardwood, and give me a rough price and lead time?
+- **Why:** Name the specific thing. Size, material and two questions get a usable quote.
+
 
 ---
 
 ## Stories worth knowing
 
+**The point:** The stories show how one big commission can define a maker's legacy.
 
 
 
 
-1. **The Dumfries House commission.** In 1759 a young earl ordered 50+ pieces from Chippendale; the bills survive, making it the best-documented set — and in 2007 the house and contents were saved for the nation by a consortium led by the then Prince Charles (rescue story background) [9].
+
+1. **The Dumfries House commission.** In 1759 a young earl ordered 50+ pieces from Chippendale. The bills survive, making it the best-documented set — and in 2007 the house and contents were saved for the nation by a consortium led by the then Prince Charles (rescue story background) [9].
 2. **The Mouseman.** Robert Thompson carved a small mouse on every piece, reportedly after a remark about being "as poor as a church mouse" — still the trademark of his workshop (background).
-3. **Iran's lost market.** Carpets were once among Iran's top non-oil exports at over $2bn; sanctions and currency rules brought exports below $50m [6].
-4. **From refugee craft to designer rugs.** Tibetan refugees' knotting in Nepal became the backbone of the global contemporary rug trade; The Rug Company built a London brand on it [11].
-5. **A $33.8m carpet.** On 5 June 2013 Sotheby's New York sold the 17th-century **Clark Sickle-Leaf** Persian "vase-technique" carpet for **$33,765,000** including premium — a record for any carpet at auction. The Corcoran Gallery of Art sold it from the William A. Clark collection; an anonymous telephone bidder won [14].
+3. **Iran's lost market.** Carpets were once among Iran's top non-oil exports at over $2bn. Sanctions and currency rules brought exports below $50m [6].
+4. **From refugee craft to designer rugs.** Tibetan refugees' knotting in Nepal became the backbone of the global contemporary rug trade. The Rug Company built a London brand on it [11].
+5. **A $33.8m carpet.** On 5 June 2013 Sotheby's New York sold the 17th-century **Clark Sickle-Leaf** Persian "vase-technique" carpet for **$33,765,000** including premium — a record for any carpet at auction. The Corcoran Gallery of Art sold it from the William A. Clark collection. An anonymous telephone bidder won [14].
 6. **Endangered chairs.** Fair Isle chair making, basketwork furniture and rattan furniture are critically endangered in the 2025 Red List [7][8].
 
 **On social:**
@@ -251,6 +283,8 @@
 
 ## Trends now
 
+**The point:** Spending is up, but UK factories are flat while imports take the growth.
+
 
 
 
@@ -258,8 +292,8 @@
 - **Spending up, UK factories flat:** imports from China (40%) and Vietnam (+16.2%) take the growth [1].
 - **Kitchens and fitted joinery** growing (+5%) [1].
 - **Craft and provenance:** buyers want named makers and sustainable timber (background).
-- **Skills loss:** 17,000 fewer furniture jobs since 2021 [1]; three furniture crafts critically endangered [7][8].
-- **Rugs:** silk accents and higher knot counts at the top; hand-tufted and machine "lookalikes" at the bottom [4][5].
+- **Skills loss:** 17,000 fewer furniture jobs since 2021 [1]. Three furniture crafts critically endangered [7][8].
+- **Rugs:** silk accents and higher knot counts at the top. Hand-tufted and machine "lookalikes" at the bottom [4][5].
 - **Ethical supply:** GoodWeave and modern-slavery scrutiny [11].
 
 **On social:**
@@ -275,8 +309,10 @@
 
 ## The future (5–10 yrs)
 
+**The point:** These are projections, not facts, so read them as educated guesses.
+
 *Projections, not facts.*
-- **Polarisation:** cheap imports vs named bespoke; the middle squeezed [1].
+- **Polarisation:** cheap imports vs named bespoke. The middle squeezed [1].
 - **Digital tools** (CNC, 3D visualisation) in workshops speed design, while hand finishing remains the luxury signal (background).
 - **Timber regulation and traceability** tighten (deforestation-free supply rules) (background).
 - **Rug production shifts** further from Iran to Nepal, India and Afghanistan, unless sanctions change [6].
@@ -286,11 +322,13 @@
 
 ## Problems & pain points
 
+**The point:** Cheap imports undercut UK making.
+
 
 
 1. **Imports** undercut UK making [1].
 2. **Skills pipeline** and ageing makers [1][7].
-3. **Cash flow** on long commissions; deposits and staged payments are critical [12].
+3. **Cash flow** on long commissions. Deposits and staged payments are critical [12].
 4. **Designer dependency:** interior designers control access to clients (background).
 5. **Quoting risk:** underestimated hours wipe out margin [12].
 6. **Timber costs and paperwork** (UKTR, CITES) (background).

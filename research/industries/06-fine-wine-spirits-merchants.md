@@ -1,8 +1,10 @@
 # 06 · Fine wine and spirits merchants
 
-*Reading time: about 14 minutes (~3,380 words incl. sources) · Researched, expanded and social-checked 10 Dec 2026 · UK focus (London is the world's fine wine trading hub)*
+*Reading time: about 14 minutes (~3,394 words incl. sources) · Researched, expanded and social-checked 10 Dec 2026 · UK focus (London is the world's fine wine trading hub)*
 
 ## Quick picture (5 lines)
+
+**The point:** A fine wine merchant buys top wines, stores them and sells or trades them for clients.
 
 1. A **fine wine merchant** buys top wines (mainly **Bordeaux, Burgundy, Champagne, Rhône, Italy**) from producers and the trade, sells them to private clients, **stores them in bond**, and increasingly **brokers resales** between clients.
 2. London is the global centre of the secondary fine wine trade, priced off **Liv-ex**, the London-based exchange, whose **Liv-ex 100** fell **2.5% in 2025**, after a fall of roughly **30%** from its late-2022 peak [1][2].
@@ -14,17 +16,19 @@
 
 ## Origins & history
 
+**The point:** Britain's love of claret goes back to medieval times, when Bordeaux was English land.
+
 - **Medieval claret:** Bordeaux was English territory from 1152 (Eleanor of Aquitaine's marriage to Henry II) to 1453, creating the British taste for "claret" *(standard history)*.
 - **1698: Berry Bros. & Rudd.** The Widow Bourne opened a grocer's shop at **No. 3 St James's Street**, still the firm's shop. It has held Royal Warrants since the reign of **George III** [10]. Its giant coffee scales famously weighed customers (Lord Byron among them) *(company lore)*.
-- **1749: Justerini & Brooks**, founded by Giacomo Justerini; now owned by **Diageo** [11]. Its name lives on in J&B Scotch whisky.
+- **1749: Justerini & Brooks**, founded by Giacomo Justerini. Now owned by **Diageo** [11]. Its name lives on in J&B Scotch whisky.
 - **1780: Corney & Barrow**, City of London merchant [5].
-- **18th–19th century:** British merchants shaped the **port** trade (Taylor's, Graham's, Cockburn's) and **sherry** and **Madeira**; the **1855 Bordeaux classification** ranked the châteaux that British merchants bought.
+- **18th–19th century:** British merchants shaped the **port** trade (Taylor's, Graham's, Cockburn's) and **sherry** and **Madeira**. The **1855 Bordeaux classification** ranked the châteaux that British merchants bought.
 - **1874: The Wine Society** founded as a members' cooperative *(general history; Medium)*.
 - **1960s–80s, en primeur goes mainstream:** British merchants began selling Bordeaux **"futures"** (en primeur) to private clients. The **1982 vintage** (championed by critic Robert Parker) made the system famous.
-- **1978: Farr Vintners** founded; became the largest London fine wine broker [6].
+- **1978: Farr Vintners** founded. Became the largest London fine wine broker [6].
 - **2000: Liv-ex**, the London International Vintners Exchange, founded as a trading platform and price index for the trade *(general history)*.
 - **2010–11:** Chinese demand drove a **Lafite boom and bust**.
-- **2022–25:** a post-pandemic peak, then a long fall in prices; merchants cut staff and diversify [2][4].
+- **2022–25:** a post-pandemic peak, then a long fall in prices. Merchants cut staff and diversify [2][4].
 
 ### The oldest names
 - **Hedges & Butler (1667)** is often cited as the oldest London wine and spirits merchant, older than **Berry Bros. & Rudd (1698)**, **Justerini & Brooks (1749)** and **Corney & Barrow (1780)** [21].
@@ -34,6 +38,8 @@
 ---
 
 ## How it works (value chain, day-to-day, who does what)
+
+**The point:** The year runs on a cycle: taste young wine, buy early, store it, then sell or drink it later.
 
 ### The value chain
 
@@ -52,11 +58,11 @@
 2. **Release (April–June):** each château releases a tranche at an opening price through the Place.
 3. **Merchants offer to clients**, who pay now for wine **delivered about two years later**.
 4. **Delivery** into bond or to the client's home (duty and VAT paid on release from bond).
-5. The 2025 campaign was **"middling"**: selective demand, with successes such as Cheval Blanc, Margaux and Lafite; Liv-ex said low yields may make it a reasonable buying opportunity [12].
+5. The 2025 campaign was **"middling"**: selective demand, with successes such as Cheval Blanc, Margaux and Lafite. Liv-ex said low yields may make it a reasonable buying opportunity [12].
 
 ### "In bond" vs "duty paid"
-- **In bond (IB):** stored in an HMRC-approved warehouse; **no duty or VAT** until it leaves. Wine can change owners in bond, which is how the secondary market works.
-- **Duty paid (DP):** released for drinking; duty plus **20% VAT** paid.
+- **In bond (IB):** stored in an HMRC-approved warehouse. **no duty or VAT** until it leaves. Wine can change owners in bond, which is how the secondary market works.
+- **Duty paid (DP):** released for drinking. Duty plus **20% VAT** paid.
 - Storage costs are typically charged **per case per year** *(no reliable public average; estimate about £10–20 per case)*.
 
 ### Who does what in a merchant
@@ -67,13 +73,15 @@
 - **Events** (tastings, dinners, producer visits).
 
 ### In bond, duty-paid and the storage economics
-- Wine stored in an **HMRC-approved bonded warehouse** stays "in bond": UK **duty and VAT are suspended** until it is cleared for UK use; moves between bonded warehouses do not trigger them [24].
-- **Storage prices (2026):** Octavian lists direct vault storage at **£19.80 per case** for up to 30 cases, **£18.74** for 31–99 and **£17.31** for 100+ (ex VAT, £100 minimum) [24]; London City Bond quotes about **£20.50 per item per year** including VAT from January 2027 [24].
+- Wine stored in an **HMRC-approved bonded warehouse** stays "in bond": UK **duty and VAT are suspended** until it is cleared for UK use. Moves between bonded warehouses do not trigger them [24].
+- **Storage prices (2026):** Octavian lists direct vault storage at **£19.80 per case** for up to 30 cases, **£18.74** for 31–99 and **£17.31** for 100+ (ex VAT, £100 minimum) [24]. London City Bond quotes about **£20.50 per item per year** including VAT from January 2027 [24].
 - **En primeur** means buying wine as barrel samples, before bottling, for delivery about two years later, with the merchant as intermediary between château/négociant and client [23]. Liv-ex reported that Bordeaux's **2025 campaign** drew demand for only a handful of wines [25].
 
 ---
 
 ## How it makes money (margins, fees, real figures with sources)
+
+**The point:** Fine wine merchanting is a busy trade with thin margins, so storage and services matter.
 
 ### Revenue lines
 | Line | How it earns | Evidence |
@@ -98,7 +106,7 @@
 **What this says:** fine wine merchanting is a **high-turnover, low-margin** trade (BBR's operating profit was about **1.3% of turnover**, *our calculation* [3]). Storage and broking are the higher-margin, recurring lines, which is why merchants push them.
 
 ### Duty and tax (affects every price)
-- Since **August 2023**, UK alcohol duty is charged **by strength**. A temporary "easement" taxed wines of 11.5–14.5% as if 12.5%; it **ended on 1 Feb 2025** [7].
+- Since **August 2023**, UK alcohol duty is charged **by strength**. A temporary "easement" taxed wines of 11.5–14.5% as if 12.5%. It **ended on 1 Feb 2025** [7].
 - Duty per 75cl bottle now runs from about **£2.46 at 11.5%** to **£3.10 at 14.5%** (12.5%: **£2.67**) [7], plus 20% VAT.
 - Fine wine is a **"wasting asset"** for Capital Gains Tax purposes (predicted life under 50 years) and is usually **CGT-exempt** for private investors *(HMRC rule; check with an adviser)*.
 
@@ -111,6 +119,8 @@ Wine of **8.5–22% ABV** attracts **£30.62 per litre of pure alcohol** from 1 
 ---
 
 ## Key players & famous names (UK and global)
+
+**The point:** A few historic London merchants lead, alongside trade bodies and newer trading platforms.
 
 | Name | Type | Notes |
 |---|---|---|
@@ -129,13 +139,15 @@ Wine of **8.5–22% ABV** attracts **£30.62 per litre of pure alcohol** from 1 
 ### Trade bodies and societies
 - **The Wine and Spirit Trade Association (WSTA)** is an independent UK trade association representing **350+** wine and spirits businesses, offering regulatory, technical and networking support [29].
 - **The Wine Society** was formed in **1874** as a co-operative after its founders bought surplus exhibition wines [29].
-- **Investment platforms** such as Cult Wines and Vinovest sell wine as a collectible; wine itself is **not FCA-regulated**, so investors lack FSCS protection [29].
+- **Investment platforms** such as Cult Wines and Vinovest sell wine as a collectible. Wine itself is **not FCA-regulated**, so investors lack FSCS protection [29].
 
 - **On social (Instagram):** the old houses are refreshing their image. Elite Traveler's post on Justerini & Brooks says the wine merchant has been "serving royalty and collectors" and that its St James's headquarters "unveiled a completely refreshed look" (per search summary) [35].
 
 ---
 
 ## Customers
+
+**The point:** Customers are collectors, drinkers, restaurants and investors, each wanting something different.
 
 - **Collectors** buying to drink over decades (BBR says it grew "collecting customers") [4].
 - **Investors** buying in bond for price gains (often via brokers; the riskiest segment) [8][9].
@@ -149,6 +161,8 @@ Wine of **8.5–22% ABV** attracts **£30.62 per litre of pure alcohol** from 1 
 ---
 
 ## Rules, regulation & bodies
+
+**The point:** Duty, storage under bond and licensing rules shape how wine can be bought and sold.
 
 | Rule or body | What it does |
 |---|---|
@@ -171,6 +185,8 @@ Wine of **8.5–22% ABV** attracts **£30.62 per litre of pure alcohol** from 1 
 ---
 
 ## Insider language (glossary)
+
+**The point:** These words are how merchants and collectors talk about buying, storing and checking wine.
 
 | Term | Meaning |
 |---|---|
@@ -202,13 +218,29 @@ Wine of **8.5–22% ABV** attracts **£30.62 per litre of pure alcohol** from 1 
 | **Co-operative society** | Members-owned wine merchant, such as The Wine Society (1874) [29] |
 | **Wine investment platform** | Firm selling wine as an asset; unregulated by the FCA [29] |
 
+### Words to own
+
+- **En primeur (EP):** buying wine young, while it's still in the barrel. *Say it:* "Is it worth buying en primeur this year, or waiting?"
+- **Allocation:** the share of a wine a merchant is allowed to sell. *Say it:* "How big is your allocation of that wine?"
+- **In bond (IB) / duty paid (DP):** stored without tax paid yet, or with tax already paid. *Say it:* "Is that price in bond or duty paid?"
+- **Provenance:** the wine's history: where it's been and how it was kept. *Say it:* "Can you show me the provenance before I buy?"
+- **Ullage:** the gap between the wine and the cork as it ages. *Say it:* "What's the ullage like on those older bottles?"
+
+### Say it better
+
+- **Quick version:** is wine a good investment
+- **Clearer version:** Given prices have dropped, is now a good time to buy for drinking, or should I wait if I'm thinking of resale?
+- **Why:** Finish the 'so'. Saying why you're buying gets advice that fits you.
+
 ---
 
 ## Stories worth knowing
 
+**The point:** The stories show how old merchants mix history, eccentric customers and trust.
+
 1. **Weighing the customers.** BBR's coffee-shop scales recorded the weights of Regency dandies and poets for over two centuries *(company lore; Medium)* [10].
-2. **The Lafite bubble (2010–11).** Chinese buyers sent Lafite prices soaring; when demand collapsed, values crashed *(general market history)*.
-3. **Scams in bond.** A Hertfordshire case jailed three people for **14½ years** in total over an estimated **£37m** wine investment fraud [9]; Oenofuture was wound up in March 2026 with about **2,600 investors** affected [18]; "recovery" scammers then targeted victims [8].
+2. **The Lafite bubble (2010–11).** Chinese buyers sent Lafite prices soaring. When demand collapsed, values crashed *(general market history)*.
+3. **Scams in bond.** A Hertfordshire case jailed three people for **14½ years** in total over an estimated **£37m** wine investment fraud [9]. Oenofuture was wound up in March 2026 with about **2,600 investors** affected [18]. "recovery" scammers then targeted victims [8].
 4. **Merchants turn exchanges.** BBR's BBX lets clients trade **£1bn+** of wine without it leaving the warehouse [13].
 5. **BBR's English bet.** In 2023 the oldest wine merchant bought half of **Hambledon**, one of England's founding sparkling wine estates [16].
 
@@ -220,8 +252,10 @@ Wine of **8.5–22% ABV** attracts **£30.62 per litre of pure alcohol** from 1 
 
 ## Trends now
 
-- **Bear market**: Liv-ex 100 −2.5% in 2025; around −30% from the 2022 peak; Liv-ex 1000 fell **10.5%** in the year to January 2025 [1][2][19].
-- **Weak en primeur** campaigns; buyers demand lower release prices [12].
+**The point:** Prices have been falling, which tests both clients and merchants.
+
+- **Bear market**: Liv-ex 100 −2.5% in 2025. Around −30% from the 2022 peak. Liv-ex 1000 fell **10.5%** in the year to January 2025 [1][2][19].
+- **Weak en primeur** campaigns. Buyers demand lower release prices [12].
 - **Merchants cut costs**: BBR cut staff and marketing [4][16].
 - **Diversification**: auctions, spirits, English wine, experiences [4][14][16].
 - **Duty rises** and strength-based pricing [7].
@@ -238,13 +272,17 @@ Wine of **8.5–22% ABV** attracts **£30.62 per litre of pure alcohol** from 1 
 
 ## The future (5–10 yrs)
 
+**The point:** Expect merchants to become platforms for storage, trading and proof of where wine came from.
+
 - **Platform merchants**: storage, exchange and data (provenance tracking, digital certificates) at the core *(inference from [13])*.
 - **Bordeaux's relative decline** as Burgundy, Champagne, Italy and the US gain share of trade *(inference; Liv-ex sub-indices)* [17].
-- **Climate change** shifting styles and regions; English sparkling wine grows.
+- **Climate change** shifting styles and regions. English sparkling wine grows.
 - **Consolidation** of mid-sized merchants under cost pressure *(inference from [4])*.
 - **Possible regulation** of wine investment schemes after repeated frauds *(speculative)*.
 
 ## Problems & pain points
+
+**The point:** Falling prices hurt client confidence and the value of stock.
 
 1. **Falling prices** reduce client confidence and stock values [1][2].
 2. **Thin margins** (BBR ~1.3% operating margin) [3].
@@ -255,7 +293,7 @@ Wine of **8.5–22% ABV** attracts **£30.62 per litre of pure alcohol** from 1 
 7. **Shipping and Brexit paperwork** for EU trade.
 8. **Ageing customer base**; younger people drink less.
 
-- **On social:** wine-forum advice to newcomers is blunt: en primeur rarely beats buying back-vintages already in bottle, and storage, insurance, delivery and commissions can erase paper gains; it suits specific wines or formats you genuinely want, not a general return plan [27].
+- **On social:** wine-forum advice to newcomers is blunt: en primeur rarely beats buying back-vintages already in bottle, and storage, insurance, delivery and commissions can erase paper gains. It suits specific wines or formats you genuinely want, not a general return plan [27].
 
 - **No investor protection:** fine wine is outside FCA regulation and the FSCS, so mis-selling and provenance risks fall on the buyer [29].
 - **Duty and storage costs** (about £3.10 duty per standard bottle and roughly £17–20 per case a year to store) eat into long-hold returns *(calculation from sources above)*.

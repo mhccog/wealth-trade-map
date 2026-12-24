@@ -1,8 +1,10 @@
 # 09 · Estates, farms and forestry
 
-*Reading time: about 14 minutes (~3,390 words incl. sources) · Researched, expanded and social-checked 10 Dec 2026 · Mainly England, with Scotland and Wales where they differ*
+*Reading time: about 14 minutes (~3,358 words incl. sources) · Researched, expanded and social-checked 10 Dec 2026 · Mainly England, with Scotland and Wales where they differ*
 
 ## Quick picture (5 lines)
+
+**The point:** A landed estate is a business wrapped around land: farms, woods, houses and leisure, all run together.
 
 1. A **landed estate** is a business wrapped around land: farms (in hand or let), woodland, houses and cottages, sporting rights, commercial lets, and increasingly **energy and "natural capital"** (carbon, biodiversity, water).
 2. Land is expensive relative to its income. English **arable land averaged £10,600/acre and pasture £8,700/acre** in the first nine months of 2026 [1], while the average farm business income in Great Britain was **£66,500** in 2024/25 [2].
@@ -14,23 +16,27 @@
 
 ## Origins & history
 
+**The point:** Who owns land in Britain has deep roots, going back to the Domesday survey.
+
 - **1086, Domesday Book:** a survey of who held land under the Crown. The idea that all land is ultimately held of the Crown (tenure) still underlies English land law *(standard history)*.
-- **1500s–1800s:** monastic land redistributed by Henry VIII (1530s); **Parliamentary enclosure** (mostly 1750–1850) consolidated open fields into private farms; the great estates and the **landlord–tenant farmer** system took shape *(standard history)*.
+- **1500s–1800s:** monastic land redistributed by Henry VIII (1530s). **Parliamentary enclosure** (mostly 1750–1850) consolidated open fields into private farms. The great estates and the **landlord–tenant farmer** system took shape *(standard history)*.
 - **1873, "Return of Owners of Land":** the "New Domesday" showed land concentrated in few hands.
 - **1870s–1890s, agricultural depression:** cheap American grain cut rents and land values.
-- **1894 estate duty**, later death duties, plus the First World War's loss of heirs, led to the great sell-off of **1919–21**. The *Estates Gazette* claimed **"a quarter of England"** changed hands; historians think its records support far less (about **1.15m acres, 6.5% of England**), though wider estimates put it at about a quarter of cultivated land [7].
-- **1947 Agriculture Act:** guaranteed prices; production-first farming. **1973:** the UK joins the EEC and its **Common Agricultural Policy (CAP)**.
+- **1894 estate duty**, later death duties, plus the First World War's loss of heirs, led to the great sell-off of **1919–21**. The *Estates Gazette* claimed **"a quarter of England"** changed hands. Historians think its records support far less (about **1.15m acres, 6.5% of England**), though wider estimates put it at about a quarter of cultivated land [7].
+- **1947 Agriculture Act:** guaranteed prices. Production-first farming. **1973:** the UK joins the EEC and its **Common Agricultural Policy (CAP)**.
 - **Tenancy law:** the **Agricultural Holdings Act 1986** (lifetime, sometimes succession tenancies) and the **Agricultural Tenancies Act 1995** (flexible **Farm Business Tenancies**) *(standard law)*.
 - **2020 Agriculture Act:** post-Brexit England phases out area-based **Basic Payment Scheme** subsidies (2021–27) in favour of **Environmental Land Management** schemes (SFI, Countryside Stewardship, Landscape Recovery).
-- **2024–26:** the APR/BPR reform announced in October 2024 sparked farmer protests; the threshold was raised from £1m to **£2.5m** in December 2025 [3]. The **Sustainable Farming Incentive closed to new applicants in March 2025**, reopening in **June 2026** for smaller farms and from **September 2026** for others [8]. Scotland passed the **Land Reform (Scotland) Act 2025** [9].
+- **2024–26:** the APR/BPR reform announced in October 2024 sparked farmer protests. The threshold was raised from £1m to **£2.5m** in December 2025 [3]. The **Sustainable Farming Incentive closed to new applicants in March 2025**, reopening in **June 2026** for smaller farms and from **September 2026** for others [8]. Scotland passed the **Land Reform (Scotland) Act 2025** [9].
 
 ### Organisations and policy
 - The **Country Land and Business Association (CLA)**, which represents landowners and rural businesses, was founded in **1907** [27].
-- **Largest private landowners in Scotland (2025):** **Wildland (Anders Povlsen)** about **89,061 ha**; **Gresham House** **73,064 ha**; **Buccleuch Estates** **66,199 ha**; the Duke of Westminster's trustees held the **Reay Estate** at **38,319 ha** [18]. In England **Forestry England** remains the largest landowner, and **The Crown Estate** reported **£1.1bn net revenue profit** in 2024/25 [26].
+- **Largest private landowners in Scotland (2025):** **Wildland (Anders Povlsen)** about **89,061 ha**. **Gresham House** **73,064 ha**. **Buccleuch Estates** **66,199 ha**. The Duke of Westminster's trustees held the **Reay Estate** at **38,319 ha** [18]. In England **Forestry England** remains the largest landowner, and **The Crown Estate** reported **£1.1bn net revenue profit** in 2024/25 [26].
 
 ---
 
 ## How it works (value chain, day-to-day, who does what)
+
+**The point:** Estates run land through tenancies, in-hand farming and contracts, each with its own trade-offs.
 
 ### An estate's income streams
 
@@ -62,13 +68,15 @@
 | **Natural capital advisers / brokers** | Carbon and BNG projects |
 
 ### Tenancies and farm support
-- **Farm Business Tenancies** under the **Agricultural Tenancies Act 1995** let parties set rent and review terms; statutory rent reviews can be demanded every three years unless the agreement says otherwise, and upward-only reviews are prohibited [25].
-- **Basic Payment Scheme (BPS):** delinked payments end with the final **2027** payment and cannot be received by new tenants; **SFI26** applications are now closed, and a tenant needs management control for the full action period, so short tenancies may not qualify [25].
+- **Farm Business Tenancies** under the **Agricultural Tenancies Act 1995** let parties set rent and review terms. Statutory rent reviews can be demanded every three years unless the agreement says otherwise, and upward-only reviews are prohibited [25].
+- **Basic Payment Scheme (BPS):** delinked payments end with the final **2027** payment and cannot be received by new tenants. **SFI26** applications are now closed, and a tenant needs management control for the full action period, so short tenancies may not qualify [25].
 - **Countryside Stewardship** obligations and payments should be expressly allocated or indemnified when a tenancy or farm changes hands [25].
 
 ---
 
 ## How it makes money (margins, fees, real figures with sources)
+
+**The point:** Income comes from rents, farming, forestry and grants, but the yields are usually low.
 
 ### Land values
 
@@ -93,7 +101,7 @@
 - **BNG**: statutory biodiversity credits (the government's last-resort price) start at **£42,000 per credit** for low-distinctiveness habitat, which caps and anchors private BNG unit prices [11].
 
 ### Worked example *(illustrative; our calculation)*
-A 1,000-acre arable farm at **£10,600/acre** is worth about **£10.6m**. Under the 2026 rules, a married couple could pass **£5m** with full relief; the remaining **£5.6m** would face **20% IHT ≈ £1.12m**, payable over 10 years interest-free in instalments *(policy detail per GOV.UK [3])*. A farm earning around the national average income would take many years to fund that from profit, which is why succession planning dominates.
+A 1,000-acre arable farm at **£10,600/acre** is worth about **£10.6m**. Under the 2026 rules, a married couple could pass **£5m** with full relief. The remaining **£5.6m** would face **20% IHT ≈ £1.12m**, payable over 10 years interest-free in instalments *(policy detail per GOV.UK [3])*. A farm earning around the national average income would take many years to fund that from profit, which is why succession planning dominates.
 
 ### Land price indices disagree (use ranges)
 - **Knight Frank, Q3 2026:** average bare farmland in England and Wales **£8,442 per acre**, down 0.6% on the quarter [24].
@@ -102,13 +110,15 @@ A 1,000-acre arable farm at **£10,600/acre** is worth about **£10.6m**. Under 
 The gap reflects **different samples and definitions** (all bare land vs arable only, regions, quality), so quote the source and the definition with any number.
 
 ### Woodland and carbon economics
-- **Woodland Carbon Code** Pending Issuance Units averaged **£28.32/tCO2e** (latest report); the last Woodland Carbon Guarantee auction averaged about **£25/tCO2e** and the scheme is closed [28].
+- **Woodland Carbon Code** Pending Issuance Units averaged **£28.32/tCO2e** (latest report). The last Woodland Carbon Guarantee auction averaged about **£25/tCO2e** and the scheme is closed [28].
 - **England Woodland Creation Offer:** up to **£10,200 per hectare** for creation costs plus **£400 per hectare a year for 15 years** [28].
-- **Tax:** commercial woodland income is exempt from income and corporation tax, but losses and capital allowances are generally unavailable; inheritance-tax relief is not automatic [28].
+- **Tax:** commercial woodland income is exempt from income and corporation tax, but losses and capital allowances are generally unavailable. Inheritance-tax relief is not automatic [28].
 
 ---
 
 ## Key players & famous names (UK and global)
+
+**The point:** A small group of families and institutions own a big share of the land.
 
 | Name | Role |
 |---|---|
@@ -127,6 +137,8 @@ The gap reflects **different samples and definitions** (all bare land vs arable 
 ---
 
 ## Customers
+
+**The point:** Customers here means land buyers, tenants and people buying estate products.
 
 *Here "customers" means buyers of land, tenants and buyers of estate products.*
 
@@ -147,6 +159,8 @@ The gap reflects **different samples and definitions** (all bare land vs arable 
 
 ## Rules, regulation & bodies
 
+**The point:** Tax relief and farm support rules shape almost every decision an estate makes.
+
 | Rule | What it means |
 |---|---|
 | **APR and BPR (IHT Act 1984)** | 100% relief capped at **£2.5m per person** from 6 Apr 2026; 50% above (effective **20%** IHT); spouse transfer [3] |
@@ -160,12 +174,14 @@ The gap reflects **different samples and definitions** (all bare land vs arable 
 | **Planning law** | Barn conversions (permitted development), renewables, housing |
 | **Bodies** | CLA, NFU, TFA, RICS (land agents), Confor, Scottish Land & Estates, Natural England, Forestry Commission |
 
-- **APR/BPR from 6 April 2026:** **100% relief on the first £2.5m** of combined qualifying agricultural and business property per estate (raised from £1m), then **50%**; unused allowance transfers to a surviving spouse or civil partner, so couples can potentially shelter up to £5m [29].
-- **Agricultural tenancies:** Agricultural Tenancies Act 1995 for new lets in England; older Agricultural Holdings Act tenancies remain in force [25].
+- **APR/BPR from 6 April 2026:** **100% relief on the first £2.5m** of combined qualifying agricultural and business property per estate (raised from £1m), then **50%**. Unused allowance transfers to a surviving spouse or civil partner, so couples can potentially shelter up to £5m [29].
+- **Agricultural tenancies:** Agricultural Tenancies Act 1995 for new lets in England. Older Agricultural Holdings Act tenancies remain in force [25].
 
 ---
 
 ## Insider language (glossary)
+
+**The point:** These words are the land agent's daily language.
 
 | Term | Meaning |
 |---|---|
@@ -196,18 +212,34 @@ The gap reflects **different samples and definitions** (all bare land vs arable 
 | **Stewardship** | Countryside Stewardship agri-environment agreements [25] |
 | **CLA** | Country Land and Business Association [27] |
 
+### Words to own
+
+- **In hand:** land the owner farms themselves, not rented out. *Say it:* "How much of the estate is in hand?"
+- **FBT:** a modern, flexible farm tenancy (**farm business tenancy**). *Say it:* "Is the farm let on an FBT or an older tenancy?"
+- **Contract farming agreement (CFA):** paying a contractor to farm your land while you keep control. *Say it:* "Would a contract farming agreement suit you better than letting?"
+- **Vacant possession:** land or a house sold with nobody living or farming on it. *Say it:* "Does it come with vacant possession?"
+- **APR / BPR:** tax reliefs that cut inheritance tax on farms and businesses. *Say it:* "How do the new APR and BPR rules change your plans?"
+
+### Say it better
+
+- **Quick version:** what's going on with farm tax
+- **Clearer version:** How do the new inheritance tax rules on farms affect a family passing on an estate, and what are people doing about it?
+- **Why:** Name the specific thing. Pointing at 'passing on an estate' gets a practical answer.
+
 ---
 
 ## Stories worth knowing
 
-1. **"England changing hands" (1919–21).** War deaths and taxes forced estates onto the market in a land sale on a scale not seen since the dissolution of the monasteries; historians still debate how big it was [7].
-2. **Tractors on Whitehall (2024–25).** The APR/BPR plan sparked protests and a policy rethink; the cap rose to £2.5m [3].
+**The point:** The stories show how war and tax once forced huge amounts of land onto the market.
+
+1. **"England changing hands" (1919–21).** War deaths and taxes forced estates onto the market in a land sale on a scale not seen since the dissolution of the monasteries. Historians still debate how big it was [7].
+2. **Tractors on Whitehall (2024–25).** The APR/BPR plan sparked protests and a policy rethink. The cap rose to £2.5m [3].
 3. **The SFI shutdown.** The flagship post-Brexit scheme closed suddenly to new applicants in March 2025, leaving many farms in limbo until 2026 [8].
 4. **The Danish billionaire of the Highlands.** Anders Holch Povlsen bought hundreds of thousands of acres in Scotland for rewilding, at the centre of the land-reform debate [19].
 5. **Charities as buyers.** Kent Wildlife Trust's £1.65m purchase shows nature organisations competing for farmland [20].
 6. **Carbon at a premium.** UK woodland carbon units sell at several times global voluntary prices because of their integrity [6].
 
-- **On social:** farm-tax politics were shaped online. Farmer-influencers on YouTube and Instagram helped mobilise the big protests, and farmers say *Clarkson's Farm* did more to shift public opinion than the rallies [21]; Farmers Weekly reported tractor rallies in London and MPs clashing over the stress the policy caused [22].
+- **On social:** farm-tax politics were shaped online. Farmer-influencers on YouTube and Instagram helped mobilise the big protests, and farmers say *Clarkson's Farm* did more to shift public opinion than the rallies [21]. Farmers Weekly reported tractor rallies in London and MPs clashing over the stress the policy caused [22].
 
 - **Scotland's concentrated land.** Wildland (89,061 ha), Gresham House (73,064 ha) and Buccleuch (66,199 ha) head the 2025 list, a concentration the 2025 Land Reform Act targets (inference) [18].
 - **A £1m cap that became £2.5m.** The plan to cap inheritance-tax relief for farms and businesses at £1m was raised to £2.5m (100% relief) from April 2026 [29].
@@ -221,16 +253,18 @@ The gap reflects **different samples and definitions** (all bare land vs arable 
 
 ## Trends now
 
+**The point:** The land market is thin and cautious right now, with fewer big sales.
+
 - **Thin, wait-and-see market**: fewer large sales and fewer high-price deals [1].
 - **Farmers dominate buying**; investor share falling [1].
 - **Tax-led restructuring** (lifetime gifts, partnerships, trusts) after the APR/BPR change [3].
 - **Subsidy transition** and SFI uncertainty [8].
 - **Natural capital and renewables** as new income [6][11].
-- **Forestry cooling** after a boom; mixed signals between agents [4][5].
+- **Forestry cooling** after a boom. Mixed signals between agents [4][5].
 - **Scottish land reform** and lotting [9].
 - **Diversification** into commercial lets, holiday lets and events [10].
 
-- **On social:** the "family farm tax" remains an angry X topic, with posts linking it to institutional farmland funds buying as families sell; treat that link as an unverified narrative, though it shows the political risk around who owns rural land [23].
+- **On social:** the "family farm tax" remains an angry X topic, with posts linking it to institutional farmland funds buying as families sell. Treat that link as an unverified narrative, though it shows the political risk around who owns rural land [23].
 
 - **Land values flattening:** Knight Frank puts average bare farmland at £8,442/acre (−0.6% on the quarter) while Savills reports England overall down 2.6% by end-Q3, a quality-driven market [24].
 - **Subsidy reset:** BPS ends after 2027 and SFI26 is closed to new applications, so farm income is shifting toward environmental schemes and diversification [25].
@@ -244,14 +278,18 @@ The gap reflects **different samples and definitions** (all bare land vs arable 
 
 ## The future (5–10 yrs)
 
-- **Generational transfer under new IHT rules**: more estates sold or split; more farmers selling parcels to fund tax *(inference from [3])*.
-- **Land use change**: more trees, solar and nature recovery on less productive land; food security debates *(inference)*.
+**The point:** Expect more estates sold or split as families pass land on under new tax rules.
+
+- **Generational transfer under new IHT rules**: more estates sold or split. More farmers selling parcels to fund tax *(inference from [3])*.
+- **Land use change**: more trees, solar and nature recovery on less productive land. Food security debates *(inference)*.
 - **Maturing natural capital markets** with standards, registries and corporate demand [6][11].
-- **Consolidation of farms** into larger units; contract farming growth *(inference)*.
+- **Consolidation of farms** into larger units. Contract farming growth *(inference)*.
 - **More land reform** pressure in Scotland and debate in England [9].
 - **Climate risk**: flooding, drought and pests affecting values and insurance.
 
 ## Problems & pain points
+
+**The point:** The core squeeze is big tax bills against low income from the land.
 
 1. **IHT liabilities** vs low income yields [2][3].
 2. **Policy uncertainty** (SFI, BPS phase-out, tax) [8].

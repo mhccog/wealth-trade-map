@@ -13,6 +13,8 @@
 
 ## 1. How the industry works
 
+**The point:** Big toys means supercars, yachts and jets, each with its own makers, brokers and crews.
+
 **Supercars and hypercars**
 
 | Part of the chain | What happens |
@@ -40,6 +42,8 @@ How allocation works: brands steer scarce models to loyal buyers, those with a l
 
 ## 2. Who the clients are
 
+**The point:** Buyers range from first-time supercar owners to collectors with fleets.
+
 - **Entrepreneurs and the newly wealthy:** first supercar, then a "collection".
 - **Collectors:** limited editions, classics and "modern classics". Younger buyers are now active at the top car auctions [11].
 - **Family offices and corporates:** jets and yachts held in companies, often chartered out to offset costs.
@@ -47,6 +51,8 @@ How allocation works: brands steer scarce models to loyal buyers, those with a l
 - **Experience buyers:** charter a yacht or jet instead of owning one.
 
 ## 3. How it makes money
+
+**The point:** Money comes from sales, personalisation, charter, management and servicing.
 
 | Business | Main revenue | UK numbers where sourced |
 |---|---|---|
@@ -61,6 +67,8 @@ How allocation works: brands steer scarce models to loyal buyers, those with a l
 
 ## 4. Pain points and problems
 
+**The point:** Many supercars lose value fast, and resale prices swing.
+
 1. **Depreciation and volatile residual values.** Many supercars lose value fast. Specialist lenders cite short average holding periods [13]. *(Low.)* British classic cars weakened in 2025: Hagerty found **nearly 80% of values fell or stayed flat** [11].
 2. **UK taxes**
    - **Expensive Car Supplement (VED):** an extra annual charge on cars with a list price over £40,000. Electric cars became liable from **1 April 2025**. The ZEV threshold rose to **£50,000 from 1 April 2026** (Budget 2025) [5].
@@ -72,7 +80,15 @@ How allocation works: brands steer scarce models to loyal buyers, those with a l
 6. **Inventory swings in jets:** the number of used Gulfstreams for sale fell **66% to 22** year on year by August 2026 [4]. *(Low/Medium: broker data.)*
 7. **Image risk:** private jets and superyachts draw political and climate criticism, which is part of why taxes are rising [6].
 
+### Say it better
+
+- **Quick version:** what will it be worth
+- **Clearer version:** If I buy this car new, what's a realistic resale value in a few years, and what affects it most?
+- **Why:** Honest hedging. 'Realistic' invites an honest range, not a sales line.
+
 ## 5. Insider terms (glossary)
+
+**The point:** These words help you talk allocations, finance and resale.
 
 | Term | Meaning |
 |---|---|
@@ -94,7 +110,16 @@ How allocation works: brands steer scarce models to loyal buyers, those with a l
 | **FBO** | Fixed-base operator: the private-jet terminal |
 | **APD higher rate** | The Air Passenger Duty band for larger private jets |
 
+### Words to own
+
+- **Allocation:** your slot to buy a limited car. *Say it:* "How do I get an allocation?"
+- **Flip clause / first refusal:** rules stopping quick resale, or giving the maker first dibs. *Say it:* "Is there a flip clause on this?"
+- **RV (residual value):** what the car will be worth later. *Say it:* "What RV are you assuming?"
+- **Spec / personalisation:** the options and finishes you choose. *Say it:* "Can we go through the spec?"
+
 ## 6. Trends for 2025–26
+
+**The point:** Yacht brokerage boomed recently.
 
 - **Yacht brokerage boomed in 2025:** 470 sales, with new-build sales rising to 6.8% of transactions [3]. A "hush-hush" **off-market** broker network handles the biggest boats [16].
 - **The pre-owned jet market is tight:** a record 195 pre-owned Gulfstream sales in 2025 [4].
@@ -104,6 +129,8 @@ How allocation works: brands steer scarce models to loyal buyers, those with a l
 - **Experiential luxury:** Bain describes a "tectonic shift" towards experiences such as hospitality and cruises and away from goods "including automotive" [17].
 
 ## 7. What makes an introduction valuable to this business
+
+**The point:** These businesses value introductions to qualified buyers who pass checks.
 
 **What they want most:** qualified buyers who pass KYC, finance and insurance that close deals, staff and crew, and charter demand to cover running costs.
 

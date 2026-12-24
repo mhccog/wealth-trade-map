@@ -1,10 +1,12 @@
 # 20 · Yachts: brokers, boatbuilders, superyacht build and refit
 
-*Reading time: about 19 minutes · Researched 10 Dec 2026 · UK focus, set inside a global market*
+*Reading time: about 14 minutes · Researched 10 Dec 2026 · UK focus, set inside a global market*
 
 ---
 
 ## Quick picture (5 lines)
+
+**The point:** A superyacht is a very large private yacht, and building and running one is a global business.
 
 1. A **superyacht** is a yacht of **24m+ length overall (LOA)**. About **6,000 are active worldwide**, and a study presented at the 2025 Superyacht Forum put the industry's total global economic footprint at **€54bn a year** [1].
 2. **Building is Italian, Dutch and German; Britain's strengths are production motor yachts, refit, design and services.** Italy holds **52% of the global order book** (568 of **1,093** yachts in build) [2]. The UK superyacht sector turns over **about £420m a year with 3,600+ staff** [3].
@@ -16,10 +18,12 @@
 
 ## Origins & history
 
+**The point:** Yachting has old roots, with a strong British flavour in design and racing.
+
 **Old roots, British flavour**
 - Yachting as a sport is traditionally traced to the Dutch *jacht* (a fast, light vessel) and to Charles II, who was given a Dutch yacht on his restoration in 1660 *(general history; not re-checked here)*.
 - The **Royal Yacht Squadron** at Cowes (founded 1815) and **Cowes Week** made the Solent the cradle of gentlemen's yachting *(general history)*.
-- **Camper & Nicholsons** (Gosport) traces its history to **1782** and is usually called the oldest name in yachting; today the brand is mainly a brokerage and charter house *(company history claim; Medium)*.
+- **Camper & Nicholsons** (Gosport) traces its history to **1782** and is usually called the oldest name in yachting. Today the brand is mainly a brokerage and charter house *(company history claim; Medium)*.
 
 **The 20th-century shift: from wood and sail to fibreglass and power**
 - **Fairline** started in **Oundle, Northamptonshire, in 1963** [9].
@@ -41,11 +45,13 @@
 **The superyacht era**
 - Boat International's **Global Order Book** started in **1992** to measure the market [2].
 - Orders peaked at an **all-time high of 1,203 yachts in build in 2023**, when wealthy buyers sought "private holiday cocoons" after Covid [2].
-- **2022:** Russia sanctions turned yachts into a geopolitical issue. The UK detained the 58.5m **Phi** in Canary Wharf; the **Supreme Court upheld the detention on 29 July 2025** [15].
+- **2022:** Russia sanctions turned yachts into a geopolitical issue. The UK detained the 58.5m **Phi** in Canary Wharf. The **Supreme Court upheld the detention on 29 July 2025** [15].
 
 ---
 
 ## How it works (value chain, day-to-day, who does what)
+
+**The point:** Most of a new build's money goes on the hull, engines, interiors and systems.
 
 ### The chain, from idea to scrapyard
 
@@ -75,7 +81,7 @@
 - **Scale:** UK leisure marine (all boats, not just superyachts) had **£3.6bn direct turnover and 29,300 jobs in 2023** [3]. British Marine's own estimate for 2022–23 was **£4.41bn** turnover and **38,336** full-time jobs, with exports of **£937m (+33%)** [20].
 
 ### A normal year for a 50m yacht (illustration)
-1. **Winter:** shipyard period or refit; class and flag surveys.
+1. **Winter:** shipyard period or refit. Class and flag surveys.
 2. **Spring:** crew recruitment, provisioning, sea trials.
 3. **Summer:** owner use and charter in the Mediterranean; brokers fill weeks.
 4. **Autumn:** boat shows (Cannes, Monaco, Fort Lauderdale), listings, sales.
@@ -85,6 +91,8 @@
 ---
 
 ## How it makes money (margins, fees, real figures with sources)
+
+**The point:** Building yachts is cyclical, labour-heavy and low-margin; brokers and crews earn steadier fees.
 
 ### Builders: big revenue, thin margins
 
@@ -103,22 +111,24 @@
 | **Sale** | **MYBA standard: 10% of gross sale price**, negotiable, shared between central agent and buyer's broker [6] | Older MYBA-commissioned research describes a sliding scale (**10% on first $10m, 5% next $10m, 2.5% above**) [22]; broker guides say **6–8% above $50m** [7] *(Low/Medium)* |
 | **Charter** | Commission **earned on signature**, paid by the owner on the charter fee plus delivery fees, **excluding running expenses** [23] | **15% of base fee**, often **10% central agent / 5% retail broker** [7] *(Low/Medium; the MYBA form does not print the %)* |
 
-**Size of the commission pool (global, 2022 data):** about **€278m in brokerage commissions and €250m in charter commissions**; yachts over 60m alone generated **€118m** of charter commission [1].
+**Size of the commission pool (global, 2022 data):** about **€278m in brokerage commissions and €250m in charter commissions**. Yachts over 60m alone generated **€118m** of charter commission [1].
 
 **Market volume:** BOATPro counted **468** superyacht sales in 2025, with total value **close to $5bn** [8] — roughly **$10.7m average** (*our calculation*). Another broker report using BOATPro data said **470 sales (+19.9%)** [24].
 
 ### Refit and running
 - Refit generated **€2.3bn direct impact** worldwide, from **141 refit facilities** [1].
-- Each active superyacht contributes about **€9m a year** to the economy; total fleet running spend **€12.1bn direct** [1].
+- Each active superyacht contributes about **€9m a year** to the economy. Total fleet running spend **€12.1bn direct** [1].
 - **Running-cost split:** crew **37%**, maintenance **20%**, operating costs **16.5%**, administration **6.7%**, fuel **~6%** [1].
-- The popular "**10% of purchase price per year**" rule of thumb is just that; real costs vary widely by age and use [25] *(estimate)*.
+- The popular "**10% of purchase price per year**" rule of thumb is just that. Real costs vary widely by age and use [25] *(estimate)*.
 
 ### Who earns most per yacht?
-- **Big yachts dominate spend:** **9% of the fleet (60m+) makes 29% of operating spend**; 30–40m yachts are **63% of the fleet but 39% of spend** [1].
+- **Big yachts dominate spend:** **9% of the fleet (60m+) makes 29% of operating spend**. 30–40m yachts are **63% of the fleet but 39% of spend** [1].
 
 ---
 
 ## Key players & famous names (UK and global)
+
+**The point:** A few UK builders and designers stand out in a market led by European yards.
 
 **UK builders**
 - **Princess Yachts** (Plymouth; KPS Capital Partners) [4][16]
@@ -129,7 +139,7 @@
 
 **Global builders**
 - **Azimut-Benetti** (Italy): **No. 1 on the order book for 26 years in a row, 163 units in build** [17].
-- **Feadship, Oceanco, Heesen, Amels/Damen** (Netherlands); **Lürssen, Abeking & Rasmussen** (Germany); **Sanlorenzo, Ferretti Group** (Italy) *(names; market common knowledge)*.
+- **Feadship, Oceanco, Heesen, Amels/Damen** (Netherlands). **Lürssen, Abeking & Rasmussen** (Germany). **Sanlorenzo, Ferretti Group** (Italy) *(names; market common knowledge)*.
 
 **Brokerage and management houses (London is a hub)**
 - **Burgess, Edmiston, Camper & Nicholsons, Fraser, Northrop & Johnson, Y.CO, Ocean Independence** *(names; firms' own sites)*.
@@ -143,6 +153,8 @@
 ---
 
 ## Customers
+
+**The point:** Owners are the world's wealthiest people, with the US leading.
 
 | Client type | What they want | Notes |
 |---|---|---|
@@ -160,12 +172,14 @@
 
 ## Rules, regulation & bodies
 
+**The point:** Flag, safety and crew rules decide how and where a yacht can operate.
+
 **Flag and safety**
 - Every yacht flies a **flag** (registry). The **Red Ensign Group** (UK plus Crown Dependencies and Overseas Territories such as **Cayman, Isle of Man, Gibraltar, Bermuda**) runs the **REG Yacht Code** [19].
   - **Part A:** commercial yachts **24m+ carrying up to 12 passengers**.
   - **Part B:** yachts carrying **13–36 passengers** [19].
 - The **Maritime and Coastguard Agency (MCA)** is the UK regulator. Many crew certificates (e.g. Yachtmaster, Officer of the Watch) are MCA-issued *(general)*.
-- **Ownership tests:** e.g. Cayman requires a **qualifying owner with a majority interest**; non-qualifying owners can hold **up to 31 of the 64 shares** [27]. The **Marshall Islands** (not a REG member) requires disclosure of **25%+ beneficial owners** [28].
+- **Ownership tests:** e.g. Cayman requires a **qualifying owner with a majority interest**. Non-qualifying owners can hold **up to 31 of the 64 shares** [27]. The **Marshall Islands** (not a REG member) requires disclosure of **25%+ beneficial owners** [28].
 
 **International conventions** *(general background)*
 - **SOLAS** (safety), **MARPOL** (pollution), **MLC 2006** (crew welfare and contracts), **ISM** and **ISPS** codes for larger commercial yachts.
@@ -175,12 +189,14 @@
 - **UK Russia sanctions:** detention powers under the **Russia (Sanctions) (EU Exit) Regulations 2019**. The *Phi* case confirmed the Transport Secretary's **broad powers** [15].
 
 **Contracts**
-- **MYBA MOA** (Memorandum of Agreement) for sales; **MYBA Charter Agreement** for charters [6][23].
+- **MYBA MOA** (Memorandum of Agreement) for sales. **MYBA Charter Agreement** for charters [6][23].
 - Big builds use **yard contracts** with **stage payments** and **refund guarantees** *(standard industry practice)*.
 
 ---
 
 ## Insider language (glossary)
+
+**The point:** These words are how brokers, crews and owners talk about yachts.
 
 | Term | Meaning |
 |---|---|
@@ -207,32 +223,50 @@
 | **Shoulder season** | The months before and after peak Mediterranean summer |
 
 - **On social:**
-  - **"Drop-off day" watches.** A deck-department crew member who also posts on Instagram told a Captain's Chat podcast that, on guest drop-off day, "the wiser crew, the older crew" volunteer for the watch so they are fresh for the next day off; the captain said he sometimes stays at anchor so tired crew are not tempted into a big night [37].
+  - **"Drop-off day" watches.** A deck-department crew member who also posts on Instagram told a Captain's Chat podcast that, on guest drop-off day, "the wiser crew, the older crew" volunteer for the watch so they are fresh for the next day off. The captain said he sometimes stays at anchor so tired crew are not tempted into a big night [37].
+
+### Words to own
+
+- **LOA:** the yacht's full length from end to end (**length overall**). *Say it:* "What's her LOA?"
+- **Central agent (CA):** the one broker in charge of selling or chartering a yacht. *Say it:* "Who's the central agent for that yacht?"
+- **MOA:** the contract to buy a yacht (**memorandum of agreement**). *Say it:* "Have they signed the MOA yet?"
+- **APA:** money paid ahead for a charter's running costs (**advance provisioning allowance**). *Say it:* "How much is the APA on top of the charter fee?"
+- **Base fee:** the charter price before extra costs. *Say it:* "Is that the base fee, or all in?"
+
+### Say it better
+
+- **Quick version:** how much is a yacht charter
+- **Clearer version:** For a week's charter, what's the base fee, and roughly how much extra should I expect for running costs?
+- **Why:** Honest hedging. 'Roughly' gets a range you can plan around.
 
 ---
 
 ## Stories worth knowing
 
-- **From a dinghy to James Bond.** Robert Braithwaite's life with boats began with a 12ft dinghy his father bought; he went on to build a brand that featured in Bond films and was sold to China's Wanda for **£320m** [11][12].
+**The point:** The stories show how one boat-mad builder went from a dinghy to a famous brand.
+
+- **From a dinghy to James Bond.** Robert Braithwaite's life with boats began with a 12ft dinghy his father bought. He went on to build a brand that featured in Bond films and was sold to China's Wanda for **£320m** [11][12].
 - **Phi: the yacht that went to the Supreme Court.** Detained at Canary Wharf in 2022 because its owner was "connected with Russia", the owner fought it to the **UK Supreme Court**, which **upheld the detention on 29 July 2025** — a landmark for asset owners [15].
 - **Princess's turnaround.** After a **£65m pre-tax loss** in 2023, Princess cut its workforce by around a quarter, faced a pay dispute (a **6.5% pay rise** after a strike vote in 2025), and returned to a **£9.4m** profit on lower revenue — "fewer boats, more profit per boat" [4][16].
 - **Fairline and Oyster** both went into administration (2015 and 2018) and were rescued. UK boatbuilding is famous, but fragile [9][13].
 - **The covid boom and comedown.** Orders hit **1,203** in 2023, then fell to **1,093** by the 2026 count — yet average size kept rising [2].
 - **On social:**
   - **"Greenie" is the trade word for a newcomer.** A crew-training account on X says smaller yachts are where "they'll take a greenie and give you the chance to prove yourself" [31].
-  - **The sheet-steaming TikTok.** A stewardess's TikTok said guest beds are steamed every morning and, when asked if they look like that daily, answered "Yes, we make them perfect again every time the guests sleep or lay in them"; on days off she said crew get them, but "when guests [are] on we work their whole trip" [41].
+  - **The sheet-steaming TikTok.** A stewardess's TikTok said guest beds are steamed every morning and, when asked if they look like that daily, answered "Yes, we make them perfect again every time the guests sleep or lay in them". On days off she said crew get them, but "when guests [are] on we work their whole trip" [41].
 
 ---
 
 ## Trends now
 
-1. **Bigger boats, fewer hulls**; record average length and tonnage on order [2][26].
+**The point:** Boats are getting bigger, with fewer hulls but record size on order.
+
+1. **Bigger boats, fewer hulls**. Record average length and tonnage on order [2][26].
 2. **Italy's dominance** grows: **52%** of global orders [17].
 3. **Brokerage is busy:** ~**470** sales in 2025, a December up **66%** year on year in BOATPro's monthly report [8][24].
 4. **Refit is the fastest-growing segment**, driven by an ageing fleet and green retrofits [1].
 5. **Private equity owns UK builders** and is pushing margin over volume [4][14].
 6. **Off-market deals** are growing for the biggest yachts [29].
-7. **Sanctions and compliance** now part of every deal; KYC and beneficial-ownership checks are standard [15][28].
+7. **Sanctions and compliance** now part of every deal. KYC and beneficial-ownership checks are standard [15][28].
 - **On social:**
   - **Crew-first design.** Posts about a tech billionaire's support yacht said guest cabins were removed so the crew could have a cinema, gym and games room, and that the redesign "was shaped by feedback from the crew" [32].
   - **Career transparency platforms.** Dockwalk (on X) covered a new platform for crew career records, certifications and reviews [33].
@@ -242,27 +276,31 @@
 
 ## The future (5–10 yrs)
 
-- **Decarbonisation:** hybrid propulsion, methanol-ready engines, batteries and lighter hulls; refits for emissions *(industry direction; Medium)* [1].
+**The point:** Cleaner engines and lighter hulls are the main direction for the future.
+
+- **Decarbonisation:** hybrid propulsion, methanol-ready engines, batteries and lighter hulls. Refits for emissions *(industry direction; Medium)* [1].
 - **Order book settling** after the 2023 peak, with build slots for top yards still booked into **2028–29** [2][17].
 - **More US and Middle East buyers;** fewer Russian owners in Western yards [1].
 - **Consolidation:** PE-backed builders and large brokerage groups may merge or be sold again (both UK leaders changed hands in 2023–24) [4][14].
-- **Skills crunch:** builders and refit yards compete for trades; apprenticeships matter [10][20].
+- **Skills crunch:** builders and refit yards compete for trades. Apprenticeships matter [10][20].
 - **Charter as access:** more clients rent rather than own (see the experiential-luxury shift in sector brief 04).
 
 ---
 
 ## Problems & pain points
 
+**The point:** Builders face thin margins and boom-and-bust cycles.
+
 1. **Thin builder margins and cyclicality** — big revenues, small profits, negative balance sheets [5][21].
 2. **Labour costs and disputes** (Princess pay dispute 2025; layoffs of around 250 in December 2024) [16].
 3. **Owner running costs**, led by crew (37%) [1].
 4. **Long build queues** for custom yachts [17].
 5. **Commission conflicts:** dual roles (central agent and buyer's broker) and **retrocessions** (kickbacks from yards or suppliers) are a known concern [30] *(Low: snippet)*.
-6. **Sanctions risk and reputational risk**; frozen assets and legal fights [15].
+6. **Sanctions risk and reputational risk**. Frozen assets and legal fights [15].
 7. **Regulatory complexity** across flags, VAT regimes and crew rules [19].
-8. **Data opacity:** no UK superyacht-only official statistics since British Marine's KPI series paused; Maritime UK's **£420m** figure is the best public anchor [3].
+8. **Data opacity:** no UK superyacht-only official statistics since British Marine's KPI series paused. Maritime UK's **£420m** figure is the best public anchor [3].
 - **On social:**
-  - **Department respect.** A stewardess on r/yachting wrote that "interior is treated like scum" on three boats; replies said "crew culture comes from the top down" and is "unfortunately the norm" [34].
+  - **Department respect.** A stewardess on r/yachting wrote that "interior is treated like scum" on three boats. Replies said "crew culture comes from the top down" and is "unfortunately the norm" [34].
   - **"Cowboy boat".** A chef on r/yachting described bullying by deck crew and the captain on a first boat, and asked whether to leave — a common phrase for badly run boats [35].
   - **Owners' frustrations.** An X user listed "endless crew replacements" and oversized yachts that "can not go into the nice ports", advising "take something small" [36].
   - **Posting versus the contract.** A yacht-law note on TikTok says posting can breach a crew agreement's confidentiality clause even when the yacht is not named [39]. Separately, a purser trainer said "a lot of green crew have no idea what they're signing" when NDAs are put in front of them [40].

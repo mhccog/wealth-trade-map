@@ -1,50 +1,56 @@
 # 19 · Leather goods and fine stationery
 
-*Reading time: about 20 minutes · Researched 10 Dec 2026 · UK focus with global context · [n] = Sources list; "estimate" = weak number; "(background)" = well-known context not re-sourced here.*
+*Reading time: about 14 minutes · Researched 10 Dec 2026 · UK focus with global context · [n] = Sources list; "estimate" = weak number; "(background)" = well-known context not re-sourced here.*
 
 ## Quick picture (5 lines)
 
+**The point:** British luxury leather is a small, storied trade, and even famous names can struggle to profit.
+
 1. British luxury leather is a small, storied trade: **Mulberry** (£120.4m revenue, **£31.8m pre-tax loss** in FY2025), **Smythson** (£23.3m), **Ettinger** (1934), **Launer** (Royal Warrant 1968), **Aspinal** (2001), plus saddlers and trunk-makers [1][2][3][4].
 2. The craft base is thin: the UK has roughly **23 tanneries**, and **J & FJ Baker** in Devon is the last traditional oak-bark tannery, with about 20 staff [5][6].
-3. Fine stationery is luxury by ritual: Smythson (Bond Street since **1887**) invented the **portable diary in 1908** and sells £185 diaries; paper, embossing and engraving are the craft [2][7].
-4. Ownership is churning: **Frasers Group** holds **~37%** of Mulberry; **Oakley Capital** bought Smythson in July 2025 [1][2].
+3. Fine stationery is luxury by ritual: Smythson (Bond Street since **1887**) invented the **portable diary in 1908** and sells £185 diaries. Paper, embossing and engraving are the craft [2][7].
+4. Ownership is churning: **Frasers Group** holds **~37%** of Mulberry. **Oakley Capital** bought Smythson in July 2025 [1][2].
 5. Pain points: losses at scale, the global luxury slowdown, China weakness, loss of tourist VAT refunds, and skills in hand-stitching and tanning [1][8][5].
 
 ---
 
 ## Origins & history
 
+**The point:** The craft grew from medieval guilds and saddlers into today's luxury brands.
+
 **Guilds and saddlers (medieval–18th c.)**
-- **1444:** the **Worshipful Company of Leathersellers** gets its first Royal Charter from Henry VI, with rights to inspect leather [9]; today it is one of the wealthiest livery companies and funds leather education (background).
+- **1444:** the **Worshipful Company of Leathersellers** gets its first Royal Charter from Henry VI, with rights to inspect leather [9]. Today it is one of the wealthiest livery companies and funds leather education (background).
 - Saddlery and harness-making (Walsall became the "saddlery capital") supplied horses for transport and war (background).
 - **Swaine Adeney Brigg** traces roots to 1750 (whips, umbrellas, leather goods) (background).
 
 **Travel and Bond Street (19th c.)**
-- Trunk-makers served the empire and Grand Tour; **Globe-Trotter** began in 1897 (background).
+- Trunk-makers served the empire and Grand Tour. **Globe-Trotter** began in 1897 (background).
 - **1887:** **Frank Smythson** opened at **133 New Bond Street** selling "stationery and fancy articles of a high-class character" [2][7]. Smythson made stationery for Queen Victoria's residences in the 1890s [7] and launched the **first portable diary in 1908** [2].
 
 **20th century**
-- **1934:** **Ettinger** founded by Gerard Ettinger; in 1999 it acquired **James Homer Ltd** (est. 1890) and its workforce [3].
-- **1940s:** **Launer** founded by Sam Launer, a Czech refugee; **Royal Warrant from Queen Elizabeth II in 1968** — her handbag maker for over 50 years [4].
-- **1971:** **Mulberry** founded in Somerset by Roger Saul (background); its "Bayswater" (2003) and "Alexa" (2009) became "It-bags" (background).
+- **1934:** **Ettinger** founded by Gerard Ettinger. In 1999 it acquired **James Homer Ltd** (est. 1890) and its workforce [3].
+- **1940s:** **Launer** founded by Sam Launer, a Czech refugee. **Royal Warrant from Queen Elizabeth II in 1968** — her handbag maker for over 50 years [4].
+- **1971:** **Mulberry** founded in Somerset by Roger Saul (background). Its "Bayswater" (2003) and "Alexa" (2009) became "It-bags" (background).
 
 **21st century**
 - **2001:** **Aspinal of London** founded by Iain Burton [4].
 - **2010s:** Mulberry's attempt to move upmarket stalls; profit falls (background).
 - **2024:** Smythson loses **£6.6m** and shuts stores [2][10].
-- **2025:** Mulberry raises **£20m**; Oakley Capital buys Smythson [1][2].
+- **2025:** Mulberry raises **£20m**. Oakley Capital buys Smythson [1][2].
 
 ### More dates that explain the trade
-- **1826:** **Pittards** was founded in Yeovil (gloves and leather); **1862:** **J & FJ Baker** in Colyton, Devon, began oak-bark tanning; **1904:** **Charles F. Stead** took over Leeds's Sheepscar tannery and specialised in suede; **1905:** **Bridge of Weir Leather** was founded in Scotland and remains a family-owned automotive-leather producer [13].
-- **1845:** the **Cropper family** acquired the Burneside paper-mill lease in the Lake District; **James Cropper** made coloured paper from 1856 and rebuilt after an 1886 fire [14].
-- **1885:** **G. F. Smith** was founded in Hull as a paper supplier; its **Colorplan** range reached Britain in **1936** [16].
+- **1826:** **Pittards** was founded in Yeovil (gloves and leather). **1862:** **J & FJ Baker** in Colyton, Devon, began oak-bark tanning. **1904:** **Charles F. Stead** took over Leeds's Sheepscar tannery and specialised in suede. **1905:** **Bridge of Weir Leather** was founded in Scotland and remains a family-owned automotive-leather producer [13].
+- **1845:** the **Cropper family** acquired the Burneside paper-mill lease in the Lake District. **James Cropper** made coloured paper from 1856 and rebuilt after an 1886 fire [14].
+- **1885:** **G. F. Smith** was founded in Hull as a paper supplier. Its **Colorplan** range reached Britain in **1936** [16].
 - **1940:** **Sam Launer** founded **Launer London**, which kept its Walsall factory and received a Royal Warrant in 1968 [15].
 - **2009:** Smythson was acquired by Tivoli Group's Greenwill SA for **£18m** [17].
-- **2024:** Frasers Group, with **37.05%** of Mulberry, bid **£83m (130p a share)** and then **£111m (150p)**; Mulberry rejected both and Frasers withdrew in October 2024. Majority holder **Challice** (56.43%) opposed the deal [18].
+- **2024:** Frasers Group, with **37.05%** of Mulberry, bid **£83m (130p a share)** and then **£111m (150p)**. Mulberry rejected both and Frasers withdrew in October 2024. Majority holder **Challice** (56.43%) opposed the deal [18].
 
 ---
 
 ## How it works (value chain, day-to-day, who does what)
+
+**The point:** Skilled hands cut, thin, stitch and finish each piece, often by hand.
 
 ### The chain
 
@@ -69,7 +75,7 @@
 | **Retail** | Bond Street flagships, department stores, online, corporate gifting |
 
 ### Day-to-day in a leather workshop
-- **Clickers** cut panels from hides avoiding flaws; **skivers** thin edges; **closers** stitch; **finishers** burnish and paint edges (background).
+- **Clickers** cut panels from hides avoiding flaws; **skivers** thin edges; **closers** stitch. **finishers** burnish and paint edges (background).
 - Small-batch runs; bespoke orders (initials, colours) carry premiums.
 
 ### How big is the UK leather base? Three official-style lenses
@@ -87,6 +93,8 @@
 ---
 
 ## How it makes money (margins, fees, real figures with sources)
+
+**The point:** Big brands can lose money at scale, while small makers live on craft and loyal buyers.
 
 ### Company numbers
 
@@ -116,14 +124,14 @@
 | Gross profit / margin | **£80.4m / 66.8%** | £107.1m / 70.1% | [1] |
 
 - Mulberry calls itself the **largest maker of luxury leather goods in the UK**: **1,000+ people, two Somerset factories, nearly 100 stores** [1].
-- **Bayswater** family bags still dominate bag sales; new CEO **Andrea Baldo** (Sept 2024) is "re-aligning" Asia and expanding "Made for Outlet" [1].
+- **Bayswater** family bags still dominate bag sales. New CEO **Andrea Baldo** (Sept 2024) is "re-aligning" Asia and expanding "Made for Outlet" [1].
 
 **Our reading:** a 67% gross margin sounds rich, but UK factory, store and head-office costs still produced a 26% pre-tax loss — the scale problem in one line [1].
 
 ### Where margin sits
 - **Leather goods** are among luxury's highest-margin categories globally (Hermès-style models) — but only at scale and full price (background).
-- **British brands' problem** is scale: high fixed costs (UK factories, flagship rents) against modest volumes; discounting erodes brand [1][2].
-- **Stationery:** personalisation and corporate/wedding commissions earn premiums; diaries are an annual repeat purchase [2][7].
+- **British brands' problem** is scale: high fixed costs (UK factories, flagship rents) against modest volumes. Discounting erodes brand [1][2].
+- **Stationery:** personalisation and corporate/wedding commissions earn premiums. Diaries are an annual repeat purchase [2][7].
 - **Wholesale vs retail:** brands earn more per item in own stores but carry rent risk (Smythson's store closures) [10].
 
 ### The scale gap, in numbers
@@ -138,11 +146,13 @@
 
 **Our calculations:** Hermès' leather goods and saddlery are **about 44%** of its revenue (7.07 ÷ 16.0). LVMH's fashion and leather goods earn about **€13.2bn** from €37.8bn. Mulberry's *entire* revenue is **under 2%** of Hermès' leather-goods revenue (120.4 ÷ 7,070, ignoring exchange rates). Mulberry's gross margin is high (66.8%), so the issue is overheads and volume, not product price [1][21].
 
-**Ettinger** files accounts that do not disclose turnover; one third-party estimate is about **£3.4m** — treat as **estimate, Low** [22].
+**Ettinger** files accounts that do not disclose turnover. One third-party estimate is about **£3.4m** — treat as **estimate, Low** [22].
 
 ---
 
 ## Key players & famous names (UK and global)
+
+**The point:** A handful of heritage leather and stationery names lead the field.
 
 
 
@@ -155,21 +165,23 @@
 - **Globe-Trotter**, **Swaine Adeney Brigg**, **Tusting**, **Bill Amberg**, **Frank Clegg** (US) (background).
 - **Saddlers:** Walsall makers; Ideal Saddle, Frank Baines (background).
 
-**Tanneries:** **J & FJ Baker** (oak bark, Colyton) [6]; **Thomas Ware & Sons** (Bristol, background); **Pittards** (Yeovil, gloving, background); **Charles F Stead** (Leeds, suede, background).
+**Tanneries:** **J & FJ Baker** (oak bark, Colyton) [6]. **Thomas Ware & Sons** (Bristol, background). **Pittards** (Yeovil, gloving, background). **Charles F Stead** (Leeds, suede, background).
 
-**Stationery:** **Smythson** [2]; **Pickett** (launched 1988 by Trevor Pickett; predecessor the Unicorn Leather Company, 1952 [16]); **Mount Street Printers**, **Downey & Co** (engravers, background); **Conway Stewart** and **Onoto** (British pens, background); global: **Montblanc**, Hermès stationery.
+**Stationery:** **Smythson** [2]; **Pickett** (launched 1988 by Trevor Pickett; predecessor the Unicorn Leather Company, 1952 [16]). **Mount Street Printers**, **Downey & Co** (engravers, background). **Conway Stewart** and **Onoto** (British pens, background). Global: **Montblanc**, Hermès stationery.
 
-**Bodies:** **The Leathersellers' Company** [9]; **Leather UK** (trade association) [6]; **Walpole** (luxury body, see file 02); **Heritage Crafts** (oak-bark tanning on the Red List) [5].
+**Bodies:** **The Leathersellers' Company** [9]. **Leather UK** (trade association) [6]. **Walpole** (luxury body, see file 02). **Heritage Crafts** (oak-bark tanning on the Red List) [5].
 
 **On social:**
 - **YouTube: "the British Hermès".** A 2025 video titled "THE TRUTH ABOUT MULBERRY BAGS | Best AFFORDABLE Designer Bag Brand!? The 'British Hermes'" (the creator says it is not sponsored but uses affiliate links) praises Mulberry for "reliability, consistency, and undeniable quality", says its stores smell of "raw leather", and notes that not every Mulberry bag is made in the UK [28]. The creator explains the "legacy NVT leather" as "natural veg tan" and likens the heavy-grain leather to Hermès Togo. A second video, "MULBERRY BAYSWATER - NEW STYLE VS HERITAGE | WHICH ONE IS BETTER?", shows the old-versus-new debate (title only; per search results) [29].
-- **Podcast: Bill Amberg.** The first episode of Grant Gibson's Material Matters podcast (January 2019) has leather designer Bill Amberg, "arguably best known for his bags", talking about growing up near Northampton, building a business in 1980s London and architectural leatherwork; at the end he says of his studio's landlord "I don't think they want makers here anymore" [31].
+- **Podcast: Bill Amberg.** The first episode of Grant Gibson's Material Matters podcast (January 2019) has leather designer Bill Amberg, "arguably best known for his bags", talking about growing up near Northampton, building a business in 1980s London and architectural leatherwork. At the end he says of his studio's landlord "I don't think they want makers here anymore" [31].
 - **X: Burberry x Smythson.** Burberry's X account announced "a special collection of handmade leather notebooks and games" with Smythson for the festive season in November 2026, a sign that heritage stationery is being used as a gifting and collaboration product [36].
 
 
 ---
 
 ## Customers
+
+**The point:** Buyers want craft and heritage, and many follow makers on social media.
 
 
 
@@ -192,6 +204,8 @@
 
 ## Rules, regulation & bodies
 
+**The point:** This section covers the bodies and rules that shape the trade, so you know who sets the standard.
+
 | Rule / body | What it means |
 |---|---|
 | **CITES** | Exotic skins (crocodile, python) need permits (background) |
@@ -205,6 +219,8 @@
 ---
 
 ## Insider language (glossary)
+
+**The point:** These words describe how leather is made and how good goods are built.
 
 | Term | Meaning |
 |---|---|
@@ -238,20 +254,36 @@
 | **Made for Outlet** | Mulberry products made for its outlet channel [1] |
 | **Wholesale vs retail** | Selling through other shops vs own stores [10] |
 
+### Words to own
+
+- **Full grain / top grain:** the strongest outer layer of the hide, versus a sanded version. *Say it:* "Is it full grain or top grain?"
+- **Bridle leather:** firm, waxed leather first made for horse tack. *Say it:* "Is that bridle leather?"
+- **Oak bark tanning:** a slow, traditional way to tan leather using bark. *Say it:* "Is it oak bark tanned?"
+- **Saddle stitch:** strong hand stitching with two needles. *Say it:* "Is it saddle stitched by hand?"
+- **Skiving:** thinning leather edges so they fold neatly. *Say it:* "Who does the skiving on these?"
+
+### Say it better
+
+- **Quick version:** is this good leather
+- **Clearer version:** What leather is this, how was it tanned, and is it stitched by hand or machine?
+- **Why:** One ask at a time. Three clear checks tell you if it's worth the price.
+
 ---
 
 ## Stories worth knowing
 
+**The point:** The stories show how royal use can turn one handbag into a legend.
 
 
-1. **The Queen's handbag.** Launer's Traviata was Elizabeth II's constant companion; the warrant came in 1968 [4].
+
+1. **The Queen's handbag.** Launer's Traviata was Elizabeth II's constant companion. The warrant came in 1968 [4].
 2. **Inventing the diary.** Smythson's 1908 portable diary turned stationery into a yearly luxury habit [2].
 3. **The last oak-bark tannery.** J & FJ Baker in Colyton still uses pits and oak bark — a Red List craft with very few practitioners [5][6].
-4. **Mulberry's It-bag decade.** The Alexa, named after Alexa Chung, drove Mulberry's 2009–12 boom; an upmarket push then misfired (background).
+4. **Mulberry's It-bag decade.** The Alexa, named after Alexa Chung, drove Mulberry's 2009–12 boom. An upmarket push then misfired (background).
 5. **Smythson's reset.** A £6.6m loss, store closures, then a near-breakeven operating result and a sale to Oakley Capital [2][10].
 6. **Frasers' collection.** Mike Ashley's group owns Gieves & Hawkes and over a third of Mulberry — consolidating British heritage brands [1] (see file 18).
 
-7. **The £111m bid that wasn't.** Frasers offered 150p a share for Mulberry in October 2024; the majority owner said no, and Frasers walked away [18].
+7. **The £111m bid that wasn't.** Frasers offered 150p a share for Mulberry in October 2024. The majority owner said no, and Frasers walked away [18].
 8. **A mill that survived a fire.** James Cropper's Burneside mill rebuilt after an 1886 fire and still makes bespoke creative paper for luxury packaging today [14].
 9. **From £18m to a new owner.** Smythson sold for £18m in 2009, lost £6.6m in 2024 and changed hands again in 2025 [17][2].
 
@@ -264,6 +296,8 @@
 
 ## Trends now
 
+**The point:** A luxury slowdown and price fatigue are hitting mid-luxury brands hardest.
+
 
 
 - **Luxury slowdown** and price fatigue hit mid-luxury brands hardest [1].
@@ -275,12 +309,14 @@
 
 **On social:**
 - **TikTok and the Bayswater revival.** The Daily Mail reports that "On TikTok, videos abound of Gen Z fans doing ceremonial 'unboxings'" of the Bayswater, while budget-minded fans hunt for vintage ones on resale sites, and links the revival to Y2K fashion and sustainability [30]. I did not view the TikToks themselves.
-- **LinkedIn: apprenticeships and "Made to Last".** Mulberry's own LinkedIn post on 20 years of apprenticeships says the leather-craft programme develops "precious sewing and leatherworking skills that help keep craftsmanship thriving in Somerset", and a commenter called it "a brilliant example of long term brand stewardship"; a separate Mulberry post frames its impact report around "Climate, Circularity, and Community" [35]. This is brand self-presentation, but it shows what the company wants the trade to see.
+- **LinkedIn: apprenticeships and "Made to Last".** Mulberry's own LinkedIn post on 20 years of apprenticeships says the leather-craft programme develops "precious sewing and leatherworking skills that help keep craftsmanship thriving in Somerset", and a commenter called it "a brilliant example of long term brand stewardship". a separate Mulberry post frames its impact report around "Climate, Circularity, and Community" [35]. This is brand self-presentation, but it shows what the company wants the trade to see.
 
 
 ---
 
 ## The future (5–10 yrs)
+
+**The point:** These are projections, not facts, so read them as educated guesses.
 
 *Projections, not facts.*
 - **Consolidation** of British heritage brands into groups [1][2].
@@ -292,6 +328,8 @@
 ---
 
 ## Problems & pain points
+
+**The point:** Losses at scale are the biggest warning sign in this trade.
 
 
 

@@ -13,6 +13,8 @@
 
 ## 1. How the industry works
 
+**The point:** Private health is hospitals, clinics and insurers, with longevity services growing fast.
+
 ### 1.1 The segments (with named UK players)
 
 | Segment | Examples | Model |
@@ -44,6 +46,8 @@
 
 ## 2. Who the clients are
 
+**The point:** Patients are insured workers and people paying from their own pocket.
+
 - **Employees with company PMI**: most insured admissions.
 - **Self-pay patients** skipping NHS waits: **283,000** admissions in 2025 [1], the fastest-growing group.
 - **HNW and UHNW individuals:** private GP membership, annual assessments, longevity programmes [5].
@@ -52,6 +56,8 @@
 - **Weight-management patients** buying GLP-1 drugs privately [8][11].
 
 ## 3. How it makes money (with UK numbers)
+
+**The point:** Money comes from treatment fees, memberships and insurance.
 
 ### 3.1 Market and margins (upgraded: now from regulators, trade data and filings)
 
@@ -89,6 +95,8 @@
 
 ## 4. Pain points and problems
 
+**The point:** More patients doesn't mean more profit; costs eat into earnings.
+
 1. **Profit does not follow growth.** London margins are near zero while revenue rises [3]. The London Clinic and HCA International both reported losses in their latest accounts [4][16].
 2. **Insured volumes falling, prices rising:** PMI admissions fell 3.5% in Q2 2026 and market growth is price-led [2][12]. Premium affordability is a risk.
 3. **Evidence and ethics:** the **Royal College of Radiologists** warns about elective whole-body MRI of healthy people [7]. Doctors describe **"medical cascades"** from incidental findings [6]. Longevity claims run ahead of the science *(general caution; check each claim)*.
@@ -100,7 +108,15 @@
 9. **Fragmentation:** clients juggle a GP, specialists, diagnostics, a trainer and a nutritionist, so **care coordination** has value *(industry observation)*.
 10. **International patient dependence:** embassy and overseas patients are a large share of some central-London income, so geopolitics and currency matter [4][15].
 
+### Say it better
+
+- **Quick version:** how much will it cost
+- **Clearer version:** What's the full package price, and what's left out, like follow-ups or scans?
+- **Why:** Name the specific thing. Asking about exclusions avoids surprise bills.
+
 ## 5. Insider terms (glossary)
+
+**The point:** These words help you talk with hospitals, insurers and doctors.
 
 | Term | Meaning |
 |---|---|
@@ -122,7 +138,16 @@
 | **Fixed-price package** | An all-in self-pay price for a procedure |
 | **Embassy-funded patient** | A patient whose care is paid by a foreign government [4] |
 
+### Words to own
+
+- **PMI:** health insurance for private treatment. *Say it:* "Will my PMI cover it?"
+- **Self-pay:** paying for treatment yourself. *Say it:* "What's the self-pay price?"
+- **CQC:** the regulator that inspects health services in England. *Say it:* "How did the CQC rate this clinic?"
+- **Pre-authorisation:** the insurer's approval before treatment. *Say it:* "Do I need pre-authorisation first?"
+
 ## 6. Trends for 2025–26
+
+**The point:** The shift to paying for yourself continues.
 
 - **The shift to self-pay** continues as insured volumes dip [1][2].
 - **Price-led PMI growth** after record claims [12][13].
@@ -133,6 +158,8 @@
 - **Virtual GP** growth [9].
 
 ## 7. What makes an introduction valuable to this business
+
+**The point:** These businesses value introductions to wealthy self-pay and membership clients.
 
 **What they want:** **HNW self-pay and membership clients**, **insurer and employer referrals**, **trusted coordinators** (family offices, concierges), and **international patients**. Hospitals with near-zero margins value **full-price self-pay volume** and **embassy and overseas referrals**.
 
@@ -148,8 +175,8 @@
 
 ### Intro scenarios
 
-1. **The founder's annual check-up.** *Trigger:* a business sale (07). *Intro:* the family office's adviser introduces a membership clinic. *Value:* the clinic gets a £14,550–£28,500 a year client; the adviser shows value beyond investments. *Check:* disclose any referral fee; FCA rules on inducements.
-2. **The parent who needs care at home.** *Trigger:* an elderly parent's discharge. *Intro:* a private nurse agency (05) plus a hospital discharge team. *Value:* a coordinated plan; the agency earns a placement fee (about 20% of salary, see 05).
+1. **The founder's annual check-up.** *Trigger:* a business sale (07). *Intro:* the family office's adviser introduces a membership clinic. *Value:* the clinic gets a £14,550–£28,500 a year client. The adviser shows value beyond investments. *Check:* disclose any referral fee. FCA rules on inducements.
+2. **The parent who needs care at home.** *Trigger:* an elderly parent's discharge. *Intro:* a private nurse agency (05) plus a hospital discharge team. *Value:* a coordinated plan. The agency earns a placement fee (about 20% of salary, see 05).
 3. **The embassy and overseas pipeline.** *Trigger:* an overseas family needs treatment in London. *Intro:* a concierge or travel specialist (10) to a hospital's international office. *Value:* coordinated visas, flights, accommodation and care. *Check:* package-travel rules if the trip is bundled (see 10).
 4. **The club wellness floor.** *Trigger:* a members' club adds a health floor (06). *Intro:* a CQC-registered clinic and a physiotherapy partner. *Check:* regulated activities need registration [14].
 5. **The GLP-1 clinic reset.** *Trigger:* a supplier price change [8]. *Intro:* a pharmacy supplier and a compliance adviser. *Check:* ASA advertising rules [11].

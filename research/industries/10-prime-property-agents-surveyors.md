@@ -1,39 +1,45 @@
 # 10 · Prime property: buying agents, country-house agents and chartered surveyors
 
-*Reading time: about 14 minutes (~3,610 words incl. sources) · Researched, expanded and social-checked 10 Dec 2026 · England focus (Scotland and Wales have their own property taxes and survey systems)*
+*Reading time: about 15 minutes (~3,482 words incl. sources) · Researched, expanded and social-checked 10 Dec 2026 · England focus (Scotland and Wales have their own property taxes and survey systems)*
 
 ## Quick picture (5 lines)
 
+**The point:** Prime property is the top end of homes, sold by agents and bought with help from buying agents.
+
 1. **Prime property** (roughly the top 5–10% of homes by value) is sold by **estate agents** acting for sellers, bought with help from **buying agents** acting for buyers, and valued, surveyed and managed by **chartered surveyors** regulated by **RICS**.
-2. The market is in a long repricing: Knight Frank says **prime central London (PCL) values are 22% below their August 2015 peak** [1]; Coutts/LonRes data put PCL **14.7% below a 2014 peak**, with an average **10.3% discount** to asking price [2]. Knight Frank's **Prime Country House Index fell 4.2%** in the year to Sept 2026 [1].
-3. The big agencies are big businesses: **Savills** had **£2.55bn revenue** and **£145.3m underlying profit** in 2025 [3]; **Knight Frank LLP** turned over **£744m** with **£164m profit** (year to March 2025) [4].
-4. **Buying agents** typically charge a **retainer (about £500–4,000)** plus **1.5–2% + VAT** of the price [5][6]; selling agents about **1–1.5% + VAT** *(Low: aggregator)* [7].
+2. The market is in a long repricing: Knight Frank says **prime central London (PCL) values are 22% below their August 2015 peak** [1]. Coutts/LonRes data put PCL **14.7% below a 2014 peak**, with an average **10.3% discount** to asking price [2]. Knight Frank's **Prime Country House Index fell 4.2%** in the year to Sept 2026 [1].
+3. The big agencies are big businesses: **Savills** had **£2.55bn revenue** and **£145.3m underlying profit** in 2025 [3]. **Knight Frank LLP** turned over **£744m** with **£164m profit** (year to March 2025) [4].
+4. **Buying agents** typically charge a **retainer (about £500–4,000)** plus **1.5–2% + VAT** of the price [5][6]. Selling agents about **1–1.5% + VAT** *(Low: aggregator)* [7].
 5. The tax stack shapes demand: **5% SDLT surcharge** on additional homes, **+2% for non-residents**, a **High Value Council Tax Surcharge** on £2m+ homes from **April 2028**, and higher property income tax from **April 2027** [8][9][10][11].
 
 ---
 
 ## Origins & history
 
-- **Cluttons**, founded by **John Clutton**, is still trading; Clutton became the first president of the institution that became RICS [12].
+**The point:** The surveying profession has old roots, and some of today's firms date back to its founders.
+
+- **Cluttons**, founded by **John Clutton**, is still trading. Clutton became the first president of the institution that became RICS [12].
 - **1855: Savills**, founded by **Alfred Savill** [13]. **1885: Strutt & Parker** [14]. **1896: Knight Frank & Rutley**, founded by John Knight, Howard Frank and William Rutley [15].
-- **15 June 1868:** **49 surveyors** met at the Westminster Palace Hotel to found the **Institution of Surveyors**; it received a Royal Charter in 1881 and became the **Royal Institution of Chartered Surveyors (RICS)** [12].
+- **15 June 1868:** **49 surveyors** met at the Westminster Palace Hotel to found the **Institution of Surveyors**. It received a Royal Charter in 1881 and became the **Royal Institution of Chartered Surveyors (RICS)** [12].
 - **Early 20th century:** country-house agents handled the great estate sales of **1919–21** (see file 09). *Country Life* magazine became the shop window for country houses.
 - **1979: Estate Agents Act** introduced basic rules (disclosure of interests, client money) but **no licensing**: anyone can be an estate agent in England *(statute; see Rules)*.
-- **1980s–90s:** rise of the **buying agent** (search agent) for wealthy and international buyers; Savills set up **Prime Purchase** as its buying arm [16].
-- **2000s:** online portals (**Rightmove**, Zoopla, OnTheMarket) change marketing; "off-market" becomes a selling point at the top.
+- **1980s–90s:** rise of the **buying agent** (search agent) for wealthy and international buyers. Savills set up **Prime Purchase** as its buying arm [16].
+- **2000s:** online portals (**Rightmove**, Zoopla, OnTheMarket) change marketing. "off-market" becomes a selling point at the top.
 - **2014 onwards:** SDLT reforms, the 3% (now 5%) surcharge (2016), non-resident surcharge (2021), Brexit and non-dom reform weigh on PCL [2][8][9].
 - **2017:** BNP Paribas Real Estate completes its purchase of **Strutt & Parker** [14].
 - **2021:** a **RICS governance crisis**: Alison Levitt KC's review found that four non-executive directors had been **unfairly dismissed**, leading to leadership departures and reform [17].
-- **2026:** Savills agrees to buy US capital adviser **Eastdil Secured** (announced 12 March 2026) [13]; Rightmove faces a potential **£1bn** class action over fees charged to agents [18].
+- **2026:** Savills agrees to buy US capital adviser **Eastdil Secured** (announced 12 March 2026) [13]. Rightmove faces a potential **£1bn** class action over fees charged to agents [18].
 
 ### Buying agents: when they started
-- Buying agency began in the **mid-1980s to early 1990s**, according to the new buying-agent alliance [39]. **Property Vision** marked **40 years in business** (founded 1983); **Stacks Property Search** is dated to 1984 and **Garrington Property Finders** to 1996 *(from search summaries; Low/Medium)*; **Black Brick** and **Middleton Advisors** were both founded in **2007** *(Medium)* [38]. **Prime Purchase**, Savills' buyer-side arm, has operated since **2002** [38].
+- Buying agency began in the **mid-1980s to early 1990s**, according to the new buying-agent alliance [39]. **Property Vision** marked **40 years in business** (founded 1983). **Stacks Property Search** is dated to 1984 and **Garrington Property Finders** to 1996 *(from search summaries; Low/Medium)*. **Black Brick** and **Middleton Advisors** were both founded in **2007** *(Medium)* [38]. **Prime Purchase**, Savills' buyer-side arm, has operated since **2002** [38].
 - **2008:** residential estate agents became required to join an approved redress scheme (such as The Property Ombudsman) from **1 October 2008** [37].
-- **2019:** the government's **Regulation of Property Agents (RoPA)** working group published a final report urging regulation; its recommendations have still not become statute [37].
+- **2019:** the government's **Regulation of Property Agents (RoPA)** working group published a final report urging regulation. Its recommendations have still not become statute [37].
 
 ---
 
 ## How it works (value chain, day-to-day, who does what)
+
+**The point:** A buying search runs in steps: brief, search, viewings, negotiation, then a careful legal finish.
 
 ### The cast
 
@@ -49,12 +55,12 @@
 | **Private bank / broker** | Buyer | Lending for complex or high-value purchases | Fees and margin |
 
 ### A prime purchase, step by step (buyer side)
-1. **Brief**: budget, areas, schools, must-haves; buying agent signs a retainer.
+1. **Brief**: budget, areas, schools, must-haves. Buying agent signs a retainer.
 2. **Search**: portals, agent networks, **off-market** introductions, letters to owners.
 3. **Shortlist and viewings**, often with the buying agent filtering.
 4. **Offer and negotiation**: the buying agent argues on comparables (in PCL, the average sale was **10.3% below asking** in Q3 2026 [2]).
 5. **Due diligence**: RICS survey (Level 3 for period houses), planning and listed-building checks, rights of way, flood risk, **material information** from the seller.
-6. **Exchange and completion**: solicitors; SDLT paid within 14 days.
+6. **Exchange and completion**: solicitors. SDLT paid within 14 days.
 7. **After the sale**: interiors, staff, schools, insurance (introductions to other files).
 
 ### The country house market
@@ -70,8 +76,8 @@
 
 ### Who regulates what, in practice
 - **Estate agents** must follow the Estate Agents Act 1979 and belong to a government-approved redress scheme, but **need not be licensed or qualified** [37].
-- **Material information** (tenure, council tax band, flood risk and more) must be supplied clearly and upfront; omitting it can be a misleading omission under the DMCC Act regime [36].
-- **Buying agents** are not licensed either; the main protection is membership of a professional body or an independent peer network [39].
+- **Material information** (tenure, council tax band, flood risk and more) must be supplied clearly and upfront. Omitting it can be a misleading omission under the DMCC Act regime [36].
+- **Buying agents** are not licensed either. The main protection is membership of a professional body or an independent peer network [39].
 
 ### Portals and the agent's cost base
 - **Rightmove** reported 2025 **operating profit of £287.9m** and **ARPA (average revenue per agent per month) of £1,621** [40], the benchmark for portal costs now challenged by a potential £1bn claim [18].
@@ -79,6 +85,8 @@
 ---
 
 ## How it makes money (margins, fees, real figures with sources)
+
+**The point:** Agents earn a percentage when a sale completes, so slow markets hit them hard.
 
 ### The big firms
 
@@ -98,7 +106,7 @@
 | Same house, buying agent at 2% + VAT plus £3,000 retainer | 2.4% inc VAT + retainer | **about £123,000** |
 | Buying agent negotiating 5% off a £2m asking price | – | Saves **£100,000** (illustration from a buying agent [6]) |
 
-**What a buying agent sells:** access (off-market and early sight), negotiation, time saved and avoiding mistakes. Their own pitch: "saving a few thousand pounds on fees but overpaying by £100,000" is the real cost [6]. Some agents charge a **% of savings** model; critics say it is open to abuse because asking prices are often inflated [5].
+**What a buying agent sells:** access (off-market and early sight), negotiation, time saved and avoiding mistakes. Their own pitch: "saving a few thousand pounds on fees but overpaying by £100,000" is the real cost [6]. Some agents charge a **% of savings** model. Critics say it is open to abuse because asking prices are often inflated [5].
 
 ### Taxes buyers face (England, residential)
 
@@ -127,6 +135,8 @@
 
 ## Key players & famous names (UK and global)
 
+**The point:** A few big national firms lead, alongside boutique agents and buying agents.
+
 | Name | Type | Notes |
 |---|---|---|
 | **Savills** | Listed agency, 1855 | Global; country houses, PCL, rural; buying arm Prime Purchase [3][16] |
@@ -148,8 +158,10 @@
 
 ## Customers
 
+**The point:** Buyers are wealthy families moving up, moving for schools, or downsizing, plus overseas buyers.
+
 - **Domestic HNW families** trading up, moving for schools, or downsizing.
-- **International buyers** (Middle East, US, Asia, Europe); one buying agent says **about 60%** of its clients live abroad *(Low: firm claim)* [23].
+- **International buyers** (Middle East, US, Asia, Europe). One buying agent says **about 60%** of its clients live abroad *(Low: firm claim)* [23].
 - **Returning expats and new arrivals** using the 4-year FIG regime (see file 03).
 - **Country buyers** leaving London ("race for space" after 2020, now cooling) [1].
 - **Investors and landlords** (squeezed by the Renters' Rights Act and taxes) [11].
@@ -164,6 +176,8 @@
 ---
 
 ## Rules, regulation & bodies
+
+**The point:** Agents face money-laundering checks and consumer rules, though full regulation still hasn't arrived.
 
 | Rule or body | What it does |
 |---|---|
@@ -180,6 +194,8 @@
 ---
 
 ## Insider language (glossary)
+
+**The point:** These words help you follow how prime property is really bought and sold.
 
 | Term | Meaning |
 |---|---|
@@ -210,9 +226,25 @@
 | **Independent buying agent** | One with no ownership tie to a selling agency (AIBA's definition) [39] |
 | **Percentage-of-savings fee** | Buying agent paid a share (for example 15%) of the discount achieved [39] |
 
+### Words to own
+
+- **PCL:** the most expensive central London areas (**prime central London**). *Say it:* "Are you seeing buyers come back to PCL yet?"
+- **Off-market / quiet sale:** a home sold privately without public adverts. *Say it:* "Do you have anything off-market that fits my brief?"
+- **Sole agency / joint agency / multi-agency:** one agent, two agents, or several agents selling the same home. *Say it:* "Is it on a sole agency, or are other agents involved?"
+- **Guide price / OIEO:** a rough asking price, or 'offers in excess of' a figure. *Say it:* "Is that a guide price or OIEO?"
+- **Super-prime:** the very top tier of homes by price. *Say it:* "What counts as super-prime in this area?"
+
+### Say it better
+
+- **Quick version:** is it a good time to buy in london
+- **Clearer version:** For a family home in prime London, are sellers taking offers below asking right now, and by roughly how much?
+- **Why:** Name the specific thing. Naming the type of home and asking for a rough figure gets a usable answer.
+
 ---
 
 ## Stories worth knowing
+
+**The point:** The stories show how the surveying profession was born in a hotel meeting.
 
 1. **49 surveyors in a hotel (1868).** RICS began at the Westminster Palace Hotel, with John Clutton as first president [12].
 2. **The RICS boardroom crisis (2021).** The Levitt report found four non-executives were unfairly sacked after raising concerns about an audit, a scandal for the body that regulates property valuations [17].
@@ -221,15 +253,17 @@
 5. **Portals in the dock.** Rightmove faces a claim of up to about £1bn that it overcharged agents [18].
 6. **Savills goes big in capital markets.** The £827m Eastdil deal shows the agency moving towards investment banking-style advice [13][30].
 
-- **"If sellers have agents, why can't buyers?"** The Independent asked in 2010; APFBA's chairman said members had to sever links with selling arms and one agent charged **15% of the saving** instead of a percentage of price [39].
-- **The 2019 plan that stalled.** The RoPA working group recommended regulating agents; years later estate agents still need neither licence nor qualification [37].
+- **"If sellers have agents, why can't buyers?"** The Independent asked in 2010. APFBA's chairman said members had to sever links with selling arms and one agent charged **15% of the saving** instead of a percentage of price [39].
+- **The 2019 plan that stalled.** The RoPA working group recommended regulating agents. Years later estate agents still need neither licence nor qualification [37].
 - **Dinner on a steam train.** The buying-agent alliance AIBA traces its idea to two agents meeting at a networking event hosted by the Country House Department on the Watercress Line in Hampshire [39].
 
 ---
 
 ## Trends now
 
-- **Repricing and long sales times** in PCL; discounts to asking price of about 10% [2].
+**The point:** Prime London is repricing, with long sales times and discounts off asking prices.
+
+- **Repricing and long sales times** in PCL. Discounts to asking price of about 10% [2].
 - **Country market softening**: Prime Country House Index −4.2% in a year [1].
 - **Tax headwinds** (SDLT surcharges, HVCTS from 2028, property income tax) [8][10][11].
 - **Midlands and North prime outperform** the South [21].
@@ -237,22 +271,26 @@
 - **Consumer protection tightening** (material information, TPO complaints up 50%) [25].
 - **Agency consolidation and diversification** (Savills–Eastdil) [13].
 
-- **On social:** agencies use X as a research channel: Savills' Lucian Cook calls stamp duty "a drag on any market recovery", and Black Brick publishes a quarterly buyer report on off-market purchases and negotiation; at the same time partisan accounts blame the mansion tax and stamp duty for falling values, which is opinion rather than data [34][35].
+- **On social:** agencies use X as a research channel: Savills' Lucian Cook calls stamp duty "a drag on any market recovery", and Black Brick publishes a quarterly buyer report on off-market purchases and negotiation. At the same time partisan accounts blame the mansion tax and stamp duty for falling values, which is opinion rather than data [34][35].
 
-- **On social (LinkedIn and X):** agents frame the autumn Budget as the market's next test. A London agency partner's post asks "What could it mean for London's property market?" about the Autumn Budget and flags "the so-called 'Mansion Tax'"; a buying agency's X post says "the summer of 2026 has marked a turning point in prime transactions, according to estate agent Knight Frank"; and a property journalist's post says Knight Frank, JLL, Savills and Strutt & Parker "rethink Prime Central London Property forecasts" [44][45].
+- **On social (LinkedIn and X):** agents frame the autumn Budget as the market's next test. A London agency partner's post asks "What could it mean for London's property market?" about the Autumn Budget and flags "the so-called 'Mansion Tax'". a buying agency's X post says "the summer of 2026 has marked a turning point in prime transactions, according to estate agent Knight Frank". And a property journalist's post says Knight Frank, JLL, Savills and Strutt & Parker "rethink Prime Central London Property forecasts" [44][45].
 
 - **On social (X):** the mansion tax is now a party-political line. Mortgage Strategy posted that "the Conservatives' pledge to scrap the mansion tax highlights a growing ideological divide with Labour over home ownership and tax, according to Knight Frank" [48].
 
 ## The future (5–10 yrs)
 
+**The point:** Proper regulation of agents may finally arrive, with codes of practice and qualifications.
+
 - **Agent regulation** (code of practice, qualifications) may finally arrive [28].
-- **Data and AI valuations** reduce routine surveying work; complex Level 3 and Red Book work stays human *(inference)*.
+- **Data and AI valuations** reduce routine surveying work. Complex Level 3 and Red Book work stays human *(inference)*.
 - **Recovery timing**: Knight Frank expects PCL prices to **fall 3% in 2027**, be flat in 2028 and rise from 2029 [31] *(forecast)*.
 - **International flows** depend on tax policy and currency *(inference)*.
 - **Climate and energy rules** (EPC targets, flood risk) increasingly priced into country houses *(inference)*.
 - **Buying agents professionalise** as clients demand transparency on fees and conflicts.
 
 ## Problems & pain points
+
+**The point:** Slow, falling prime markets and failed sales are the main pain.
 
 1. **Slow, falling prime markets** and failed sales [1][2].
 2. **Tax uncertainty** and the end of the non-dom regime (see file 03).

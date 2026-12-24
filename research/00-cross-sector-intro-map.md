@@ -13,6 +13,8 @@
 
 ## 1. How to read this map
 
+**The point:** Read the map as 'who needs whom': each row needs help, each column can give it.
+
 - **Rows = the sector that needs help.** **Columns = the sector that provides the solution.**
 - **H** = high value (top partner in that sector's file), **M** = medium, **L** = low or occasional, **·** = itself.
 - Ratings are **our judgement** from the research in files 01–10. They are not survey data.
@@ -116,6 +118,8 @@
 
 ## 5. Patterns worth knowing
 
+**The point:** The best introductions follow an event, like a sale, a move or an inheritance, not just a sector.
+
 1. **Triggers beat sectors.** The best intros are tied to an event:
    - **house purchase** → 02, 05, 09, 04
    - **death or divorce** → 01, 07
@@ -129,6 +133,8 @@
 
 ## 6. Intro etiquette and compliance (checklist)
 
+**The point:** Some introductions touch regulated advice, so check the rules before you connect people.
+
 - **Regulated advice (07):** FCA rules on inducements and conflicts. Disclose any referral fee [07 §7].
 - **Clubs (06):** most ban soliciting members, so make the intro **programming-led** [06 §7].
 - **Schools (09):** **safeguarding** checks for anyone working with pupils [09 §7].
@@ -136,6 +142,12 @@
 - **Staffing (05):** agencies can't charge work-seekers fees (Conduct Regulations 2003) [05 §4].
 - **Travel (10):** clarify **who is the package organiser** under PTR 2018 [10 §7].
 - **Confidentiality:** UHNW clients expect **NDAs and discretion** [05 §4].
+
+### Say it better
+
+- **Quick version:** can you introduce me to someone
+- **Clearer version:** Could you introduce me to someone in private banking? I'm meeting a family who've just sold their business, and they want help with what's next.
+- **Why:** Finish the 'so'. Giving the trigger and the reason makes the intro worth taking.
 
 ## 7. A template for an introduction
 

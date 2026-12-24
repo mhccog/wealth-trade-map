@@ -1,12 +1,14 @@
 # 18 · Savile Row tailoring and shirtmaking
 
-*Reading time: about 20 minutes · Researched 10 Dec 2026 · London focus · [n] = Sources list; "estimate" = weak number; "(background)" = well-known context not re-sourced here.*
+*Reading time: about 14 minutes · Researched 10 Dec 2026 · London focus · [n] = Sources list; "estimate" = weak number; "(background)" = well-known context not re-sourced here.*
 
 ## Quick picture (5 lines)
 
+**The point:** Savile Row sells hand-cut, hand-sewn suits, and its name is the trade's biggest asset.
+
 1. Savile Row is a few hundred metres of Mayfair that sells **hand-cut, hand-sewn suits from about £6,700–£7,500** for a two-piece, needing **at least 50 hours of hand work** under Savile Row Bespoke Association rules and usually three fittings [1][2][3].
-2. The firms are small: an independent like **Richard Anderson** turned over **£1.5m+** from bespoke suits; **Henry Poole** (since 1806/1846) reported **£786k profit** in its 2025 accounts as a small company [3][4].
-3. Jermyn Street, around the corner, is the shirt street: ready-made shirts from **~£37 (chains) to £495 (old houses)**; **Turnbull & Asser** (1885) turns over **~£10m** but hasn't made a profit since 2015 [5][6].
+2. The firms are small: an independent like **Richard Anderson** turned over **£1.5m+** from bespoke suits. **Henry Poole** (since 1806/1846) reported **£786k profit** in its 2025 accounts as a small company [3][4].
+3. Jermyn Street, around the corner, is the shirt street: ready-made shirts from **~£37 (chains) to £495 (old houses)**. **Turnbull & Asser** (1885) turns over **~£10m** but hasn't made a profit since 2015 [5][6].
 4. Demand came back after COVID: **Huntsman** bespoke revenue was **up 35% on 2019** in 2024, with bespoke **84%** of turnover [3].
 5. The threats: cutters and tailors are scarce, rents rise, "bespoke" is used loosely by non-bespoke brands, and tourists no longer get VAT back [7][8].
 
@@ -14,14 +16,16 @@
 
 ## Origins & history
 
+**The point:** A quiet residential street turned to cloth over a century and became famous.
+
 **A residential street turns to cloth (1730s–1840s)**
 - Savile Row was built in the **1730s** on the Burlington estate and named after **Lady Dorothy Savile**, wife of the 3rd Earl of Burlington [9].
 - Tailors gathered first in Cork Street (~1790), then on Savile Row from **1803** — James Hawkes, a military tailor, was among the first [9][7].
 - **Beau Brummell** (Regency) made sober, perfectly cut dark coats the gentleman's uniform (background).
 
 **The golden century (1846–1950s)**
-- **1846:** **Henry Poole** opened an entrance on Savile Row; in **1865** the firm cut a short smoking jacket for the future Edward VII — which Poole's own history credits as the first **dinner jacket** (tuxedo) [14][9].
-- **1849:** Henry Huntsman founded **Huntsman** [9]; **1865: Dege & Skinner**, still family-run [10].
+- **1846:** **Henry Poole** opened an entrance on Savile Row. In **1865** the firm cut a short smoking jacket for the future Edward VII — which Poole's own history credits as the first **dinner jacket** (tuxedo) [14][9].
+- **1849:** Henry Huntsman founded **Huntsman** [9]. **1865: Dege & Skinner**, still family-run [10].
 - Poole's ledgers (from 1865, 130 handwritten books) list clients from **Bismarck to Churchill** — who refused to pay a **£137** bill after a dispute [7].
 - **Gieves & Hawkes** has occupied **No. 1 Savile Row since 1913** [11].
 - Military and court work underpinned the street before civilian fashion did [9].
@@ -32,20 +36,22 @@
 - **2004:** the **Savile Row Bespoke Association (SRBA)** forms to protect the craft — rules include the 50-hour minimum [2][9].
 
 **Modern era**
-- **2012–13:** tailors protested **Abercrombie & Fitch's** children's store at No. 3; it opened in 2013 and closed by 2021 [9].
+- **2012–13:** tailors protested **Abercrombie & Fitch's** children's store at No. 3. It opened in 2013 and closed by 2021 [9].
 - **2022:** **Frasers Group** (Mike Ashley) bought **Gieves & Hawkes** and its No. 1 Savile Row flagship from its Hong Kong parent, Trinity Ltd, which was being liquidated (November 2022) [11][15].
 - **2024:** bespoke orders rebound as people return to offices [3].
 
 ### More dates and shifts
-- **1806:** **James Poole** opened the tailoring business; **Henry Poole** inherited it in 1846 and created the Savile Row entrance, making it the Row's first tailor. **Napoleon III** granted a warrant in **1858** [14].
-- **1906:** Anderson & Sheppard was founded; **Huntsman** dates to **1849** [9][14].
+- **1806:** **James Poole** opened the tailoring business. **Henry Poole** inherited it in 1846 and created the Savile Row entrance, making it the Row's first tailor. **Napoleon III** granted a warrant in **1858** [14].
+- **1906:** Anderson & Sheppard was founded. **Huntsman** dates to **1849** [9][14].
 - **1950s to 2006:** the Row shrank from about **40 tailoring firms to 19** by 2006, with rents up **57% since 1995** and tailors fearing redevelopment and chain-store entry [16].
-- **2004:** the SRBA was launched by **five houses**; it now has **22 member and associate houses** [17].
+- **2004:** the SRBA was launched by **five houses**. It now has **22 member and associate houses** [17].
 - **2020:** **Kilgour** entered administration and is now an online-only ready-to-wear label [15].
 
 ---
 
 ## How it works (value chain, day-to-day, who does what)
+
+**The point:** A first suit takes several fittings, and each one shapes it more closely to you.
 
 ### The bespoke process
 
@@ -60,15 +66,15 @@
 | **Making** | Coat-makers, trouser-makers, waistcoat-makers sew by hand; finishers do buttonholes | Outworkers or in-house tailors |
 | **Final fitting & delivery** | Pressing, last adjustments | House |
 
-- **Typical timing:** **three fittings** for a first commission, fewer later; 8–12 weeks or longer [3][1].
+- **Typical timing:** **three fittings** for a first commission, fewer later. 8–12 weeks or longer [3][1].
 - **Hand work:** at least **50 hours** for a two-piece under SRBA standards [2][3].
-- **House styles** differ: Huntsman's one-button structured coat; **Anderson & Sheppard's** soft drape; **Henry Poole's** classic English cut (background).
+- **House styles** differ: Huntsman's one-button structured coat. **Anderson & Sheppard's** soft drape. **Henry Poole's** classic English cut (background).
 
 ### Who does what
 - **Head cutter:** the star — clients follow cutters between houses (background).
 - **Undercutters and trimmers.**
 - **Coat-makers** (the most skilled sewing role), **trouser-makers**, **waistcoat-makers**, **finishers** — many self-employed outworkers working in basements or at home (background).
-- **Apprentices:** the SRBA and houses run apprenticeships; a full coat-maker takes about five years (background) [12].
+- **Apprentices:** the SRBA and houses run apprenticeships. a full coat-maker takes about five years (background) [12].
 - **Cloth merchants:** Holland & Sherry, Harrisons of Edinburgh, Dormeuil, Fox Brothers (Somerset, 1772) (background; see file 34 for mills).
 
 ### Bespoke vs made-to-measure vs ready-to-wear
@@ -82,8 +88,8 @@
 
 ### Shirtmaking (Jermyn Street)
 - **Bespoke shirts:** individual pattern, often a minimum first order of several shirts, a trial shirt to wash and fit (background).
-- **Houses:** Turnbull & Asser, Emma Willis, Budd, New & Lingwood, Hilditch & Key, Harvie & Hudson; chains include Charles Tyrwhitt and T.M. Lewin (background) [5].
-- **Ready-made prices:** **£145–£495** at old houses; **~£37** on multi-buy at chains, ~£70 full price (Sept 2026 checks) [5].
+- **Houses:** Turnbull & Asser, Emma Willis, Budd, New & Lingwood, Hilditch & Key, Harvie & Hudson. Chains include Charles Tyrwhitt and T.M. Lewin (background) [5].
+- **Ready-made prices:** **£145–£495** at old houses. **~£37** on multi-buy at chains, ~£70 full price (Sept 2026 checks) [5].
 
 ### What "bespoke" means under the SRBA rulebook
 The Savile Row Bespoke Association's standards are the most precise definition of the craft that exists:
@@ -91,7 +97,7 @@ The Savile Row Bespoke Association's standards are the most precise definition o
 - **Garments are made within 100 yards of Savile Row** [17].
 - **Members must offer at least 2,000 cloths** [17].
 - **Technical rules:** jacket foreparts **hand-canvassed**, **buttonholes sewn by hand**, **sleeves attached by hand** and **linings felled by hand** [17].
-- **Time:** an average of **50+ hours** to make a suit [17]; the Association's standard also calls for **three intermediate fittings** and about **30 measurements** [17].
+- **Time:** an average of **50+ hours** to make a suit [17]. The Association's standard also calls for **three intermediate fittings** and about **30 measurements** [17].
 - **Full membership** also requires employing a **salaried apprentice** [17].
 
 **Cloth supply:** SRBA associate members include mills and merchants such as **Dormeuil, Dugdale Bros, Harrisons and Huddersfield Fine Worsteds** [18].
@@ -108,6 +114,8 @@ The Savile Row Bespoke Association's standards are the most precise definition o
 
 ## How it makes money (margins, fees, real figures with sources)
 
+**The point:** Prices are high, but labour is too, so a tailor's margin depends on skilled hours.
+
 ### Firm numbers
 
 | Firm | Figures | Source |
@@ -121,7 +129,7 @@ The Savile Row Bespoke Association's standards are the most precise definition o
 ### The economics of a suit (our reasoning, figures from sources)
 - **Price:** £6,700 (Huntsman) to £7,500+ (typical start) [1][3].
 - **Labour:** 50+ hours of hand work plus cutter time and fittings [2].
-- **Cloth:** usually 3.5m for a suit (background); premium cloths can add thousands.
+- **Cloth:** usually 3.5m for a suit (background). Premium cloths can add thousands.
 - **Overheads:** Mayfair rent, showroom, trunk-show travel.
 - **Example:** at £7,000 a suit, a house needs ~**215 suits** to reach £1.5m — Richard Anderson's actual volume [3] (our calculation).
 
@@ -150,6 +158,8 @@ The Savile Row Bespoke Association's standards are the most precise definition o
 
 ## Key players & famous names (UK and global)
 
+**The point:** Famous clients and old houses built the Row's name.
+
 
 
 | House | Founded | Note |
@@ -165,7 +175,7 @@ The Savile Row Bespoke Association's standards are the most precise definition o
 
 **Famous names:** Beau Brummell, Edward VII, Winston Churchill, Tommy Nutter, Hardy Amies, Ozwald Boateng, Kathryn Sargent (first woman master tailor on the Row, background) [7].
 
-**Bodies:** **Savile Row Bespoke Association** [2]; Golden Shears (tailoring students' award, background); Merchant Taylors' Company (livery, background).
+**Bodies:** **Savile Row Bespoke Association** [2]. Golden Shears (tailoring students' award, background). Merchant Taylors' Company (livery, background).
 
 **On social:**
 - **Podcast: Henry Poole's Simon Cundey.** The Menswear Style Podcast (episode 17, January 2017) interviews Simon Cundey of Henry Poole, with the show notes promising how "their family introduced the Tuxedo to America", alongside tailors Gresham Blake and Joshua Kane on modernising the dinner jacket [26]. It shows how the houses use podcasts and YouTube as storytelling channels.
@@ -175,6 +185,8 @@ The Savile Row Bespoke Association's standards are the most precise definition o
 ---
 
 ## Customers
+
+**The point:** Clients range from long-standing regulars to new buyers who want something made just for them.
 
 
 
@@ -196,6 +208,8 @@ The Savile Row Bespoke Association's standards are the most precise definition o
 
 ## Rules, regulation & bodies
 
+**The point:** This section covers the bodies and rules that shape the trade, so you know who sets the standard.
+
 | Rule / body | What it does |
 |---|---|
 | **SRBA standards** | Members' two-piece suits must have ≥50 hours of hand work; bespoke defined by hand-drafted pattern and fittings [2] |
@@ -208,6 +222,8 @@ The Savile Row Bespoke Association's standards are the most precise definition o
 ---
 
 ## Insider language (glossary)
+
+**The point:** These words are how tailors talk about cutting, fitting and making.
 
 
 
@@ -244,10 +260,26 @@ The Savile Row Bespoke Association's standards are the most precise definition o
 **On social:**
 - **"House style" is the YouTube hook.** Kirby Allison's walking-tour video is titled "Huntsman v Henry Poole v Anderson & Sheppard House Style Comparison", and its description asks "What Makes A Savile Row Tailor Unique?" [25]. The term "house style" (each firm's signature cut) is how enthusiasts compare houses before choosing one.
 
+### Words to own
+
+- **Bespoke:** made from a pattern cut for you alone. *Say it:* "Is this truly bespoke, or made to measure?"
+- **Cutter:** the person who measures you and cuts your pattern. *Say it:* "Who will be my cutter?"
+- **Baste / forward / finished fitting:** the stages of fitting as the suit takes shape. *Say it:* "Is the next one a baste fitting or a forward?"
+- **Coat-maker:** the tailor who sews the jacket together. *Say it:* "Is the coat-maker in-house?"
+- **Canvas / floating canvas:** the inner layer that shapes the jacket. *Say it:* "Is it fully canvassed?"
+
+### Say it better
+
+- **Quick version:** how much is a suit
+- **Clearer version:** What's the starting price for a two-piece suit, and how many fittings should I plan for?
+- **Why:** Name the specific thing. Price and fittings are the two things that shape your decision.
+
 
 ---
 
 ## Stories worth knowing
+
+**The point:** The stories show how one tailor can invent a style that lasts a century.
 
 
 
@@ -258,7 +290,7 @@ The Savile Row Bespoke Association's standards are the most precise definition o
 5. **Turnbull & Asser's decade of losses.** The royal shirtmaker has lost money every year since 2015 despite ~£10m turnover [6].
 6. **Abbey Road.** Three of the four Beatles on the cover wore Tommy Nutter (background).
 
-7. **The Row shrinks.** In 1950s there were about 40 tailors; by 2006 only 19 remained, and the Row's defenders fought chain shops and rent rises [16].
+7. **The Row shrinks.** In 1950s there were about 40 tailors. By 2006 only 19 remained, and the Row's defenders fought chain shops and rent rises [16].
 8. **Napoleon's tailor.** Henry Poole received Napoleon III's warrant in 1858, long before the dinner jacket [14].
 9. **A name loses its shop.** Kilgour's collapse in 2020 and its move online show that even a Savile Row name can lose its shop [15].
 
@@ -271,12 +303,14 @@ The Savile Row Bespoke Association's standards are the most precise definition o
 
 ## Trends now
 
+**The point:** The return to the office is driving bespoke demand.
+
 
 
 
 
 - **Office return drives bespoke demand** [3].
-- **Softer, more casual tailoring:** suits worn with T-shirts; cotton, linen and seersucker [3].
+- **Softer, more casual tailoring:** suits worn with T-shirts. Cotton, linen and seersucker [3].
 - **Women's bespoke** grows [3].
 - **Heritage storytelling** (archives, films) [7].
 - **Consolidation and outside owners** (Frasers) [11].
@@ -296,6 +330,8 @@ The Savile Row Bespoke Association's standards are the most precise definition o
 
 ## The future (5–10 yrs)
 
+**The point:** These are projections, not facts, so read them as educated guesses.
+
 *Projections, not facts.*
 - **Skills are the constraint** — training coat-makers takes years [12].
 - **More women and younger clients** [3].
@@ -306,6 +342,8 @@ The Savile Row Bespoke Association's standards are the most precise definition o
 ---
 
 ## Problems & pain points
+
+**The point:** There aren't enough cutters and coat-makers coming through.
 
 
 

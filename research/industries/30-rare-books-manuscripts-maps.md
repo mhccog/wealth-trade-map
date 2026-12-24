@@ -1,8 +1,10 @@
 # 30 · Rare books, manuscripts and maps
 
-*Reading time: about 20 minutes · Researched 10 Dec 2026 · UK focus, global market*
+*Reading time: about 19 minutes · Researched 10 Dec 2026 · UK focus, global market*
 
 ## Quick picture (5 lines)
+
+**The point:** Rare books, manuscripts and maps are a small, old, global trade where condition and rarity rule.
 
 1. A small, old, global trade in **printed books, manuscripts, letters, archives, maps and atlases**. Its value comes from **rarity, condition, completeness, edition and provenance**.
 2. Auction sales of books and collectible paper reached about **$1.23bn in 2025 (+8.2%)**. The median lot was only **$288**, so this is a long tail with a thin trophy top [1].
@@ -13,6 +15,8 @@
 ---
 
 ## Origins & history
+
+**The point:** The trade runs from handwritten manuscripts through early printing to today's collectors.
 
 **Manuscripts to print**
 - Before about 1450, books were copied by hand, often in monasteries. Illuminated manuscripts such as psalters and books of hours are now among the most valuable lots. In 2025 an illuminated Psalter led a Sotheby's London manuscripts sale at **£330,200** in a **£1.98m** sale [8].
@@ -44,6 +48,8 @@
 - **Blaeu's** *Atlas Maior* (1662–5) reused Speed's English material in a more refined Dutch style [11]. **Mercator's** 1569 world map was a landmark, though his *Atlas* was completed after his death, in 1595 [12].
 
 ## How it works (value chain, day-to-day, who does what)
+
+**The point:** Items flow from estates and collections through dealers and auctions to collectors and libraries.
 
 ### The chain
 
@@ -86,7 +92,7 @@ Sources ──► "Runners"/scouts, house clearances, estates, institutions de-a
 
 ### How a bookseller actually describes an item *(general trade practice)*
 
-A catalogue entry is a small piece of scholarship. It gives the author, title and imprint; the format (folio, quarto, octavo) and **collation** (every leaf and plate checked against a bibliography); the **edition and issue points**; the binding; an honest account of condition (the ABA Code requires restoration to be disclosed [2]); the **provenance**; and a reference such as ESTC, Wing or Gibson so the buyer can check.
+A catalogue entry is a small piece of scholarship. It gives the author, title and imprint. The format (folio, quarto, octavo) and **collation** (every leaf and plate checked against a bibliography). The **edition and issue points**; the binding. An honest account of condition (the ABA Code requires restoration to be disclosed [2]); the **provenance**. And a reference such as ESTC, Wing or Gibson so the buyer can check.
 
 This is why a rare-book dealer's real asset is knowledge. A wrongly described copy is a claim waiting to happen, and an accurate description of an obscure item can double its price.
 
@@ -98,6 +104,8 @@ This is why a rare-book dealer's real asset is knowledge. A wrongly described co
 ---
 
 ## How it makes money (margins, fees, real figures with sources)
+
+**The point:** Auctions bring in big totals, but prices for ordinary old books have collapsed.
 
 ### Market size
 
@@ -170,6 +178,8 @@ This is why a rare-book dealer's real asset is knowledge. A wrongly described co
 
 ## Key players & famous names (UK and global)
 
+**The point:** A handful of UK dealers and auction houses lead the trade.
+
 **UK dealers**
 - **Peter Harrington** (Chelsea and Mayfair): the largest UK rare bookseller by turnover [4].
 - **Maggs Bros** (1853), now in Bloomsbury [3].
@@ -204,6 +214,8 @@ This is why a rare-book dealer's real asset is knowledge. A wrongly described co
 
 ## Customers
 
+**The point:** Sales are triggered by life events like inheritance and downsizing.
+
 | Segment | What they buy | Behaviour |
 |---|---|---|
 | **Private collectors (HNW)** | First editions (literature, science, children's books), fine bindings, signed or inscribed copies, maps | Collect *themes* (Bond, Darwin, Churchill, Tolkien, travel, cartography). Loyal to dealers |
@@ -221,6 +233,8 @@ This is why a rare-book dealer's real asset is knowledge. A wrongly described co
 ---
 
 ## Rules, regulation & bodies
+
+**The point:** Export licences and cultural rules control important items leaving the UK.
 
 **Export licensing (UK)**
 - **Manuscripts, documents and archives over 50 years old** (including manuscript maps and scores) have a **£0 threshold**: an **individual export licence is required at any value** [7].
@@ -241,8 +255,8 @@ This is why a rare-book dealer's real asset is knowledge. A wrongly described co
 **Bodies:** **ABA** (UK and Ireland, 1906) [2], **ILAB** [2], **Arts Council England Export Licensing Unit** [7], and **HMRC**.
 
 ### More detail on the export system
-- **Three Waverley criteria** decide whether an item is a "national treasure": it is **closely connected with UK history and national life**; it is of **outstanding aesthetic importance**; or it is of **outstanding significance for the study of some branch of art, learning or history**. Meeting any one can trigger a temporary export deferral [16].
-- Thresholds shown in the 2021 Arts Council guidance: manuscripts and documents over 50 years old need a licence at any value; printed books over 100 years old at £42,932; printed maps over 200 years old at £12,879 [25]. *Thresholds are reviewed over time, so check the current Arts Council table before relying on them.*
+- **Three Waverley criteria** decide whether an item is a "national treasure": it is **closely connected with UK history and national life**. It is of **outstanding aesthetic importance**. Or it is of **outstanding significance for the study of some branch of art, learning or history**. Meeting any one can trigger a temporary export deferral [16].
+- Thresholds shown in the 2021 Arts Council guidance: manuscripts and documents over 50 years old need a licence at any value. Printed books over 100 years old at £42,932. Printed maps over 200 years old at £12,879 [25]. *Thresholds are reviewed over time, so check the current Arts Council table before relying on them.*
 
 ### More detail on anti-money-laundering
 - Auction houses and dealers entered the UK anti-money-laundering regime from **10 January 2020**, with registration required by **10 January 2021** [26].
@@ -252,6 +266,8 @@ This is why a rare-book dealer's real asset is knowledge. A wrongly described co
 ---
 
 ## Insider language (glossary)
+
+**The point:** These words help you describe a book like a dealer would.
 
 | Term | Meaning |
 |---|---|
@@ -285,9 +301,25 @@ This is why a rare-book dealer's real asset is knowledge. A wrongly described co
 - **On social:**
   - The trade's old information edge is a recurring theme. The same Substack says that in "a knowledge-intensive business like the rare book trade, the less customers and competing dealers know the better, at least from the perspective of established booksellers", and recalls that a long run of the print price guide *American Book Prices Current* was the mark of a serious dealer's shelf [27].
 
+### Words to own
+
+- **First edition, first impression:** the very first printing of a book. *Say it:* "Is it a true first edition, first impression?"
+- **Points / issue points:** small details that prove which printing a copy is. *Say it:* "What are the points that confirm it's a first issue?"
+- **Incunable:** a book printed in Europe's earliest days of printing. *Say it:* "Is that an incunable?"
+- **Folio / quarto:** book sizes, based on how the paper sheets were folded. *Say it:* "Is it a folio or a quarto?"
+- **Provenance:** the record of who owned an item before. *Say it:* "What's the provenance on this copy?"
+
+### Say it better
+
+- **Quick version:** is this book worth anything
+- **Clearer version:** Is this a first printing, what condition is it in, and has a copy like it sold recently?
+- **Why:** One ask at a time. Edition, condition and recent sales are the three things that set value.
+
 ---
 
 ## Stories worth knowing
+
+**The point:** The stories show how a heist and a few great finds made headlines.
 
 1. **The "Mission: Impossible" heist (2017).** A gang abseiled through the roof of a **Feltham** warehouse, avoiding sensors, and stole about **240 rare books** worth **over £2.5m**, including works by Galileo and Newton belonging to dealers in transit to a US fair. **236 were found** in 2020 buried under a house in Romania, some damaged by water and mould [28]. *Lesson: transit and storage are the weak link.*
 2. **The Codex Sassoon ($38.1m, 2023).** The most valuable book ever sold at auction: a near-complete Hebrew Bible about 1,100 years old, bought for a museum in Tel Aviv [18].
@@ -305,6 +337,8 @@ This is why a rare-book dealer's real asset is knowledge. A wrongly described co
 ---
 
 ## Trends now
+
+**The point:** More lots are selling, but prices are flat.
 
 - **Volume up, prices flat.** 2025 growth came from more lots, not higher prices. Real prices fell after inflation [1].
 - **The top is holding:** **26 lots over $1m** in 2025, more than double 2023's 12 [1].
@@ -324,6 +358,8 @@ This is why a rare-book dealer's real asset is knowledge. A wrongly described co
 
 ## The future (5–10 yrs)
 
+**The point:** This is a reasoned outlook, not a sourced forecast.
+
 *Reasoned outlook, not sourced forecasts.*
 
 - **Polarisation deepens:** trophy and "iconic" books keep rising while common antiquarian stock keeps sliding. The median lot ($288) is a warning [1].
@@ -336,6 +372,8 @@ This is why a rare-book dealer's real asset is knowledge. A wrongly described co
 ---
 
 ## Problems & pain points
+
+**The point:** The middle market is shrinking as online listings drive down ordinary prices.
 
 1. **Shrinking middle market:** the price of ordinary antiquarian books collapsed with online listings, and the median is $288 [1].
 2. **Theft and transit risk:** the Feltham heist [28] and library thefts [6].

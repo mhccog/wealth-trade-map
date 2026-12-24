@@ -1,11 +1,13 @@
 # 24 · Wealth management and stockbroking
 
-*Reading time: about 19 minutes · Researched 10 Dec 2026 · UK focus*
+*Reading time: about 13 minutes · Researched 10 Dec 2026 · UK focus*
 *(Banking and lending are in file 23. This file covers managing money: advisers, discretionary managers, stockbrokers and platforms.)*
 
 ---
 
 ## Quick picture (5 lines)
+
+**The point:** Wealth managers and stockbrokers look after a huge pool of money for millions of UK clients.
 
 1. UK private banking and wealth management together look after **£1.6tn+** for **4m+ clients**, employing **60,000+** people [1]. But only **8.6% of adults (4.6m)** took regulated financial advice in the year to May 2024 [2].
 2. Three main business types: **financial advisers/planners** (advice, pensions, tax), **discretionary wealth managers** (run portfolios, the heirs of the old stockbrokers) and **platforms/execution-only brokers** (DIY investing). Most charge a **% of assets** — advisers average **0.85% a year** [3].
@@ -17,10 +19,12 @@
 
 ## Origins & history
 
+**The point:** The stock market grew from London coffee houses, and a big deregulation reshaped it later.
+
 **Coffee houses to the Big Bang**
-- London's stock market began when dealers expelled from the Royal Exchange moved to **Jonathan's Coffee House in Change Alley in 1698**; John Castaing published price lists there [11].
+- London's stock market began when dealers expelled from the Royal Exchange moved to **Jonathan's Coffee House in Change Alley in 1698**. John Castaing published price lists there [11].
 - For centuries the market split roles: **stockbrokers** (agents for clients, earning **fixed commissions**) and **jobbers** (market-makers dealing on their own account) [11].
-- **Big Bang, 27 October 1986**: the London Stock Exchange **abolished minimum fixed commissions** and the broker/jobber split, letting firms act as both. Foreign banks bought up old partnerships; trading moved to screens [11][12].
+- **Big Bang, 27 October 1986**: the London Stock Exchange **abolished minimum fixed commissions** and the broker/jobber split, letting firms act as both. Foreign banks bought up old partnerships. Trading moved to screens [11][12].
 - The old private-client stockbrokers became today's **wealth managers** (e.g. Brewin Dolphin, Rathbones, Charles Stanley) *(general history)*.
 
 **Advisers: from commission to fees**
@@ -37,13 +41,15 @@
 
 ### More history: Huguenot brokers, the Queen's stockbroker and the great merger wave
 - **Cazenove & Co** was founded in **1823** by **Philip Cazenove** (of Huguenot descent) after joining his brother-in-law John Menet's business, and became one of the City's best-known brokers, widely reported to be the **Queen's stockbroker** (never publicly confirmed). In **November 2004** it agreed to combine its investment-banking business with JPMorgan's UK operation as **JPMorgan Cazenove** [20][21].
-- **Why this matters:** the old family-run partnerships either sold to banks after Big Bang or reinvented themselves as **investment managers** looking after private clients' money; the "stockbroker" of 1960 became the "wealth manager" of 2020 *(our reading)*.
+- **Why this matters:** the old family-run partnerships either sold to banks after Big Bang or reinvented themselves as **investment managers** looking after private clients' money. The "stockbroker" of 1960 became the "wealth manager" of 2020 *(our reading)*.
 - **Charles Stanley.** Raymond James agreed in **2021** to buy Charles Stanley for about **£279m** [22].
 - **Investec Wealth & Investment UK.** Rathbones agreed in **2023** to buy it in an all-share deal valuing the unit at **£839m** [23].
 
 ---
 
 ## How it works (value chain, day-to-day, who does what)
+
+**The point:** Advice follows a chain from client, to adviser, to investment managers and the platform that holds it.
 
 ### The business types
 
@@ -80,6 +86,8 @@
 
 ## How it makes money (margins, fees, real figures with sources)
 
+**The point:** Firms mostly charge a yearly percentage of the money they look after.
+
 ### Fees
 
 | Charge | Typical level | Source |
@@ -92,7 +100,7 @@
 **Worked example (our calculation):** a £2m portfolio at 0.85% advice + 0.75% management + 0.2% fund costs ≈ **£36,000 a year**. Fees compound — a 1.8% total cost takes a large share of a 5–6% return.
 
 ### The economics of scale
-- Revenue = **assets × fee rate**. Rising markets lift revenue automatically; falling markets cut it.
+- Revenue = **assets × fee rate**. Rising markets lift revenue automatically. Falling markets cut it.
 - Costs are mostly people and technology — hence **consolidation**: buy client books, move them onto one platform, cut duplicate costs. Rathbones reported **£76m of annual synergies** from Investec Wealth (target £60m) [5].
 
 ### The big players' numbers
@@ -131,7 +139,7 @@
 - The old **private-client stockbroker** split in two: the **discretionary wealth manager** (Rathbones, Brewin) and the **DIY platform**.
 - **AJ Bell** (year to Sep 2025): **£103.3bn** platform assets (+19%), **644,000** customers (+102,000) [19].
 - **Hargreaves Lansdown**, once the FTSE 100 platform champion, is now private equity-owned [8].
-- Platforms earn **% of assets plus dealing fees**; app-based brokers (Trading 212, Freetrade) compete on **zero-commission** trades *(general)*.
+- Platforms earn **% of assets plus dealing fees**. App-based brokers (Trading 212, Freetrade) compete on **zero-commission** trades *(general)*.
 
 **Scale benchmarks, year-end 2025 (our reading: size is by funds, not profit)**
 
@@ -148,6 +156,8 @@
 ---
 
 ## Key players & famous names (UK and global)
+
+**The point:** Big wealth managers grew out of old stockbroking firms.
 
 **Wealth managers (ex-stockbrokers)**
 - **Rathbones** (Liverpool roots, 18th-century merchant family) [5]
@@ -172,6 +182,8 @@
 
 ## Customers
 
+**The point:** Most UK adults never take advice, which leaves a big advice gap.
+
 | Segment | Needs | Who serves them |
 |---|---|---|
 | **Mass affluent** (£100k–£1m) | Pensions, ISAs, retirement income | IFAs, SJP, platforms |
@@ -190,6 +202,8 @@
 
 ## Rules, regulation & bodies
 
+**The point:** Tax changes and regulators' rules drive much of the demand for advice.
+
 | Rule | What it means | Source |
 |---|---|---|
 | **Retail Distribution Review (2013)** | Banned commission on retail investment advice; set qualification standards | [13] |
@@ -206,13 +220,15 @@
 
 ### More regulation detail: advice, ongoing services and protection
 - **Targeted support** started on **6 April 2026**: authorised firms can give **group-based suggestions** about pensions and investments to people with common characteristics, without a full personal recommendation [26].
-- **Ongoing advice fees (CP26/10, PS26/27).** The FCA is simplifying the rules so firms may charge for ongoing services that meet a need and offer fair value, even without a new recommendation each time; **clients must be able to cancel**. The final simplified rules take effect on **2 June 2027** [26][27].
+- **Ongoing advice fees (CP26/10, PS26/27).** The FCA is simplifying the rules so firms may charge for ongoing services that meet a need and offer fair value, even without a new recommendation each time. **clients must be able to cancel**. The final simplified rules take effect on **2 June 2027** [26][27].
 - **Investor compensation.** From **1 December 2025** the FSCS deposit limit rose to **£120,000**, but **investment protection stays at £85,000** per eligible person per firm (covering ISAs and SIPPs) [28]. *Why it matters to wealthy clients (our reading):* a wealth manager's collapse is covered up to £85,000 for failure to return client assets, so **custody arrangements** (who holds the assets) matter far more than the compensation cap.
-- **Market structure.** The FCA's 2025 survey counted around **5,500** advice firms and **31,000** advisers; 99% of firms meet clients in person, and AI use in the advice process was reported by **14% of small, 38% of medium and over half of large firms** [18].
+- **Market structure.** The FCA's 2025 survey counted around **5,500** advice firms and **31,000** advisers. 99% of firms meet clients in person, and AI use in the advice process was reported by **14% of small, 38% of medium and over half of large firms** [18].
 
 ---
 
 ## Insider language (glossary)
+
+**The point:** These words are how advisers talk about fees, services and portfolios.
 
 | Term | Meaning |
 |---|---|
@@ -244,22 +260,40 @@
 | **Execution-only** | Dealing without advice |
 | **Jobber** | Pre-1986 market-maker |
 
+### Words to own
+
+- **Discretionary management:** letting a manager make investment decisions for you. *Say it:* "Would you run it on a discretionary basis?"
+- **Ongoing advice service:** a yearly service with regular reviews, paid for over time. *Say it:* "What do I actually get from the ongoing advice service?"
+- **Assets under advice (AuA):** the money an adviser gives advice on. *Say it:* "How much is under advice at your firm?"
+- **Paraplanner:** the person who does the research and paperwork behind advice. *Say it:* "Does a paraplanner prepare my report?"
+- **Targeted support:** a new lighter form of help, between guidance and full advice. *Say it:* "Could targeted support be enough for me?"
+
+### Say it better
+
+- **Quick version:** what are your fees
+- **Clearer version:** What's the total yearly cost, all in, as a percentage and in pounds on my portfolio?
+- **Why:** Name the specific thing. Asking for the all-in cost in pounds stops fees hiding in layers.
+
 ---
 
 ## Stories worth knowing
 
+**The point:** The stories show how the stock market began with dealers in coffee houses.
+
 - **The coffee-house market.** The LSE grew from dealers thrown out of the Royal Exchange for rowdiness who moved to Jonathan's Coffee House in 1698 [11].
-- **Big Bang.** On 27 October 1986 fixed commissions vanished overnight; centuries-old partnerships were sold to global banks, and London became a modern financial centre [11][12].
+- **Big Bang.** On 27 October 1986 fixed commissions vanished overnight. Centuries-old partnerships were sold to global banks, and London became a modern financial centre [11][12].
 - **SJP's fee reckoning.** Britain's largest wealth firm set aside hundreds of millions to refund clients who paid for ongoing advice they may not have received, then overhauled its charges in 2025 [4].
 - **The Hargreaves take-private.** A FTSE 100 favourite of DIY investors was taken private for £5.4bn by CVC and partners in 2025 [8].
 - **NatWest buys Evelyn.** The owner of Coutts paid £2.7bn to become one of the UK's biggest wealth managers — bank meets wealth manager [6][7].
 - **On social:**
   - **The redress-letter moment.** On r/UKPersonalFinance a former SJP client described receiving a letter offering a small refund from SJP's "historic review of ongoing service", saying they "did not have a review meeting" in five years and asking whether it was "a lowball figure" [29].
-  - **An adviser's LinkedIn note about a rival's fees.** In 2017 an independent adviser posted on LinkedIn offering a free "audit, analyse and advise" review to clients of a large adviser network after press coverage of its charges. Peers split in the comments: one said "to criticise one another in public doesn't help the profession"; another asked "IFA sour grapes after all this time?" [34].
+  - **An adviser's LinkedIn note about a rival's fees.** In 2017 an independent adviser posted on LinkedIn offering a free "audit, analyse and advise" review to clients of a large adviser network after press coverage of its charges. Peers split in the comments: one said "to criticise one another in public doesn't help the profession". Another asked "IFA sour grapes after all this time?" [34].
 
 ---
 
 ## Trends now
+
+**The point:** The industry is consolidating, with private equity buying and selling firms.
 
 1. **Consolidation and PE exits** at high valuations [7][10].
 2. **Fee pressure and transparency** under Consumer Duty [4][9].
@@ -269,14 +303,16 @@
 6. **IHT planning boom** before April 2027 pension changes (sector brief 07).
 7. **AI tools** for paperwork (fact-finds, suitability reports) [1].
 - **On social:**
-  - **Fee confusion.** A poster quoted their annual all-in charge and asked "am I being ripped off?"; replies explained that SJP-style charges bundle advice and fund costs and advised comparing the **all-in** figure [30].
-  - **Finfluencers on TikTok.** FT Adviser reported an analysis of top-viewed UK finfluencer TikToks tagged #financialfreedom; common breaches of FCA rules included failing to add clear "not financial advice" disclaimers, not signposting sponsorship and exaggerated return claims [35].
+  - **Fee confusion.** A poster quoted their annual all-in charge and asked "am I being ripped off?" Replies explained that SJP-style charges bundle advice and fund costs and advised comparing the **all-in** figure [30].
+  - **Finfluencers on TikTok.** FT Adviser reported an analysis of top-viewed UK finfluencer TikToks tagged #financialfreedom. Common breaches of FCA rules included failing to add clear "not financial advice" disclaimers, not signposting sponsorship and exaggerated return claims [35].
 
 ---
 
 ## The future (5–10 yrs)
 
-- **The great wealth transfer**: heirs often switch advisers; firms that engage the next generation win *(industry concern)*.
+**The point:** The great wealth transfer means heirs may switch advisers.
+
+- **The great wealth transfer**: heirs often switch advisers. Firms that engage the next generation win *(industry concern)*.
 - **Fewer, larger firms** and more bank-owned wealth businesses [6][10].
 - **Cheaper, partly automated advice** for the mass market via targeted support [16].
 - **Private markets** in client portfolios (ELTIFs, LTAFs) *(trend; Medium)*.
@@ -285,6 +321,8 @@
 ---
 
 ## Problems & pain points
+
+**The point:** Firms have to prove they're worth their ongoing fees.
 
 1. **Proving value** for ongoing fees [9].
 2. **Consolidation risks**: debt, integration and service quality [10].
@@ -296,7 +334,7 @@
 - **On social:**
   - **"Is an adviser ever worth it?"** On r/UKPersonalFinance the common answer is that advice pays for complex tax, pension and inheritance planning, while simple investing is often done cheaply with index funds [31].
   - **Trust and family money.** A thread about a mother's wealth in an SJP discretionary trust described "appalling" fund performance and high fees, showing how fee disputes become family disputes [32].
-  - **Firms answer for influencers.** The FCA told firms they are "on the hook for all their promotions" including those made through influencers; its director said "Promotions aren't just about the likes, they're about the law" [36].
+  - **Firms answer for influencers.** The FCA told firms they are "on the hook for all their promotions" including those made through influencers. Its director said "Promotions aren't just about the likes, they're about the law" [36].
 
 ---
 

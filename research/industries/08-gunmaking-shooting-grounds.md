@@ -1,40 +1,46 @@
 # 08 · Gunmaking and shooting grounds
 
-*Reading time: about 14 minutes (~3,440 words incl. sources) · Researched, expanded and social-checked 10 Dec 2026 · UK focus · Covers "best" gunmakers, the shooting economy and shooting schools*
+*Reading time: about 14 minutes (~3,293 words incl. sources) · Researched, expanded and social-checked 10 Dec 2026 · UK focus · Covers "best" gunmakers, the shooting economy and shooting schools*
 
 ## Quick picture (5 lines)
+
+**The point:** British best guns are hand-built shotguns and rifles, made to measure for one shooter.
 
 1. British **"best guns"** are hand-built side-by-side and over-and-under shotguns and double rifles, made to measure over **two years or more**, from London names such as **Purdey (1814)**, **Boss (1812)** and **Holland & Holland (1835)** [1][2][3].
 2. Prices are in supercar territory: a Purdey Damascus sidelock starts at **£249,600 inc VAT**, a Holland & Holland Royal over-and-under at **£175,000 + VAT**, a Rigby Rising Bite at **£137,310** [4].
 3. Around them sits a large rural economy: shooting is worth **£3.3bn GVA**, supports **67,000 FTE jobs**, involves about **620,000 people**, and shapes land management on **7.6m hectares** [5].
-4. **Shooting grounds** (Holland & Holland at Northwood, Purdey's Royal Berkshire, E.J. Churchill, West London Shooting School) teach, fit guns and host corporate days; a driven pheasant day costs about **£51.60 per bird + VAT** in 2026 and driven grouse **£190–220 per brace** [6][7].
+4. **Shooting grounds** (Holland & Holland at Northwood, Purdey's Royal Berkshire, E.J. Churchill, West London Shooting School) teach, fit guns and host corporate days. a driven pheasant day costs about **£51.60 per bird + VAT** in 2026 and driven grouse **£190–220 per brace** [6][7].
 5. Rules are tightening: shotgun certificate fees rose from **£79.50 to £194** (Feb 2025) [8], a **lead shot ban** takes effect from **1 April 2029** [9], and Scotland now licenses grouse moors and muirburn [10].
 
 ---
 
 ## Origins & history
 
-- **1637:** the **Worshipful Company of Gunmakers** receives its Royal Charter; it still runs the **London Proof House** in Whitechapel, testing every barrel before sale (crowned "GP" mark) [11].
+**The point:** Gunmaking in London has a long, chartered history, and some of the old makers still lead today.
+
+- **1637:** the **Worshipful Company of Gunmakers** receives its Royal Charter. It still runs the **London Proof House** in Whitechapel, testing every barrel before sale (crowned "GP" mark) [11].
 - **Late 1700s–early 1800s, the Manton era:** Joseph Manton refined the flintlock sporting gun. Many founders trained under him: **Thomas Boss** set up **Boss & Co. in 1812** after working for Manton [2].
-- **1813:** the **Birmingham Proof House** is established by Act of Parliament; Birmingham becomes the volume gunmaking centre (Westley Richards, founded 1812, is Birmingham's best-known name) [11].
+- **1813:** the **Birmingham Proof House** is established by Act of Parliament. Birmingham becomes the volume gunmaking centre (Westley Richards, founded 1812, is Birmingham's best-known name) [11].
 - **1814: James Purdey** opens in London. Purdey receives its first **Royal Warrant in 1868** (from the Prince of Wales, later Edward VII), and Queen Victoria's in **1878** [1].
 - **1835:** **Harris Holland** founds the firm that becomes **Holland & Holland**, later famous for **double rifles** for African and Indian big game and the **"Royal"** sidelock [3].
 - **1868:** the **Gun Barrel Proof Act** makes proof compulsory before sale or export [12].
 - **1850s–1900s, the breech-loading revolution:** pin-fire, then centre-fire cartridges, hammerless actions, the **Anson & Deeley boxlock (1875)** and the Holland & Holland **self-opening sidelock** set the shape of the modern "best gun". Purdey's **Beesley self-opener (1880)** is still used *(general gun history)*.
-- **Edwardian peak:** driven pheasant and grouse shooting among the aristocracy; pairs and trios of matched guns.
+- **Edwardian peak:** driven pheasant and grouse shooting among the aristocracy. Pairs and trios of matched guns.
 - **1907:** the Greener brothers publish ***The Causes of Decay of a British Industry*** about foreign competition [13].
-- **20th century:** wars, the end of empire and cheaper Belgian, Spanish and Italian guns shrink the trade; Purdey buys **James Woodward & Sons in 1949** [14].
-- **1990s–2021, luxury groups:** **Richemont** owns Purdey; Holland & Holland was owned by **Chanel** until **Beretta Holding** bought it in **February 2021** [3][15].
-- **2015:** Prince Philip opens Purdey's Hammersmith factory; in **2025** the Duke and Duchess of Edinburgh reopen Purdey's **Royal Berkshire** shooting grounds [16].
+- **20th century:** wars, the end of empire and cheaper Belgian, Spanish and Italian guns shrink the trade. Purdey buys **James Woodward & Sons in 1949** [14].
+- **1990s–2021, luxury groups:** **Richemont** owns Purdey. Holland & Holland was owned by **Chanel** until **Beretta Holding** bought it in **February 2021** [3][15].
+- **2015:** Prince Philip opens Purdey's Hammersmith factory. In **2025** the Duke and Duchess of Edinburgh reopen Purdey's **Royal Berkshire** shooting grounds [16].
 
 ### Proof, makers and law
 - **Proof:** the **London Proof House** dates from **1637** (the Gunmakers' Company's charter year) and Birmingham's from **1813**. Under the **Gun Barrel Proof Act 1868**, a small arm may not be sold, exchanged, exported, pawned or kept for sale unless every barrel has been proved and marked at a recognised proof house [27].
 - **The great makers:** **John Rigby (1775)**, **Boss & Co (1812, famed for Robertson's elegant 1909 over-and-under)**, **Westley Richards (1812, Birmingham)**, **James Purdey (1814)**, **Holland & Holland (1835)** [28]. Purdey acquired **James Woodward in 1948** and kept the Woodward over-and-under as its house model [28].
-- **Laws after tragedies:** the **Firearms (Amendment) Act 1988** followed the **1987 Hungerford** shootings and prohibited certain self-loading and pump-action rifles; after **Dunblane (1996)** the **1997 Act** banned handguns above .22 calibre and a second 1997 Act extended the ban to .22 handguns [29].
+- **Laws after tragedies:** the **Firearms (Amendment) Act 1988** followed the **1987 Hungerford** shootings and prohibited certain self-loading and pump-action rifles. After **Dunblane (1996)** the **1997 Act** banned handguns above .22 calibre and a second 1997 Act extended the ban to .22 handguns [29].
 
 ---
 
 ## How it works (value chain, day-to-day, who does what)
+
+**The point:** A best gun can take years, because skilled people make each part by hand.
 
 ### Building a "best gun"
 
@@ -49,7 +55,7 @@
 | **7. Finishing** | Colour hardening, blacking, oil finish, regulation | **Finisher** |
 | **8. Proof** | Barrels tested with overloaded charges and stamped | **Proof House** [11][12] |
 
-- **Time**: about **two years** for a Holland & Holland Royal [15]; many top guns take longer.
+- **Time**: about **two years** for a Holland & Holland Royal [15]. Many top guns take longer.
 - **Pairs**: classic driven shooting uses two matched guns and a **loader**.
 - **Trade structure**: the big houses employ core craftsmen but rely on a network of **outworkers** (engravers, stockers, actioners). Smaller "best" makers (William Evans, Atkin Grant & Lang, Westley Richards, Rigby, Watson Bros, Boss) and individual makers fill the trade [4].
 
@@ -72,13 +78,15 @@
 - A **driven day** involves a **shoot captain**, **gamekeeper(s)**, **beaters** who flush birds, **pickers-up** with dogs, and **Guns** (paying shooters) standing at **pegs**.
 
 ### The shoot-day calendar (England and Wales, 2026)
-- **Red grouse:** season opened on the Glorious Twelfth, **12 August 2026**, and runs to **10 December**; **pheasant** is **1 October–1 February**; **partridge** is **1 September–1 February** [30].
-- **Driven grouse** supports about **1,500 FTE jobs** and about **£1m a week** of moorland spending; North Pennines moors planned **318 driven days** in 2026, with about **£1.06m** in direct shoot-day wages [30].
+- **Red grouse:** season opened on the Glorious Twelfth, **12 August 2026**, and runs to **10 December**. **pheasant** is **1 October–1 February**. **partridge** is **1 September–1 February** [30].
+- **Driven grouse** supports about **1,500 FTE jobs** and about **£1m a week** of moorland spending. North Pennines moors planned **318 driven days** in 2026, with about **£1.06m** in direct shoot-day wages [30].
 - **Learning to shoot:** shooting schools such as the **West London Shooting School** (founded **1901**) offer grouse tuition and a simulated driven-grouse range [30].
 
 ---
 
 ## How it makes money (margins, fees, real figures with sources)
+
+**The point:** Margins are hard to see; the work is labour-heavy, so price reflects time and skill.
 
 ### Gunmakers
 
@@ -91,7 +99,7 @@
 | **Shooting grounds** | Lessons, memberships (e.g. **£25/month**), corporate days [18] |
 | **US demand** | The Telegraph reported US sales rising sharply: Purdey's US sales up **43% to £8.7m** in 2024, and Holland & Holland's turnover up from **£3.7m to £5.7m** in the year to Jan 2024 [19] *(snippet; check filings)* |
 
-**Margins**: no reliable public figures; bespoke work is labour-intensive (each gun can take thousands of hours of skilled time *(estimate)*), and profits often depend on clothing, accessories and grounds.
+**Margins**: no reliable public figures. Bespoke work is labour-intensive (each gun can take thousands of hours of skilled time *(estimate)*), and profits often depend on clothing, accessories and grounds.
 
 ### The shooting economy
 
@@ -117,6 +125,8 @@
 
 ## Key players & famous names (UK and global)
 
+**The point:** A few famous names lead, and some now belong to bigger foreign gun groups.
+
 | Name | Founded | Owner / notes |
 |---|---|---|
 | **James Purdey & Sons** | 1814 | Richemont; Audley House, South Audley Street; Royal Warrants [1] |
@@ -139,6 +149,8 @@
 
 ## Customers
 
+**The point:** Buyers are landed families, sporting estates, collectors and serious shooters.
+
 - **Landed families and sporting estates** (see file 09).
 - **City and international HNWIs** who shoot as guests or let days.
 - **US buyers**, increasingly tech wealth, fuelling recent growth [19].
@@ -160,6 +172,8 @@
 
 ## Rules, regulation & bodies
 
+**The point:** Certificates, police checks and proof testing control who can own and sell guns.
+
 | Rule | What it means |
 |---|---|
 | **Firearms Act 1968 (and later Acts)** | Shotgun certificates (s2) and firearm certificates (s1) issued by police; medical checks and home security |
@@ -171,13 +185,15 @@
 | **Countryside Alliance / BASC codes** | Code of good shooting practice |
 | **Export controls** | Licences for firearms exports |
 
-- **Certificates:** shotgun and firearm certificates last **five years** and are renewed by the local chief officer of police; police must follow the Home Office statutory guidance (in effect from **1 August 2025**) [29].
-- **Proof marks:** the 2006 Rules of Proof require definitive proof; nitro proof is marked **NP** (London) or **BNP** (Birmingham) [27].
+- **Certificates:** shotgun and firearm certificates last **five years** and are renewed by the local chief officer of police. Police must follow the Home Office statutory guidance (in effect from **1 August 2025**) [29].
+- **Proof marks:** the 2006 Rules of Proof require definitive proof. Nitro proof is marked **NP** (London) or **BNP** (Birmingham) [27].
 - **Legislation:** Firearms Act 1968 as amended (1988, 1997) [29].
 
 ---
 
 ## Insider language (glossary)
+
+**The point:** These words help you talk about guns the way makers and shooters do.
 
 | Term | Meaning |
 |---|---|
@@ -210,9 +226,25 @@
 | **Richemont/Vendôme** | The luxury group that acquired Purdey in 1994 [32] |
 | **Beretta** | Italian gunmaker group that bought Holland & Holland in 2021 [32] |
 
+### Words to own
+
+- **Best gun:** the top grade of hand-built British gun. *Say it:* "Is that a true best gun, or a step below?"
+- **Sidelock / boxlock:** two ways of building a gun's firing mechanism. *Say it:* "Is it a sidelock or a boxlock?"
+- **Side-by-side (SxS) / over-and-under (O/U):** barrels next to each other, or one on top of the other. *Say it:* "Do you shoot side-by-side or over-and-under?"
+- **Pair:** two matching guns made to be used together. *Say it:* "Was it built as a pair, or a single gun?"
+- **Bespoke / to measure:** made to fit one person's body and style. *Say it:* "How do you fit a gun to measure?"
+
+### Say it better
+
+- **Quick version:** how much is a purdey
+- **Clearer version:** Roughly what does a new best gun cost, and how long is the wait from fitting to collection?
+- **Why:** Honest hedging. 'Roughly' invites a straight range instead of 'it depends'.
+
 ---
 
 ## Stories worth knowing
+
+**The point:** The stories show why three names are called the 'Holy Trinity' of British guns.
 
 1. **The Holy Trinity.** Purdey, Boss and Holland & Holland are called the "Holy Trinity" of British gunmaking, three firms founded within 23 years of each other [23].
 2. **Royal guns.** Prince Philip received a pair of Purdeys as a wedding gift from George VI [16].
@@ -221,17 +253,19 @@
 5. **US tech money.** American buyers boosted the London gunmakers' sales in 2024 [19].
 6. **Lead's end.** After years of debate, the UK set 2029 as the end date for lead shot [9].
 
-- **On social:** reputation fights run online: posts equate UK game shooting with "trophy hunting", while replies stress it is mostly reared birds on managed estates; shoot owners now face both licensing and public-opinion risk [26].
+- **On social:** reputation fights run online: posts equate UK game shooting with "trophy hunting", while replies stress it is mostly reared birds on managed estates. Shoot owners now face both licensing and public-opinion risk [26].
 
-- **A proof house from 1637.** London's proof house still tests barrels; compulsory proof was extended by the Gun Barrel Proof Act 1868 [27].
+- **A proof house from 1637.** London's proof house still tests barrels. Compulsory proof was extended by the Gun Barrel Proof Act 1868 [27].
 - **Hungerford to Dunblane.** Two shootings (1987 and 1996) produced the 1988 and 1997 Acts that shaped what British gun owners may hold [29].
 - **Robertson's 1909 over-and-under at Boss.** A quiet design change became a defining look for the best English guns [28].
 
-- **On social (TikTok and Facebook):** keepers and beaters tell the shoot day from the inside. A TikTok clip shows a gamekeeper on a pheasant shoot taking a call: "When are you home?"; others are titled "Pheasant Shoot Day with a Grumpy Gamekeeper"; and Fieldsports Channel's post on a beaters' day calls it "the big day for all the people who have put hard work into the #pheasant season" (per search summaries) [36][39].
+- **On social (TikTok and Facebook):** keepers and beaters tell the shoot day from the inside. A TikTok clip shows a gamekeeper on a pheasant shoot taking a call: "When are you home?" Others are titled "Pheasant Shoot Day with a Grumpy Gamekeeper". And Fieldsports Channel's post on a beaters' day calls it "the big day for all the people who have put hard work into the #pheasant season" (per search summaries) [36][39].
 
 ---
 
 ## Trends now
+
+**The point:** The cost of shooting is rising, from fees to certificates and labour.
 
 - **Rising costs of shooting**: fees, certificates, feed and labour [6][8].
 - **Transition to non-lead shot** (steel, bismuth, tungsten) and gun proofing for steel (H&H's new "Noble" O/U is steel-shot-proofed) [9].
@@ -243,17 +277,21 @@
 
 - **On social:** shooting media on YouTube and X lead with regulatory risk to shoot days, such as new bird-flu rules and Natural England's General Licences, and with lobbying for the conservation case for game shooting [25].
 
-- **On social (Pigeon Watch):** an October 2026 "Gun prices ??" thread reads like a turn in the second-hand English gun market. One poster says sellers are "asking far above what the things are selling for" and "it isn't a rising market anymore"; a long-time owner of English side-by-sides says his "current gun would likely lose me money in today's market", wryly adding he will not mind because he "will be dead when it is for sale" (per search summaries) [33].
+- **On social (Pigeon Watch):** an October 2026 "Gun prices ??" thread reads like a turn in the second-hand English gun market. One poster says sellers are "asking far above what the things are selling for" and "it isn't a rising market anymore". a long-time owner of English side-by-sides says his "current gun would likely lose me money in today's market", wryly adding he will not mind because he "will be dead when it is for sale" (per search summaries) [33].
 
 ## The future (5–10 yrs)
 
+**The point:** Expect smaller, higher-value shooting with more focus on conservation.
+
 - **Smaller, higher-value shooting** (fewer released birds, more wild-bird and conservation-led shoots) *(inference from regulation and costs)*.
-- **Non-lead everywhere by 2029** [9]; older fine guns may need care with steel shot.
-- **Craft succession**: training actioners and engravers is slow; apprentices are scarce *(industry concern)*.
+- **Non-lead everywhere by 2029** [9]. Older fine guns may need care with steel shot.
+- **Craft succession**: training actioners and engravers is slow. Apprentices are scarce *(industry concern)*.
 - **Luxury branding** (clothing, experiences, grounds) as the main growth engine for gunmakers *(inference)*.
 - **Political risk**: licensing, animal welfare campaigns and land-use policy.
 
 ## Problems & pain points
+
+**The point:** There aren't enough skilled craftsmen coming through.
 
 1. **Skills shortage** among craftsmen.
 2. **Licensing delays and costs** (police backlogs; fees up) [8].
@@ -264,7 +302,7 @@
 7. **Export paperwork** and tariffs on guns.
 8. **Ageing customer base**.
 
-- **On social:** Pigeon Watch members describe standard second-hand English guns as slow sellers and "investing in shotguns" as doubtful; only exceptional pieces hold value, so price lists for new guns should not be read as resale values [24].
+- **On social:** Pigeon Watch members describe standard second-hand English guns as slow sellers and "investing in shotguns" as doubtful. Only exceptional pieces hold value, so price lists for new guns should not be read as resale values [24].
 
 - **On social (Instagram and X):** licensing is the live worry. Sporting Gun's Oct 2026 post warns that "the shooting you have booked for next season would be illegal unless a regulator said otherwise", BASC said the response to Defra's call for evidence on gamebird release and shooting "has been tremendous", and Fieldsports Channel posted that a "game shooting licensing decision [is] expected in spring" [34][35].
 

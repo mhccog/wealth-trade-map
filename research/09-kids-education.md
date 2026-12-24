@@ -13,6 +13,8 @@
 
 ## 1. How the industry works
 
+**The point:** School entry runs on fixed entry points, so timing is everything.
+
 ### 1.1 The segments (with named UK players)
 
 | Segment | What it does | Model |
@@ -38,7 +40,7 @@
 - **Pre-payments are caught.** Payments or invoices from **29 July 2024** for terms starting on or after 1 Jan 2025 were subject to VAT, with VAT due on the first day of the term for payments made between 29 July and 30 Oct 2024 (anti-forestalling) [2].
 - **Why it matters for intros:** families who prepaid fees, and advisers who sold "fees in advance" schemes, were directly affected [2].
 - **Government expectations:** HM Treasury expected about **37,000 pupils to leave** and the measure to raise **£1.51bn in 2025/26** [12].
-- **Legal path:** the **High Court dismissed the challenge on 13 June 2025** [4]; the **Supreme Court heard the appeals on 1–2 December 2026** (faith-school and family claimants) and has not yet ruled [5].
+- **Legal path:** the **High Court dismissed the challenge on 13 June 2025** [4]. The **Supreme Court heard the appeals on 1–2 December 2026** (faith-school and family claimants) and has not yet ruled [5].
 
 ### 1.4 How tutoring and admissions work
 
@@ -48,13 +50,17 @@
 
 ## 2. Who the clients are
 
-- **HNW UK families**, often in London and the South East. **45% of London pupils** have had tutoring, against **27%** in the rest of England and **24%** in Wales; **33%** in urban and **19%** in rural areas [8].
+**The point:** Clients are wealthy families, many in London and the South East.
+
+- **HNW UK families**, often in London and the South East. **45% of London pupils** have had tutoring, against **27%** in the rest of England and **24%** in Wales. **33%** in urban and **19%** in rural areas [8].
 - **International families:** **57,200 non-UK pupils** (−8%), led by Mainland China (**5,580**, −11%) [13].
 - **Relocating families**, including new arrivals under the FIG regime (see 07).
 - **Families of SEND pupils:** **23.5%** of ISC pupils have SEND [1].
 - **Boarding families:** **57,836 boarders** (−8.2%) [1].
 
 ## 3. How it makes money (with UK numbers)
+
+**The point:** Money comes from fees, consultancy and tutoring.
 
 ### 3.1 School numbers (High)
 
@@ -83,27 +89,37 @@
 ### 3.3 Worked examples (our calculations)
 
 1. **What an average family now pays.**
-   - Day: £6,226 × 3 terms = **£18,678**; with 20% VAT = **£22,414 a year**.
-   - Boarding: £14,980 × 3 = **£44,940**; with VAT = **£53,928 a year** [1][2].
+   - Day: £6,226 × 3 terms = **£18,678**. With 20% VAT = **£22,414 a year**.
+   - Boarding: £14,980 × 3 = **£44,940**. With VAT = **£53,928 a year** [1][2].
 2. **A year of 11+ tutoring.** Two hours a week for 40 weeks = 80 hours. At the London independent median (£40) = **£3,200**. At a Bonas MacFarlane-type rate (£86–£180) = **£6,880–£14,400**, plus £192 registration [6][7].
-3. **School-sector scale vs the Treasury forecast.** ISC pupils fell **19,029**; the Treasury expected about **37,000** to leave the whole sector [1][12]. These are different bases (ISC members vs all private schools), so do not read one as proof of the other.
+3. **School-sector scale vs the Treasury forecast.** ISC pupils fell **19,029**. The Treasury expected about **37,000** to leave the whole sector [1][12]. These are different bases (ISC members vs all private schools), so do not read one as proof of the other.
 4. **Fee compounding.** At the census's **4.4%** a year, a £44,940 boarding fee (ex VAT) reaches about **£55,700 in five years** (our calculation; illustrative only).
 
 ## 4. Pain points and problems
+
+**The point:** Private school numbers are falling, especially boarders.
 
 1. **Falling numbers:** pupils **−3.5%**, new pupils **−5.6%**, boarders **−8.2%** [1]. More than **100 closures** [3].
 2. **Cost shock:** VAT [2], the end of business-rates relief [11], teachers' pensions and employer NICs.
 3. **International decline:** Chinese pupils **−11%** [13]. Visa and geopolitical risk.
 4. **Legal uncertainty:** the Supreme Court judgment is pending after the 1–2 Dec 2026 hearing, and a decision could take months [5].
 5. **Admissions pressure at "name" schools** despite the overall decline: demand is concentrated *(observed in press; unquantified)*.
-6. **Tutoring inequality and regulation:** the NTP ended in 2024; tutoring is unregulated; London pupils are far more likely to be tutored [8].
+6. **Tutoring inequality and regulation:** the NTP ended in 2024; tutoring is unregulated. London pupils are far more likely to be tutored [8].
 7. **Price opacity:** admissions consultancies rarely publish fees, so families compare on reputation [9].
 8. **US-university pull:** elite boarding schools are adding US counselling [10].
-9. **Safeguarding and vetting:** anyone working with pupils needs checks; one failure is a reputational crisis *(general rule)*.
+9. **Safeguarding and vetting:** anyone working with pupils needs checks. One failure is a reputational crisis *(general rule)*.
 10. **SEND demand:** **23.5%** of pupils have SEND, which raises staffing and assessment costs [1].
-11. **Family cash-flow:** VAT hits families who budgeted pre-2025; some move to day or state schools [1][12].
+11. **Family cash-flow:** VAT hits families who budgeted pre-2025. Some move to day or state schools [1][12].
+
+### Say it better
+
+- **Quick version:** which school
+- **Clearer version:** Which schools fit our child, and what are the key dates for each?
+- **Why:** One ask at a time. Fit first, then dates.
 
 ## 5. Insider terms (glossary)
+
+**The point:** These words help you follow school admissions.
 
 | Term | Meaning |
 |---|---|
@@ -124,7 +140,16 @@
 | **Like-for-like** | Pupil change counting only schools in both years [1] |
 | **Charitable relief** | The business-rates discount private schools lost in April 2025 [11] |
 
+### Words to own
+
+- **Prep / pre-prep:** schools for younger children before senior school. *Say it:* "Is it a prep or a pre-prep?"
+- **Common Entrance (CE):** a traditional entry exam for independent schools. *Say it:* "Does the school still use Common Entrance?"
+- **Pre-test:** an early test some schools set. *Say it:* "When is the pre-test?"
+- **Registration fee / deposit:** money paid to apply, and to secure a place. *Say it:* "Is the deposit refundable?"
+
 ## 6. Trends for 2025–26
+
+**The point:** Schools are closing, merging and joining groups.
 
 - **Contraction and consolidation:** closures, mergers, school groups buying schools [1][3].
 - **A shift to day and flexi-boarding,** with boarding falling fastest [1].
@@ -135,6 +160,8 @@
 - **Legal outcome pending:** the Supreme Court ruling will shape 2027 planning [5].
 
 ## 7. What makes an introduction valuable to this business
+
+**The point:** Schools and tutors value introductions to families with children of the right age.
 
 **What they want:** **families with children of the right age** (especially relocations and new money), **bursary donors**, **partners for pupil experiences**, and help with **fee affordability**.
 
@@ -150,8 +177,8 @@
 
 ### Intro scenarios
 
-1. **The VAT-shocked family.** *Trigger:* fee invoices now include 20% VAT [2]. *Intro:* a wealth manager or financial planner (07) to the school's bursar, to offer a fee-planning evening. *Value:* the school keeps families; the adviser meets them. *Check:* FCA rules on promotions; the school must not endorse products.
-2. **The relocation family.** *Trigger:* a family buys a house near a target school. *Intro:* a buying agent (03) to an education consultant (Bonas MacFarlane-type), then to a nanny agency (05). *Value:* a joined-up move. *Check:* disclose referral fees; agencies cannot charge work-seekers (see 05).
+1. **The VAT-shocked family.** *Trigger:* fee invoices now include 20% VAT [2]. *Intro:* a wealth manager or financial planner (07) to the school's bursar, to offer a fee-planning evening. *Value:* the school keeps families. The adviser meets them. *Check:* FCA rules on promotions. The school must not endorse products.
+2. **The relocation family.** *Trigger:* a family buys a house near a target school. *Intro:* a buying agent (03) to an education consultant (Bonas MacFarlane-type), then to a nanny agency (05). *Value:* a joined-up move. *Check:* disclose referral fees. Agencies cannot charge work-seekers (see 05).
 3. **The 13+ pre-test year.** *Trigger:* a Year 6 pupil's pre-test. *Intro:* a tutor (about £40 an hour independent, more at an agency) and a wellbeing professional (08). *Check:* safeguarding checks for tutors.
 4. **The international boarder.** *Trigger:* a Chinese or Gulf family places a child in boarding [13]. *Intro:* a guardian, a travel specialist (10) and a concierge (05). *Check:* guardianship standards and visa rules.
 5. **The bursary appeal.** *Trigger:* a school launches a fundraising campaign. *Intro:* a private bank's philanthropy team (07) to the development office, with a club (06) hosting the dinner. *Check:* charity fundraising rules.

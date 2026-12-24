@@ -1,49 +1,55 @@
 # 13 · Fine jewellery and silversmiths (incl. antique jewellery)
 
-*Reading time: about 21 minutes · Researched 10 Dec 2026 · UK focus with global context · [n] = Sources list; "estimate" = weak number; "(background)" = well-known context not re-sourced here.*
+*Reading time: about 15 minutes · Researched 10 Dec 2026 · UK focus with global context · [n] = Sources list; "estimate" = weak number; "(background)" = well-known context not re-sourced here.*
 
 ## Quick picture (5 lines)
 
-1. UK precious-metal jewellery is a **£9.44bn-a-year** trade of about **6,870 businesses and 58,000 people** [1]; the maker-craft core (jewellers, silversmiths, allied trades) adds about **£2bn** [2].
+**The point:** Fine jewellery and silver is a big UK trade built on precious metal, stones and trust.
+
+1. UK precious-metal jewellery is a **£9.44bn-a-year** trade of about **6,870 businesses and 58,000 people** [1]. The maker-craft core (jewellers, silversmiths, allied trades) adds about **£2bn** [2].
 2. Britain invented consumer protection for metal: **hallmarking since 1300**, the oldest form of it in the world, now run by **four assay offices** under the Hallmarking Act 1973 [1][4].
-3. The trade is shrinking in volume but not value: hallmarked items fell from **34.8m (2001) to about 8m (2024)** [1]; worldwide, gold jewellery tonnes fell **18%** in 2025 while spending hit a record **US$172bn** because gold soared [5].
-4. The top is very profitable: **Graff** made **£136m pre-tax on £465m** (2025) [6]; family-owned **Boodles** made **£18m on £104.9m** (FY2024) [7].
-5. The big disruptor is **lab-grown diamonds**: wholesale prices fell about **90%** from De Beers' $800/carat launch price, and De Beers shut Lightbox in 2025 [8]; small natural stones fell **20–26%** in a year [9].
+3. The trade is shrinking in volume but not value: hallmarked items fell from **34.8m (2001) to about 8m (2024)** [1]. Worldwide, gold jewellery tonnes fell **18%** in 2025 while spending hit a record **US$172bn** because gold soared [5].
+4. The top is very profitable: **Graff** made **£136m pre-tax on £465m** (2025) [6]. Family-owned **Boodles** made **£18m on £104.9m** (FY2024) [7].
+5. The big disruptor is **lab-grown diamonds**: wholesale prices fell about **90%** from De Beers' $800/carat launch price, and De Beers shut Lightbox in 2025 [8]. Small natural stones fell **20–26%** in a year [9].
 
 ---
 
 ## Origins & history
 
+**The point:** Hallmarking began as one of the world's first consumer guarantees, run by a medieval guild.
+
 **Medieval guild and the first consumer guarantee**
-- **1300:** Edward I's statute required gold and silver to meet set standards; "Guardians of the Craft" tested and struck items with the **leopard's head** — the start of British hallmarking [4].
+- **1300:** Edward I's statute required gold and silver to meet set standards. "Guardians of the Craft" tested and struck items with the **leopard's head** — the start of British hallmarking [4].
 - **1327:** Edward III gave the **Goldsmiths' Company** its first royal charter [4].
-- **1478:** a permanent assay office opened at **Goldsmiths' Hall**; makers had to bring work to the Hall to be marked — hence "**hall-mark**" [4].
+- **1478:** a permanent assay office opened at **Goldsmiths' Hall**. Makers had to bring work to the Hall to be marked — hence "**hall-mark**" [4].
 
 **The great silversmiths (17th–19th c.)**
-- Huguenot refugees after 1685 (Paul de Lamerie) brought French technique; Georgian London produced **Hester Bateman** and **Paul Storr** (Regency) — names that still drive antique silver prices (background).
+- Huguenot refugees after 1685 (Paul de Lamerie) brought French technique. Georgian London produced **Hester Bateman** and **Paul Storr** (Regency) — names that still drive antique silver prices (background).
 - **Sheffield Plate** (c.1740s) and later **electroplating** (Elkington, Birmingham, 1840s) made silver-look goods affordable and spawned Sheffield's and Birmingham's assay offices (1773) (background).
 
 **Crown, court and the great houses**
-- **Garrard** became **Crown Jeweller in 1843**; later owned by Sears (1959), merged with Asprey (1998), then sold to Yucaipa (2006) [10].
-- **Boodles** began in Liverpool in **1798** as H Wainwright & Sons; bought Boodle and Dunthorne in 1910; still family-run in the sixth generation [7].
+- **Garrard** became **Crown Jeweller in 1843**. Later owned by Sears (1959), merged with Asprey (1998), then sold to Yucaipa (2006) [10].
+- **Boodles** began in Liverpool in **1798** as H Wainwright & Sons. Bought Boodle and Dunthorne in 1910. Still family-run in the sixth generation [7].
 - **Birmingham's Jewellery Quarter** and London's **Hatton Garden** became the manufacturing and diamond-dealing centres (background).
 
 **Modern era**
 - **Hallmarking Act 1973** — the current law, created the British Hallmarking Council [1].
-- **1960s–2000s:** global brands (Cartier, Tiffany, Bulgari) and UK diamond houses (**Graff**, founded by Laurence Graff in 1960, background) took the top end; high-street chains took the middle.
+- **1960s–2000s:** global brands (Cartier, Tiffany, Bulgari) and UK diamond houses (**Graff**, founded by Laurence Graff in 1960, background) took the top end. High-street chains took the middle.
 - **2003:** the **Kimberley Process** certification for rough diamonds (conflict diamonds) (background).
 - **2015:** the **Hatton Garden safe-deposit burglary** over Easter weekend became the most famous jewellery crime of the century (background).
 - **2020s:** lab-grown diamonds and record gold prices reshape the market [5][8].
 
 ### More threads in the story
-- **1773:** the **Birmingham Assay Office** was established, using the **anchor** mark; the town's manufacturer **Matthew Boulton** is credited with lobbying for it, and the anchor is said to have been chosen by a coin toss [16]. Birmingham's **Jewellery Quarter** is still home to **600+ businesses** and won World Craft City status [16].
+- **1773:** the **Birmingham Assay Office** was established, using the **anchor** mark. The town's manufacturer **Matthew Boulton** is credited with lobbying for it, and the anchor is said to have been chosen by a coin toss [16]. Birmingham's **Jewellery Quarter** is still home to **600+ businesses** and won World Craft City status [16].
 - **Wartski** was founded by **Morris Wartski in Bangor in 1865**, moved to Llandudno in 1907 and opened in London's New Bond Street in the early 1910s. In the late 1920s–30s **Emanuel Snowman** bought Russian imperial treasures, including **Fabergé Imperial Easter Eggs**, from the Soviet Antiquariat, making Wartski the world's Fabergé specialist [18].
-- **Bentley & Skinner** dates from **Skinner's 1881 founding** and Bentley's 1934 shop; the two merged in 1998 [18]. The two firms show how antique jewellery dealing in Mayfair is a century-and-a-half-old trade.
+- **Bentley & Skinner** dates from **Skinner's 1881 founding** and Bentley's 1934 shop. The two merged in 1998 [18]. The two firms show how antique jewellery dealing in Mayfair is a century-and-a-half-old trade.
 - **Royal rings:** Wartski made the **Welsh-gold wedding rings** for Charles and Camilla (2005) and William and Catherine (2011) [18].
 
 ---
 
 ## How it works (value chain, day-to-day, who does what)
+
+**The point:** A piece moves from stone and metal sourcing, to design, making, testing and selling.
 
 ### The chain
 
@@ -61,7 +67,7 @@
 ### Day-to-day in a fine-jewellery house
 - **Stone sourcing:** buyers see parcels from dealers or buy rough (Graff cuts its own large stones, background).
 - **Design & CAD:** sketch → CAD/wax → casting or hand fabrication → setting → polishing → hallmarking → finishing.
-- **Bespoke commissions:** engagement rings and one-off pieces; client meetings, stone selection, wax model approval (background).
+- **Bespoke commissions:** engagement rings and one-off pieces. Client meetings, stone selection, wax model approval (background).
 - **Retail:** appointments, private viewings, aftercare (cleaning, resizing).
 
 ### Silversmithing
@@ -71,18 +77,20 @@
 
 ### Antique jewellery
 - Periods: **Georgian (1714–1837)** (foiled rose-cut diamonds), Victorian, Edwardian, Art Nouveau, Art Deco, Retro [12].
-- Value = maker/period + stones + condition + provenance; dealers buy at auction, from estates and from each other (background).
+- Value = maker/period + stones + condition + provenance. Dealers buy at auction, from estates and from each other (background).
 
 ### How hallmarking works in practice
-1. **A maker or retailer becomes a "sponsor"** — registers a mark with an assay office; the **sponsor's mark** identifies who is legally responsible for the article [15].
-2. **Articles are submitted to one of the four offices** (London, Birmingham, Sheffield, Edinburgh). A sample is **assayed** for purity; if it passes, the article is struck with the sponsor's mark, a **fineness mark** and the **office mark** [15].
+1. **A maker or retailer becomes a "sponsor"** — registers a mark with an assay office. The **sponsor's mark** identifies who is legally responsible for the article [15].
+2. **Articles are submitted to one of the four offices** (London, Birmingham, Sheffield, Edinburgh). A sample is **assayed** for purity. If it passes, the article is struck with the sponsor's mark, a **fineness mark** and the **office mark** [15].
 3. **Exemptions:** compulsory hallmarking applies only above a weight threshold — **gold 1 g, silver 7.78 g, platinum 0.5 g, palladium 1 g** [15].
-4. **Mixed items:** where an article has precious metal plus base metal, the **total weight** counts; where several precious metals are used, the threshold of the **most precious metal** applies [15].
+4. **Mixed items:** where an article has precious metal plus base metal, the **total weight** counts. Where several precious metals are used, the threshold of the **most precious metal** applies [15].
 5. **Online sales** are covered: sellers describing items as precious metal must meet the same rules, and the BHC publishes guidance on selling precious-metal articles on the internet [15].
 
 ---
 
 ## How it makes money (margins, fees, real figures with sources)
+
+**The point:** The best houses earn strong margins on rare stones and big names, while smaller makers run lean.
 
 ### Market size
 
@@ -105,31 +113,33 @@
 **Our calculations:** Graff operating margin = 130.5 ÷ 465.2 = **28%** [6]. Boodles pre-tax margin = 18 ÷ 104.9 = **17%** [7].
 
 ### Where the margin comes from
-- **Stones** are the main value; houses that buy rough or hold big stock capture cutting and scarcity value (background).
-- **Brand and design** let houses charge multiples of metal-and-stone cost; retail mark-ups of **2–3× cost** are commonly cited — **estimate**, no filed industry figure found.
+- **Stones** are the main value. Houses that buy rough or hold big stock capture cutting and scarcity value (background).
+- **Brand and design** let houses charge multiples of metal-and-stone cost. Retail mark-ups of **2–3× cost** are commonly cited — **estimate**, no filed industry figure found.
 - **Bespoke** earns on design time and stone mark-up.
-- **Antiques** earn a dealer margin on buy vs sell; auction houses add buyer's premium (see file 01).
+- **Antiques** earn a dealer margin on buy vs sell. Auction houses add buyer's premium (see file 01).
 - **Hallmarking charges** are small per item and capped by the BHC's published maximum charges [1].
 
 ### Price shocks to watch
 - **Gold:** record prices cut volumes but raise ticket values [5].
-- **Natural diamonds (2025):** 1-carat rounds **−9.9%**, 0.30ct **−20.3%**, 0.50ct **−26%**; 3-carat **+0.3%** — big stones hold value [9].
+- **Natural diamonds (2025):** 1-carat rounds **−9.9%**, 0.30ct **−20.3%**, 0.50ct **−26%**. 3-carat **+0.3%** — big stones hold value [9].
 - **Lab-grown:** wholesale prices **~90% below** De Beers' original $800/carat [8].
 
 ### Auction totals and a second market-size lens
 - **Sotheby's** jewellery sales reached **US$317.7m in 2025**, up **18%** [20].
 - **Christie's** published no global jewellery total, but its June 2025 New York *Magnificent Jewels* sale alone made **US$87.7m with 100% sold** — its highest total ever for a various-owner jewellery auction in the Americas [21].
-- **Bonhams** sold **15,093 jewellery lots across 97 auctions** in 2025; a Cartier tiara worn by Nancy Astor realised about **US$1.2m** [22]. An Art Deco Cartier bracelet made **US$831,600** at Christie's [21]. Signed vintage jewels are the strongest segment.
+- **Bonhams** sold **15,093 jewellery lots across 97 auctions** in 2025. a Cartier tiara worn by Nancy Astor realised about **US$1.2m** [22]. An Art Deco Cartier bracelet made **US$831,600** at Christie's [21]. Signed vintage jewels are the strongest segment.
 - **Walpole's** study of luxury (turnover £81bn in 2022) puts **jewellery, watches and precious metals at about £3.1bn** [19]. That is much narrower than the BHC's £9.44bn precious-metal jewellery revenue [1] — a reminder that these are **different definitions, not rival estimates**.
 
 ---
 
 ## Key players & famous names (UK and global)
 
+**The point:** A few famous UK houses lead, alongside global brands and skilled independent makers.
+
 
 
 **UK houses**
-- **Graff** — London diamond house; famous for the Lesedi La Rona and historic stones (background) [6].
+- **Graff** — London diamond house. Famous for the Lesedi La Rona and historic stones (background) [6].
 - **Boodles** — Liverpool family house since 1798 [7].
 - **Garrard** — Crown Jeweller 1843–2007 (background for end date) [10].
 - **Asprey** — Bond Street luxury goods and silver (background).
@@ -139,9 +149,9 @@
 
 **Global names:** Cartier and Van Cleef & Arpels (Richemont), Tiffany and Bulgari (LVMH), Harry Winston (Swatch), De Beers (Anglo American) [8].
 
-**Institutions:** Goldsmiths' Company and its Assay Office; Birmingham, Sheffield, Edinburgh assay offices; **NAJ** (National Association of Jewellers); **British Hallmarking Council** [1][4][13].
+**Institutions:** Goldsmiths' Company and its Assay Office. Birmingham, Sheffield, Edinburgh assay offices. **NAJ** (National Association of Jewellers). **British Hallmarking Council** [1][4][13].
 
-**Historic names:** Paul de Lamerie, Hester Bateman, Paul Storr (silver); Carl Fabergé (Wartski's speciality) (background).
+**Historic names:** Paul de Lamerie, Hester Bateman, Paul Storr (silver). Carl Fabergé (Wartski's speciality) (background).
 
 **On social:**
 - **Craft institutions on LinkedIn.** The Goldsmiths' Centre promoted its "Apprentice to Masterpiece" exhibition of apprentices' work on LinkedIn (per search summaries), a reminder that the livery company and its training arm publicise craft skills as part of the trade's identity [33].
@@ -150,6 +160,8 @@
 ---
 
 ## Customers
+
+**The point:** Buyers range from couples buying rings to collectors chasing rare stones.
 
 
 
@@ -170,6 +182,8 @@
 
 ## Rules, regulation & bodies
 
+**The point:** Hallmarking law and rules on selling precious metal protect buyers.
+
 | Rule / body | What it covers |
 |---|---|
 | **Hallmarking Act 1973** | Items described as gold, silver, platinum or palladium must be hallmarked above weight exemptions (gold 1g, silver 7.78g, platinum 0.5g, palladium 1g [15]); four assay offices; BHC supervises [1] |
@@ -185,12 +199,14 @@
 
 ### More regulation detail
 - **Online and "dealer" duties:** the BHC's guidance on selling articles of precious metal online sets out how marks must be shown and described [15].
-- **High-value-dealer AML** applies to anyone accepting **€10,000+ in cash**; this matters for antique dealers and Hatton Garden diamond traders (background).
-- **Crime context:** the **2015 Hatton Garden safe-deposit burglary** stole property valued at just under **£14m**. **Brian Reader** received **6 years 3 months**; ringleaders **John Collins, Daniel Jones and Terry Perkins** each got **7 years**, and others received between 21 months (suspended) and 7 years [17].
+- **High-value-dealer AML** applies to anyone accepting **€10,000+ in cash**. This matters for antique dealers and Hatton Garden diamond traders (background).
+- **Crime context:** the **2015 Hatton Garden safe-deposit burglary** stole property valued at just under **£14m**. **Brian Reader** received **6 years 3 months**. Ringleaders **John Collins, Daniel Jones and Terry Perkins** each got **7 years**, and others received between 21 months (suspended) and 7 years [17].
 
 ---
 
 ## Insider language (glossary)
+
+**The point:** These words help you read a hallmark and talk stones like a jeweller.
 
 
 
@@ -232,19 +248,36 @@
 **On social:**
 - **CAD, handmade and "secrecy".** The Hatton Garden Podcast's episode with a CAD designer at Ino Creative lists topics such as "CAD designed vs handmade jewellery", "Secrecy and transparency in jewellery manufacture" and "How the advent of lab diamonds has effected the trade" — the vocabulary the trade uses about itself (episode notes only; not listened to) [32].
 
+### Words to own
+
+- **Hallmark:** official marks that prove a metal's purity. *Say it:* "Does it carry a full hallmark?"
+- **Sponsor's mark:** the mark showing who made or sent the piece for testing. *Say it:* "Whose sponsor's mark is that?"
+- **Assay:** testing metal to check its purity. *Say it:* "Has it been through assay in the UK?"
+- **Date letter:** a letter in the hallmark that shows the year. *Say it:* "What does the date letter tell us?"
+- **4Cs:** the four ways diamonds are graded: cut, colour, clarity and carat. *Say it:* "How does it score on the 4Cs?"
+- **Lab-grown / LGD:** a diamond made in a lab, not mined. *Say it:* "Is it natural or lab-grown?"
+
+### Say it better
+
+- **Quick version:** is this real
+- **Clearer version:** Is this piece hallmarked, and does the stone come with a grading certificate I can check?
+- **Why:** Name the specific thing. Asking for the mark and the certificate gets proof, not reassurance.
+
 
 ---
 
 ## Stories worth knowing
 
+**The point:** The stories show where the word 'hallmark' came from and why it still matters.
+
 
 
 1. **Where "hallmark" comes from.** From 1478 every London maker carried work to Goldsmiths' Hall to be tested and struck — the word now means any mark of quality [4].
 2. **Thirty-five million to eight.** UK hallmarked items fell from 34.8m in 2001 to about 8m in 2024: austerity, Brexit, gold prices, changing tastes and online fraud [1].
-3. **De Beers gives up on lab-grown.** It launched Lightbox in 2018 at $800/carat to undercut lab growers; by 2025 prices had fallen ~90% and it closed the brand [8].
+3. **De Beers gives up on lab-grown.** It launched Lightbox in 2018 at $800/carat to undercut lab growers. By 2025 prices had fallen ~90% and it closed the brand [8].
 4. **The Liverpool dynasty.** Boodles has stayed with the Wainwright family for six generations, runs shops inside Harrods and the Savoy and gives £1m+ a year to its charitable trust [7].
 5. **Graff's margins.** A one-man diamond business founded in 1960 now earns ~28% operating margins on £465m — buying and cutting its own large stones (background on founding) [6].
-6. **The Hatton Garden job (2015).** Elderly career criminals drilled into a safe-deposit vault over Easter; it became films and a symbol of the street's hidden wealth (background).
+6. **The Hatton Garden job (2015).** Elderly career criminals drilled into a safe-deposit vault over Easter. It became films and a symbol of the street's hidden wealth (background).
 7. **Crown Jewellers.** Garrard served as Crown Jeweller from 1843 — a role tied to the Imperial State Crown's upkeep — until the role passed to others in 2007 (background) [10].
 
 8. **The Welsh-gold link.** A Bangor shop opened in 1865 ended up making royal wedding rings from Welsh gold, 140 years later [18].
@@ -253,18 +286,20 @@
 
 **On social:**
 - **"Basically worthless now."** A poster on r/jewelry trying to sell a lab-grown engagement ring said two jewellery shops told them the same thing: "lab diamonds are basically worthless now, zero resale value" and offered "I could buy the gold from you otherwise you can try to sell on eBay" [23].
-- **"Resale was never guaranteed."** A self-described gemologist on X said lab-grown stones are "chemically the same diamond", are "taking over engagement rings" and that their own prices keep falling as production grows; natural stones, "especially smaller sizes, are taking the hit" [24]. Another X user, replying to a jewellery-maker's results, wrote: "The question nobody at the US mall asks yet is resale. Gold sells in India because the buyback counter exists. LGD still doesn't have that counter" [25].
+- **"Resale was never guaranteed."** A self-described gemologist on X said lab-grown stones are "chemically the same diamond", are "taking over engagement rings" and that their own prices keep falling as production grows. Natural stones, "especially smaller sizes, are taking the hit" [24]. Another X user, replying to a jewellery-maker's results, wrote: "The question nobody at the US mall asks yet is resale. Gold sells in India because the buyback counter exists. LGD still doesn't have that counter" [25].
 
 
 ---
 
 ## Trends now
 
+**The point:** Lab-grown diamonds are taking bridal sales, while natural stones lean into rarity.
 
 
 
 
-- **Lab-grown takes bridal volume**; natural houses lean into rarity, provenance and big stones [8][9].
+
+- **Lab-grown takes bridal volume**. Natural houses lean into rarity, provenance and big stones [8][9].
 - **Gold price surge** raises ticket values and pushes 9ct and lighter designs [5].
 - **Silver gains** relative to gold in hallmarking volumes (Nov 2025 silver +5%, gold −7%) [14].
 - **Antique and vintage boom** as "sustainable" and unique (background).
@@ -273,20 +308,22 @@
 - **Traceability:** origin tracking for stones and recycled metal (background).
 
 **On social:**
-- **The "real" argument (TikTok).** Axios reported that lab-grown stones are "dividing jewelry lovers", with sceptics comparing them to "carrying a knockoff designer bag" and opened with "Congratulations on your engagement — but is that a 'real' diamond?" Axios noted lab-grown diamonds "are just as real as mined ones"; the heat is about disclosure, with critics pressing owners to say if their stones are lab-grown [26].
+- **The "real" argument (TikTok).** Axios reported that lab-grown stones are "dividing jewelry lovers", with sceptics comparing them to "carrying a knockoff designer bag" and opened with "Congratulations on your engagement — but is that a 'real' diamond?" Axios noted lab-grown diamonds "are just as real as mined ones". The heat is about disclosure, with critics pressing owners to say if their stones are lab-grown [26].
 - **"Buy for love, not as an investment."** On X a self-described gemologist ended with "Buy for love, not as an investment" [24]. A Reddit thread asking lab-diamond owners if they regret "having overspent" drew, per search summaries, replies where some regret the price paid as prices fell, while most say they still love the stone and would choose lab again [27].
 
 **On social:**
 - **Hallmark awareness gap.** The Goldsmiths' Company's LinkedIn post on a YouGov survey commissioned by the UK Assay Offices says it found "a significant awareness gap, particularly among younger consumers", but that support for hallmarking rose once people were told what it guarantees [28].
-- **"Show the bench".** A US jewellery-marketing agency tells custom jewellers that "Buyers want to see how the piece is made. If you don't show the bench, they assume you're a reseller" [29]; on TikTok, jewellers post "making of" engagement-ring videos under tags such as #ringtok and #bespokedesign [30].
+- **"Show the bench".** A US jewellery-marketing agency tells custom jewellers that "Buyers want to see how the piece is made. If you don't show the bench, they assume you're a reseller" [29]. On TikTok, jewellers post "making of" engagement-ring videos under tags such as #ringtok and #bespokedesign [30].
 
 
 ---
 
 ## The future (5–10 yrs)
 
+**The point:** These are projections, not facts, so read them as educated guesses about the trade.
+
 *Projections, not facts.*
-- **Two diamond markets:** cheap lab-grown fashion and expensive certified-natural heirlooms; mid-size natural stones face most pressure [8][9].
+- **Two diamond markets:** cheap lab-grown fashion and expensive certified-natural heirlooms. Mid-size natural stones face most pressure [8][9].
 - **Hallmarking modernisation:** laser marking, digital certificates and online-marketplace responsibility (BHC lobbying under the DMCC Act) [1].
 - **Skills crisis** in setting, engraving and silversmithing could become existential for UK manufacture [11][13].
 - **Recycled gold and silver** become the default sustainability claim (background).
@@ -295,6 +332,8 @@
 ---
 
 ## Problems & pain points
+
+**The point:** Falling volumes and pressure on assay office finances are the main worries.
 
 
 

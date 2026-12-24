@@ -1,8 +1,10 @@
 # 01 · Auction houses (fine art, classic cars, whisky, jewellery and watches)
 
-*Reading time: about 17 minutes (~4,210 words incl. sources) · Researched, expanded and social-checked 10 Dec 2026 · UK focus with global context · Figures are sales totals including buyer's premium unless stated*
+*Reading time: about 18 minutes (~4,211 words incl. sources) · Researched, expanded and social-checked 10 Dec 2026 · UK focus with global context · Figures are sales totals including buyer's premium unless stated*
 
 ## Quick picture (5 lines)
+
+**The point:** Auction houses are middlemen who run a public price contest, and they take a fee from both sides.
 
 1. Auction houses are **brokers that run a public price contest**: they win goods from sellers (consignors), market them, sell them to the highest bidder and keep fees from both sides.
 2. The **"big three"** sold about **$14bn in 2025**: Sotheby's **$7.0bn**, Christie's **$6.2bn**, Phillips **$927m**. Bonhams added **$970m** [1][2][3][4].
@@ -13,6 +15,8 @@
 ---
 
 ## Origins & history
+
+**The point:** The big London houses are centuries old, and the fee charged to buyers changed the whole business.
 
 ### The London founders (all still trading)
 
@@ -26,12 +30,12 @@
 **Key turning points**
 - **18th–19th century:** London becomes the clearing house for aristocratic and European collections. The French Revolution and later country-house sales (the "**three Ds**": death, debt, divorce) fed the salerooms for 200 years.
 - **1973–1999:** Christie's is **listed on the London Stock Exchange** [25].
-- **September 1975:** Christie's and Sotheby's introduce the **buyer's premium in London at 10%**, a fee charged to the *buyer* on top of the hammer price. Dealers boycotted and sued; it stuck. It reached the US in 1977 (Christie's) and 1979 (Sotheby's) [10][4].
+- **September 1975:** Christie's and Sotheby's introduce the **buyer's premium in London at 10%**, a fee charged to the *buyer* on top of the hammer price. Dealers boycotted and sued. It stuck. It reached the US in 1977 (Christie's) and 1979 (Sotheby's) [10][4].
 - **1983:** US shopping-mall magnate **A. Alfred Taubman** buys Sotheby's *(general history; not re-verified this pass)*.
 - **1989:** Christie's holds **Scotland's first auction devoted entirely to whisky**, in Glasgow, on 4 December [25].
 - **1990:** Christie's reverses long-standing policy and **guarantees a minimum price** to a consignor for the first time. Guarantees later become the main weapon in the fight for top consignments [25].
-- **1998:** François Pinault's holding **Artémis buys Christie's**. It remains privately owned by the Pinault family; the ultimate parent is **Financière Pinault SCA** [7].
-- **2000–2002, the price-fixing scandal:** Sotheby's and Christie's, which then controlled **more than 90% of the world auction business**, were found to have **fixed sellers' commissions from 1993 to 1999** [11]. They paid **$512m ($256m each)** to settle a US class action [12]. Sotheby's pleaded guilty and paid a **$45m criminal fine** [11]; Taubman was **jailed for a year and a day and fined $7.5m** [13]. Christie's got amnesty by reporting first.
+- **1998:** François Pinault's holding **Artémis buys Christie's**. It remains privately owned by the Pinault family. The ultimate parent is **Financière Pinault SCA** [7].
+- **2000–2002, the price-fixing scandal:** Sotheby's and Christie's, which then controlled **more than 90% of the world auction business**, were found to have **fixed sellers' commissions from 1993 to 1999** [11]. They paid **$512m ($256m each)** to settle a US class action [12]. Sotheby's pleaded guilty and paid a **$45m criminal fine** [11]. Taubman was **jailed for a year and a day and fined $7.5m** [13]. Christie's got amnesty by reporting first.
 - **2017:** Christie's closes its mid-market **South Kensington** saleroom and cuts **250 jobs (12% of staff)**, mostly in Britain and Europe [25].
 - **2018:** private equity firm **Epiris buys Bonhams** (2017: 50,000+ lots, **£450m+ hammer**) [26].
 - **2019:** telecoms billionaire **Patrick Drahi** takes Sotheby's private for about **$3.7bn** *(press figure; Medium)*. In **2024 Abu Dhabi's ADQ** and Drahi inject **about $1bn**, with **about $700m** used to repay lenders [14][15].
@@ -43,6 +47,8 @@
 ---
 
 ## How it works (value chain, day-to-day, who does what)
+
+**The point:** A sale is a long pipeline: win the object, value it, check it, market it, sell it, then settle.
 
 ### The value chain
 
@@ -59,7 +65,7 @@
 ### Day-to-day rhythm
 - **The calendar is seasonal.** London's big weeks: **February/March and June** (Impressionist, Modern and Contemporary), **July** (Old Masters, "Classic Week"), **October** (Frieze week). Geneva hosts **jewels and watches in May and November**. Cars follow **Pebble Beach/Monterey (August)**, **Goodwood (July/September)** and **Paris (February)**.
 - **Phones and online now dominate.** At Christie's **81% of bids were placed online** in 2025 [1]. At Phillips **nearly 70% of works sold online** [3].
-- **Sell-through and "hammer to estimate" are the key scorecards.** In 2025 Christie's sold **88%** of lots and achieved hammer prices at **113% of low estimates**; Phillips **88%** and **122%** [1][3]. Sotheby's reported **87%** and an average of **4.5 bidders per lot** [2].
+- **Sell-through and "hammer to estimate" are the key scorecards.** In 2025 Christie's sold **88%** of lots and achieved hammer prices at **113% of low estimates**. Phillips **88%** and **122%** [1][3]. Sotheby's reported **87%** and an average of **4.5 bidders per lot** [2].
 
 ### The three tiers in the UK
 
@@ -81,6 +87,8 @@
 ---
 
 ## How it makes money (margins, fees, real figures with sources)
+
+**The point:** Most of the money comes from the extra fee the buyer pays on top of the winning bid (**buyer's premium**).
 
 ### Revenue lines
 
@@ -117,11 +125,13 @@
 | Seller's commission (say 10%, negotiable) | – | −£10,000 |
 | **Total** | **about £132,500–133,600** | **about £90,000** |
 
-*Our calculation from [5]; VAT treatment varies by lot (look for import or ARR symbols in the catalogue).* The **gap of 40%+ between what the buyer pays and the seller gets** is why dealers and private sales compete with auctions.
+*Our calculation from [5]. VAT treatment varies by lot (look for import or ARR symbols in the catalogue).* The **gap of 40%+ between what the buyer pays and the seller gets** is why dealers and private sales compete with auctions.
 
 ---
 
 ## Key players & famous names (UK and global)
+
+**The point:** A handful of global houses lead, with specialist houses strong in cars, watches, jewellery and whisky.
 
 ### The houses
 
@@ -150,6 +160,8 @@
 
 ## Customers
 
+**The point:** Sellers usually come from life events, and buyers are a mix of collectors, dealers and the very rich.
+
 ### Sellers (consignors)
 - **Estates and executors**: the steadiest source. Inheritance tax and probate often force a sale.
 - **Families downsizing** or selling country houses (single-owner "house sales": Bonhams' **Downton Abbey** sale made **$2.3m**, the **Gene Hackman** collection **$3m** [4]).
@@ -158,7 +170,7 @@
 
 ### Buyers
 - **Global HNW and UHNW collectors**. At Christie's, buyers split **41% Americas, 36% EMEA, 23% Asia-Pacific** (2025) [1].
-- **Younger buyers**: **33%** of Christie's clients are Millennial or Gen Z [1]; at Phillips **33% of buyers were first-timers** [3].
+- **Younger buyers**: **33%** of Christie's clients are Millennial or Gen Z [1]. At Phillips **33% of buyers were first-timers** [3].
 - **The trade**: dealers buying to resell, especially in watches, jewellery, cars and furniture.
 - **Interior designers** (the mid-market "decorative" buyer).
 - **Bidder behaviour**: watch buyers at Phillips Geneva came from **72 countries** with **1,886 registered bidders** [16].
@@ -168,6 +180,8 @@
 ---
 
 ## Rules, regulation & bodies
+
+**The point:** Every sale sits under money-laundering, sanctions, export and tax rules, so checks matter as much as hammers.
 
 | Rule or body | What it does |
 |---|---|
@@ -185,6 +199,8 @@
 ---
 
 ## Insider language (glossary)
+
+**The point:** Learn the words below and you can follow any saleroom conversation.
 
 | Term | Meaning |
 |---|---|
@@ -213,17 +229,34 @@
 | **Full set** (watches) | Box, papers and accessories |
 | **Outturn / OB** (whisky) | Bottle level; "original bottling" by the distillery |
 
+### Words to own
+
+- **Hammer price:** the winning bid when the hammer falls, before any fees. *Say it:* "What was the hammer price, before the premium went on?"
+- **Buyer's premium:** the extra fee the buyer pays on top of the winning bid. *Say it:* "What's the buyer's premium on that, so I know the real price?"
+- **Consignment:** something a seller hands over to be sold. *Say it:* "How do you win a consignment when every house wants it?"
+- **Reserve:** the secret lowest price the seller will accept. *Say it:* "Was the reserve set below the low estimate?"
+- **Bought in:** a lot that failed to sell and goes back to the house. *Say it:* "How many lots were bought in at that sale?"
+- **Guarantee:** a promise that the seller gets a minimum price, sold or not. *Say it:* "Did that piece come with a guarantee, or was it a straight sale?"
+
+### Say it better
+
+- **Quick version:** how do auction houses make money
+- **Clearer version:** Where does an auction house's profit come from: the buyer's premium, the seller's commission, or private sales?
+- **Why:** Name the specific thing. Listing the options gets a sharper answer and shows you've done your homework.
+
 ---
 
 ## Stories worth knowing
 
-1. **The cartel (1993–1999).** Sotheby's and Christie's agreed non-negotiable seller commissions, swapped client lists and agreed not to offer sellers interest-free loans or charity donations. Christie's confessed first and got amnesty; Sotheby's chairman Alfred Taubman went to prison [11][12][13]. It is why houses now compete hard on fees and why seller terms are confidential.
+**The point:** The best stories show how much power, trust and ego sit behind a falling hammer.
+
+1. **The cartel (1993–1999).** Sotheby's and Christie's agreed non-negotiable seller commissions, swapped client lists and agreed not to offer sellers interest-free loans or charity donations. Christie's confessed first and got amnesty. Sotheby's chairman Alfred Taubman went to prison [11][12][13]. It is why houses now compete hard on fees and why seller terms are confidential.
 2. **The buyer's premium revolt (1975).** When the 10% premium arrived, London dealers called it unfair. A peer told the Lords in 1991 he would not buy from any house charging it [10]. Fifty years later it is 27–28% [5].
 3. **The Adami bottle (2023).** One of 12 bottles of 1926 Macallan with labels by Valerio Adami sold for **£2.19m**, proof that whisky had become a trophy asset [21]. Two years later the secondary whisky market had **fallen 48%** in value year on year [18].
 4. **Phillips becomes the watch house.** In 2015 Phillips hired Aurel Bacs and Livia Russo from Christie's. A decade later its watch arm made **$370m**, about **40% of the whole company's sales** [2][17].
-5. **Rescues in plain sight.** Sotheby's used **$700m** of Abu Dhabi money to pay lenders [15]; Bonhams' 2024 accounts show a **£163m operating loss** before its lender took the keys [7].
+5. **Rescues in plain sight.** Sotheby's used **$700m** of Abu Dhabi money to pay lenders [15]. Bonhams' 2024 accounts show a **£163m operating loss** before its lender took the keys [7].
 6. **Christie's goes back to the mid-market (2026).** Nine years after shutting South Kensington, it bought Dreweatts. The Art Newspaper noted that winning trophy lots "devours profit margins" [6].
-7. **Charity sales row (2024).** The Guardian reported criticism of a top London house for taking the buyer's premium on charity auctions; houses now state how much goes to the charity [34].
+7. **Charity sales row (2024).** The Guardian reported criticism of a top London house for taking the buyer's premium on charity auctions. Houses now state how much goes to the charity [34].
 
 - **On social:** the fee-stacking shock is a repeated story. A first-time Sotheby's watch bidder on Reddit realised only after winning that fee, tax and shipping left the price near grey-market dealers, and replies called the premium "brutal" and pointed to low-fee watch platforms [36].
 
@@ -231,16 +264,18 @@
 
 ## Trends now
 
-- **Recovery after two down years**: global sales up 4% in 2025 [8]; second-half 2025 sales up **26%** at both Christie's and Sotheby's [1][2].
-- **Luxury and collectibles lead**: Christie's luxury **+17%**, cars **+14%** [1]; watch auctions at record levels [16].
+**The point:** The market is recovering, and collectibles and online bidding are doing the heavy lifting.
+
+- **Recovery after two down years**: global sales up 4% in 2025 [8]. Second-half 2025 sales up **26%** at both Christie's and Sotheby's [1][2].
+- **Luxury and collectibles lead**: Christie's luxury **+17%**, cars **+14%** [1]. Watch auctions at record levels [16].
 - **Premiums keep rising** at the low end [5]. Phillips introduced lower fees for early "priority bids" (early selling bids **up 275%** after launch) [3].
 - **Private sales** are a stable 17–24% of the majors' business [2].
 - **Art-backed lending and securitisation** [5].
 - **Consolidation and buy-ups**: Christie's + Gooding (2024), Christie's + Dreweatts (2026), Bonhams' 2022 buying spree (Skinner, Bruun Rasmussen, Bukowskis, Cornette de Saint Cyr) [6][7].
-- **Gulf capital and venues**: ADQ in Sotheby's [14]; sales in Riyadh, Abu Dhabi and Dubai.
+- **Gulf capital and venues**: ADQ in Sotheby's [14]. Sales in Riyadh, Abu Dhabi and Dubai.
 - **UK lags**: UK sales grew **17% since 2009** vs **114% in the US** [9]. Christie's London auctions were **$832m** in 2025 vs **$2.58bn** in the Americas [1].
-- **Whisky correction**: secondary values **−48%** in the year to July 2025, average bottle **£263 (−29%)**; top-end Macallan and closed distilleries still find buyers [18][19].
-- **Classic cars split**: modern supercars and blue-chip pre-war cars strong; most British classics flat or falling, with Hagerty reporting nearly **80% of UK values falling or flat** in 2025 [24].
+- **Whisky correction**: secondary values **−48%** in the year to July 2025, average bottle **£263 (−29%)**. Top-end Macallan and closed distilleries still find buyers [18][19].
+- **Classic cars split**: modern supercars and blue-chip pre-war cars strong. Most British classics flat or falling, with Hagerty reporting nearly **80% of UK values falling or flat** in 2025 [24].
 
 - **On social:**
   - Collectors on r/Antiques and r/Flipping say premiums have crept up and are stacked with card fees, per-lot handling and shipping, and some have stopped bidding at houses that will not quote shipping first (mostly US small-house commentary) [37].
@@ -250,22 +285,26 @@
 
 ## The future (5–10 yrs)
 
-- **More online, more data**: online bidding is already **81%** at Christie's [1]; expect AI-assisted cataloguing, condition reports and price estimates *(trend inference)*.
+**The point:** Expect more online selling, more data and more private deals alongside the public sales.
+
+- **More online, more data**: online bidding is already **81%** at Christie's [1]. Expect AI-assisted cataloguing, condition reports and price estimates *(trend inference)*.
 - **The "luxury department store" model**: handbags, sneakers, watches, cars, real estate and even spirits under one brand, with retail-style "buy now" (Phillips Perpetual, Sotheby's Buy Now) [3].
 - **Wealth transfer**: the large estates of Baby Boomer collectors should feed consignments, while younger buyers favour watches, cars and design *(trend inference; see [1] on Gen Z share)*.
 - **Financial products** around collectibles (loans, notes, fractional ownership) grow, and so does regulatory interest in them [5].
 - **More consolidation in the regions** as compliance costs rise and the majors buy back mid-market reach [6].
-- **Fee pressure from both sides**: sellers resist commissions; buyers resist 28% premiums. Expect experimentation (Sotheby's tried a flat 20% in 2024 and reversed it [5]).
+- **Fee pressure from both sides**: sellers resist commissions. Buyers resist 28% premiums. Expect experimentation (Sotheby's tried a flat 20% in 2024 and reversed it [5]).
 
 ## Problems & pain points
+
+**The point:** The real bottleneck is supply: houses fight hard to win things worth selling.
 
 1. **Supply, not demand, is the bottleneck.** Houses fight for consignments with guarantees and fee waivers that crush margins [6][7].
 2. **Debt and ownership fragility** (Sotheby's, Bonhams) [7][15].
 3. **Compliance load**: AML at £10,000, sanctions, ivory, export licensing [27][28][29].
-4. **Cross-border friction since Brexit**: UK art imports **−45%** and exports **−48%** between 2015 and 2025 [9]; 5% import VAT [35].
+4. **Cross-border friction since Brexit**: UK art imports **−45%** and exports **−48%** between 2015 and 2025 [9]. 5% import VAT [35].
 5. **Valuation risk** in falling categories (whisky, brown furniture, many British classic cars) [18][24].
 6. **Reputational risk**: forgeries, looted antiquities, restitution claims and cartel history [11].
-7. **Talent**: specialist knowledge is scarce and poached; the South Kensington closure lost much of it [6].
+7. **Talent**: specialist knowledge is scarce and poached. The South Kensington closure lost much of it [6].
 8. **Transparency criticism** of guarantees, chandelier bids and charity-sale premiums [34].
 
 - **On social:** opacity about guarantees and "irrevocable bids". A YouTube explainer and Center for Art Law commentary describe undisclosed guarantors and auctioneer "chandelier" bids as ways demand can look stronger than it is [39].

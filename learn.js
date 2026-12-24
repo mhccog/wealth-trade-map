@@ -51,12 +51,18 @@ function lfmt(s, tid, est) {
   return h;
 }
 function lblocks(bl, tid) {
-  let out = '', ul = false;
+  let out = '', ul = false, box = false;
   const close = () => { if (ul) { out += '</ul>'; ul = false; } };
+  const closeBox = () => { close(); if (box) { out += '</div>'; box = false; } };   // "Say it better" / "Words to own" boxes
   for (const b of bl || []) {
     const o = typeof b === 'string' ? { x: b } : b;
-    if (o.h) { close(); out += `<h5 class="lh">${lfmt(o.h, tid)}</h5>`; }
-    else if (o.p) { close(); out += `<p>${lfmt(o.p, tid, true)}</p>`; }
+    if (o.h) {
+      closeBox();
+      const vb = /^say it better$/i.test(o.h) ? 'sayb' : /^words to own$/i.test(o.h) ? 'wown' : '';
+      if (vb) { out += `<div class="vbox ${vb}">`; box = true; }
+      out += `<h5 class="lh">${lfmt(o.h, tid)}</h5>`;
+    }
+    else if (o.p) { closeBox(); out += `<p${/^\*\*The point:\*\*/.test(o.p) ? ' class="pt"' : ''}>${lfmt(o.p, tid, true)}</p>`; }
     else if (o.soc) {
       if (!ul) { out += '<ul>'; ul = true; }
       let lab = '';
@@ -76,7 +82,7 @@ function lblocks(bl, tid) {
       out += `<li class="d${o.d || 0}">${lfmt(o.x, tid, true)}${to.map(x => ` <button type="button" class="xopen" data-gotype="${esc(x)}">Open ${esc(tname(x))} ›</button>`).join('')}</li>`;
     }
   }
-  close(); return out;
+  closeBox(); return out;
 }
 
 /* ---------- one type's learning card (inside the Businesses list) ---------- */

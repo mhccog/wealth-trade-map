@@ -13,6 +13,8 @@
 
 ## 1. How the industry works
 
+**The point:** Time back is about buying people's time: concierge, household staff and private offices.
+
 **A. Lifestyle management and concierge**
 - Membership-based: a **lifestyle manager** handles requests such as restaurants, travel, tickets, gifts, events, property search and school placement at the top tiers [1].
 - Revenue also comes from **supplier commissions and preferential rates**, for example hotels and venues paying for referrals *(industry practice; not quantified in public sources)*.
@@ -32,6 +34,8 @@
 
 ## 2. Who the clients are
 
+**The point:** Clients are busy, wealthy families, often with two careers and several homes.
+
 - **Dual-career HNW families** in London and the Home Counties (nannies, housekeepers).
 - **UHNW multi-home owners** (house and estate managers, butlers, chefs, security).
 - **International families** relocating to or visiting the UK, sometimes with **Overseas Domestic Workers** [7].
@@ -39,6 +43,8 @@
 - **Corporates and banks** buying concierge for top clients or staff.
 
 ## 3. How it makes money (with UK numbers)
+
+**The point:** Money comes from memberships, placement fees and management fees.
 
 **Concierge membership tiers (indicative, Quintessentially-type)** [1]
 
@@ -50,7 +56,7 @@
 
 *(Low: third-party comparison site. I checked Quintessentially's own membership pages on 9 Dec 2026 and they publish no prices, so this tier table cannot be upgraded.)*
 
-**What the filed accounts do show (upgraded evidence on the business, not on prices):** Quintessentially (UK) Ltd's group accounts to 30 April 2024 report **turnover of £29.6m (up from £26.2m)** and a **pre-tax loss of £2.1m (down from £2.7m)**, net liabilities of about **£29m**, and a going-concern "material uncertainty" note. A £15m loan to shareholder World Fuel Services was due in February 2025 [15][16]. In May 2025 Sky News reported a sale process for a controlling stake; a 2022 sale attempt reportedly valued the group at £140m but did not complete [16]. **Our reading:** a concierge business with £29.6m of sales was loss-making, so tier prices do not by themselves prove a profitable model. Corporate contracts (Mastercard, Visa, Allianz, BMW) are named in the accounts [16].
+**What the filed accounts do show (upgraded evidence on the business, not on prices):** Quintessentially (UK) Ltd's group accounts to 30 April 2024 report **turnover of £29.6m (up from £26.2m)** and a **pre-tax loss of £2.1m (down from £2.7m)**, net liabilities of about **£29m**, and a going-concern "material uncertainty" note. A £15m loan to shareholder World Fuel Services was due in February 2025 [15][16]. In May 2025 Sky News reported a sale process for a controlling stake. a 2022 sale attempt reportedly valued the group at £140m but did not complete [16]. **Our reading:** a concierge business with £29.6m of sales was loss-making, so tier prices do not by themselves prove a profitable model. Corporate contracts (Mastercard, Visa, Allianz, BMW) are named in the accounts [16].
 
 **Household salaries (UK)**
 
@@ -72,6 +78,8 @@
 
 ## 4. Pain points and problems
 
+**The point:** Trust and vetting come first, because the wrong hire is costly.
+
 1. **Trust and vetting:** references, DBS checks (for childcare roles), right-to-work checks, and background checks for UHNW security [9]. *(Low/Medium.)*
 2. **Confidentiality:** NDAs are standard in UHNW homes [10]. Staff social media is a risk. NDAs can't cover everything, such as who sees the family diary [10]. *(Low: agency guides.)*
 3. **Cost inflation:** the employer NIC rise (13.8% to 15%, threshold down from £9,100 to £5,000) [4]. No Employment Allowance for domestic staff [5]. Nanny pay is up about 36% in London since 20/21 *(our calculation from [3])*.
@@ -84,7 +92,15 @@
 7. **Proving concierge value:** reviews suggest entry tiers "underdeliver relative to expectations" when used only for restaurant bookings [1]. *(Low.)*
 8. **AI and app competition** at the low end: WhatsApp assistants and AI concierges *(emerging; Low)*.
 
+### Say it better
+
+- **Quick version:** i need help at home
+- **Clearer version:** We need help running two homes: is that a house manager, a lifestyle manager, or both, and what would it cost?
+- **Why:** Clean contrast. Naming the options gets a clear recommendation.
+
 ## 5. Insider terms (glossary)
+
+**The point:** These words describe the roles inside a wealthy household.
 
 | Term | Meaning |
 |---|---|
@@ -103,7 +119,15 @@
 | **NDA** | A non-disclosure agreement |
 | **Rota** | The staff schedule across homes and travel |
 
+### Words to own
+
+- **Lifestyle manager:** a personal assistant who handles bookings and errands. *Say it:* "Is a lifestyle manager enough, or do we need a house manager?"
+- **Private office / family office:** a team that runs a family's money and life. *Say it:* "Does the family run a private office?"
+- **House manager / estate manager:** the person who runs the home or estate day to day. *Say it:* "Who's the house manager?"
+
 ## 6. Trends for 2025–26
+
+**The point:** London salaries are rising faster than the rest of the UK.
 
 - **Salary inflation in London** is running well ahead of the rest of the UK [3].
 - **Professional household management:** families want house managers with corporate-style skills (budgets, vendor management, security) [8]. *(Low.)*
@@ -113,6 +137,8 @@
 - **Cost pressure** pushes some families to share staff or hire part-time *(industry observation; unsourced)*.
 
 ## 7. What makes an introduction valuable to this business
+
+**The point:** These firms value introductions to new households at moments of change.
 
 **What they want most:** new households (moves, babies, new money), referral partners trusted by families, and suppliers who make members happy.
 

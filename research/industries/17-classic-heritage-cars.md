@@ -1,12 +1,14 @@
 # 17 · Classic and heritage cars
 
-*Reading time: about 19 minutes · Researched 10 Dec 2026 · UK focus with global auction context · [n] = Sources list; "estimate" = weak number; "(background)" = well-known context not re-sourced here.*
+*Reading time: about 14 minutes · Researched 10 Dec 2026 · UK focus with global auction context · [n] = Sources list; "estimate" = weak number; "(background)" = well-known context not re-sourced here.*
 
 ## Quick picture (5 lines)
 
+**The point:** Classic cars are a big hobby and a real economy, with a small top end of very valuable cars.
+
 1. The UK historic-vehicle movement is worth **£7.3bn a year** to the economy, with **1,934,178** historic vehicles registered, **2,700 specialist businesses** and about **34,500 jobs** (FBHVC 2025 survey) [1][2].
 2. The whole UK historic fleet is valued at about **£35.1bn**, and owners spend on average **£4,567 a year** each on their cars [2].
-3. The market has turned: Hagerty says **nearly 80% of UK values fell or stayed flat in 2025**; its "Best of British" index (DB5, MGB) hit its lowest since 2018, while 1980s–90s "modern classics" rose [3].
+3. The market has turned: Hagerty says **nearly 80% of UK values fell or stayed flat in 2025**. Its "Best of British" index (DB5, MGB) hit its lowest since 2018, while 1980s–90s "modern classics" rose [3].
 4. The money is at the extremes: a **Mercedes W196 Streamliner sold for about €51m** in 2025, a **McLaren F1 for $25.3m**, while the **Aston Martin DB5 "Goldfinger" continuation** launched at **£2.75m** and resold for about **$1.07m** in 2026 [3][4].
 5. Pain points: an **ageing owner base**, post-Brexit export friction (overseas income down from **£946m to £890m**), fuel and emissions rules, and skills [5][1][6].
 
@@ -14,32 +16,36 @@
 
 ## Origins & history
 
+**The point:** The first enthusiasts kept old cars running, and clubs grew around them.
+
 **The first enthusiasts (1890s–1950s)**
 - **14 November 1896:** the Light Locomotives on the Highway Act ended the man-on-foot rule and raised the limit for light vehicles to 14 mph. Harry Lawson's Motor Car Club celebrated with the **"Emancipation Run"** from London to Brighton: about **33 cars set out, roughly 22 arrived**. The run was revived in **1927**, and the **Royal Automobile Club** has organised the annual **Veteran Car Run since 1930** [11].
 - Clubs created the vocabulary: **Veteran** (pre-1905), **Edwardian** (1905–18), **Vintage** (1919–30) — the Vintage Sports-Car Club (1934) and Veteran Car Club defined eras (background).
-- **1952:** Lord Montagu opens a five-car display at Palace House, **Beaulieu**; it became the **National Motor Museum in 1972** [12].
+- **1952:** Lord Montagu opens a five-car display at Palace House, **Beaulieu**. It became the **National Motor Museum in 1972** [12].
 
 **From hobby to asset class (1960s–2000s)**
 - Restoration became an industry as 1950s–60s sports cars (Jaguar E-Type, Aston DB4/5, MGs, Austin-Healeys) aged (background).
 - The **late-1980s bubble** — Ferraris traded like shares — crashed in 1990–91 (background).
-- **Goodwood:** the circuit opened on **18 September 1948** (15,000 spectators); the **Festival of Speed** began in **1993** (25,000 visitors); the first **Revival** was held on **18 September 1998**, exactly 50 years on [13].
-- Specialist auctions grew: **Bonhams**, **H&H**, **Silverstone Auctions**, Historics; **RM Sotheby's** and **Gooding** in the US; Christie's bought **Gooding & Company** in 2024 (see file 01).
+- **Goodwood:** the circuit opened on **18 September 1948** (15,000 spectators). The **Festival of Speed** began in **1993** (25,000 visitors). The first **Revival** was held on **18 September 1998**, exactly 50 years on [13].
+- Specialist auctions grew: **Bonhams**, **H&H**, **Silverstone Auctions**, Historics. **RM Sotheby's** and **Gooding** in the US. Christie's bought **Gooding & Company** in 2024 (see file 01).
 
 **The 2010s boom and the 2020s reset**
-- Air-cooled Porsches and 1950s Ferraris multiplied in value through the 2010s; COVID-era lockdown money pushed prices higher (background).
+- Air-cooled Porsches and 1950s Ferraris multiplied in value through the 2010s. COVID-era lockdown money pushed prices higher (background).
 - **2022:** Mercedes 300 SLR "Uhlenhaut Coupé" sells for **€135m**, the most expensive car ever sold at auction [3].
 - **2021:** E10 petrol arrives in the UK, raising worries for older fuel systems (background).
-- **2024–25:** values soften, especially for traditional British classics; the **1957 Jaguar XKSS** failed to sell in London in Nov 2024 and its guide value fell by **£3.6m** [3].
+- **2024–25:** values soften, especially for traditional British classics. The **1957 Jaguar XKSS** failed to sell in London in Nov 2024 and its guide value fell by **£3.6m** [3].
 - **2025:** FBHVC's five-yearly survey shows the sector still growing, slowly [1].
 
 ### Landmarks that built the market
-- **15 March 1961:** Jaguar unveiled the **E-Type** at Geneva; Enzo Ferrari is said to have called it "the most beautiful car in the world", and an Autocar road test recorded **150.4 mph** [12].
+- **15 March 1961:** Jaguar unveiled the **E-Type** at Geneva. Enzo Ferrari is said to have called it "the most beautiful car in the world", and an Autocar road test recorded **150.4 mph** [12].
 - **2018:** a 1962 **Ferrari 250 GTO** sold for **US$48,405,000** at RM Sotheby's Monterey, a then-record [14].
 - **5 May 2022:** the **1955 Mercedes-Benz 300 SLR Uhlenhaut Coupé** sold in a private RM Sotheby's auction at the Mercedes-Benz Museum, Stuttgart, for **€135m (about US$142m)** to an unnamed collector [14].
 
 ---
 
 ## How it works (value chain, day-to-day, who does what)
+
+**The point:** Value depends on history, originality and condition, so paperwork matters.
 
 ### The ecosystem
 
@@ -57,7 +63,7 @@
 
 ### How value is built
 - **Provenance** (ownership chain, race history, celebrity), **originality** (matching numbers), **condition** (concours to "barn find"), **documentation**, **rarity and spec** [3].
-- A restoration can cost more than the car is worth; buyers pay for **"the best"** — top-condition cars hold value while average ones slide [3].
+- A restoration can cost more than the car is worth. Buyers pay for **"the best"** — top-condition cars hold value while average ones slide [3].
 
 ### A typical auction consignment
 1. Specialist appraises; agrees estimate and **reserve**.
@@ -68,6 +74,8 @@
 ---
 
 ## How it makes money (margins, fees, real figures with sources)
+
+**The point:** Money is made in sales, restoration, storage and events, and margins vary widely.
 
 ### Sector numbers
 
@@ -98,11 +106,11 @@
 **Our calculations:** DB5 continuation resale ≈ $1.072m ≈ £0.8m (at ~$1.33/£, **estimate**), roughly **70% below** the £2.75m list [4]. Average owner spend × registered vehicles is not a valid market size because many owners have several cars [1][2].
 
 ### Who makes money how
-- **Restorers:** labour hours (often £60–£100+/hour — **estimate**, no survey found) plus parts; big restorations run £100k+ (background).
+- **Restorers:** labour hours (often £60–£100+/hour — **estimate**, no survey found) plus parts. Big restorations run £100k+ (background).
 - **Dealers:** buy-sell spread or consignment fee (background).
-- **Auction houses:** buyer's premium + seller's fee; depend on headline consignments [3].
+- **Auction houses:** buyer's premium + seller's fee. Depend on headline consignments [3].
 - **Factory heritage arms:** certification fees, restorations, parts, continuation cars [4][9].
-- **Insurers:** agreed-value policies; average classic premium reported ~**£123** (insurer data, **estimate**) [7].
+- **Insurers:** agreed-value policies. Average classic premium reported ~**£123** (insurer data, **estimate**) [7].
 
 ### What auction houses charge (2025 UK motor sales)
 | House | Buyer's premium | Source |
@@ -111,7 +119,7 @@
 | **Iconic Auctioneers** (Silverstone) | **12.5% + VAT** (15% including VAT) | [15] |
 | **H&H Classics** | **12.5% + VAT**, £250 minimum | [15] |
 
-**Worked examples (our calculations):** on a **£100,000** hammer price, Bonhams' premium is £15,000 + £3,000 VAT = **£18,000**, so the buyer pays **£118,000**; Iconic's is £12,500 + £2,500 VAT = **£15,000**, so **£115,000**. On a **£1m** hammer at Bonhams: 15% of £500,000 (£75,000) + 12% of the other £500,000 (£60,000) = £135,000 + VAT = **£162,000** premium. Sellers also pay commission (terms vary, background), so house revenue per car is higher than the buyer-side figure.
+**Worked examples (our calculations):** on a **£100,000** hammer price, Bonhams' premium is £15,000 + £3,000 VAT = **£18,000**, so the buyer pays **£118,000**. Iconic's is £12,500 + £2,500 VAT = **£15,000**, so **£115,000**. On a **£1m** hammer at Bonhams: 15% of £500,000 (£75,000) + 12% of the other £500,000 (£60,000) = £135,000 + VAT = **£162,000** premium. Sellers also pay commission (terms vary, background), so house revenue per car is higher than the buyer-side figure.
 
 ### A snapshot of 2025 sale results
 | Sale | Result | Source |
@@ -134,27 +142,31 @@ A **Heritage Certificate** from the British Motor Museum costs **£58 plus posta
 
 ## Key players & famous names (UK and global)
 
+**The point:** Auction houses, dealers and restorers are the key players.
 
 
-**Auction houses:** Bonhams (Goodwood Festival of Speed and Revival sales; Revival 2025 its lowest since 2016) [3]; H&H; Iconic Auctioneers (Silverstone); Historics; RM Sotheby's; Gooding Christie's; Broad Arrow (see file 01).
+
+**Auction houses:** Bonhams (Goodwood Festival of Speed and Revival sales; Revival 2025 its lowest since 2016) [3]; H&H; Iconic Auctioneers (Silverstone); Historics; RM Sotheby's; Gooding Christie's. Broad Arrow (see file 01).
 
 **Factory heritage:** Aston Martin Works (Newport Pagnell), Jaguar Classic (Coventry), Bentley, Rolls-Royce, Lotus heritage [4][9].
 
 **Restomod/EV conversion:** Singer (Porsche), Lunaz, Everrati, Frontline MG (background).
 
-**Data & insurance:** **Hagerty** (price guide of 3,000+ UK models) [3]; Heritage, Footman James, Lancaster (background).
+**Data & insurance:** **Hagerty** (price guide of 3,000+ UK models) [3]. Heritage, Footman James, Lancaster (background).
 
 **Bodies & events:** **FBHVC** (federation of 500+ clubs, background), **FIVA** (international), Goodwood, Salon Privé, Hampton Court Concours, London Concours, Silverstone Festival, Beaulieu, British Motor Museum [1][2].
 
 **Famous names:** Lord Montagu, Lord March/Duke of Richmond (Goodwood), the DB5 of James Bond (background).
 
 **On social:**
-- **Trade voices on podcasts.** The UK podcast Wheels & Deals with The Old Car Lady, hosted by a classic-car dealer, interviewed Classic Car Weekly's markets editor in January 2026; the episode notes list "The decline of Jaguar E-Type values and whether they've had their day" and "The rise of usable and practical 90s classics like the Golf GTI and Peugeot 205 GTI" [25]. The show is also on Instagram, TikTok, Facebook and YouTube.
+- **Trade voices on podcasts.** The UK podcast Wheels & Deals with The Old Car Lady, hosted by a classic-car dealer, interviewed Classic Car Weekly's markets editor in January 2026. The episode notes list "The decline of Jaguar E-Type values and whether they've had their day" and "The rise of usable and practical 90s classics like the Golf GTI and Peugeot 205 GTI" [25]. The show is also on Instagram, TikTok, Facebook and YouTube.
 
 
 ---
 
 ## Customers
+
+**The point:** Owners range from hobbyists to collectors with whole garages of rare cars.
 
 | Segment | Profile |
 |---|---|
@@ -168,6 +180,8 @@ A **Heritage Certificate** from the British Motor Museum costs **£58 plus posta
 ---
 
 ## Rules, regulation & bodies
+
+**The point:** Historic vehicle tax and test rules make old cars cheaper to keep on the road.
 
 | Rule | What it means |
 |---|---|
@@ -183,6 +197,8 @@ A **Heritage Certificate** from the British Motor Museum costs **£58 plus posta
 ---
 
 ## Insider language (glossary)
+
+**The point:** These words help you judge a classic car like an expert.
 
 
 
@@ -219,24 +235,40 @@ A **Heritage Certificate** from the British Motor Museum costs **£58 plus posta
 | **Concours d'Elegance** | Judged display of cars (background) |
 
 **On social:**
-- **"Dead capital", "tainted stock", "mark to market".** In a LinkedIn post urging classic-car dealers to clear old stock, the author calls unsold cars "dead capital" and says a car on a website for too long becomes "tainted" stock because buyers wonder what is wrong with it; the post argues dealers should "mark to market" [23]. The post also promotes an online auction platform, so read it as trade opinion with a commercial interest.
+- **"Dead capital", "tainted stock", "mark to market".** In a LinkedIn post urging classic-car dealers to clear old stock, the author calls unsold cars "dead capital" and says a car on a website for too long becomes "tainted" stock because buyers wonder what is wrong with it. The post argues dealers should "mark to market" [23]. The post also promotes an online auction platform, so read it as trade opinion with a commercial interest.
+
+### Words to own
+
+- **Matching numbers:** the engine and parts are the car's originals. *Say it:* "Is it matching numbers?"
+- **Concours:** a show judging cars on condition and originality. *Say it:* "Is that car concours standard?"
+- **Barn find:** a car found after years of being left untouched. *Say it:* "Is it a true barn find?"
+- **Restomod:** a classic updated with modern parts. *Say it:* "Is it original or a restomod?"
+- **Continuation car:** a new car built today to an old design by the maker. *Say it:* "Is that an original or a continuation car?"
+
+### Say it better
+
+- **Quick version:** is this car any good
+- **Clearer version:** Does this car have its full history file, and are the engine and gearbox the originals?
+- **Why:** Name the specific thing. History and originality drive value, so ask about them first.
 
 
 ---
 
 ## Stories worth knowing
 
+**The point:** The stories show how one rare car can break records in secret.
+
 
 
 1. **The €135m Mercedes.** One of two 300 SLR Uhlenhaut Coupés sold in 2022 in a secret auction — still the record [3].
 2. **The XKSS that didn't sell.** A no-sale in London in Nov 2024 cut its guide value by £3.6m and dragged Jaguar's brand index down 21.4% [3].
-3. **The Goldfinger DB5s.** Aston Martin built 25 continuation DB5s with gadgets (smokescreen, revolving plates); launched at £2.75m, one later sold for about $1.07m — continuation cars aren't guaranteed investments [4].
+3. **The Goldfinger DB5s.** Aston Martin built 25 continuation DB5s with gadgets (smokescreen, revolving plates). Launched at £2.75m, one later sold for about $1.07m — continuation cars aren't guaranteed investments [4].
 4. **Buying a car that doesn't exist.** In 2025 bidders paid $20.6m for a Gordon Murray S1 LM and $11.5m for a 2026 F1 car — both yet to be built [3].
-5. **Brexit and the Revival.** Bonhams' Goodwood Revival sale hit its lowest total since 2016; top cars now sell in the EU, UAE and US [3].
+5. **Brexit and the Revival.** Bonhams' Goodwood Revival sale hit its lowest total since 2016. Top cars now sell in the EU, UAE and US [3].
 6. **The Brighton run.** A 1896 celebration of new freedom to drive is still run every November (background).
 
 7. **Twenty-two of thirty-three.** The first London to Brighton run in 1896 ended with about 22 of the ~33 starters reaching the seafront — the start of a 130-year tradition [11].
-8. **Geneva, 1961.** Jaguar unveiled a car it said could do 150 mph; an Autocar test recorded 150.4 mph, and Enzo Ferrari is said to have called it the most beautiful car in the world [12].
+8. **Geneva, 1961.** Jaguar unveiled a car it said could do 150 mph. An Autocar test recorded 150.4 mph, and Enzo Ferrari is said to have called it the most beautiful car in the world [12].
 9. **A private auction.** The €135m 300 SLR sale was held privately inside the Mercedes-Benz Museum in Stuttgart, with the buyer unnamed [14].
 
 **On social:**
@@ -248,11 +280,13 @@ A **Heritage Certificate** from the British Motor Museum costs **£58 plus posta
 
 ## Trends now
 
+**The point:** The market moves at two speeds: the best cars hold firm while average classics weaken.
 
 
 
 
-- **Two-speed market:** best cars and modern classics firm; average British classics weak [3].
+
+- **Two-speed market:** best cars and modern classics firm. Average British classics weak [3].
 - **Ageing owners** and slower values [6][2].
 - **Records abroad, softer UK auctions** [3].
 - **Factory heritage and continuation** programmes expand [4][9].
@@ -260,7 +294,7 @@ A **Heritage Certificate** from the British Motor Museum costs **£58 plus posta
 - **Apprenticeships**: more businesses offering or planning them [1][2].
 
 **On social:**
-- **"The buyers are in control."** A September 2025 PistonHeads thread on modern classics said the market was the "worst sellers market I've seen in a decade" with prices "getting slashed"; other posters disagreed, saying good examples still sold at auction, and one said there is "a cull of the dross" whenever cars tip into classic status [20].
+- **"The buyers are in control."** A September 2025 PistonHeads thread on modern classics said the market was the "worst sellers market I've seen in a decade" with prices "getting slashed". Other posters disagreed, saying good examples still sold at auction, and one said there is "a cull of the dross" whenever cars tip into classic status [20].
 - **Boomers and the next owners.** On X, replies to a viral post about the classic-car market said "boomers want to sell their cars at classic car prices" while younger buyers "don't have that level of attachment", and that the market is "moving to 90s and 00s models" [21].
 - **The poster-child question on Reddit.** An r/classiccars thread titled "are prices going down?" — per search summaries — links falling values for many older and British classics to fading boomer-era demand and estates selling cars heirs don't want, while iconic cars stay strong [22].
 
@@ -273,6 +307,8 @@ A **Heritage Certificate** from the British Motor Museum costs **£58 plus posta
 
 ## The future (5–10 yrs)
 
+**The point:** These are projections, not facts, so read them as educated guesses.
+
 *Projections, not facts.*
 - **Generational handover** — many cars will come to market as owners age, pressuring prices of 1950s–70s British cars [6].
 - **Modern classics** (1980s–2000s) become the mainstream market [3].
@@ -283,6 +319,8 @@ A **Heritage Certificate** from the British Motor Museum costs **£58 plus posta
 ---
 
 ## Problems & pain points
+
+**The point:** Values are falling for many core British classics.
 
 
 
@@ -297,7 +335,7 @@ A **Heritage Certificate** from the British Motor Museum costs **£58 plus posta
 9. **Insurance valuation lag** when markets fall (background).
 
 **On social:**
-- **Restoration fraud and hidden rust.** On the Jag-lovers forum (a 2015 thread), an E-Type buyer described being misled on "restored" cars and parts; a reply described a restorer returning a car "prep'd in red oxide paint" with "all the rust under the red oxide paint" [26]. It is an old, anecdotal thread, but the hidden-rust worry is a standing theme in classic forums.
+- **Restoration fraud and hidden rust.** On the Jag-lovers forum (a 2015 thread), an E-Type buyer described being misled on "restored" cars and parts. a reply described a restorer returning a car "prep'd in red oxide paint" with "all the rust under the red oxide paint" [26]. It is an old, anecdotal thread, but the hidden-rust worry is a standing theme in classic forums.
 
 
 ---

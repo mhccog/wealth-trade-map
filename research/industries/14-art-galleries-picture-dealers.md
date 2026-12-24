@@ -1,10 +1,12 @@
 # 14 · Art galleries and picture dealers
 
-*Reading time: about 19 minutes · Researched 10 Dec 2026 · London focus with global context · [n] = Sources list; "estimate" = weak number; "(background)" = well-known context not re-sourced here.*
+*Reading time: about 14 minutes · Researched 10 Dec 2026 · London focus with global context · [n] = Sources list; "estimate" = weak number; "(background)" = well-known context not re-sourced here.*
 
 ## Quick picture (5 lines)
 
-1. The world art market was **$59.6bn in 2025 (+4%)**; dealers and galleries took **58%** of it (**$34.8bn**) and auctions 42% [1].
+**The point:** Galleries and dealers sell more art than auction houses do, often privately.
+
+1. The world art market was **$59.6bn in 2025 (+4%)**. Dealers and galleries took **58%** of it (**$34.8bn**) and auctions 42% [1].
 2. The **UK is No. 2 globally** with **18%** of sales — **$10.5bn in 2025** (+2%) — but still below 2019, and down from a 21% share in 2016 [1][2].
 3. Two businesses share one shopfront: the **primary market** (representing living artists, typically splitting sale prices with them) and the **secondary market** (reselling works, Old Masters to post-war, on margin or commission) [3].
 4. London is under strain: **Stephen Friedman** went into liquidation in 2026, **Almine Rech** shut its UK company in 2025, and Ropac's UK turnover fell from **£49.6m to £36.4m** [4][5].
@@ -14,23 +16,25 @@
 
 ## Origins & history
 
+**The point:** London picture dealing has a long history, with some dealers trading for centuries.
+
 **Old Master dealing (18th–19th c.)**
-- **1760: Colnaghi** begins — billed as the world's oldest commercial art gallery; by the late 1800s a leading Old Master dealer [8].
-- **1817: Agnew's** starts in Manchester (Thomas Agnew with Vittore Zanetti), later a Bond Street Old Master house; its stock books (1840s–2013) are now at the National Gallery [9].
+- **1760: Colnaghi** begins — billed as the world's oldest commercial art gallery. By the late 1800s a leading Old Master dealer [8].
+- **1817: Agnew's** starts in Manchester (Thomas Agnew with Vittore Zanetti), later a Bond Street Old Master house. Its stock books (1840s–2013) are now at the National Gallery [9].
 - London's dominance came from aristocratic collections being sold off — especially after the **Settled Land Acts of the 1880s** allowed heirlooms to be sold (background) — and from wealthy American buyers.
 
 **The age of Duveen (1900s–1930s)**
 - **Duveen Brothers** (1871) and **Joseph Duveen** (president from 1909) moved European masterpieces from British country houses to American tycoons — Frick, Mellon, Huntington — with the help of scholar Bernard Berenson's attributions [10] (Berenson detail background).
-- **1932:** the **Society of London Art Dealers (SLAD)** is founded "to promote and protect the good name" of the trade; it now has about **185 members** [3].
+- **1932:** the **Society of London Art Dealers (SLAD)** is founded "to promote and protect the good name" of the trade. It now has about **185 members** [3].
 
 **Modern and contemporary (1950s–2000s)**
 - Cork Street and Mayfair galleries (Marlborough, Waddington, Mayor) championed modern British art (background).
-- **1990s:** "Young British Artists" and **White Cube** (Jay Jopling, 1993) made London a contemporary capital; Saatchi's patronage mattered (background).
+- **1990s:** "Young British Artists" and **White Cube** (Jay Jopling, 1993) made London a contemporary capital. Saatchi's patronage mattered (background).
 - **2003:** **Frieze Art Fair** launches in Regent's Park (background).
 - **2000s–2010s:** mega-galleries (Gagosian, Hauser & Wirth, Zwirner, Pace, Ropac) open big London spaces (background).
 
 **Shocks (2016–now)**
-- **Brexit** adds import VAT, carnets and paperwork; UK art imports fell from **$3.2bn (2019) to $2.1bn (2020)** [2].
+- **Brexit** adds import VAT, carnets and paperwork. UK art imports fell from **$3.2bn (2019) to $2.1bn (2020)** [2].
 - **2020:** EU 5th AML Directive brings dealers into money-laundering rules; HMRC registration [6].
 - **2022:** **Art Basel Paris** launches, giving Paris a rival fair [2].
 - **2023:** **Masterpiece London** closes, citing overheads and difficulty attracting international exhibitors [2].
@@ -42,6 +46,8 @@ Joseph Duveen bought Gainsborough's *The Blue Boy* from the **Duke of Westminste
 ---
 
 ## How it works (value chain, day-to-day, who does what)
+
+**The point:** Dealers work in two markets: new work from living artists, and resale of older work.
 
 ### Primary vs secondary
 
@@ -62,19 +68,19 @@ In the SLAD survey, **51% of members dealt in both markets**, with **46% of thei
 - **Researchers/archivists:** provenance and catalogues raisonnés (secondary).
 - **Art advisers:** act for buyers, charging retainers or commissions (background).
 - **Restorers, framers, shippers, storage/freeports:** the service layer.
-- **Auction houses:** competitors and suppliers; "private sales" departments compete directly with dealers [1].
+- **Auction houses:** competitors and suppliers. "private sales" departments compete directly with dealers [1].
 
 ### The year's rhythm
 - **Exhibitions** every 6–8 weeks in the gallery (background).
-- **Art fairs** dominate: **half of SLAD dealers' sales were at fairs, 40% of them abroad** (2022); globally 35% [3]. Key fairs: Frieze London and Frieze Masters (Oct), TEFAF Maastricht (Mar), Art Basel (Jun), Art Basel Paris (Oct), Art Basel Miami Beach (Dec) (background).
+- **Art fairs** dominate: **half of SLAD dealers' sales were at fairs, 40% of them abroad** (2022). Globally 35% [3]. Key fairs: Frieze London and Frieze Masters (Oct), TEFAF Maastricht (Mar), Art Basel (Jun), Art Basel Paris (Oct), Art Basel Miami Beach (Dec) (background).
 - **London auction weeks** (Feb/Mar, Jun, Oct) and **Old Master week** (Jul, Dec) shape secondary dealing (background).
 
 ### How a secondary deal works
 1. Source a work (estate, collector, auction, other dealer).
-2. Research attribution and provenance; check stolen-art registers (background).
+2. Research attribution and provenance. Check stolen-art registers (background).
 3. Buy outright, buy jointly with other dealers, or take on **consignment** (net price to seller; dealer keeps the uplift).
-4. Offer privately to a short list; or show at TEFAF/Frieze Masters.
-5. **KYC/AML checks** if €10,000+; export licence if leaving the UK above thresholds [6].
+4. Offer privately to a short list. Or show at TEFAF/Frieze Masters.
+5. **KYC/AML checks** if €10,000+. Export licence if leaving the UK above thresholds [6].
 
 ### Three ways to size the UK trade
 The numbers differ because they count different things.
@@ -90,6 +96,8 @@ The numbers differ because they count different things.
 ---
 
 ## How it makes money (margins, fees, real figures with sources)
+
+**The point:** Margins swing widely, because a few big sales can make or break a year.
 
 ### Market numbers
 
@@ -123,7 +131,7 @@ The numbers differ because they count different things.
 The Art Basel and UBS 2026 report gives the cost structure of the dealer trade for 2025:
 - **Fair costs:** **15%** of dealers' sales value went on booths and exhibiting, plus a further **17%** on travel, shipping, packing and hospitality [15].
 - **Online platforms:** about **6%** [15].
-- **Fairs generated 35% of sales value**; **online sales were 16%** (14% on dealers' own channels, 2% on third-party platforms) [15].
+- **Fairs generated 35% of sales value**. **online sales were 16%** (14% on dealers' own channels, 2% on third-party platforms) [15].
 - **Average primary-market gallery sales:** about **$1.3m** [15].
 - **The squeeze:** global dealer sales rose **4%** but costs rose **5%**, with mid-sized galleries hit hardest [15].
 
@@ -134,6 +142,8 @@ The Art Basel and UBS 2026 report gives the cost structure of the dealer trade f
 
 ## Key players & famous names (UK and global)
 
+**The point:** Historic London dealers sit alongside global mega-galleries.
+
 
 
 **Historic London dealers:** Colnaghi (1760), Agnew's (1817), Marlborough Fine Art, Hazlitt (background), Richard Green, Philip Mould ("Fake or Fortune?") (background) [8][9].
@@ -142,9 +152,9 @@ The Art Basel and UBS 2026 report gives the cost structure of the dealer trade f
 
 **Trade bodies:** **SLAD** (185 members), **BADA** (British Antique Dealers' Association), **LAPADA**, **BAMF** (British Art Market Federation) [3][2].
 
-**Fairs:** Frieze London & Frieze Masters; TEFAF; Art Basel (Basel, Paris, Miami, Hong Kong); Treasure House Fair (London) [2].
+**Fairs:** Frieze London & Frieze Masters; TEFAF. Art Basel (Basel, Paris, Miami, Hong Kong). Treasure House Fair (London) [2].
 
-**Famous names:** Joseph Duveen; Jay Jopling (White Cube); Larry Gagosian; Iwan and Manuela Wirth; Clare McAndrew (Arts Economics, the market's statistician) [1][10].
+**Famous names:** Joseph Duveen. Jay Jopling (White Cube); Larry Gagosian. Iwan and Manuela Wirth. Clare McAndrew (Arts Economics, the market's statistician) [1][10].
 
 **Auction rivals:** Sotheby's (London is its No. 2 centre), Christie's, Phillips, Bonhams (taken over by lender Pemberton in 2025) [2][4].
 
@@ -155,6 +165,8 @@ The Art Basel and UBS 2026 report gives the cost structure of the dealer trade f
 ---
 
 ## Customers
+
+**The point:** Buyers are international, so tax and residency changes affect where they live and buy.
 
 
 
@@ -167,7 +179,7 @@ The Art Basel and UBS 2026 report gives the cost structure of the dealer trade f
 | **Old Master collectors** | Shrinking and ageing; UK share of the segment falling [2] |
 | **Interior-led buyers** | Buying decoratively through designers (background) |
 
-- London's buyers are **international**; tax and residency changes (non-dom regime ended April 2025, background) affect where collectors live and buy [2][11].
+- London's buyers are **international**. Tax and residency changes (non-dom regime ended April 2025, background) affect where collectors live and buy [2][11].
 - Paris is gaining with collectors, though Frieze London remains larger than Art Basel Paris [11].
 
 **On social:**
@@ -177,6 +189,8 @@ The Art Basel and UBS 2026 report gives the cost structure of the dealer trade f
 ---
 
 ## Rules, regulation & bodies
+
+**The point:** Money-laundering checks and art market rules apply to dealers as well as auctions.
 
 | Rule | What it means |
 |---|---|
@@ -192,6 +206,8 @@ The Art Basel and UBS 2026 report gives the cost structure of the dealer trade f
 ---
 
 ## Insider language (glossary)
+
+**The point:** These words are how gallerists talk about selling and placing art.
 
 
 
@@ -233,22 +249,38 @@ The Art Basel and UBS 2026 report gives the cost structure of the dealer trade f
 **On social:**
 - **"Velvet roping", "gatekeeping" and "inquire for price".** On The Art Angle, former Art Basel director Marc Spiegler said the art world needs to be "less gatekeeping, less velvet roping" [22]. Artist-business coaches describe "inquire for price" as a way for galleries to control negotiations and keep sales routed through the gallery (per search summaries of a podcast transcript) [24].
 
+### Words to own
+
+- **Primary / secondary:** selling new work first-hand, versus reselling it. *Say it:* "Is this a primary sale, or secondary market?"
+- **Split:** how the sale price is shared between artist and gallery. *Say it:* "What's the usual split with your artists?"
+- **Waiting list:** the queue of buyers hoping to get an artist's work. *Say it:* "How long is the waiting list for that artist?"
+- **Flipping:** buying art only to resell it quickly for profit. *Say it:* "How do you stop flipping?"
+- **Right of first refusal:** a promise to offer it back to the gallery first if you sell. *Say it:* "Does the sale come with a right of first refusal?"
+
+### Say it better
+
+- **Quick version:** how do galleries price stuff
+- **Clearer version:** How does a gallery set a price for a living artist, and how much of that goes to the artist?
+- **Why:** One ask at a time, linked. Two clear parts give you the whole picture.
+
 
 ---
 
 ## Stories worth knowing
+
+**The point:** The stories show how dealers turned taste into fortunes.
 
 
 
 
 
 1. **Duveen's dictum.** Duveen saw that "Europe has a great deal of art, and America has a great deal of money" (attributed; background) and built a business moving country-house pictures to US museums [10].
-2. **The world's oldest gallery.** Colnaghi has dealt pictures since 1760 [8]; Agnew's stock books from the 1840s to 2013 now sit in the National Gallery archive [9].
-3. **One sale from survival.** Stephen Friedman, after 30 years, collapsed in 2026 after expensive moves to Cork Street and Tribeca; his late accounts hinged on one December sale [4].
-4. **The Old Master slide.** London held 52% of the European Old Master market in 2014; 38% in 2025 [2].
-5. **Masterpiece closes.** London's summer fair for antiques and art shut in 2023; a former director says Brexit "crippled the trade at the lower end" [2].
+2. **The world's oldest gallery.** Colnaghi has dealt pictures since 1760 [8]. Agnew's stock books from the 1840s to 2013 now sit in the National Gallery archive [9].
+3. **One sale from survival.** Stephen Friedman, after 30 years, collapsed in 2026 after expensive moves to Cork Street and Tribeca. His late accounts hinged on one December sale [4].
+4. **The Old Master slide.** London held 52% of the European Old Master market in 2014. 38% in 2025 [2].
+5. **Masterpiece closes.** London's summer fair for antiques and art shut in 2023. a former director says Brexit "crippled the trade at the lower end" [2].
 6. **The Lewis Collection.** Sotheby's London set a **£200m estimate** in June 2026 — the highest ever for a European auction — evidence London's top end still works [2].
-7. **Knoedler (2011).** New York's oldest gallery closed abruptly in November 2011 after it emerged it had sold forged Abstract Expressionist paintings. Dealer **Glafira Rosales** supplied them, claiming an anonymous "Mr. X" owner; they were painted by **Pei-Shen Qian** in Queens. Collectors paid **over $80m** for the fakes, and Rosales pleaded guilty in 2013 to wire fraud, money laundering and tax crimes [13]. It is the lesson every secondary dealer studies: **provenance must be checked, not assumed**.
+7. **Knoedler (2011).** New York's oldest gallery closed abruptly in November 2011 after it emerged it had sold forged Abstract Expressionist paintings. Dealer **Glafira Rosales** supplied them, claiming an anonymous "Mr. X" owner. They were painted by **Pei-Shen Qian** in Queens. Collectors paid **over $80m** for the fakes, and Rosales pleaded guilty in 2013 to wire fraud, money laundering and tax crimes [13]. It is the lesson every secondary dealer studies: **provenance must be checked, not assumed**.
 
 **On social:**
 - **Why prices are hidden — from the gallery side.** In an r/ContemporaryArt thread titled "How the Fine Art Market is a Scam", a self-described gallery insider, per search summaries, said prices are not posted publicly "to discourage 'art flippers' from treating artworks like stocks", not to hide arbitrary pricing [17].
@@ -256,12 +288,14 @@ The Art Basel and UBS 2026 report gives the cost structure of the dealer trade f
 - **Why hidden prices put buyers off.** The r/artcollecting post asking how people feel about galleries that don't list prices suggested "some buyers might assume that if they need to inquire about the price, it may already be out of their budget and become discouraged" [18].
 
 **On social:**
-- **Closing "while we are ahead".** In a LinkedIn post, art-tech firm Vasari noted two London galleries had announced closures by choice; one gallerist's farewell said "Economic pressures, market shifts, and the rise of new digital platforms have transformed how art is discovered, shared, and collected", and the other, "We are stopping while we are ahead" [21].
+- **Closing "while we are ahead".** In a LinkedIn post, art-tech firm Vasari noted two London galleries had announced closures by choice. One gallerist's farewell said "Economic pressures, market shifts, and the rise of new digital platforms have transformed how art is discovered, shared, and collected", and the other, "We are stopping while we are ahead" [21].
 
 
 ---
 
 ## Trends now
+
+**The point:** The market has returned to growth, led by the top end.
 
 
 
@@ -281,9 +315,11 @@ The Art Basel and UBS 2026 report gives the cost structure of the dealer trade f
 
 ## The future (5–10 yrs)
 
+**The point:** These are projections, not facts, so read them as educated guesses.
+
 *Projections, not facts.*
 - **Fewer, leaner London spaces** with more fair-based and private dealing [3][4].
-- **Paris vs London** competition continues; UK tax policy is a swing factor [2].
+- **Paris vs London** competition continues. UK tax policy is a swing factor [2].
 - **Generational wealth transfer** brings new tastes (younger, more global, more design-led) (background).
 - **Transparency tech:** digital provenance and title registries (background).
 - **Old Masters** stay niche but prized at the very top [1][2].
@@ -292,6 +328,8 @@ The Art Basel and UBS 2026 report gives the cost structure of the dealer trade f
 ---
 
 ## Problems & pain points
+
+**The point:** Rising costs for rent, fairs, staff and insurance squeeze galleries.
 
 
 
@@ -314,7 +352,7 @@ The Art Basel and UBS 2026 report gives the cost structure of the dealer trade f
 - **Life on the gallery floor.** A gallery invigilator described being "polite to condescending rich people", feeling "disposable" and bored for hours, while valuing the time to think [20]. Low-paid front-of-house roles are part of the cost base noted above.
 
 **On social:**
-- **When the gallery can't pay.** A r/ContemporaryArt artist, six years with the same gallery, wrote that it had "been struggling to pay my share" for months and asked what to do [25]. Late payment to artists is a known sore point in the consignment model; this is one anecdote.
+- **When the gallery can't pay.** A r/ContemporaryArt artist, six years with the same gallery, wrote that it had "been struggling to pay my share" for months and asked what to do [25]. Late payment to artists is a known sore point in the consignment model. This is one anecdote.
 
 
 ---

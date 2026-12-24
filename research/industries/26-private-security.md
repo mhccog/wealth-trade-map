@@ -1,11 +1,13 @@
 # 26 · Private security
 
-*Reading time: about 19 minutes · Researched 10 Dec 2026 · UK focus*
+*Reading time: about 14 minutes · Researched 10 Dec 2026 · UK focus*
 *(This file is industry knowledge — how the trade is organised, paid and regulated — not security advice.)*
 
 ---
 
 ## Quick picture (5 lines)
+
+**The point:** UK private security is a big, mostly unglamorous industry, with a small luxury end protecting the wealthy.
 
 1. UK private security is a big, mostly unglamorous industry — about **£8.9bn of revenue and ~200,000 employees** in 2025 (manned guarding, door supervision, alarms, CCTV, cash and events) [1] *(Medium: market-research estimate)*. The **luxury end** — close protection, residential security, risk consultancy and kidnap response — is a small, high-trust niche inside it.
 2. It is **licensed by the Security Industry Authority (SIA)**: as at 1 Dec 2025 there were **11,455 active close protection licences**, **369,476 door supervision** and **56,879 security guarding** licences [2].
@@ -17,7 +19,9 @@
 
 ## Origins & history
 
-- **Bodyguards and private watchmen** are ancient; modern private security grew with industrial cities and, in Britain, firms such as **Securicor** (1935) and **Group 4** *(general history)*. Their descendant **G4S** was bought by **Allied Universal** for **£3.8bn in 2021**, creating the world's largest security services company [8].
+**The point:** Bodyguards are ancient, but modern private security grew with industrial cities.
+
+- **Bodyguards and private watchmen** are ancient. Modern private security grew with industrial cities and, in Britain, firms such as **Securicor** (1935) and **Group 4** *(general history)*. Their descendant **G4S** was bought by **Allied Universal** for **£3.8bn in 2021**, creating the world's largest security services company [8].
 - **The kidnap era (1970s)**: a wave of political and criminal kidnappings (including the **1973 kidnapping of John Paul Getty III in Rome**) drove demand for kidnap response. K&R premiums rose from **$150,000 in 1970 to $50m in 1976** [4].
 - **Control Risks** was founded in London in **1975** to handle kidnap-for-ransom cases and grew into a global risk consultancy [3].
 - **British special forces veterans** became the backbone of the "close protection" trade from the 1970s onwards *(widely documented; general)*.
@@ -25,13 +29,15 @@
 - **2025**: **Martyn's Law** (Terrorism (Protection of Premises) Act 2025), named after Martyn Hett, killed in the 2017 Manchester Arena attack, received Royal Assent on **3 April 2025** [7].
 
 ### More history: from night watchmen to a regulated industry
-- **Securicor (1935).** Edward Shortt founded **Night Watch Services** in London in 1935; it became **Securicor** in the 1950s. **Group 4** took that name in **1968** for a Danish-Swedish family group (the Philip-Sørensen family). Group 4 merged with Falck in 2000; in **2004** Securicor merged with Group 4 Falck's security business to form **Group 4 Securicor**, later **G4S** [17].
-- **Control Risks (1975), in detail.** It began as a Hogg Robinson subsidiary providing kidnap-and-ransom support. **Julian Radcliffe**, a Lloyd's broker, originated the idea of pairing K&R insurance with a specialist hostage-response service; **Arish Turle**, a former SAS officer who won an MC in Oman, joined in 1977 and became managing director in 1978 [3][18].
-- **Why licensing came so late.** The industry had been "self-regulated" for most of the 20th century; after the **Private Security Industry Act 2001** the SIA began licensing in 2004–05. The first licence fee in **2004** was **£190**; it rose to **£245** in April 2007, fell to **£220** (Jan 2012), **£210** (Oct 2019) and **£204** (April 2023). From **1 April 2026** the fee is **£204** for three years (the £20 rebate that applied since 2020 has ended). In real terms, the SIA says the 2004 fee would be about **£347** today [19].
+- **Securicor (1935).** Edward Shortt founded **Night Watch Services** in London in 1935. It became **Securicor** in the 1950s. **Group 4** took that name in **1968** for a Danish-Swedish family group (the Philip-Sørensen family). Group 4 merged with Falck in 2000. In **2004** Securicor merged with Group 4 Falck's security business to form **Group 4 Securicor**, later **G4S** [17].
+- **Control Risks (1975), in detail.** It began as a Hogg Robinson subsidiary providing kidnap-and-ransom support. **Julian Radcliffe**, a Lloyd's broker, originated the idea of pairing K&R insurance with a specialist hostage-response service. **Arish Turle**, a former SAS officer who won an MC in Oman, joined in 1977 and became managing director in 1978 [3][18].
+- **Why licensing came so late.** The industry had been "self-regulated" for most of the 20th century. After the **Private Security Industry Act 2001** the SIA began licensing in 2004–05. The first licence fee in **2004** was **£190**. It rose to **£245** in April 2007, fell to **£220** (Jan 2012), **£210** (Oct 2019) and **£204** (April 2023). From **1 April 2026** the fee is **£204** for three years (the £20 rebate that applied since 2020 has ended). In real terms, the SIA says the 2004 fee would be about **£347** today [19].
 
 ---
 
 ## How it works (value chain, day-to-day, who does what)
+
+**The point:** A protection team has a clear chain: a security head, team leaders and close protection officers.
 
 ### The segments
 
@@ -59,7 +65,7 @@
 ### How UK CP licensing works
 - A **Level 3 close protection qualification**: **194 guided learning hours**, usually over **~18 days**, with knowledge tests and practical assessment [9].
 - A **Level 3 first aid** qualification (First Aid at Work, FPOS or FREC) first [9].
-- **SIA licence application**: identity, criminal-record and right-to-work checks; licence fee about **£204** *(Medium; training-provider figure)* [9].
+- **SIA licence application**: identity, criminal-record and right-to-work checks. Licence fee about **£204** *(Medium; training-provider figure)* [9].
 - Course fees start around **£1,800** *(Low; provider ad)* [10].
 
 ### The regulator in numbers (SIA, 2024–25) [15]
@@ -85,14 +91,16 @@
 - **The hidden service:** much of the value is the **response consultant** — usually from firms such as Control Risks — who advises the family or company during an incident [3][4].
 
 ### How the SIA is paid for and what it looks like from inside
-- **Self-funded regulator.** The SIA is "largely self-funding", with a Home Office capital grant; licence income covers operating costs. Of the cost of a licence in 2024–25, **55%** was staff, **25%** direct licensing costs, **9%** financial costs, **6%** IT and **5%** accommodation. It must return surpluses to the Treasury each three-year cycle. A historic reserve of about **£18m** funded the £20 rebate until it ran out [19].
+- **Self-funded regulator.** The SIA is "largely self-funding", with a Home Office capital grant. Licence income covers operating costs. Of the cost of a licence in 2024–25, **55%** was staff, **25%** direct licensing costs, **9%** financial costs, **6%** IT and **5%** accommodation. It must return surpluses to the Treasury each three-year cycle. A historic reserve of about **£18m** funded the £20 rebate until it ran out [19].
 - **Martyn's Law funding is separate**: the Home Office grants the SIA money for the new venue-regulation work, not licence fees [19].
-- **Approved Contractor Scheme (ACS).** The SIA's voluntary quality mark had about **719 approved contractors** in February 2026; the June 2026 register listed **713**, of which only **22** were approved for **close protection** [20]. The scheme is a useful guide to how few firms in the close-protection field carry formal approval.
+- **Approved Contractor Scheme (ACS).** The SIA's voluntary quality mark had about **719 approved contractors** in February 2026. The June 2026 register listed **713**, of which only **22** were approved for **close protection** [20]. The scheme is a useful guide to how few firms in the close-protection field carry formal approval.
 - **What a close-protection licence costs a new entrant:** the **£204** SIA fee plus training (the level 3 qualification is **194 guided hours**, with provider prices set by the market) [9][19]. *Day rates are not published and vary widely (Low).*
 
 ---
 
 ## How it makes money (margins, fees, real figures with sources)
+
+**The point:** Money comes from guarding contracts and from well-paid in-house security roles.
 
 | Revenue line | How it's priced | Figures |
 |---|---|---|
@@ -114,6 +122,8 @@
 
 ## Key players & famous names (UK and global)
 
+**The point:** Big contractors set the scale, while boutique firms serve the wealthy.
+
 | Type | Names |
 |---|---|
 | **Global security services** | **Allied Universal (incl. G4S)** [8], Securitas, Mitie (UK) *(names)* |
@@ -134,6 +144,8 @@
 
 ## Customers
 
+**The point:** Demand is rising as online visibility makes wealthy people easier to find.
+
 | Client | Why they buy |
 |---|---|
 | **UHNW families** | Physical safety, privacy, travel, children |
@@ -144,7 +156,7 @@
 | **Family offices** | Coordinate all of the above |
 
 **Why demand is rising** *(with evidence)*
-- **Wrench attacks**: 72 verified in 2025 (+75%); **kidnapping** was the top method (25); **France** had 19 — more than double the US; Europe was **40%** of cases; losses **$40.9m+** [5].
+- **Wrench attacks**: 72 verified in 2025 (+75%). **kidnapping** was the top method (25). **France** had 19 — more than double the US. Europe was **40%** of cases. Losses **$40.9m+** [5].
 - **London watch robberies**: 5,180 watches worth over £3,000 stolen (Jan 2022–Jul 2025), though numbers fell sharply in 2024 [6].
 
 - **On social:**
@@ -153,6 +165,8 @@
 ---
 
 ## Rules, regulation & bodies
+
+**The point:** Licensing and new venue security laws set the minimum standards.
 
 | Rule / body | What it means | Source |
 |---|---|---|
@@ -166,15 +180,17 @@
 | **K&R insurance** | Legal in the UK; policies require confidentiality; payments must not fund terrorism (Terrorism Act 2000) | [4] *(legal note general)* |
 
 ### Martyn's Law in more detail (what it is and who it hits)
-- **Name and trigger.** The **Terrorism (Protection of Premises) Act 2025** is known as **Martyn's Law** after Martyn Hett, killed in the 2017 Manchester Arena attack. It received Royal Assent on **3 April 2025**; the Home Office said the implementation period would be **at least 24 months**, so it is **expected in spring 2027**; the government will confirm the exact date [16][24].
+- **Name and trigger.** The **Terrorism (Protection of Premises) Act 2025** is known as **Martyn's Law** after Martyn Hett, killed in the 2017 Manchester Arena attack. It received Royal Assent on **3 April 2025**. The Home Office said the implementation period would be **at least 24 months**, so it is **expected in spring 2027**. The government will confirm the exact date [16][24].
 - **Tiers.** **Standard tier:** premises where **200–799** people (including staff) might reasonably be present at the same time, from time to time. **Enhanced tier:** **800 or more**. For **schools, childcare, further education and places of worship**, 200+ puts you in the **standard tier even if 800+ may be present**. Qualifying **events** need 800+ [16][24].
 - **Duties.** Standard-tier premises need appropriate **public protection procedures** (so far as reasonably practicable), which the Home Office says should be "simple and low cost" and need no physical alterations. Enhanced-tier premises and qualifying events must also have **public protection measures** that reduce vulnerability [24].
-- **Regulator.** The SIA regulates the duty and published its **2026–2029 strategic plan** to prepare; it says it will focus on the **quality of security provision**, not only compliance [16][25].
+- **Regulator.** The SIA regulates the duty and published its **2026–2029 strategic plan** to prepare. It says it will focus on the **quality of security provision**, not only compliance [16][25].
 - **Why it matters for this industry (our reading):** it turns "terror-preparedness" into a **compliance market** — consultants, training firms and venue-security contractors.
 
 ---
 
 ## Insider language (glossary)
+
+**The point:** These words are how protection officers talk on the job.
 
 | Term | Meaning |
 |---|---|
@@ -204,11 +220,27 @@
 | **Duty of care** | Employer's obligation to protect travelling staff |
 
 - **On social:**
-  - **"Level 3", "Level 4", "Level 5".** A bodyguard trade body's LinkedIn article complains of "all guns blazing" courses "advertised on social media" and of a "Level 3" certificate not listed on the Ofqual register; the lesson for newcomers is to check a course's exact qualification status [30].
+  - **"Level 3", "Level 4", "Level 5".** A bodyguard trade body's LinkedIn article complains of "all guns blazing" courses "advertised on social media" and of a "Level 3" certificate not listed on the Ofqual register. The lesson for newcomers is to check a course's exact qualification status [30].
+
+### Words to own
+
+- **CP / CPO:** protecting a person, and the officer who does it (**close protection officer**). *Say it:* "How many CPOs would the detail need?"
+- **Principal:** the person being protected. *Say it:* "Where does the principal go next?"
+- **Advance:** checking a place before the principal arrives. *Say it:* "Who's doing the advance on the venue?"
+- **K&R:** kidnap and ransom, and the insurance that covers it. *Say it:* "Do they carry K&R cover?"
+- **Response consultant:** the expert who handles a kidnap or extortion case. *Say it:* "Which response consultant does the insurer use?"
+
+### Say it better
+
+- **Quick version:** is this security firm any good
+- **Clearer version:** Beyond their licences, what training and real experience does this team have, and can I speak to past clients?
+- **Why:** Observation, then question. Licences are only a minimum, so ask about the real skill.
 
 ---
 
 ## Stories worth knowing
+
+**The point:** The stories show why kidnap and ransom planning became an industry.
 
 - **Getty's ear.** The 1973 kidnapping of John Paul Getty III — whose kidnappers cut off his ear before a ransom was paid — became the era's defining case and helped grow the kidnap-response trade [4].
 - **Control Risks' origin.** A London firm founded in 1975 to help companies whose people were kidnapped became a £170m+ global consultancy [3].
@@ -216,12 +248,14 @@
 - **Crypto's physical turn.** In 2025 France became the epicentre of crypto kidnappings, with high-profile cases against executives and their families [5].
 - **Martyn's Law.** A mother's campaign after the Manchester Arena attack turned into a law putting the SIA in charge of venue preparedness [7].
 - **On social:**
-  - **"Wrench attacks" in crypto circles.** Threads on r/Bitcoin and r/CryptoCurrency discuss home invasion and kidnapping of holders; a recurring theme is not publicly discussing holdings and using decoy wallets or duress options [26].
+  - **"Wrench attacks" in crypto circles.** Threads on r/Bitcoin and r/CryptoCurrency discuss home invasion and kidnapping of holders. a recurring theme is not publicly discussing holdings and using decoy wallets or duress options [26].
   - **The selfie that gave away a city.** A security firm's guide says "a simple search of #bodyguardlife on Instagram will reveal who is in what gym on what day", and describes tracking a subject to Paris because one of his protection team posted a selfie that gave away only the city [31].
 
 ---
 
 ## Trends now
+
+**The point:** Online and physical risk are merging, because visibility drives danger.
 
 1. **Digital-physical convergence**: online visibility (wealth, location) drives physical risk [5].
 2. **Family office security programmes** — integrated physical, cyber and travel *(trend; Medium)*.
@@ -236,6 +270,8 @@
 
 ## The future (5–10 yrs)
 
+**The point:** Cyber and physical protection are likely to become one service.
+
 - **Cyber-physical security** becomes one offer (doxxing removal, device security, home tech) *(trend)*.
 - **More regulation**: business licensing for security firms has been proposed for years *(general; status unconfirmed)*.
 - **AI surveillance** in homes and estates, with privacy trade-offs *(trend)*.
@@ -246,11 +282,13 @@
 
 ## Problems & pain points
 
+**The point:** Quality varies a lot, because a licence is a minimum, not a guarantee of skill.
+
 1. **Variable quality** — a licence is a minimum, not a guarantee of skill.
 2. **Trust and discretion** — insiders are a major risk.
 3. **Commodity pricing** in guarding squeezes pay and standards.
 4. **Burnout and long hours** in CP and residential roles *(general)*.
-5. **Thin public data**: no official figures on CP market size; day rates come from blogs [11].
+5. **Thin public data**: no official figures on CP market size. Day rates come from blogs [11].
 6. **Evolving threats** faster than training [5].
 - **On social:**
   - **Gig-like work.** Reddit replies describe UK close protection as network-driven and irregular: newcomers often need other security work between jobs, and reputation drives repeat work [27][28].

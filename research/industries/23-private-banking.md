@@ -1,11 +1,13 @@
 # 23 · Private banking
 
-*Reading time: about 19 minutes · Researched 10 Dec 2026 · UK focus, with the global giants for scale*
+*Reading time: about 14 minutes · Researched 10 Dec 2026 · UK focus, with the global giants for scale*
 *(Investment management and advice sit in file 24. This file is about the banks: deposits, lending and the relationship.)*
 
 ---
 
 ## Quick picture (5 lines)
+
+**The point:** A private bank gives wealthy clients one named person, plus banking, lending and investments in one place.
 
 1. A **private bank** gives wealthy clients a named **relationship manager**, banking, **lending** (big mortgages, loans against portfolios or art) and usually investment management. The UK's private banking and wealth management sector together manages **£1.6tn+ for 4m+ clients and employs 60,000+ people** [1].
 2. It is Britain's oldest financial trade: **C. Hoare & Co (1672)** and **Coutts (1692)** are still operating [2][3].
@@ -16,6 +18,8 @@
 ---
 
 ## Origins & history
+
+**The point:** Private banking started with London goldsmiths who looked after other people's money.
 
 **Goldsmiths to bankers (17th century)**
 - London's first bankers were **goldsmiths** who stored valuables and lent against them *(general history)*.
@@ -30,20 +34,22 @@
 
 **Consolidation and crisis (21st century)**
 - **March 2023: UBS rescued Credit Suisse** in a state-brokered deal valued at **CHF 3bn (CHF 0.76 a share)**, with **CHF 25bn of downside protection** and central-bank liquidity [8]. UBS now calls itself the largest truly global wealth manager, with **over $7 trillion of invested assets** and **$5.2bn pre-tax profit** in Global Wealth Management in 2025 [9].
-- **July 2023:** Coutts closed **Nigel Farage's** accounts. An independent review found the closure lawful and chiefly commercial, but that Coutts failed to give proper reasons; NatWest CEO **Dame Alison Rose resigned** after discussing his affairs with a journalist [6][7].
+- **July 2023:** Coutts closed **Nigel Farage's** accounts. An independent review found the closure lawful and chiefly commercial, but that Coutts failed to give proper reasons. NatWest CEO **Dame Alison Rose resigned** after discussing his affairs with a journalist [6][7].
 
 ### Coutts in detail: a 330-year chain of partners
 NatWest's heritage hub gives the sequence [18]:
-- **1692:** John Campbell, a Scottish goldsmith, opens at the **Three Crowns, Strand**. **1708:** George Middleton joins; he takes control on Campbell's death in **1712** and marries Campbell's daughter. In the **1720** financial crisis he has to **stop payment temporarily**, then recovers.
-- **1727/1744:** Middleton brings in his brother-in-law **George Campbell** and nephew **David Bruce**; by now the firm has dropped goldsmithing and is **banking only**.
-- **1755:** the firm becomes **Campbell & Coutts** when **James Coutts** marries Campbell's niece; **1761:** James brings in his brother **Thomas Coutts**; **1775:** it becomes **Thomas Coutts & Co**. Thomas takes over another private bank in **1816**, and when he dies in **1822** it is renamed **Coutts & Co**, "banker to British and foreign royalty".
-- **1892:** it converts to an **unlimited liability company** after a series of financial-community crises; **1904:** moves to **440 Strand**; **1914:** buys Robarts, Lubbock & Co; **1920:** merges with National Provincial but keeps its own board; **1968:** becomes part of NatWest; **2021–22:** takes over the lending and customers of **Adam & Company** [18].
+- **1692:** John Campbell, a Scottish goldsmith, opens at the **Three Crowns, Strand**. **1708:** George Middleton joins. He takes control on Campbell's death in **1712** and marries Campbell's daughter. In the **1720** financial crisis he has to **stop payment temporarily**, then recovers.
+- **1727/1744:** Middleton brings in his brother-in-law **George Campbell** and nephew **David Bruce**. By now the firm has dropped goldsmithing and is **banking only**.
+- **1755:** the firm becomes **Campbell & Coutts** when **James Coutts** marries Campbell's niece. **1761:** James brings in his brother **Thomas Coutts**. **1775:** it becomes **Thomas Coutts & Co**. Thomas takes over another private bank in **1816**, and when he dies in **1822** it is renamed **Coutts & Co**, "banker to British and foreign royalty".
+- **1892:** it converts to an **unlimited liability company** after a series of financial-community crises. **1904:** moves to **440 Strand**. **1914:** buys Robarts, Lubbock & Co. **1920:** merges with National Provincial but keeps its own board. **1968:** becomes part of NatWest. **2021–22:** takes over the lending and customers of **Adam & Company** [18].
 - **Why it matters (our reading):** Coutts shows the sector's long pattern — small partnerships absorbing each other, then being absorbed by retail banks, while keeping a **heritage brand** and a **separate board** to protect the "private" promise.
 - Other heritage names: **Child & Co** (founded 1559, often described as Britain's oldest bank) and **C. Hoare & Co** (1672, still independent) [19] *(Medium: Time Out; Child & Co's founding date is widely repeated but contested)*.
 
 ---
 
 ## How it works (value chain, day-to-day, who does what)
+
+**The point:** Private banks lend against the whole person, not just a formula, which is their big edge.
 
 ### The client relationship
 
@@ -112,6 +118,8 @@ NatWest's heritage hub gives the sequence [18]:
 
 ## How it makes money (margins, fees, real figures with sources)
 
+**The point:** Most money comes from the gap between what they pay on deposits and charge on loans, plus fees.
+
 ### Revenue lines
 1. **Net interest income (NII)**: deposit margins plus lending margins. *Interest rates matter most.*
 2. **Investment management fees**: % of assets.
@@ -139,18 +147,20 @@ NatWest's heritage hub gives the sequence [18]:
 - When the Bank of England raised rates from 2022, banks earned more on deposits they didn't pass fully to savers. The Bank Rate was **raised to 4% in November 2026** (see sector briefs 03 and 07) — supporting NII but raising borrowers' costs.
 
 ### Lombard lending
-- A UK lending advisory notes **no reliable published total market size**; disclosed equity-backed lending was **£1.55bn in 2020** [11] *(Low/Medium)*.
+- A UK lending advisory notes **no reliable published total market size**. Disclosed equity-backed lending was **£1.55bn in 2020** [11] *(Low/Medium)*.
 - Typical loan-to-values depend on the portfolio: higher for cash and government bonds, lower for single shares *(general practice; estimate)*.
 
 ### Anti-money-laundering rules in practice: the "know your client" file
 - **What is checked.** Under the **Money Laundering Regulations 2017**, a private bank must establish **who the client is**, **where the wealth came from** (source of wealth) and **where the particular money came from** (source of funds). For higher-risk clients — including **politically exposed persons (PEPs)** — it must do **enhanced due diligence**: senior-management approval, source-of-wealth checks and enhanced ongoing monitoring [20][21].
-- **2025 change for domestic PEPs.** From **15 July 2025** the Regulations say firms should start from the position that a **UK PEP** (and their relatives and close associates) presents **lower risk** than a foreign PEP unless other risk factors exist; the FCA's **FG25/3** (7 July 2025, revised 15 July 2025) lets firms use less intrusive source-of-wealth checks for lower-risk domestic PEPs and says firms should **not** treat non-executive board members of civil-service departments as PEPs [20][21].
+- **2025 change for domestic PEPs.** From **15 July 2025** the Regulations say firms should start from the position that a **UK PEP** (and their relatives and close associates) presents **lower risk** than a foreign PEP unless other risk factors exist. The FCA's **FG25/3** (7 July 2025, revised 15 July 2025) lets firms use less intrusive source-of-wealth checks for lower-risk domestic PEPs and says firms should **not** treat non-executive board members of civil-service departments as PEPs [20][21].
 - **Why it matters (our reading):** this is the legal reason an onboarding file can take weeks, and why private banks hire **compliance and financial-crime staff** in large numbers.
-- **After Farage.** NatWest's independent review (Travers Smith) found the closure lawful and mainly commercial but criticised handling of confidentiality; the wider review found **no political discrimination** but **possible breaches of FCA rules** about fair treatment and unexplained exits [22][23].
+- **After Farage.** NatWest's independent review (Travers Smith) found the closure lawful and mainly commercial but criticised handling of confidentiality. The wider review found **no political discrimination** but **possible breaches of FCA rules** about fair treatment and unexplained exits [22][23].
 
 ---
 
 ## Key players & famous names (UK and global)
+
+**The point:** Old British names sit alongside global giants and big bank divisions.
 
 **Old British names**
 - **C. Hoare & Co** (1672; family-owned; Fleet Street) [2]
@@ -177,6 +187,8 @@ NatWest's heritage hub gives the sequence [18]:
 
 ## Customers
 
+**The point:** Clients are wealthy individuals and families, and each bank has its own minimum.
+
 | Segment | What they need |
 |---|---|
 | **Entrepreneurs** | Lending around business sales, liquidity-event planning |
@@ -195,6 +207,8 @@ NatWest's heritage hub gives the sequence [18]:
 
 ## Rules, regulation & bodies
 
+**The point:** Deposit protection, money-laundering checks and conduct rules shape how private banks work.
+
 | Rule / body | What it does | Source |
 |---|---|---|
 | **PRA** | Prudential regulator: capital, liquidity, safety of banks | [12] |
@@ -210,6 +224,8 @@ NatWest's heritage hub gives the sequence [18]:
 ---
 
 ## Insider language (glossary)
+
+**The point:** These words are how bankers talk about clients, loans and risk.
 
 | Term | Meaning |
 |---|---|
@@ -237,24 +253,43 @@ NatWest's heritage hub gives the sequence [18]:
 | **Carry loan** | Loan against a PE manager's expected carried interest |
 
 - **On social:**
-  - **Two meanings of "private".** On the PistonHeads finance thread, an original poster asked whether a private bank is just "nicer coffee and deeper pile carpets"; a reply said high-street "private" offerings are "often not the same as a true private offering", the real thing bringing more specialist products and corporate-style online banking [26].
+  - **Two meanings of "private".** On the PistonHeads finance thread, an original poster asked whether a private bank is just "nicer coffee and deeper pile carpets". a reply said high-street "private" offerings are "often not the same as a true private offering", the real thing bringing more specialist products and corporate-style online banking [26].
+
+### Words to own
+
+- **RM:** your named contact at the bank (**relationship manager**). *Say it:* "Who would be my RM, and how often would we speak?"
+- **HNW / UHNW:** wealthy, and very wealthy (**high-net-worth / ultra-high-net-worth**). *Say it:* "Is this service aimed at HNW or UHNW clients?"
+- **AUM / AUMA:** the total money a bank manages or advises on. *Say it:* "How big is your AUM in the UK?"
+- **Lombard loan:** a loan secured against your investments. *Say it:* "Could I take a Lombard loan instead of selling shares?"
+- **LTV:** how much you borrow compared with what the asset is worth (**loan-to-value**). *Say it:* "What LTV would you lend at?"
+- **Margin call:** a demand to add money when your security falls in value. *Say it:* "What triggers a margin call on that loan?"
+
+### Say it better
+
+- **Quick version:** what's the point of a private bank
+- **Clearer version:** What would a private bank do for me that my current bank can't, especially on lending?
+- **Why:** Name the specific thing. Pointing at lending gets a concrete answer, not a brochure.
 
 ---
 
 ## Stories worth knowing
 
+**The point:** The stories show how one family bank has survived for centuries.
+
 - **The oldest family bank.** C. Hoare & Co has been in the same family since **1672** — through the South Sea Bubble, two world wars and 2008 [2].
 - **The Three Crowns.** Coutts began as a goldsmith's shop on the Strand in 1692 and became the royal bank [3].
-- **Farage vs Coutts.** A 2023 account closure became a national story about free speech, reputational risk and discretion; the review found the closure lawful but badly handled, and the NatWest CEO resigned [6][7].
+- **Farage vs Coutts.** A 2023 account closure became a national story about free speech, reputational risk and discretion. The review found the closure lawful but badly handled, and the NatWest CEO resigned [6][7].
 - **The weekend Credit Suisse died.** Over a weekend in March 2023, UBS bought its 167-year-old rival for **CHF 3bn** with government backing — the biggest bank rescue since 2008 [8].
 - **The minimum goes up.** Coutts tripled its entry level to **£3m** while Revolut started at **£500k** — showing a split between exclusivity and digital scale [5].
 - **On social:**
-  - **The "leaked" client statements.** X posts repeated an FT report that a Deutsche Bank relationship manager leaked tax statements of a large batch of private-bank accounts by misdirected email; one commenter: "A bank didn't get hacked. A banker hit send on the wrong email" [24].
+  - **The "leaked" client statements.** X posts repeated an FT report that a Deutsche Bank relationship manager leaked tax statements of a large batch of private-bank accounts by misdirected email. One commenter: "A bank didn't get hacked. A banker hit send on the wrong email" [24].
   - **The debanking row played out on X.** After a politician posted "The establishment are trying to force me out of the UK by closing my bank accounts", replies split: one broadcaster wrote "You really need to substantiate this", another commentator that "Without access to banking you can't operate in a modern society" [27].
 
 ---
 
 ## Trends now
+
+**The point:** Higher interest rates have boosted profits.
 
 1. **Higher rates boost profits** (NatWest PB&WM **+49%**) [4].
 2. **Segmentation**: higher minimums at the top, digital "private" offers lower down [5].
@@ -271,15 +306,19 @@ NatWest's heritage hub gives the sequence [18]:
 
 ## The future (5–10 yrs)
 
-- **Next-generation handover**: the largest transfer of wealth between generations; banks fear heirs leaving *(widely reported; unsourced here)*.
+**The point:** The big shift ahead is the next generation taking over family wealth.
+
+- **Next-generation handover**: the largest transfer of wealth between generations. Banks fear heirs leaving *(widely reported; unsourced here)*.
 - **Digital private banking**: apps from Revolut and others at lower minimums [5].
 - **Regulatory simplification** — FCA and PRA now have a secondary objective of **growth and international competitiveness** [1].
-- **Rate cycle risk**: falling rates would squeeze NII; rising rates raise credit risk.
+- **Rate cycle risk**: falling rates would squeeze NII. Rising rates raise credit risk.
 - **Private assets** and tokenised assets in portfolios *(trend; Medium)*.
 
 ---
 
 ## Problems & pain points
+
+**The point:** Reputational risk can hit a private bank harder than almost anything else.
 
 1. **Reputational risk** (Farage case) [6].
 2. **Compliance cost**: KYC, sanctions, AML [1].
@@ -289,7 +328,7 @@ NatWest's heritage hub gives the sequence [18]:
 6. **Concentration risk** in lending to a few large clients.
 7. **Profit volatility**: Hoare's profit fell **21%** in a year [2].
 - **On social:**
-  - **Service depends on the relationship manager.** A PistonHeads finance thread said value is "highly dependent on ... who your relationship manager is"; one poster called Coutts' discretionary management "a bit of a rip-off" but lending "infinitely more flexible"[26].
+  - **Service depends on the relationship manager.** A PistonHeads finance thread said value is "highly dependent on ... who your relationship manager is". One poster called Coutts' discretionary management "a bit of a rip-off" but lending "infinitely more flexible"[26].
   - **"Banks with non-atrocious service."** Per search summaries of r/FatFIREUK and r/fatFIRE threads on private-bank reviews, posters say the relationship manager matters more than the bank's name, rate one big bank's premier tier as responsive but thin on investment ideas, and describe Coutts as mixed [31].
 
 ---

@@ -1,12 +1,14 @@
 # 16 · Supercars and hand-built sports cars
 
-*Reading time: about 20 minutes · Researched 10 Dec 2026 · UK makers with global context · [n] = Sources list; "estimate" = weak number; "(background)" = well-known context not re-sourced here.*
+*Reading time: about 14 minutes · Researched 10 Dec 2026 · UK makers with global context · [n] = Sources list; "estimate" = weak number; "(background)" = well-known context not re-sourced here.*
 
 ## Quick picture (5 lines)
 
+**The point:** Britain is the world capital of small-volume luxury cars, many owned by foreign groups.
+
 1. Britain is the world capital of small-volume luxury cars: **Rolls-Royce, Bentley, Aston Martin, McLaren, Lotus, Morgan** and others turn over **£5.5bn+**, employ **15,000** directly and export about **9 in 10** cars [1].
 2. Volumes are tiny and margins are everything: **Rolls-Royce delivered 5,664** cars in 2025, **Bentley 10,131**, **Aston Martin 5,448** wholesales — Ferrari, the benchmark, delivered 13,640 at a **29.5% EBIT margin** [2][3][4][5].
-3. Most British makers struggle to match that: **Aston Martin lost £189m at adjusted EBIT** in 2025 with **£1.38bn net debt**; **McLaren** lost £135m pre-tax in 2024 and was merged into Abu Dhabi's Forseven; **Lotus** cut **550** jobs [4][6][7].
+3. Most British makers struggle to match that: **Aston Martin lost £189m at adjusted EBIT** in 2025 with **£1.38bn net debt**. **McLaren** lost £135m pre-tax in 2024 and was merged into Abu Dhabi's Forseven. **Lotus** cut **550** jobs [4][6][7].
 4. The real product is **scarcity and personalisation**: allocations, waiting lists, "flip clauses" and bespoke departments (Rolls-Royce clients averaged about **€500,000** per car) [8][9].
 5. Big shifts: **US tariffs** (10% within a 100,000-car UK quota), the **EV transition** and Chinese/Gulf ownership [10][6][7].
 
@@ -14,35 +16,39 @@
 
 ## Origins & history
 
+**The point:** The founders built these brands in the early motoring years, and racing made their names.
+
 **The founders (1900s–1950s)**
-- **Rolls-Royce** — Charles Rolls and Henry Royce met at the **Midland Hotel, Manchester, on 4 May 1904**; Rolls-Royce Limited followed in 1906 and the **Silver Ghost** in 1907 [13].
+- **Rolls-Royce** — Charles Rolls and Henry Royce met at the **Midland Hotel, Manchester, on 4 May 1904**. Rolls-Royce Limited followed in 1906 and the **Silver Ghost** in 1907 [13].
 - **Aston Martin** (1913, **Lionel Martin and Robert Bamford**) and **Bentley** (1919, **W.O. Bentley**; wins at Le Mans in 1924, 1927, 1928, 1929 and 1930) [14][15].
 - **Lotus** (Colin Chapman, 1948/1952) — "simplify, then add lightness" (background).
 - **Morgan** (1909, Malvern) — still family-flavoured, ash-wood frames (background).
 - Jaguar (E-Type, 1961) defined the British sports car in its heyday (background).
 
 **Collapse and foreign rescue (1970s–2000s)**
-- Rolls-Royce went bankrupt in 1971 (aero business); the car arm later split. **VW bought Bentley** and **BMW won the Rolls-Royce name** in 1998, with BMW opening **Goodwood** in 2003 (background).
+- Rolls-Royce went bankrupt in 1971 (aero business). The car arm later split. **VW bought Bentley** and **BMW won the Rolls-Royce name** in 1998, with BMW opening **Goodwood** in 2003 (background).
 - Aston Martin passed through Ford (1987–2007) and private owners (background).
-- **McLaren F1 (1992)** — Gordon Murray's road car, the fastest of its era; **McLaren Automotive** launched as a full maker with the MP4-12C in 2011 (background).
+- **McLaren F1 (1992)** — Gordon Murray's road car, the fastest of its era. **McLaren Automotive** launched as a full maker with the MP4-12C in 2011 (background).
 
 **The modern era (2010s–now)**
-- Aston Martin floated in **2018**; Lawrence Stroll's consortium rescued it in 2020 (background).
+- Aston Martin floated in **2018**. Lawrence Stroll's consortium rescued it in 2020 (background).
 - **Geely** bought Lotus (2017) and moved it towards EVs (background).
 - **2025:** **CYVN** (Abu Dhabi) completed its acquisition of McLaren Automotive and merged it with EV start-up **Forseven** [6].
 - **2025:** the **US–UK Economic Prosperity Deal** set a 10% tariff on the first 100,000 UK cars a year (27.5% above) [10].
 
 ### More history, with dates
-- **1931:** Rolls-Royce bought Bentley; car production later moved from Derby to **Crewe in 1946** [13].
-- **1947:** **David Brown** bought Aston Martin (and Lagonda); the **DB5** followed in 1960. **Ford** took 75% in 1987 and full ownership by about 1993–94; Aston moved to purpose-built **Gaydon** in 2003 [14].
-- **1952:** Colin Chapman formed the Lotus Engineering Company; Lotus moved to **Hethel, Norfolk in 1966**. **Geely** bought 51% of Group Lotus in 2017, and the 2021 **Emira** was Lotus's last petrol sports car [16].
-- **1992:** the **McLaren F1** launched at **£540,000**; **106** were built [17].
+- **1931:** Rolls-Royce bought Bentley. Car production later moved from Derby to **Crewe in 1946** [13].
+- **1947:** **David Brown** bought Aston Martin (and Lagonda). The **DB5** followed in 1960. **Ford** took 75% in 1987 and full ownership by about 1993–94. Aston moved to purpose-built **Gaydon** in 2003 [14].
+- **1952:** Colin Chapman formed the Lotus Engineering Company. Lotus moved to **Hethel, Norfolk in 1966**. **Geely** bought 51% of Group Lotus in 2017, and the 2021 **Emira** was Lotus's last petrol sports car [16].
+- **1992:** the **McLaren F1** launched at **£540,000**. **106** were built [17].
 - **The Bentley Boys:** **Woolf Barnato** won all three of his Le Mans starts (1928–30), a record that still stands, and the "Boys" turned racing into the brand's identity [15].
-- **2019:** Italy's Investindustrial bought a majority of **Morgan** (April 2019); the Morgan family kept a minority [18].
+- **2019:** Italy's Investindustrial bought a majority of **Morgan** (April 2019). The Morgan family kept a minority [18].
 
 ---
 
 ## How it works (value chain, day-to-day, who does what)
+
+**The point:** Limited cars are often announced privately and sold to chosen buyers first.
 
 ### The chain
 
@@ -61,12 +67,12 @@
 1. Brand announces (often privately) a run of e.g. 499 cars.
 2. Dealers nominate clients; the factory approves allocations based on **loyalty, ownership history and profile** [9].
 3. Client signs an order with **deposit** and often a **no-resale period** or **right of first refusal** (the "flip clause") [9].
-4. **Spec meetings** at the factory or studio; personalisation adds tens of thousands to millions [8].
-5. Build slot, delivery event, aftercare; the client is "in the family" for next allocations.
+4. **Spec meetings** at the factory or studio. Personalisation adds tens of thousands to millions [8].
+5. Build slot, delivery event, aftercare. The client is "in the family" for next allocations.
 
 ### Day-to-day in a hand-built factory
-- **Takt time** in hours, not seconds; leather hides hand-selected; paint and coachlines by hand (Rolls-Royce's coachline painted freehand, background).
-- Small volume means high **fixed cost per car**; every unsold car hurts.
+- **Takt time** in hours, not seconds. Leather hides hand-selected. Paint and coachlines by hand (Rolls-Royce's coachline painted freehand, background).
+- Small volume means high **fixed cost per car**. Every unsold car hurts.
 
 ### Where the volume really is: three British models
 | Maker | Scale in 2025 | What it shows |
@@ -80,6 +86,8 @@
 ---
 
 ## How it makes money (margins, fees, real figures with sources)
+
+**The point:** Personalisation is where much of the profit comes from.
 
 ### The makers' numbers
 
@@ -115,7 +123,7 @@
 
 ### Where the money comes from
 - **Price and mix:** special editions and V12s carry the most margin (background).
-- **Personalisation:** Ferrari's ~20%; Rolls-Royce's average commission around €500k [5][8].
+- **Personalisation:** Ferrari's ~20%. Rolls-Royce's average commission around €500k [5][8].
 - **Coachbuild:** one-off cars such as Rolls-Royce's **Boat Tail** (three made; reported **$20–30m**) [8].
 - **Heritage and certified pre-owned, servicing, licensing, merchandise, experiences** (background).
 - **Losses** come from platform development, EV programmes, low volumes, debt interest and missed delivery targets [4][6][7].
@@ -127,11 +135,13 @@ The McLaren F1 cost **£540,000** new in 1992 [17]. One 1994 car sold at **RM So
 
 ## Key players & famous names (UK and global)
 
+**The point:** UK makers sit under bigger car groups, with a few independent specialists.
+
 
 
 **UK makers:** Rolls-Royce (Goodwood, BMW), Bentley (Crewe, VW), Aston Martin (Gaydon, listed; Lawrence Stroll executive chairman), McLaren (Woking, CYVN; CEO Nick Collins after the merger), Lotus (Hethel, Geely), Morgan (Malvern), **plus** Caterham, Ariel, Noble, TVR (dormant revival), **Gordon Murray Automotive** (T.50), BAC (background except [1][6][7]).
 
-**Bespoke departments:** Rolls-Royce Bespoke & Coachbuild; Bentley Mulliner; Q by Aston Martin; McLaren Special Operations (MSO) [8].
+**Bespoke departments:** Rolls-Royce Bespoke & Coachbuild; Bentley Mulliner. Q by Aston Martin. McLaren Special Operations (MSO) [8].
 
 **Global benchmarks:** Ferrari, Lamborghini (VW), Porsche, Bugatti-Rimac, Pagani, Koenigsegg [5].
 
@@ -147,6 +157,8 @@ The McLaren F1 cost **£540,000** new in 1992 [17]. One 1994 car sold at **RM So
 
 ## Customers
 
+**The point:** Buyers are the very wealthy, and commission values have hit records.
+
 
 
 | Segment | What they want |
@@ -161,12 +173,14 @@ The McLaren F1 cost **£540,000** new in 1992 [17]. One 1994 car sold at **RM So
 - US demand matters: Morgan's US sales are about a third of revenue [7].
 
 **On social:**
-- **Spotters and "supercar season".** Instagram and TikTok accounts of "supercar spotters" in Mayfair and Knightsbridge turn owners' cars into content; coverage by the FT and MyLondon describes spotters hunting for rare cars on the richest streets, and residents complain about noise (per search summaries) [27]. For some owners the attention is part of the point.
+- **Spotters and "supercar season".** Instagram and TikTok accounts of "supercar spotters" in Mayfair and Knightsbridge turn owners' cars into content. Coverage by the FT and MyLondon describes spotters hunting for rare cars on the richest streets, and residents complain about noise (per search summaries) [27]. For some owners the attention is part of the point.
 
 
 ---
 
 ## Rules, regulation & bodies
+
+**The point:** Emissions targets push makers towards electric and hybrid cars.
 
 | Rule | Effect |
 |---|---|
@@ -180,14 +194,16 @@ The McLaren F1 cost **£540,000** new in 1992 [17]. One 1994 car sold at **RM So
 
 ### The ZEV mandate in more detail (UK)
 - **2026 target:** **33% of new car registrations** and **24% of new vans** must be zero-emission [20].
-- **Small-volume derogation:** manufacturers registering **1,000–2,499** cars or vans can apply to have their ZEV target set at **0%**, but must submit a transition-to-ZEV timetable; the 2026 deadline was **30 April 2026** [20].
+- **Small-volume derogation:** manufacturers registering **1,000–2,499** cars or vans can apply to have their ZEV target set at **0%**, but must submit a transition-to-ZEV timetable. The 2026 deadline was **30 April 2026** [20].
 - **Micro-volume makers** under 1,000 are exempt automatically [20].
 - **Hybrids** remain legal to sell until **2035** [20].
-- **Practical effect:** Morgan (515 cars) and most hypercar makers sit below the 1,000 line; Bentley (10,131) and Aston (5,448) do not [18][19][4].
+- **Practical effect:** Morgan (515 cars) and most hypercar makers sit below the 1,000 line. Bentley (10,131) and Aston (5,448) do not [18][19][4].
 
 ---
 
 ## Insider language (glossary)
+
+**The point:** These words are how makers and buyers talk about allocations and specs.
 
 
 
@@ -226,10 +242,26 @@ The McLaren F1 cost **£540,000** new in 1992 [17]. One 1994 car sold at **RM So
 **On social:**
 - **"Supercar season".** Search summaries of press on London's spotter scene refer to a summer "supercar season", when visiting owners' cars arrive in Knightsbridge and Mayfair — trade slang for a seasonal pattern [27].
 
+### Words to own
+
+- **Allocation:** your slot to buy a limited car. *Say it:* "How do I get an allocation on the next limited run?"
+- **Flip clause:** a contract rule stopping you reselling the car quickly. *Say it:* "Is there a flip clause on this car?"
+- **Spec:** the exact options and finishes you choose. *Say it:* "Can we go through the spec together?"
+- **Halo car:** a showpiece model that lifts the whole brand. *Say it:* "Is this the halo car for the range?"
+- **Hypercar:** an extreme, very expensive top-performance car. *Say it:* "Is it a hypercar or a supercar?"
+
+### Say it better
+
+- **Quick version:** how do i get one
+- **Clearer version:** What does a buyer need to show to get an allocation on a limited car: past purchases, a relationship with a dealer, or both?
+- **Why:** Clean contrast. Naming the options shows you know how allocations work.
+
 
 ---
 
 ## Stories worth knowing
+
+**The point:** The stories show how racing and rich amateurs built brand swagger.
 
 
 
@@ -237,8 +269,8 @@ The McLaren F1 cost **£540,000** new in 1992 [17]. One 1994 car sold at **RM So
 
 1. **Bentley Boys.** Wealthy amateur racers won Le Mans in the 1920s and created the brand's swagger (background).
 2. **The 1998 name split.** VW bought Bentley and the Crewe factory but BMW secured the Rolls-Royce name — so Rolls-Royce moved to a new home at Goodwood in 2003 (background).
-3. **The $20–30m Boat Tail.** Rolls-Royce built three; one included a champagne set in the boot deck [8].
-4. **Aston's debt cycle.** Press accounts count **seven bankruptcies** in its history; it floated in **October 2018**, was rescued in 2020 — and still had £1.38bn of net debt in 2025 [4][14].
+3. **The $20–30m Boat Tail.** Rolls-Royce built three. One included a champagne set in the boot deck [8].
+4. **Aston's debt cycle.** Press accounts count **seven bankruptcies** in its history. It floated in **October 2018**, was rescued in 2020 — and still had £1.38bn of net debt in 2025 [4][14].
 5. **McLaren's reset.** A 2023 pre-tax loss of £843m, then a 2025 merger with an EV start-up under Abu Dhabi ownership [6].
 6. **Ferrari's model.** Deliberately building "one fewer car than the market wants" (Enzo Ferrari, attributed; background) delivers ~30% margins [5].
 
@@ -259,12 +291,14 @@ The McLaren F1 cost **£540,000** new in 1992 [17]. One 1994 car sold at **RM So
 
 ## Trends now
 
+**The point:** Personalisation is the profit engine right now.
+
 
 
 - **Personalisation as profit engine** [5][8].
 - **Volumes falling** at Aston, Bentley and Rolls-Royce in 2025 as China and tariffs bite [2][3][4].
-- **EV hesitation:** luxury buyers cool on EVs; makers delay or hybridise (Lotus losses tied to weak premium-EV demand) [7].
-- **EV targets slipping:** Bentley kept plug-in hybrids to **2035** and delayed its first EV to 2026 (Beyond100+) [12]; Rolls-Royce dropped its 2030 all-electric goal as **Spectre fell from 33% of sales (2024) to 17.7% (2025)** [12].
+- **EV hesitation:** luxury buyers cool on EVs. Makers delay or hybridise (Lotus losses tied to weak premium-EV demand) [7].
+- **EV targets slipping:** Bentley kept plug-in hybrids to **2035** and delayed its first EV to 2026 (Beyond100+) [12]. Rolls-Royce dropped its 2030 all-electric goal as **Spectre fell from 33% of sales (2024) to 17.7% (2025)** [12].
 - **Gulf and Chinese capital** owning British brands [6][7].
 - **US tariffs** reshaping export plans [10].
 - **Experiential ownership:** owner clubs, track programmes, factory visits (background).
@@ -277,9 +311,11 @@ The McLaren F1 cost **£540,000** new in 1992 [17]. One 1994 car sold at **RM So
 
 ## The future (5–10 yrs)
 
+**The point:** These are projections, not facts, so read them as educated guesses.
+
 *Projections, not facts.*
 - **Consolidation or partnerships** for loss-making independents [4][6].
-- **Hybrid V8/V12 survival** as long as regulation permits; EVs where buyers accept them [1][7].
+- **Hybrid V8/V12 survival** as long as regulation permits. EVs where buyers accept them [1][7].
 - **Bespoke and coachbuild** grow as share of profit [5][8].
 - **Synthetic fuels** debate for heritage engines (background).
 - **Tariff and trade policy** decide US exposure [10].
@@ -287,6 +323,8 @@ The McLaren F1 cost **£540,000** new in 1992 [17]. One 1994 car sold at **RM So
 ---
 
 ## Problems & pain points
+
+**The point:** Tiny volumes mean fixed costs are spread over very few cars.
 
 
 

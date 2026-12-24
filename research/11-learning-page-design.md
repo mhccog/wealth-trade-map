@@ -13,6 +13,8 @@
 
 ## 1. Why this design (the evidence, kept concrete)
 
+**The point:** This design is built on evidence about how people actually learn.
+
 | Finding | What it means for the page | Source |
 |---|---|---|
 | **Practice testing** and **distributed practice** are rated **high utility**. Rereading and highlighting are rated **low utility** | Every sector ends with retrieval, not a summary to reread | Dunlosky et al. 2013 [1] |
@@ -24,6 +26,8 @@
 | Adults read non-fiction silently at **about 238 words a minute** | Reading-time labels = words ÷ 238, plus extra time for tables | Brysbaert 2019 [7] |
 
 ## 2. The information architecture
+
+**The point:** The structure keeps each sector in the same order, so it's easy to find things.
 
 ```
 Home = Intro matrix (10×10)  ← the navigation hub
@@ -52,6 +56,8 @@ Home = Intro matrix (10×10)  ← the navigation hub
 
 ## 3. Retrieval practice and spaced repetition
 
+**The point:** Testing yourself beats rereading, so short flashcards do the heavy lifting.
+
 **Flashcards (about 8 per sector, 80 in total).** Mix three types:
 1. **Number cards:** "Average ongoing adviser fee?" → "0.85% (clusters at 1% and 0.75%)" [07].
 2. **Term cards:** "What is a debenture (golf)?" → the definition [06].
@@ -73,6 +79,8 @@ Home = Intro matrix (10×10)  ← the navigation hub
 
 ## 4. Interface details that save time
 
+**The point:** Small interface details save real time over weeks.
+
 - **Glossary hovers (desktop) and taps (mobile):** underline each term on first use. Show a 1–2 line definition. Follow tooltip guidelines: brief, no essential info hidden, keyboard-accessible [10].
 - **The matrix as navigation:** colour the cells H, M or L. Tapping a cell opens the **pair card** (trigger, problem, solution, evidence). Rows answer "who does this sector need?" and columns answer "who needs this sector?".
 - **Reading-time labels** on every card and file (words ÷ 238, rounded up; add 1–2 minutes for dense tables) [7].
@@ -82,6 +90,8 @@ Home = Intro matrix (10×10)  ← the navigation hub
 - **Print / PDF** export of TL;DRs for one-page revision.
 
 ## 5. Progress tracking and offline use (technical outline)
+
+**The point:** Progress saves on the phone and works offline.
 
 - **Static site** (the existing GitHub Pages site can host it). There is **no account or server**, so it costs nothing and keeps data private.
 - **`localStorage`** stores the following under one key [8]:
@@ -94,6 +104,8 @@ Home = Intro matrix (10×10)  ← the navigation hub
 
 ## 6. Content production: how not to spend 12 hours
 
+**The point:** Content is built from the research, not rewritten from scratch.
+
 | Step | Time | Shortcut |
 |---|---|---|
 | Convert files 01–10 to cards | About 60 min | The headings already match the card template. Split on `##` |
@@ -105,6 +117,8 @@ Home = Intro matrix (10×10)  ← the navigation hub
 *Time estimates are ours.*
 
 ## 7. Suggested learning path (about 5.5 hours over about 3 weeks)
+
+**The point:** Short sessions spread over a few weeks cover everything.
 
 | Session | When | What | Time |
 |---|---|---|---|
@@ -120,10 +134,18 @@ Home = Intro matrix (10×10)  ← the navigation hub
 
 ## 8. What *not* to do
 
+**The point:** Avoid long pages you just reread; they don't stick.
+
 - Don't build long scroll pages of text with no retrieval. Rereading is low utility [1].
 - Don't cram all 10 sectors in one day. Spacing beats massing [4a].
 - Don't hide key numbers behind hovers. Hovers are for definitions only [10].
 - Don't mix templates. Consistency lets you skim and compare [6].
+
+### Say it better
+
+- **Quick version:** make it easier to learn
+- **Clearer version:** Please turn each sector into short sessions with a quick quiz at the end, so I remember it, not just read it.
+- **Why:** Finish the 'so'. The reason tells the builder what good looks like.
 
 ---
 

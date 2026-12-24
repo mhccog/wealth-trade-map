@@ -13,6 +13,8 @@
 
 ## 1. How the industry works
 
+**The point:** Wealth protection is advisers, managers and lawyers who keep wealth safe and pass it on.
+
 | Segment | What it does | How it is paid |
 |---|---|---|
 | **Private banks** (Coutts, C. Hoare & Co, Barclays Private Bank, JP Morgan, UBS, Arbuthnot) | Banking, lending (mortgages, Lombard loans), investment | Net interest margin, management fees, lending fees |
@@ -28,6 +30,8 @@
 
 ## 2. Who the clients are
 
+**The point:** Clients are often at a big moment, like selling a business or inheriting.
+
 - **Entrepreneurs** before and after a business sale (the "liquidity event").
 - **Inheritors** and multigenerational families.
 - **Senior professionals** (finance, law, medicine).
@@ -35,6 +39,8 @@
 - **Landowners and farmers** (APR/BPR planning) [2].
 
 ## 3. How it makes money (with UK numbers)
+
+**The point:** Advisers mostly earn yearly fees, and tax changes create new work.
 
 | Revenue line | Typical UK number | Source |
 |---|---|---|
@@ -55,6 +61,8 @@
 
 ## 4. Pain points and problems
 
+**The point:** Regulators are pushing firms to prove their ongoing fees are worth it.
+
 1. **The FCA on ongoing fees:**
    - The FCA's ongoing-advice review found reviews delivered in **about 83%** of cases. **15%** of clients declined or didn't respond. In **fewer than 2%** of cases firms made no attempt, and **redress is likely** for those [5].
    - St James's Place set aside provisions for refunds over ongoing fees [11].
@@ -66,7 +74,15 @@
 6. **Illiquid and alternative assets** (art, cars, wine, watches) are hard to value, insure and pass on. These are the **sector 01 and 04 bridges**.
 7. **Next-generation retention:** heirs often switch advisers after inheritance *(widely reported industry concern; unsourced here)*.
 
+### Say it better
+
+- **Quick version:** what are the fees
+- **Clearer version:** What's the total yearly cost, all in, in pounds, and what do I get for it?
+- **Why:** Name the specific thing. Pounds, not percentages, makes cost real.
+
 ## 5. Insider terms (glossary)
+
+**The point:** These words are how advisers talk about money, fees and rules.
 
 | Term | Meaning |
 |---|---|
@@ -86,7 +102,16 @@
 | **Agreed value policy** | Insurance that pays a pre-agreed sum for unique items (art, cars) |
 | **STEP / TEP** | Society of Trust and Estate Practitioners / its qualified member |
 
+### Words to own
+
+- **AUM:** the money a firm manages (**assets under management**). *Say it:* "How much AUM does the firm have?"
+- **DFM:** a manager who makes investment calls for you (**discretionary fund manager**). *Say it:* "Would you use a DFM for my portfolio?"
+- **Ongoing advice fee (OAF):** a yearly fee for continued advice. *Say it:* "What do I get for the ongoing advice fee?"
+- **Lombard loan:** a loan secured against investments. *Say it:* "Could a Lombard loan avoid a sale?"
+
 ## 6. Trends for 2025–26
+
+**The point:** Firms are raising minimums and new digital players are arriving.
 
 - **Raised minimums and segmentation** (Coutts £3m) and **digital entrants** (Revolut private bank at £500k) [8].
 - **PE-backed consolidation** continues under FCA scrutiny [7].
@@ -97,6 +122,8 @@
 - **Wider context:** the BoE **raised Bank Rate to 4% in Nov 2026** amid the energy shock *(see sector 03 sources)*.
 
 ## 7. What makes an introduction valuable to this business
+
+**The point:** These firms value introductions to clients at life events.
 
 **What they want:** **clients at life events**, **trusted specialists** to send clients to (which improves retention and the Consumer Duty story), and **valuation and insurance partners** for alternative assets.
 

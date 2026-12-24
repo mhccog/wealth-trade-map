@@ -13,6 +13,8 @@
 
 ## 1. How the industry works
 
+**The point:** Prime property runs through selling agents, buying agents, lawyers and lenders.
+
 **The main players**
 
 | Player | Role | Typical fee model |
@@ -35,6 +37,8 @@
 
 ## 2. Who the clients are
 
+**The point:** Buyers are wealthy families trading up, moving for schools, downsizing, or coming from abroad.
+
 - **Domestic HNW families** trading up, moving for schools, or downsizing.
 - **International buyers** (Middle East, the US, Asia and Europe). Non-residents pay an extra 2% SDLT [4].
 - **Landlords and investors:** under pressure from the Renters' Rights Act (in force **1 May 2026**) and higher property income tax [6][12].
@@ -44,14 +48,18 @@
 
 ## 3. How it makes money
 
+**The point:** Agents earn a percentage when the sale completes.
+
 - **Sales commission:** typically **1–1.5% + VAT** for UK sole agency. Prime London agents might work on about 1% [8]. *(Low: aggregator sources; actual prime fees are negotiated privately.)*
-- **Buying agents (upgraded, Medium: three firms' own published fee schedules):** The Buying Agents charge a **£1,200 (£1,000 + VAT) registration fee and 1.5% + VAT** of the purchase price, with acquisition-only from 0.5% [15]. Eccord charges a **£4,000 + VAT retainer (six months, deducted from the success fee) and 2% + VAT**, for budgets of £2m+ [16]. Bishopsworth charges **£3,000 + VAT retainer and 2% + VAT**, deducted in full on completion [17]. A buying agent's guide gives a wider market range of **£500–£3,000 retainer and 1–2.5% + VAT**, or **0.5–1%** for acquisition-only [18] *(Low: a firm's own benchmark)*. **Our calculation:** at 2% + VAT, a £5m purchase costs **£120,000** (£100,000 + £20,000 VAT); at 1.5% + VAT it costs **£90,000**.
+- **Buying agents (upgraded, Medium: three firms' own published fee schedules):** The Buying Agents charge a **£1,200 (£1,000 + VAT) registration fee and 1.5% + VAT** of the purchase price, with acquisition-only from 0.5% [15]. Eccord charges a **£4,000 + VAT retainer (six months, deducted from the success fee) and 2% + VAT**, for budgets of £2m+ [16]. Bishopsworth charges **£3,000 + VAT retainer and 2% + VAT**, deducted in full on completion [17]. A buying agent's guide gives a wider market range of **£500–£3,000 retainer and 1–2.5% + VAT**, or **0.5–1%** for acquisition-only [18] *(Low: a firm's own benchmark)*. **Our calculation:** at 2% + VAT, a £5m purchase costs **£120,000** (£100,000 + £20,000 VAT). At 1.5% + VAT it costs **£90,000**.
 - **Lettings and management:** recurring revenue, the most stable line in a downturn.
 - **Ancillary services:** surveys, mortgages, conveyancing referrals, interiors and property management.
 - **Banks:** mortgages and lending against property. Coutts runs a **Property Finder Service** linking clients with a "selected panel of buying agents" to find off-market homes [1]. That is a bank-to-agent referral model in action.
 - **Development:** profit on cost. Hit by higher rates: **five-year swap rates rose from 3.5% to 4.75%** in 2026 [2].
 
 ## 4. Pain points and problems
+
+**The point:** Flat or falling prices and fewer deals are hurting the trade.
 
 1. **Falling or flat prices and fewer deals.**
    - Prime London values fell **5.8% in Q3 2026** [1].
@@ -73,7 +81,15 @@
 6. **Rural maths:** stamp duty on second homes, buy-to-let taxes and **school fees** make "the numbers harder to add up for many rural buyers" [2].
 7. **Supply of turnkey homes:** wealthy buyers "don't want to absorb renovation risk", so move-in-ready homes sell fast [13].
 
+### Say it better
+
+- **Quick version:** is it a good time to buy
+- **Clearer version:** For a family home in prime London, are sellers accepting offers below asking right now?
+- **Why:** Name the specific thing. Naming the home type gets an answer that fits you.
+
 ## 5. Insider terms (glossary)
+
+**The point:** These words help you follow how prime homes really change hands.
 
 | Term | Meaning |
 |---|---|
@@ -93,7 +109,16 @@
 | **Natural capital / BNG** | Value from land's environmental assets / Biodiversity Net Gain credits |
 | **Rent-to-income, yield** | Landlord return measures |
 
+### Words to own
+
+- **PCL / POL:** prime central London and prime outer London. *Say it:* "Is it PCL or POL?"
+- **Off-market / quiet sale:** sold privately without public adverts. *Say it:* "Anything off-market that fits my brief?"
+- **Buying agent / search agent:** an agent who works for the buyer, not the seller. *Say it:* "Should I use a buying agent for this search?"
+- **Sole agency / joint agency / multi-agency:** one, two or several agents selling the same home. *Say it:* "Is it on a sole agency?"
+
 ## 6. Trends for 2025–26
+
+**The point:** Lower prices are creating chances for buyers.
 
 - **Repricing creates entry points.** Coutts says "persistent double-digit discounts" are attractive for "well-capitalised, long-term buyers" [1].
 - **Supply is tightening:** new prime London listings fell 14% quarter on quarter, and stock fell 6% annually [1].
@@ -104,6 +129,8 @@
 - **Country market downgraded:** five-year growth forecast cut from 12.9% to 9.3% [2].
 
 ## 7. What makes an introduction valuable to this business
+
+**The point:** Property people value early introductions to motivated buyers and sellers.
 
 **What they want most:** motivated buyers and sellers early, finance and tax certainty to close deals, and add-on revenue after the sale.
 
