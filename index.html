@@ -3,21 +3,26 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>The Wealth Trade Map</title>
-<meta name="description" content="Real UK businesses that sell what wealthy people buy, on a map and a globe.">
-<meta name="theme-color" content="#f5f5f7">
+<title>The Curiosity Atlas</title>
+<meta name="description" content="A collector's atlas of makers, hidden rooms, workshops, places on screen and antique markets, with field notes and a playbook for discovery-led connecting.">
+<meta name="theme-color" content="#f3ecdd">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
 <link rel="manifest" href="manifest.webmanifest">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%238b2e2a'/%3E%3Cpath d='M32 12l6 14h14l-11 9 4 15-13-9-13 9 4-15-11-9h14z' fill='%23f4eee1'/%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%231f4a42'/%3E%3Ccircle cx='32' cy='32' r='22' fill='none' stroke='%23c9a45c' stroke-width='2'/%3E%3Cpath d='M32 12l5 15 15 5-15 5-5 15-5-15-15-5 15-5z' fill='%23f3ecdd'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="vendor/maplibre-gl.css">
+<link rel="stylesheet" href="fonts/fonts.css">
 <link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="cabinet.css">
 </head>
 <body>
 <header class="top">
   <div class="brand">
+    <span class="brandmark" aria-hidden="true"><svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="21" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="24" cy="24" r="17" fill="none" stroke="currentColor" stroke-width=".7" opacity=".6"/><path d="M24 7l3.6 13.4L41 24l-13.4 3.6L24 41l-3.6-13.4L7 24l13.4-3.6z" fill="currentColor"/><path d="M24 15l1.8 7.2L33 24l-7.2 1.8L24 33l-1.8-7.2L15 24l7.2-1.8z" fill="var(--paper)"/></svg></span>
+    <div class="brandtext"><div class="eyebrow brand-eyebrow">A collector's atlas for finding and visiting</div>
     <h1 data-path="meta.title"></h1>
     <p class="sub" data-path="meta.subtitle"></p>
+    </div>
   </div>
   <div class="actions">
     <div class="seg" role="group" aria-label="Map or globe">
@@ -32,6 +37,7 @@
         <button data-act="export"><span data-label="exportJ"></span></button>
         <button data-act="import"><span data-label="importJ"></span></button>
         <button data-act="sync">Saving &amp; passphrase</button>
+        <button data-tab="about">About the atlas</button>
         <hr>
         <button data-act="reset" class="danger"><span data-label="reset"></span></button>
       </div>
@@ -41,7 +47,7 @@
 <div id="banner" class="banner" hidden></div>
 <section class="filters" aria-label="Filters">
   <div class="frow">
-    <input id="q" type="search" placeholder="Search businesses…" aria-label="Search businesses">
+    <input id="q" type="search" placeholder="Search makers, places, towns…" aria-label="Search the atlas">
     <input id="tq" type="search" aria-label="Find a town">
   </div>
   <div id="towns" class="chips towns"></div>
@@ -51,14 +57,16 @@
   <section class="panel">
     <nav class="tabs" role="tablist">
       <button data-tab="list" class="tab"><span data-label="list"></span> <b id="count"></b></button>
+      <button data-tab="notes" class="tab">Field notes</button>
+      <button data-tab="play" class="tab">Playbook</button>
       <button data-tab="learn" class="tab">Learn</button>
-      <button data-tab="buyers" class="tab">Buyers</button>
       <button data-tab="about" class="tab"><span data-label="about"></span></button>
       <button data-tab="links" class="tab" data-connections><span data-label="links"></span> <b id="lcount"></b></button>
     </nav>
     <div id="pane-list" class="pane"></div>
     <div id="pane-learn" class="pane"></div>
-    <div id="pane-buyers" class="pane"></div>
+    <div id="pane-notes" class="pane"></div>
+    <div id="pane-play" class="pane"></div>
     <div id="pane-about" class="pane"></div>
     <div id="pane-links" class="pane"></div>
   </section>
@@ -67,9 +75,10 @@
 <nav class="bottomnav">
   <button data-tab="map"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4 3 6.5v13L9 17l6 2.5 6-2.5v-13L15 6.5 9 4Zm0 0v13m6-10.5v13"/></svg><span data-label="map"></span></button>
   <button data-tab="list"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 6h13M8 12h13M8 18h13M3.5 6h.01M3.5 12h.01M3.5 18h.01"/></svg><span data-label="list"></span></button>
+  <button data-tab="notes"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3.5h11a2 2 0 0 1 2 2V20a1.5 1.5 0 0 1-1.5 1.5H6A2.5 2.5 0 0 1 3.5 19V6A2.5 2.5 0 0 1 6 3.5Z"/><path d="M3.5 19A2.5 2.5 0 0 1 6 16.5h13M8 8h7M8 11.5h5"/></svg><span>Field notes</span></button>
+  <button data-tab="play"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m15.5 8.5-2 5-5 2 2-5z"/></svg><span>Playbook</span></button>
   <button data-tab="learn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5v-15Z"/><path d="M4 20.5A2.5 2.5 0 0 1 6.5 18H20v3H6.5"/></svg><span>Learn</span></button>
-  <button data-tab="buyers"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.2"/><path d="M3.5 19.5c.6-3.2 2.8-5 5.5-5s4.9 1.8 5.5 5"/><circle cx="17" cy="9" r="2.5"/><path d="M16 14.6c2.3.2 4 1.9 4.5 4.4"/></svg><span>Buyers</span></button>
-  <button data-tab="about"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></svg><span data-label="about"></span></button>
+  <button data-tab="about" class="nav-about"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></svg><span data-label="about"></span></button>
   <button data-tab="links" data-connections><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></svg><span data-label="links"></span></button>
 </nav>
 <div id="player" class="player" hidden role="region" aria-label="Listen player">
@@ -90,7 +99,7 @@
 <script src="vendor/maplibre-gl.js"></script>
 <script src="app.js"></script>
 <script src="learn.js"></script>
-<script src="buyers.js"></script>
+<script src="discover.js"></script>
 <script src="listen.js"></script>
 </body>
 </html>

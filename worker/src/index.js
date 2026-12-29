@@ -150,7 +150,7 @@ const INTAKE_MAX_BODY = 20_000;
 const INTAKE_INBOX_CAP = 60;        // pending submissions kept at most
 const INTAKE_PER_VISITOR_DAY = 3;   // accepted submissions per visitor per day
 const INTAKE_PER_DAY = 40;          // accepted submissions per day in total
-const INTAKE_TEXT = { name: 120, email: 200, phone: 60, background: 2000, trades: 400, budget: 120, locations: 300, funding: 20, role: 20, plans: 2000 };
+const INTAKE_TEXT = { kind: 20, name: 120, email: 200, phone: 60, background: 2000, trades: 400, budget: 120, locations: 300, funding: 20, role: 20, plans: 2000 };
 const INTAKE_FUNDING = ['self', 'investors', 'loan', 'mixed'];
 const INTAKE_ROLE = ['operator', 'investor', 'both'];
 const utcDay = () => new Date().toISOString().slice(0, 10);
@@ -190,7 +190,9 @@ async function intakeSubmit(req, env, json) {
   const vkey = 'intakeip:' + day + ':' + (await visitorHash(req, env));
   if ((Number(await env.STORE.get(vkey)) || 0) >= INTAKE_PER_VISITOR_DAY) return json(429, { error: 'too_many' });
   const id = Date.now().toString(36) + '-' + crypto.randomUUID().replace(/-/g, '').slice(0, 10);
+  if (f.kind && !ENQUIRY_KINDS.includes(f.kind)) f.kind = '';
   const rec = { id, receivedAt: new Date().toISOString(), ...f, consent: true };
+  if (!f.kind) delete rec.kind;   // older sign-ups keep their old shape
   await env.STORE.put('intake:' + id, JSON.stringify(rec));
   await bump(env, vkey, 2 * 86400);
   await bump(env, 'intakecount:' + day, 2 * 86400);
@@ -247,6 +249,17 @@ async function intakeRoute(req, env, json, url) {
   if (!s) return json(404, { error: 'not_found' });
   if (url.pathname === '/intake/decline') { await env.STORE.delete('intake:' + id); return json(200, { ok: true }); }
   if (url.pathname === '/intake/approve') {
+    if (s.kind) {
+      // Enquiry page submissions (29 Dec 2026) become quests in the private cabinet, not buyers.
+      const curC = await env.STORE.get('cabinet', 'json');
+      const cab = cleanCabinet((curC && curC.data) || emptyCabinet());
+      const quest = questFromEnquiry(s);
+      if (!cab.quests.some(q => q.intakeId && q.intakeId === quest.intakeId)) cab.quests.push(quest);
+      const crev = ((curC && curC.rev) || 0) + 1;
+      await env.STORE.put('cabinet', JSON.stringify({ schema: CABINET_SCHEMA, data: cab, rev: crev, savedAt: new Date().toISOString(), device: 'enquiry-approve' }));
+      await env.STORE.delete('intake:' + id);
+      return json(200, { ok: true, questId: quest.id, rev: crev, cabinet: true });
+    }
     const cur = await env.STORE.get('buyers', 'json');
     const data = cleanBuyers((cur && cur.data) || emptyBuyers());
     const buyer = buyerFromIntake(s);
@@ -260,6 +273,106 @@ async function intakeRoute(req, env, json, url) {
     return json(200, { ok: true, buyerId: buyer.id, rev });
   }
   return json(404, { error: 'not_found' });
+}
+
+
+/* ---------------- The Curiosity Cabinet (29 Dec 2026 makeover) ----------------
+   A separate private KV key "cabinet" for the discovery-led work: field notes (discoveries), quests (client briefs),
+   seekers and patrons, gatherings (dinners and salons), unlikely pairings, commissions, and enquiries approved from the
+   public enquiry page. It is kept apart from "buyers", so the older buyer document is never rewritten by these sites.
+   GET /cabinet  -> { schema, data, rev, savedAt }      PUT /cabinet { baseRev, data } -> { ok, rev, savedAt } | 409 stale
+   Both need the passphrase. Unknown fields are dropped; unknown top-level keys are not kept. */
+const CABINET_SCHEMA = 1;
+const CABINET_MAX = 1_500_000;
+const pick = (v, list, dflt = '') => (list.includes(v) ? v : dflt);
+const bool = v => v === true;
+function listOf(v, n, fn) { const out = [], seen = new Set(); for (const x of Array.isArray(v) ? v.slice(0, n) : []) { const o = fn(x); if (o && !seen.has(o.id)) { seen.add(o.id); out.push(o); } } return out; }
+const logOf = v => (Array.isArray(v) ? v.slice(-80) : []).filter(isObj).map(x => ({ at: iso(x.at), text: str(x.text, 600) }));
+const idOr = v => (idOk(v) ? v : '');
+function emptyCabinet() {
+  return { discoveries: [], quests: [], seekers: [], gatherings: [], pairings: [], commissions: [], questStages: null, commissionStages: null, enquiryKinds: {} };
+}
+function cleanCabinet(d) {
+  if (!isObj(d)) return null;
+  const out = emptyCabinet();
+  out.discoveries = listOf(d.discoveries, 3000, x => isObj(x) && idOk(x.id) ? {
+    id: x.id, title: str(x.title, 160).trim(), kind: str(x.kind, 40), place: str(x.place, 160), town: str(x.town, 80), country: str(x.country, 80),
+    businessId: idOr(x.businessId), questId: idOr(x.questId), note: str(x.note, 3000), source: str(x.source, 400),
+    status: pick(x.status, ['', 'noted', 'to-visit', 'visited', 'connected']), foundOn: day(x.foundOn),
+    createdAt: iso(x.createdAt), updatedAt: iso(x.updatedAt) } : null);
+  out.quests = listOf(d.quests, 3000, x => isObj(x) && idOk(x.id) ? {
+    id: x.id, title: str(x.title, 200).trim(), seekerId: idOr(x.seekerId), seeker: str(x.seeker, 160), line: str(x.line, 40),
+    brief: str(x.brief, 4000), where: str(x.where, 200), budget: str(x.budget, 120), by: day(x.by), stage: str(x.stage, 40) || 'new',
+    next: str(x.next, 400), followUp: day(x.followUp), notes: str(x.notes, 4000), fee: str(x.fee, 120), source: str(x.source, 200),
+    intakeId: idOr(x.intakeId), log: logOf(x.log), createdAt: iso(x.createdAt), updatedAt: iso(x.updatedAt) } : null);
+  out.seekers = listOf(d.seekers, 3000, x => isObj(x) && idOk(x.id) ? {
+    id: x.id, name: str(x.name, 160).trim(), kind: pick(x.kind, ['', 'client', 'patron', 'commissioner', 'organisation', 'host', 'maker', 'guest']),
+    org: str(x.org, 160), contact: str(x.contact, 600), email: str(x.email, 200).trim(), phone: str(x.phone, 60).trim(),
+    interests: str(x.interests, 1000), notes: str(x.notes, 4000), website: /^https?:\/\//.test(String(x.website || '')) ? str(x.website, 300) : '',
+    prospectId: idOr(x.prospectId), intakeId: idOr(x.intakeId), followUp: day(x.followUp), followNote: str(x.followNote, 600),
+    log: logOf(x.log), createdAt: iso(x.createdAt), updatedAt: iso(x.updatedAt) } : null);
+  out.gatherings = listOf(d.gatherings, 1000, x => isObj(x) && idOk(x.id) ? {
+    id: x.id, title: str(x.title, 200).trim(), date: day(x.date), place: str(x.place, 200), theme: str(x.theme, 600),
+    guests: (Array.isArray(x.guests) ? x.guests.slice(0, 60) : []).filter(isObj).map(g => ({ id: idOr(g.id) || ('g' + Math.random().toString(36).slice(2, 9)), name: str(g.name, 120), world: str(g.world, 120), note: str(g.note, 400), seekerId: idOr(g.seekerId), confirmed: bool(g.confirmed) })),
+    status: pick(x.status, ['', 'idea', 'planning', 'invited', 'held']), notes: str(x.notes, 3000), fee: str(x.fee, 120),
+    createdAt: iso(x.createdAt), updatedAt: iso(x.updatedAt) } : null);
+  out.pairings = listOf(d.pairings, 2000, x => isObj(x) && idOk(x.id) ? {
+    id: x.id, a: str(x.a, 160), b: str(x.b, 160), aId: idOr(x.aId), bId: idOr(x.bId), idea: str(x.idea, 2000),
+    status: pick(x.status, ['', 'idea', 'suggested', 'met', 'making', 'shown']), notes: str(x.notes, 3000),
+    createdAt: iso(x.createdAt), updatedAt: iso(x.updatedAt) } : null);
+  out.commissions = listOf(d.commissions, 3000, x => isObj(x) && idOk(x.id) ? {
+    id: x.id, title: str(x.title, 200).trim(), questId: idOr(x.questId), seekerId: idOr(x.seekerId), maker: str(x.maker, 160), makerId: idOr(x.makerId),
+    fee: str(x.fee, 120), stage: str(x.stage, 40) || 'enquiry', due: day(x.due), notes: str(x.notes, 3000), log: logOf(x.log),
+    createdAt: iso(x.createdAt), updatedAt: iso(x.updatedAt) } : null);
+  const stages = (v, n) => { const s = []; for (const x of Array.isArray(v) ? v.slice(0, n) : []) if (isObj(x) && idOk(x.id) && !s.some(y => y.id === x.id)) s.push({ id: x.id, name: str(x.name, 60).trim() || 'Stage' }); return s.length ? s : null; };
+  out.questStages = stages(d.questStages, 20);
+  out.commissionStages = stages(d.commissionStages, 20);
+  if (isObj(d.enquiryKinds)) for (const [k, v] of Object.entries(d.enquiryKinds).slice(0, 3000)) if (idOk(k)) out.enquiryKinds[k] = str(v, 40);
+  return out;
+}
+async function cabinetRoute(req, env, json) {
+  if (req.method === 'GET') {
+    const doc = await env.STORE.get('cabinet', 'json');
+    return json(200, doc ? { schema: doc.schema || CABINET_SCHEMA, data: doc.data, rev: doc.rev, savedAt: doc.savedAt } : { schema: CABINET_SCHEMA, data: emptyCabinet(), rev: 0, savedAt: null });
+  }
+  if (req.method === 'PUT') {
+    const text = await req.text();
+    if (text.length > CABINET_MAX) return json(413, { error: 'too_big' });
+    let body; try { body = JSON.parse(text); } catch { return json(400, { error: 'bad_json' }); }
+    if (!isObj(body) || !Number.isInteger(body.baseRev) || body.baseRev < 0) return json(400, { error: 'need_baseRev' });
+    const clean = cleanCabinet(body.data);
+    if (!clean) return json(400, { error: 'bad_shape' });
+    const cur = await env.STORE.get('cabinet', 'json');
+    const curRev = (cur && cur.rev) || 0;
+    if (body.baseRev !== curRev) return json(409, { error: 'stale', rev: curRev, data: (cur && cur.data) || emptyCabinet(), savedAt: (cur && cur.savedAt) || null });
+    const rev = curRev + 1;
+    await env.STORE.put('cabinet', JSON.stringify({ schema: CABINET_SCHEMA, data: clean, rev, savedAt: new Date().toISOString(), device: str(body.device, 40) }));
+    if (cur && (rev % 10 === 0 || !cur.savedAt || Date.now() - Date.parse(cur.savedAt) > 6 * 3600e3)) {
+      await env.STORE.put('cabinetbak:' + cur.savedAt, JSON.stringify(cur), { expirationTtl: 90 * 86400 });
+    }
+    return json(200, { ok: true, rev, savedAt: new Date().toISOString() });
+  }
+  return json(405, { error: 'method_not_allowed' });
+}
+const ENQUIRY_KINDS = ['quest', 'maker', 'host', 'patron', 'gathering', 'other'];
+function questFromEnquiry(s) {
+  const now = new Date().toISOString();
+  const kindWords = { quest: 'Looking for something or an experience', maker: 'Maker or workshop', host: 'Place that could host visits', patron: 'Patron or commissioner', gathering: 'Wants to join a gathering', other: 'Something else' };
+  const lines = [
+    'From the enquiry page on ' + String(s.receivedAt || '').slice(0, 10) + '.',
+    s.kind ? 'They said: ' + (kindWords[s.kind] || s.kind) + '.' : '',
+    s.background ? 'About them: ' + s.background : '',
+    s.trades ? 'What they are looking for or offer: ' + s.trades : '',
+    s.budget ? 'Budget (their words): ' + s.budget : '',
+    s.plans ? 'More: ' + s.plans : '',
+    'Contact: ' + [s.email, s.phone].filter(Boolean).join(' · '),
+  ].filter(Boolean);
+  return {
+    id: 'q' + crypto.randomUUID().replace(/-/g, '').slice(0, 12), title: str(s.trades || s.name, 200).trim() || str(s.name, 120),
+    seekerId: '', seeker: str(s.name, 160), line: '', brief: lines.join('\n').slice(0, 4000), where: str(s.locations, 200),
+    budget: str(s.budget, 120), by: '', stage: 'new', next: '', followUp: '', notes: '', fee: '', source: 'Enquiry page',
+    intakeId: idOk(s.id) ? s.id : '', log: [{ at: now, text: 'Approved from the enquiry page' }], createdAt: now, updatedAt: now,
+  };
 }
 
 export default {
@@ -280,6 +393,7 @@ export default {
     if (url.pathname === '/intake' || url.pathname.startsWith('/intake/')) return intakeRoute(req, env, json, url);
     if (url.pathname === '/check') return json(200, { ok: true });
     if (url.pathname === '/buyers') return buyersRoute(req, env, json, url);
+    if (url.pathname === '/cabinet') return cabinetRoute(req, env, json);
     if (url.pathname !== '/data') return json(404, { error: 'not_found' });
     if (req.method === 'GET') {
       const doc = await env.STORE.get('doc', 'json');

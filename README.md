@@ -1,3 +1,32 @@
+# The Curiosity Atlas
+
+Formerly **The Wealth Trade Map**. Renamed and restyled on 29 Dec 2026 for discovery-led connecting: finding and visiting makers, hidden rooms, workshops, places on screen and antique markets. The URL is unchanged.
+
+**Live:** https://mhccog.github.io/wealth-trade-map/
+
+## Makeover, 29 Dec 2026
+
+- New look: warm paper (`#f3ecdd`), deep bottle-green header with a brass double rule, Fraunces for headings and Karla for text (self-hosted in `fonts/`). Custom chips, underline tabs, switches, dialogs and a sepia-tinted map.
+- 284 places: the original 249 plus 35 new discovery places (batch `2026-12-discovery`), including places in Scotland, Ireland, France, Italy, Switzerland, Czechia, Portugal and Japan. Each new place has a visiting note, a source link and the date checked (29 Dec 2026). Saved copies are offered the batch through the usual banner; nothing is added silently.
+- New categories in the group Discoveries: Last makers & rare crafts, Hidden rooms & rare places, Hands-on workshops, Places on screen, Antique markets & dealers.
+- **Field notes** tab (`discover.js`): private log of discoveries (noted, want to visit, visited, led to an introduction), stored in the new private Worker key `cabinet`, shared with The Seekers' Cabinet. "Log a find here" on each place card.
+- **Playbook** tab: 19 lines of discovery-led work (13 mainly here, 6 mainly in The Seekers' Cabinet), from `playbook.json`. Each has a day in the life, how you get paid, how to start this week, what to say and rules to check. Listen buttons read the text with the device voice and voice choice. "I have tried this" is kept on the device (`ca:tried`).
+- Returning devices: a saved copy on the Worker overrides `data.json`. `refreshWording()` in `app.js` shows the new title, subtitle, footer and labels only where the saved value is still exactly the old default, and adds any missing shipped categories. Hand edits are kept. The 35 new places arrive via the batch banner.
+- Learning guides and industry primers, and their recordings, are unchanged.
+- Connections tab stays hidden (`SHOW_CONNECTIONS = false`).
+- The old Buyers tab is gone from view; `buyers.js` was replaced by `discover.js`. The `buyers` Worker document is untouched.
+- Sibling site: The Seekers' Cabinet, https://mhccog.github.io/legacy-buyers/ (quests, people, gatherings, pairings, commissions, enquiries).
+- Backups of the previous version: git tag and branch `backup-before-makeover-20261229` (commit 9acbae9).
+
+## Worker: cabinet and enquiries
+
+- `GET /cabinet` and `PUT /cabinet { baseRev, data, device }`: passphrase only, stale writes get `409`. Holds `discoveries`, `quests`, `seekers`, `gatherings` (with `guests`), `pairings`, `commissions`, `questStages`, `commissionStages`, `enquiryKinds`. Occasional snapshots under `cabinetbak:`.
+- `POST /intake` accepts an optional `kind` (`quest`, `maker`, `host`, `patron`, `gathering`, `other`). Approving a submission that has a `kind` creates a quest in `cabinet`. Older submissions without a `kind` still become buyers in `buyers`.
+
+---
+
+# Earlier notes (The Wealth Trade Map)
+
 # The Wealth Trade Map
 
 Real UK businesses that sell what wealthy people buy — on a map and a globe, with town and category filters, everything editable, and a way to connect businesses.

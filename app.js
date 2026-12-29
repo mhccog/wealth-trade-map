@@ -15,7 +15,8 @@ let SHIPPED = null;         // the data.json that came with the site (new batche
 const PREVIEW = /\.pages\.dev$/.test(location.hostname) || /[?&]preview=1\b/.test(location.search);   // preview copies never read or write the saved data
 let LEARN = { slots: [], types: {} }; const LEARN_OPEN = new Set();
 let IND = { industries: [], subs: {} }, PMAN = null;   // Industries (industries.json) and the manifest of the recorded primers
-const SHOW_CONNECTIONS = false;   // Connections tab hidden (29 Dec 2026). Set true to bring the tab back; data and code are kept.
+const SHOW_CONNECTIONS = false;
+const SITE_NAME = 'The Curiosity Atlas';   // Connections tab hidden (29 Dec 2026). Set true to bring the tab back; data and code are kept.
 const device = localStorage.getItem(LS.dev) || (() => { const d = (mobile() ? 'phone-' : 'computer-') + uid(); localStorage.setItem(LS.dev, d); return d; })();
 
 /* ---------------- helpers on data ---------------- */
@@ -74,7 +75,7 @@ async function pull(initial) {          // load the latest saved copy from the s
     if (DIRTY && j.rev <= REV) { await push(); return true; }       // our offline edits are newer
     if (j.rev !== REV || initial) {
       if (DIRTY && j.rev > REV) toast('Loaded newer edits from another device');
-      S = normalise(j.data); REV = j.rev; DIRTY = false; saveLocal(); render();
+      S = refreshWording(normalise(j.data)); REV = j.rev; DIRTY = false; saveLocal(); render();
     }
     setStatus('ok', L('saved') + ' ✓'); return true;
   } catch (e) { setStatus('warn', L('offline')); return false; }
@@ -107,6 +108,7 @@ async function boot() {
   const local = JSON.parse(localStorage.getItem(LS.local) || 'null');
   SHIPPED = shipped;
   if (local && local.data) { S = normalise(local.data); REV = local.rev || 0; DIRTY = !!local.dirty; } else S = normalise(shipped);
+  refreshWording(S);
   try { const lr = await fetch('learning.json'); if (lr.ok) LEARN = await lr.json(); } catch (e) { }
   try { const ir = await fetch('industries.json'); if (ir.ok) IND = await ir.json(); } catch (e) { }
   if (IND.audioBase && (IND.industries || []).some(i => i.ready)) fetch(IND.audioBase + 'manifest.json').then(r => (r.ok ? r.json() : null)).then(j => { PMAN = j; }).catch(() => { });
@@ -116,6 +118,28 @@ async function boot() {
   else { setStatus('warn', L('offline')); if (!localStorage.getItem(LS.skip)) askUnlock(); }
   addEventListener('online', () => DIRTY ? schedulePush(200) : pull());
   document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible' && !document.activeElement?.isContentEditable) pull(); });
+}
+
+
+/* ---------------- new wording for returning devices (29 Dec 2026 makeover) ----------------
+   A saved copy on the sync Worker overrides data.json, so a device that already has saved data would keep the old
+   title and button labels. Where a saved title, subtitle or label is still exactly the old default, show the new
+   wording instead. Anything edited by hand is left alone. Nothing is written back until the next normal save. */
+const OLD_TITLE = 'The Wealth Trade Map';
+const OLD_SUBTITLE = 'Real UK businesses that sell what wealthy people buy. Visit them, learn from them, connect them.';
+const OLD_LABELS = { list: 'Businesses', addBiz: '+ Add business' };
+const OLD_FOOTER_START = "Business details checked against each business's own website, 5 Nov 2026. Always ring ahead before a visit.";
+function refreshWording(d) {
+  if (!d || !SHIPPED) return d;
+  const m = d.meta || (d.meta = {}), sm = SHIPPED.meta || {};
+  if (m.title === OLD_TITLE && sm.title) m.title = sm.title;
+  if (m.subtitle === OLD_SUBTITLE && sm.subtitle) m.subtitle = sm.subtitle;
+  if (typeof m.footer === 'string' && m.footer.startsWith(OLD_FOOTER_START) && !m.footer.includes('29 Dec 2026') && sm.footer) m.footer = sm.footer;
+  const L0 = d.labels || (d.labels = {});
+  for (const [k, old] of Object.entries(OLD_LABELS)) if (L0[k] === old && SHIPPED.labels && SHIPPED.labels[k]) L0[k] = SHIPPED.labels[k];
+  // new discovery categories: add any shipped category missing from the saved copy (never changes existing ones)
+  for (const c of SHIPPED.categories || []) if (!d.categories.some(x => x.id === c.id)) d.categories.push(JSON.parse(JSON.stringify(c)));
+  return d;
 }
 
 /* ---------------- new batches of businesses ----------------
@@ -130,31 +154,38 @@ function pendingBatches() {
     ...bt, items: (SHIPPED.businesses || []).filter(b => b.batch === bt.id && !S.businesses.some(x => x.id === b.id || (x.name.toLowerCase() === b.name.toLowerCase() && x.town === b.town)))
   }));
 }
+function findExtras(b) {
+  const bits = [];
+  if (b.visit) bits.push(`<div class="fvisit"><b>Visiting</b> ${esc(b.visit)}</div>`);
+  if (b.source || b.checked) bits.push(`<div class="fsrc">${b.source ? `Source: <a href="${esc(b.source)}" target="_blank" rel="noopener">${esc(String(b.source).replace(/^https?:\/\/(www\.)?/, '').split('/')[0])}</a>` : ''}${b.checked ? `${b.source ? ' · ' : ''}checked ${esc(b.checked)}` : ''}${b.country && !['England', 'Scotland', 'Wales', 'Northern Ireland'].includes(b.country) ? ` · ${esc(b.country)}` : ''}</div>`);
+  bits.push(`<div class="row flog"><button class="mini logfind" data-logfind="${esc(b.id)}">✎ Log a find here</button></div>`);
+  return `<div class="fextra">${bits.join('')}</div>`;
+}
 function checkAdditions() {
   const el = $('#banner'); if (!el) return;
   const items = pendingBatches().reduce((n, b) => n + b.items.length, 0);
   if (!items || sessionStorage.getItem('wtm:nobanner')) { el.hidden = true; return; }
-  el.innerHTML = `<span>${items} new verified businesses are ready to add to your map. Your edits and connections stay exactly as they are.</span> <button class="mini" data-act="addbatch">Add them</button> <button class="mini" data-act="skipbatch">Not now</button>`;
+  el.innerHTML = `<span>${items} new places for discovery are ready to add to your atlas: makers, hidden rooms, workshops, places on screen and antique markets. Your edits stay exactly as they are.</span> <button class="mini" data-act="addbatch">Add them</button> <button class="mini" data-act="skipbatch">Not now</button>`;
   el.hidden = false;
 }
 function addBatches() {
   const p = pendingBatches(); let n = 0;
   S.meta.appliedBatches = S.meta.appliedBatches || [];
   for (const bt of p) { for (const b of bt.items) { S.businesses.push({ ...JSON.parse(JSON.stringify(b)) }); n++; } S.meta.appliedBatches.push(bt.id); }
-  normalise(S); commit(); toast(`Added ${n} businesses`);
+  normalise(S); commit(); toast(`Added ${n} places`);
 }
 
 /* ---------------- rendering ---------------- */
 function render(keepFocus) {
   if (keepFocus && document.activeElement && document.activeElement.isContentEditable) { renderMap(); renderCounts(); return; }
-  document.title = S.meta.title || 'The Wealth Trade Map';
+  document.title = S.meta.title || SITE_NAME;
   $$('[data-label]').forEach(el => { el.textContent = L(el.dataset.label); });
   $$('header [data-path]').forEach(el => { el.textContent = getPath(el.dataset.path) ?? ''; });
   $('#tq').placeholder = L('townSearch');
   $('#btn-edit').setAttribute('aria-pressed', U.editing); $('#btn-edit [data-label]').textContent = U.editing ? L('done') : L('edit');
   $('#btn-edit [data-label]').dataset.label = U.editing ? 'done' : 'edit';
   document.body.classList.toggle('editing', U.editing);
-  renderTowns(); renderCats(); renderList(); renderAbout(); renderLinks(); renderLearn(); if (typeof renderBuyers === 'function') renderBuyers(); $$('[data-connections]').forEach(el => el.hidden = !SHOW_CONNECTIONS); if (!SHOW_CONNECTIONS && U.tab === 'links') U.tab = 'list'; checkAdditions(); renderCounts(); applyEditable(); addRelabels(); renderMap(); renderConnectBar();
+  renderTowns(); renderCats(); renderList(); renderAbout(); renderLinks(); renderLearn(); if (typeof renderDiscover === 'function') renderDiscover(); if (typeof renderPlaybook === 'function') renderPlaybook(); $$('[data-connections]').forEach(el => el.hidden = !SHOW_CONNECTIONS); if (!SHOW_CONNECTIONS && U.tab === 'links') U.tab = 'list'; checkAdditions(); renderCounts(); applyEditable(); addRelabels(); renderMap(); renderConnectBar();
   $('.main').dataset.tab = U.tab; $$('.bottomnav button').forEach(b => b.classList.toggle('on', b.dataset.tab === U.tab));
 }
 function renderCounts() { $('#count').textContent = visible().length; $('#lcount').textContent = S.connections.length || ''; }
@@ -187,7 +218,7 @@ function bizCard(b) {
       <div class="field"><b>Website</b><span data-path="${P}.url">${esc(b.url)}</span></div>
       <div class="field"><b>Category</b><select data-bizcat="${esc(b.id)}">${S.categories.map(x => `<option value="${esc(x.id)}" ${x.id === b.cat ? 'selected' : ''}>${esc(x.name)}</option>`).join('')}</select></div>
       <div class="field"><b>Town</b><select data-biztown="${esc(b.id)}">${S.towns.map(t => `<option ${t.name === b.town ? 'selected' : ''}>${esc(t.name)}</option>`).join('')}<option value="__new">+ New town…</option></select></div>
-      <div class="row"><button class="mini" data-act="relocate" data-id="${esc(b.id)}">📍 Re-find pin from address</button><button class="mini danger" data-act="delbiz" data-id="${esc(b.id)}">Delete business</button></div>
+      <div class="row"><button class="mini" data-act="relocate" data-id="${esc(b.id)}">📍 Re-find pin from address</button><button class="mini danger" data-act="delbiz" data-id="${esc(b.id)}">Remove place</button></div>
     </div>
     <div class="row">
       ${b.url ? `<a class="mini go" href="${esc(b.url)}" target="_blank" rel="noopener"><span data-label="website">${esc(L('website'))}</span></a>` : ''}
@@ -196,7 +227,7 @@ function bizCard(b) {
       <button class="mini" data-act="show" data-id="${esc(b.id)}"><span data-label="showOnMap">${esc(L('showOnMap'))}</span></button>
       ${SHOW_CONNECTIONS ? `<button class="mini" data-act="connect" data-id="${esc(b.id)}">↔ <span data-label="connect">${esc(L('connect'))}</span></button>` : ''}
     </div>
-    ${typeof buyersOnCard === 'function' ? buyersOnCard(b) : ''}
+    ${findExtras(b)}
     ${SHOW_CONNECTIONS && links.length ? `<ul class="links">${links.map(l => { const o = bizBy(l.a === b.id ? l.b : l.a); const li = S.connections.indexOf(l); return `<li>↔ <b>${esc(o ? o.name : '?')}</b> <span data-path="connections.${li}.note">${esc(l.note || '')}</span><button class="x" title="Remove connection" data-act="dellink" data-link="${esc(l.id)}">×</button></li>`; }).join('')}</ul>` : ''}
   </article>`;
 }
@@ -213,7 +244,7 @@ function typeGroup(c, ci, list) {
       ${lstate().types[c.id] ? '<span class="tg-done" title="You marked this type as done">✓ Done</span>' : ''}
     </header>
     ${learnBlock(c)}
-    <div class="tg-list">${list.map(bizCard).join('') || '<p class="tg-empty">No businesses here yet.</p>'}</div>
+    <div class="tg-list">${list.map(bizCard).join('') || '<p class="tg-empty">No places here yet.</p>'}</div>
   </section>`;
 }
 function renderList() {
@@ -223,10 +254,10 @@ function renderList() {
   const known = new Set(S.categories.map(c => c.id));
   const other = v.filter(b => !known.has(b.cat));
   let html = `<div class="editbar">Editing: tap any text to change it. The little ✎ on a button renames it. Everything saves by itself.</div>
-    <div class="row listbar"><button class="btn" data-act="addbiz"><span data-label="addBiz">${esc(L('addBiz'))}</span></button></div>`;
+    <div class="row listbar ed"><button class="btn" data-act="addbiz"><span data-label="addBiz">${esc(L('addBiz'))}</span></button></div>`;
   html += groups.map(([c, i, l]) => typeGroup(c, i, l)).join('');
   if (other.length) html += `<section class="tgroup" data-type="__other"><header class="tg-head"><i class="tg-dot"></i><h2 class="tg-name">Other</h2><span class="tg-n">${other.length}</span></header><div class="tg-list">${other.map(bizCard).join('')}</div></section>`;
-  if (!groups.length && !other.length) html += `<div class="empty">No businesses match these filters.</div>`;
+  if (!groups.length && !other.length) html += `<div class="empty">No places match these filters.</div>`;
   const pane = $('#pane-list'); const st = pane.scrollTop;
   pane.innerHTML = html; pane.scrollTop = st;
   $$('.learn', pane).forEach(d => d.addEventListener('toggle', () => { d.open ? LEARN_OPEN.add(d.dataset.learn) : LEARN_OPEN.delete(d.dataset.learn); }));
@@ -238,7 +269,7 @@ function bulletList(path, arr) {
 function renderAbout() {
   const m = S.meta, counts = {}; for (const b of S.businesses) counts[b.cat] = (counts[b.cat] || 0) + 1;
   const group = g => S.categories.map((c, i) => [c, i]).filter(([c]) => (c.group || 'Products') === g).map(([c, i]) => `
-    <div class="catbox" style="--c:${c.color}"><h3><span data-path="categories.${i}.name">${esc(c.name)}</span><span class="n">${counts[c.id] || 0} businesses</span></h3>
+    <div class="catbox" style="--c:${c.color}"><h3><span data-path="categories.${i}.name">${esc(c.name)}</span><span class="n">${counts[c.id] || 0} places</span></h3>
     ${bulletList(`categories.${i}.bullets`, c.bullets)}
     <div class="row"><button class="mini" data-act="filtercat" data-cat="${esc(c.id)}">Show these</button><button class="mini ed" data-act="editcat" data-cat="${esc(c.id)}">Colour, group or delete…</button></div></div>`).join('');
   $('#pane-about').innerHTML = `<div class="about">
@@ -269,7 +300,7 @@ function addRelabels() {
 function renderConnectBar() {
   $('.connectbar')?.remove(); if (!U.connectFrom) return;
   const a = bizBy(U.connectFrom); const d = document.createElement('div'); d.className = 'connectbar';
-  d.innerHTML = `<span>Connect <b>${esc(a ? a.name : '')}</b> with… tap another business</span><button data-act="cancelconnect">Cancel</button>`; document.body.appendChild(d);
+  d.innerHTML = `<span>Connect <b>${esc(a ? a.name : '')}</b> with… tap another place</span><button data-act="cancelconnect">Cancel</button>`; document.body.appendChild(d);
 }
 
 /* ---------------- map & globe ---------------- */
@@ -293,7 +324,7 @@ function initMap() {
       map.addSource('links', { type: 'geojson', data: { type: 'FeatureCollection', features: [] } });
       map.addLayer({ id: 'links', type: 'line', source: 'links', paint: { 'line-color': '#8b2e2a', 'line-width': 2.2, 'line-opacity': .75, 'line-dasharray': [2, 1.5] } });
       map.addLayer({ id: 'biz-halo', type: 'circle', source: 'biz', paint: { 'circle-radius': ['case', ['get', 'sel'], 13, 0], 'circle-color': ['get', 'color'], 'circle-opacity': .25 } });
-      map.addLayer({ id: 'biz', type: 'circle', source: 'biz', paint: { 'circle-radius': ['interpolate', ['linear'], ['zoom'], 2, 3.5, 6, 5.5, 12, 8], 'circle-color': ['get', 'color'], 'circle-stroke-color': '#fffaf0', 'circle-stroke-width': 1.5 } });
+      map.addLayer({ id: 'biz', type: 'circle', source: 'biz', paint: { 'circle-radius': ['interpolate', ['linear'], ['zoom'], 2, 3.5, 6, 5.5, 12, 8], 'circle-color': ['get', 'color'], 'circle-stroke-color': '#fbf5e8', 'circle-stroke-width': 1.5 } });
       mapReady = true; if (U.globe) map.setProjection({ type: 'globe' }); setZoomLimits(); renderMap();
     });
     map.on('click', 'biz', e => { const f = e.features[0]; if (f) pick(f.properties.id, true); });
@@ -304,9 +335,12 @@ function initMap() {
 }
 function tint() {
   for (const l of map.getStyle().layers) try {
-    if (l.type === 'background') map.setPaintProperty(l.id, 'background-color', '#f1f0ec');
-    else if (/water/.test(l.id) && l.type === 'fill') map.setPaintProperty(l.id, 'fill-color', '#dbe4ea');
-    else if (/park|wood|landcover/.test(l.id) && l.type === 'fill') map.setPaintProperty(l.id, 'fill-color', '#e6eadf');
+    // collector's-atlas tint: warm paper land, muted sea-glass water, soft sage parks, sepia labels
+    if (l.type === 'background') map.setPaintProperty(l.id, 'background-color', '#efe6d3');
+    else if (/water/.test(l.id) && l.type === 'fill') map.setPaintProperty(l.id, 'fill-color', '#c9d8d2');
+    else if (/park|wood|landcover/.test(l.id) && l.type === 'fill') map.setPaintProperty(l.id, 'fill-color', '#e1e2c9');
+    else if (l.type === 'symbol') { try { map.setPaintProperty(l.id, 'text-color', '#5d4f3a'); map.setPaintProperty(l.id, 'text-halo-color', '#f6efe0'); } catch (e) { } }
+    else if (l.type === 'line' && /boundary|admin/.test(l.id)) { try { map.setPaintProperty(l.id, 'line-color', '#b9a684'); } catch (e) { } }
   } catch (e) { }
 }
 function renderMap() {
@@ -345,7 +379,7 @@ addEventListener('resize', () => setTimeout(fitMapBox, 50));
 function setTab(t) { U.tab = t; scrollTo(0, 0); setTimeout(fitMapBox, 10); $('.main').dataset.tab = t; $$('.bottomnav button').forEach(b => b.classList.toggle('on', b.dataset.tab === t)); if (map) setTimeout(() => map.resize(), 30); }
 
 /* ---------------- connections ---------------- */
-function startConnect(id) { U.connectFrom = id; popup?.remove(); renderConnectBar(); toast('Now tap the second business, on the map or in the list'); }
+function startConnect(id) { U.connectFrom = id; popup?.remove(); renderConnectBar(); toast('Now tap the second place, on the map or in the list'); }
 function finishConnect(id) {
   const a = U.connectFrom; U.connectFrom = null; renderConnectBar();
   if (!id || id === a) return;
@@ -379,11 +413,11 @@ function dialog(html, onOk, onCancel) {
 async function geocode(address, town) {
   const m = String(address).toUpperCase().match(/([A-Z]{1,2}\d[A-Z\d]?)\s*(\d[A-Z]{2})/);
   if (m) { try { const r = await (await fetch('https://api.postcodes.io/postcodes/' + m[1] + m[2])).json(); if (r.result) return [r.result.latitude, r.result.longitude]; } catch (e) { } }
-  try { const r = await (await fetch('https://nominatim.openstreetmap.org/search?format=json&limit=1&countrycodes=gb&q=' + encodeURIComponent(address + ', ' + (town || '')))).json(); if (r[0]) return [+r[0].lat, +r[0].lon]; } catch (e) { }
+  try { const r = await (await fetch('https://nominatim.openstreetmap.org/search?format=json&limit=1&q=' + encodeURIComponent(address + ', ' + (town || '')))).json(); if (r[0]) return [+r[0].lat, +r[0].lon]; } catch (e) { }
   const t = S.towns.find(t => t.name === town); return t ? [t.lat, t.lng] : null;
 }
 async function townCoords(name) {
-  try { const r = await (await fetch('https://nominatim.openstreetmap.org/search?format=json&limit=1&countrycodes=gb&q=' + encodeURIComponent(name))).json(); if (r[0]) return [+r[0].lat, +r[0].lon]; } catch (e) { }
+  try { const r = await (await fetch('https://nominatim.openstreetmap.org/search?format=json&limit=1&q=' + encodeURIComponent(name))).json(); if (r[0]) return [+r[0].lat, +r[0].lon]; } catch (e) { }
   return null;
 }
 function addBusiness() {
@@ -412,9 +446,9 @@ function addTown() {
 function editTown(name) {
   const n = S.businesses.filter(b => b.town === name).length;
   dialog(`<h2>${esc(name)}</h2><label>Rename</label><input name="t" value="${esc(name)}" required>
-    <div class="btns"><button value="del" class="btn danger" formnovalidate>Delete town${n ? ` and its ${n} business${n > 1 ? 'es' : ''}` : ''}</button><button value="cancel" class="btn ghost" formnovalidate>Cancel</button><button value="ok" class="btn primary">Save</button></div>`,
+    <div class="btns"><button value="del" class="btn danger" formnovalidate>Remove town${n ? ` and its ${n} place${n > 1 ? 's' : ''}` : ''}</button><button value="cancel" class="btn ghost" formnovalidate>Cancel</button><button value="ok" class="btn primary">Save</button></div>`,
     async (f, v) => {
-      if (v === 'del') { if (!await askConfirm(`Delete "${name}"?`, n ? `This also deletes its ${n} business${n > 1 ? 'es' : ''} and their connections.` : '')) return false; const ids = new Set(S.businesses.filter(b => b.town === name).map(b => b.id)); S.businesses = S.businesses.filter(b => !ids.has(b.id)); S.connections = S.connections.filter(c => !ids.has(c.a) && !ids.has(c.b)); S.towns = S.towns.filter(t => t.name !== name); U.towns.delete(name); commit(); return true; }
+      if (v === 'del') { if (!await askConfirm(`Remove "${name}"?`, n ? `This also removes its ${n} place${n > 1 ? 's' : ''}.` : '')) return false; const ids = new Set(S.businesses.filter(b => b.town === name).map(b => b.id)); S.businesses = S.businesses.filter(b => !ids.has(b.id)); S.connections = S.connections.filter(c => !ids.has(c.a) && !ids.has(c.b)); S.towns = S.towns.filter(t => t.name !== name); U.towns.delete(name); commit(); return true; }
       const nn = f.t.value.trim(); if (!nn || nn === name) return true; S.towns.find(t => t.name === name).name = nn; S.businesses.forEach(b => { if (b.town === name) b.town = nn; }); if (U.towns.delete(name)) U.towns.add(nn); commit(); return true;
     });
 }
@@ -424,10 +458,10 @@ function editCat(id) {
     <label>Group</label><select name="group">${['Products', 'Services'].map(g => `<option ${c.group === g ? 'selected' : ''}>${g}</option>`).join('')}</select>
     <label>Colour</label><input name="color" type="color" value="${esc(c.color)}">
     <div class="btns">${id ? `<button value="del" class="btn danger" formnovalidate>Delete</button>` : ''}<button value="cancel" class="btn ghost" formnovalidate>Cancel</button><button value="ok" class="btn primary">Save</button></div>
-    ${id && n ? `<p class="hint">Deleting moves its ${n} businesses to “Other”.</p>` : ''}`,
+    ${id && n ? `<p class="hint">Removing it moves its ${n} places to “Other”.</p>` : ''}`,
     async (f, v) => {
       if (v === 'del') {
-        if (!await askConfirm(`Delete "${c.name}"?`, n ? `Its ${n} business${n > 1 ? 'es' : ''} will move to “Other”.` : '')) return false;
+        if (!await askConfirm(`Remove "${c.name}"?`, n ? `Its ${n} place${n > 1 ? 's' : ''} will move to “Other”.` : '')) return false;
         if (n) { if (!S.categories.some(x => x.id === 'other')) S.categories.push({ id: 'other', name: 'Other', group: 'Services', color: '#8a8178', bullets: [] }); S.businesses.forEach(b => { if (b.cat === id) b.cat = 'other'; }); }
         S.categories = S.categories.filter(x => x.id !== id || id === 'other' && n); U.cats.delete(id); commit(); return true;
       }
@@ -493,7 +527,7 @@ document.addEventListener('change', e => {
   const s = e.target;
   if (s.dataset.bizcat) { bizBy(s.dataset.bizcat).cat = s.value; commit(); }
   if (s.dataset.biztown) { const b = bizBy(s.dataset.biztown); if (s.value === '__new') { const n = prompt('New town name'); if (n && n.trim()) { townCoords(n.trim()).then(ll => { if (!S.towns.some(t => t.name === n.trim())) S.towns.push({ name: n.trim(), lat: ll ? ll[0] : b.lat, lng: ll ? ll[1] : b.lng }); b.town = n.trim(); commit(); }); } else render(); } else { b.town = s.value; commit(); } }
-  if (s.id === 'file' && s.files[0]) { s.files[0].text().then(t => { try { const d = JSON.parse(t); if (!Array.isArray(d.businesses)) throw 0; askConfirm('Replace everything with this file?', 'Your current businesses and connections will be replaced by the imported ones.', 'Replace').then(ok => { if (ok) { S = normalise(d); commit(); toast('Imported'); } }); } catch (err) { toast('That file isn’t a Wealth Trade Map export'); } s.value = ''; }); }
+  if (s.id === 'file' && s.files[0]) { s.files[0].text().then(t => { try { const d = JSON.parse(t); if (!Array.isArray(d.businesses)) throw 0; askConfirm('Replace everything with this file?', 'Your current places will be replaced by the ones in the file.', 'Replace').then(ok => { if (ok) { S = normalise(d); commit(); toast('Imported'); } }); } catch (err) { toast('That file isn’t a Curiosity Atlas export'); } s.value = ''; }); }
 });
 $('#q').addEventListener('input', e => { U.q = e.target.value; renderList(); renderCounts(); applyEditable(); addRelabels(); renderMap(); });
 $('#tq').addEventListener('input', e => { U.tq = e.target.value; renderTowns(); addRelabels(); });

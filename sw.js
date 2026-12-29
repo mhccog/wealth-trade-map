@@ -3,11 +3,11 @@
    - Map tiles/styles (OpenFreeMap) and postcode lookups: cache first after the first load, so visited map areas work offline.
    - The sync Worker (workers.dev) is never cached: the saved data there is the source of truth.
    Bump VERSION whenever the app files change. */
-const VERSION = 'wtm-v10-legacy-link';
+const VERSION = 'wtm-v11-curiosity-atlas';
 const SHELL = VERSION + '-shell';
 const RUNTIME = VERSION + '-runtime';
 const AUDIO = 'wtm-audio-v1';   // recorded voices: filled only when a section is played (and the next one), never precached; survives version bumps
-const FILES = ['./', './index.html', './app.js', './learn.js', './listen.js', './buyers.js', './buyer-sources.json', './style.css', './data.json', './data.original.json', './learning.json', './industries.json', './manifest.webmanifest', './vendor/maplibre-gl.js', './vendor/maplibre-gl.css'];
+const FILES = ['./', './index.html', './app.js', './learn.js', './listen.js', './discover.js', './playbook.json', './style.css', './data.json', './data.original.json', './learning.json', './industries.json', './manifest.webmanifest', './cabinet.css', './fonts/fonts.css', './fonts/fraunces-normal-latin.woff2', './fonts/karla-normal-latin.woff2', './vendor/maplibre-gl.js', './vendor/maplibre-gl.css'];
 
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(SHELL).then(c => c.addAll(FILES)).then(() => self.skipWaiting()));

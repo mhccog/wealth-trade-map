@@ -1,0 +1,292 @@
+{
+ "checked": "29 Dec 2026",
+ "lines": [
+  {
+   "id": "rare-object-hunter",
+   "site": "atlas",
+   "group": "Finding hidden things",
+   "name": "Rare object hunter",
+   "short": "Track down the one object a client is hunting for.",
+   "day": "Read a client's brief, say a 1920s travelling desk. Ring dealers, check auction catalogues and ask collectors who might know where one is. Then go and see the best candidate in person.",
+   "paid": "A finder's fee agreed with the client before you start, or a margin if you buy and resell. Agree it in writing.",
+   "start": "Write one sample brief for yourself, such as 'a brass carriage clock made before 1900'. Spend an afternoon asking three dealers on the atlas whether they have one or know who does.",
+   "say": "I'm looking for something quite specific for a client. Who would you ask if you wanted one?",
+   "licence": "If you buy and resell, keep records of where each object came from.",
+   "finds": [
+    "antiques",
+    "rare"
+   ]
+  },
+  {
+   "id": "keeper-of-makers",
+   "site": "atlas",
+   "group": "Finding hidden things",
+   "name": "Keeper of last-of-their-kind makers",
+   "short": "Find the last masters of rare crafts and bring them clients.",
+   "day": "Travel to workshops, watch the work, and learn who still practises a craft that few people do. Then introduce them to clients who want something made properly.",
+   "paid": "A fee or commission agreed with the maker or the client for introductions and commissions you arrange.",
+   "start": "Look at the Heritage Crafts Red List of Endangered Crafts, pick one craft, and find a maker who takes visitors or enquiries.",
+   "say": "How did you learn this, and who is still doing it besides you?",
+   "licence": "",
+   "finds": [
+    "makers",
+    "bespoke"
+   ]
+  },
+  {
+   "id": "house-dresser",
+   "site": "atlas",
+   "group": "Finding hidden things",
+   "name": "House dresser",
+   "short": "Source unusual antique pieces for hotels, restaurants and homes.",
+   "day": "Walk markets and salvage yards with a room in mind. Photograph pieces, note sizes and condition, and match them to a designer's or owner's brief.",
+   "paid": "A sourcing fee from the designer or owner, or a margin on pieces you supply.",
+   "start": "Visit one antique market on the atlas and choose five pieces that would suit a hotel lobby. Ask two dealers how they work with interior designers.",
+   "say": "I'm sourcing for a room. What have you got that nobody else has?",
+   "licence": "",
+   "finds": [
+    "antiques",
+    "rare"
+   ]
+  },
+  {
+   "id": "luxury-scout",
+   "site": "atlas",
+   "group": "Finding hidden things",
+   "name": "Scout for luxury brands",
+   "short": "Find unknown workshops that big houses want to work with.",
+   "day": "Visit small workshops, learn what they can make and how much, and keep a notebook of skills. Share the right workshop with a brand or studio looking for that skill.",
+   "paid": "A scouting fee from the brand or studio for each workshop you find and introduce.",
+   "start": "Pick one skill, such as hand engraving or bookbinding, and list three workshops that do it. Note what makes each one different.",
+   "say": "What kind of work do you most enjoy, and what could you make more of?",
+   "licence": "",
+   "finds": [
+    "makers",
+    "bespoke"
+   ]
+  },
+  {
+   "id": "hidden-places-guide",
+   "site": "atlas",
+   "group": "Getting into closed rooms",
+   "name": "Hidden places guide",
+   "short": "Persuade keepers of private rooms to open them for a few guests.",
+   "day": "Visit libraries, chapels, cellars and archives, meet the people who look after them, and ask whether they ever open outside normal hours. Plan small visits for guests who care.",
+   "paid": "Guests pay for the visit. Agree with the place how the money is shared, and whether the place charges its own fee.",
+   "start": "Choose two places on the atlas that mention private visits or hire, and ask how they handle small private groups.",
+   "say": "Do you ever open this room for a small group outside normal hours?",
+   "licence": "If you sell visits that include travel or accommodation, check the Package Travel Regulations.",
+   "finds": [
+    "hidden",
+    "access"
+   ]
+  },
+  {
+   "id": "immersion-arranger",
+   "site": "atlas",
+   "group": "Getting into closed rooms",
+   "name": "Immersion arranger",
+   "short": "Arrange a day as an apprentice to a maker.",
+   "day": "Find workshops that teach or host visitors, try an experience yourself, and put together days where a client works alongside a swordsmith, falconer or perfumer.",
+   "paid": "The workshop charges for the experience. You charge the client for arranging and hosting the day.",
+   "start": "Book or enquire about one hands-on workshop on the atlas and note what a guest would need to know.",
+   "say": "Could a guest spend a day working beside you, rather than just watching?",
+   "licence": "Check insurance for hands-on activities, and the workshop's own safety rules.",
+   "finds": [
+    "hands",
+    "travel"
+   ]
+  },
+  {
+   "id": "location-finder",
+   "site": "atlas",
+   "group": "Getting into closed rooms",
+   "name": "Location finder",
+   "short": "Find extraordinary places for film, photography and events.",
+   "day": "Spot unusual houses, halls and workshops, ask owners whether they host shoots or events, and introduce them to location agencies, crews and event planners.",
+   "paid": "Owners usually charge a location fee. You can agree a fee for finding and introducing a place.",
+   "start": "Look at three places on the atlas that mention filming or hire, and read how they take enquiries.",
+   "say": "Have you ever had a film crew or a photographer here? Would you consider it?",
+   "licence": "Filming and events need the owner's permission, and sometimes council permission.",
+   "finds": [
+    "screen",
+    "hidden",
+    "property"
+   ]
+  },
+  {
+   "id": "restorer-matchmaker",
+   "site": "atlas",
+   "group": "Finding hidden things",
+   "name": "Restorer's matchmaker",
+   "short": "Match damaged heirlooms with the right restorer.",
+   "day": "Hear what needs mending, find the specialist who can do it, and help the owner get a clear quote and timeline.",
+   "paid": "A fee agreed with the owner for finding and managing the right restorer, or a referral fee agreed with the restorer.",
+   "start": "Ask two dealers or auction houses which restorers they trust for furniture, clocks or books.",
+   "say": "Who do you send things to when they need real repair?",
+   "licence": "",
+   "finds": [
+    "makers",
+    "rare"
+   ]
+  },
+  {
+   "id": "instrument-scout",
+   "site": "atlas",
+   "group": "Finding hidden things",
+   "name": "Instrument scout",
+   "short": "Find rare instruments and the makers who care for them.",
+   "day": "Visit luthiers and dealers, learn how instruments are judged, and look for pieces a musician or collector wants.",
+   "paid": "A finder's fee agreed with the buyer, or a commission agreed with the seller.",
+   "start": "Read about Cremona's violin-making workshops on the atlas and find one UK dealer in instruments.",
+   "say": "What should I look for to know an instrument is the real thing?",
+   "licence": "Instruments made with protected materials, such as some tortoiseshell or ivory, have strict trade rules.",
+   "finds": [
+    "makers",
+    "rare"
+   ]
+  },
+  {
+   "id": "manuscript-hunter",
+   "site": "atlas",
+   "group": "Finding hidden things",
+   "name": "Manuscript and letter hunter",
+   "short": "Find letters, maps and family papers for collectors and families.",
+   "day": "Search dealers, auctions and fairs for papers linked to a person, place or subject, and check what is known about them.",
+   "paid": "A finder's fee agreed with the client.",
+   "start": "Pick a subject you like and see what two rare book dealers on the atlas have on it.",
+   "say": "Do you ever come across letters or papers about this?",
+   "licence": "",
+   "finds": [
+    "rare"
+   ]
+  },
+  {
+   "id": "fair-circuit-scout",
+   "site": "atlas",
+   "group": "Finding hidden things",
+   "name": "Fair circuit scout",
+   "short": "Work the antique fairs and markets, and bring back finds.",
+   "day": "Arrive early at a fair, walk every stand, talk to dealers and note what is unusual. Follow up on pieces for clients.",
+   "paid": "A sourcing fee from clients, or a margin on pieces you buy and resell.",
+   "start": "Find the date of the next decorative arts fair or antiques market and plan a visit with one brief in mind.",
+   "say": "What's the most unusual thing you've had through your hands this year?",
+   "licence": "",
+   "finds": [
+    "antiques",
+    "rare"
+   ]
+  },
+  {
+   "id": "garden-opener",
+   "site": "atlas",
+   "group": "Getting into closed rooms",
+   "name": "Garden and glasshouse opener",
+   "short": "Arrange visits to historic gardens and glasshouses.",
+   "day": "Find gardens with rare plants or old glasshouses, ask head gardeners about visits, and arrange small guided walks.",
+   "paid": "Guests pay for the visit, shared as agreed with the garden.",
+   "start": "Look for gardens that open by appointment and ask how they host small groups.",
+   "say": "Could a small group see the parts of the garden visitors don't usually see?",
+   "licence": "",
+   "finds": [
+    "hidden",
+    "travel",
+    "property"
+   ]
+  },
+  {
+   "id": "after-hours-keeper",
+   "site": "atlas",
+   "group": "Getting into closed rooms",
+   "name": "After-hours keeper",
+   "short": "Arrange visits to museums and houses outside public hours.",
+   "day": "Ask museums, houses and collections whether they offer private tours or evening visits, and arrange them for clients.",
+   "paid": "The place sets its own fee for private visits. You charge for arranging and hosting.",
+   "start": "List three places on the atlas that mention private tours or out-of-hours access, and read their enquiry details.",
+   "say": "Do you offer private tours outside opening hours?",
+   "licence": "",
+   "finds": [
+    "hidden",
+    "screen"
+   ]
+  },
+  {
+   "id": "dinner-host",
+   "site": "seekers",
+   "group": "Bringing interesting people together",
+   "name": "Curated dinner host",
+   "short": "Hand-pick guests from different worlds for dinner in a surprising place.",
+   "day": "Choose a theme and a venue, invite a mix of people who would not normally meet, and host the evening so conversations start easily.",
+   "paid": "Guests pay for a seat, or a host or patron pays for the evening.",
+   "start": "Plan one dinner for eight on paper: the place, the theme and the mix of guests. Ask one unusual venue whether it hosts private dinners.",
+   "say": "I'm bringing together a few people who should know each other. Would you like to join us?",
+   "licence": "If you sell alcohol, a licence is needed. Ask the venue whether its licence covers your event.",
+   "finds": []
+  },
+  {
+   "id": "cultural-go-between",
+   "site": "seekers",
+   "group": "Bringing interesting people together",
+   "name": "Cultural go-between",
+   "short": "Connect collectors and makers across countries.",
+   "day": "Learn who makes and collects in two places, such as Kyoto and Florence, and arrange visits and introductions between them.",
+   "paid": "A fee from the visitor or the host for arranging the visits and introductions.",
+   "start": "Pick two places on the atlas in different countries and write down who you would introduce to whom.",
+   "say": "There is a maker in another country whose work I think you would love to see.",
+   "licence": "If you sell trips that include travel or accommodation, check the Package Travel Regulations.",
+   "finds": []
+  },
+  {
+   "id": "patron-matchmaker",
+   "site": "seekers",
+   "group": "Bringing interesting people together",
+   "name": "Patron and talent matchmaker",
+   "short": "Introduce patrons to young artists, makers and apprentices.",
+   "day": "Meet patrons and funding bodies, learn what they care about, and meet promising makers who need support. Introduce them when the fit is right.",
+   "paid": "A fee agreed with the patron, or support from a foundation for running introductions.",
+   "start": "Look at the patrons' and craft bodies in the Commissioners list and note which ones support individual makers.",
+   "say": "Who are you hoping to support, and what would make you proud to have helped?",
+   "licence": "",
+   "finds": []
+  },
+  {
+   "id": "unlikely-collaborations",
+   "site": "seekers",
+   "group": "Bringing interesting people together",
+   "name": "Maker of unlikely collaborations",
+   "short": "Pair two makers who would never normally meet.",
+   "day": "Notice two crafts that could work together, such as a saddler and a speaker maker, introduce them, and help them show what they make.",
+   "paid": "A share agreed with the makers in what the collaboration earns, or a fee from a commissioner who wants the piece.",
+   "start": "Write down three pairings of makers from the atlas and why each could work.",
+   "say": "Have you ever thought about working with someone from a completely different craft?",
+   "licence": "",
+   "finds": []
+  },
+  {
+   "id": "residency-host",
+   "site": "seekers",
+   "group": "Bringing interesting people together",
+   "name": "Residency host",
+   "short": "Place makers, writers or artists in unusual places for a short stay.",
+   "day": "Find houses, workshops and estates with room to host, and match them with people who would make good use of a stay.",
+   "paid": "A fee from the host or the guest for arranging the residency.",
+   "start": "Ask one historic house or workshop whether it ever hosts makers or artists.",
+   "say": "Would you ever host a maker here for a week or two?",
+   "licence": "",
+   "finds": []
+  },
+  {
+   "id": "provenance-storyteller",
+   "site": "seekers",
+   "group": "Bringing interesting people together",
+   "name": "Provenance storyteller",
+   "short": "Uncover the story of an object and share it well.",
+   "day": "Trace where an object came from, who owned it and how it was made, using dealers, archives and the owner. Turn it into a short written story.",
+   "paid": "A fee from the owner, dealer or auction house for researching and telling the story.",
+   "start": "Choose one object you know and try to trace its story through public records and dealers.",
+   "say": "Do you know where this came from, and who had it before you?",
+   "licence": "",
+   "finds": []
+  }
+ ]
+}

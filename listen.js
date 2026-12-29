@@ -59,6 +59,11 @@
       const titles = { sources: 'Where to find buyers', home: 'Buyers overview' };
       return { key, title: h ? h.textContent.trim() : (titles[a] || (kind === 'summary' ? 'Anonymous summary' : 'Buyers')), sub: 'Buyers (private)', lines: readText(el), el };
     }
+    if (kind === 'notes' || kind === 'note' || kind === 'play' || kind === 'pb') {
+      const el = $(`[data-lkey="${CSS.escape(key)}"]`); if (!el) return null;
+      const h = $('h2, h3', el);
+      return { key, title: h ? h.textContent.trim() : (kind === 'play' || kind === 'pb' ? 'Playbook' : 'Field notes'), sub: kind === 'play' || kind === 'pb' ? 'Playbook' : 'Field notes', lines: readText(el), el };
+    }
     return null;
   }
   // split into sentence-sized pieces (iOS Safari can stall on long utterances)
@@ -293,7 +298,7 @@
     if (!('mediaSession' in navigator)) return;
     try {
       const item = P.queue[P.i];
-      if (item && window.MediaMetadata) navigator.mediaSession.metadata = new MediaMetadata({ title: item.title, artist: item.sub || 'The Wealth Trade Map', album: 'The Wealth Trade Map' });
+      if (item && window.MediaMetadata) navigator.mediaSession.metadata = new MediaMetadata({ title: item.title, artist: item.sub || 'The Curiosity Atlas', album: 'The Curiosity Atlas' });
       navigator.mediaSession.playbackState = P.state === 'playing' ? 'playing' : 'paused';
       const h = (a, f) => { try { navigator.mediaSession.setActionHandler(a, f); } catch (e) { } };
       h('play', resume); h('pause', pause); h('previoustrack', () => jump(-1)); h('nexttrack', () => jump(1)); h('stop', stop);
