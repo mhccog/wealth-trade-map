@@ -81,5 +81,10 @@ Base URL: `https://wealth-trade-map-sync.carplay.workers.dev`. Any page on `http
   }
   ```
   `trades[].id` is a category id from `data.json` (`cat`) or an industry id from `industries.json` (`ind`). `businessId` is a business id from the map. Ids are short strings of letters, digits, `-` or `_`.
-- **Reserved:** KV key `buyers-intake` is set aside for a later public buyer sign-up form (a separate write-only inbox). It is not built yet, and nothing reads or writes it.
+- **Legacy Buyers extras (29 Dec 2026):** the standalone [Legacy Buyers](https://mhccog.github.io/legacy-buyers/) workspace uses this same `/buyers` document. A buyer may also carry optional fields: `status` (prospect, contacted, talking, qualified, active), `followUp` (YYYY-MM-DD), `followNote`, `email`, `phone`, `background`, `role` (operator, investor, both), `funding` (self, investors, loan, mixed), `tradesText`, `budgetText`, `plans`, `prospectId`, `website`, `intakeId`, `log` ([{at, text}]). The Worker keeps each of these only when the saved buyer has it, and still drops unknown fields. The Buyers tab here keeps them because it edits a buyer in place (`Object.assign`). The Overview links to Legacy Buyers.
+- **Buyer sign-up inbox (Legacy Buyers sign-up page):** each submission is stored separately under `intake:<id>`.
+  - `POST /intake` is public and write-only. Body: `name`, `email`, `consent: true` (required), optional `phone`, `background`, `trades`, `budget`, `locations`, `funding`, `role`, `plans`, and the honeypot `website_confirm` (if filled, the server answers ok and stores nothing). Limits: 20 KB body, field length caps, 3 accepted per visitor per day (`intakeip:<day>:<hash>`, the IP is only stored as a daily salted hash), 40 accepted per day in total (`intakecount:<day>`), 60 waiting in the inbox. Errors: `400 invalid`, `413 too_big`, `429 too_many`/`daily_limit`, `503 inbox_full`.
+  - `GET /intake` (passphrase) lists waiting submissions, newest first.
+  - `POST /intake/approve {id}` (passphrase) adds the submission to `buyers` as a prospect (rev + 1) and deletes it from the inbox.
+  - `POST /intake/decline {id}` (passphrase) deletes it.
 - Offline copy on the device: `localStorage` key `wtm:buyers`, deleted when the passphrase is forgotten on that device.

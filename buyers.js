@@ -211,7 +211,8 @@ function homeHtml() {
     '<div class="bstats"><span><b>' + D.buyers.length + '</b>buyers</span><span><b>' + D.buyers.filter(b => b.fundsChecked).length + '</b>funds checked</span><span><b>' + D.deals.length + '</b>introductions</span><span><b>' + Object.values(D.sale).filter(s => s.open).length + '</b>marked open to selling</span></div>' +
     progressHtml() +
     (D.deals.length ? '<section class="bsec"><div class="bsec-h"><h3>Introductions</h3><button class="mini" data-bact="stages">Edit stages</button></div>' + D.deals.slice().reverse().slice(0, 6).map(dealLine).join('') + '</section>' : '') +
-    '<p class="bnote">Matches are based on trade and location only. The map does not say whether a business is for sale or what it is worth.</p>';
+    '<p class="bnote">Matches are based on trade and location only. The map does not say whether a business is for sale or what it is worth.</p>' +
+    '<p class="bnote"><a href="https://mhccog.github.io/legacy-buyers/" target="_blank" rel="noopener">Legacy Buyers workspace ›</a> <span class="bmuted">The buyer side: today, pipeline, follow-ups, prospects and sign-ups. Same private buyer list.</span></p>';
 }
 function buyerRow(b) {
   const m = matchesForBuyer(b, 99).length;

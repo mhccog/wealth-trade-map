@@ -3,7 +3,7 @@
    - Map tiles/styles (OpenFreeMap) and postcode lookups: cache first after the first load, so visited map areas work offline.
    - The sync Worker (workers.dev) is never cached: the saved data there is the source of truth.
    Bump VERSION whenever the app files change. */
-const VERSION = 'wtm-v9-buyers';
+const VERSION = 'wtm-v10-legacy-link';
 const SHELL = VERSION + '-shell';
 const RUNTIME = VERSION + '-runtime';
 const AUDIO = 'wtm-audio-v1';   // recorded voices: filled only when a section is played (and the next one), never precached; survives version bumps
