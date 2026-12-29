@@ -3,11 +3,11 @@
    - Map tiles/styles (OpenFreeMap) and postcode lookups: cache first after the first load, so visited map areas work offline.
    - The sync Worker (workers.dev) is never cached: the saved data there is the source of truth.
    Bump VERSION whenever the app files change. */
-const VERSION = 'wtm-v12-curiosity-atlas';
+const VERSION = 'wtm-v13-atlas-visuals';
 const SHELL = VERSION + '-shell';
 const RUNTIME = VERSION + '-runtime';
 const AUDIO = 'wtm-audio-v1';   // recorded voices: filled only when a section is played (and the next one), never precached; survives version bumps
-const FILES = ['./', './index.html', './app.js', './learn.js', './listen.js', './discover.js', './playbook.json', './style.css', './data.json', './data.original.json', './learning.json', './industries.json', './manifest.webmanifest', './cabinet.css', './fonts/fonts.css', './fonts/fraunces-normal-latin.woff2', './fonts/karla-normal-latin.woff2', './vendor/maplibre-gl.js', './vendor/maplibre-gl.css'];
+const FILES = ['./', './index.html', './app.js', './learn.js', './listen.js', './discover.js', './visuals.js', './visuals.css', './playbook.json', './style.css', './data.json', './data.original.json', './learning.json', './industries.json', './manifest.webmanifest', './cabinet.css', './visuals/photos.json', './visuals/atlas-hero.webp', './visuals/cat/rare-sm.webp', './visuals/cat/bespoke-sm.webp', './visuals/cat/property-sm.webp', './visuals/cat/toys-sm.webp', './visuals/cat/time-sm.webp', './visuals/cat/access-sm.webp', './visuals/cat/wealth-sm.webp', './visuals/cat/health-sm.webp', './visuals/cat/kids-sm.webp', './visuals/cat/travel-sm.webp', './visuals/cat/makers-sm.webp', './visuals/cat/hidden-sm.webp', './visuals/cat/hands-sm.webp', './visuals/cat/screen-sm.webp', './visuals/cat/antiques-sm.webp', './fonts/fonts.css', './fonts/fraunces-normal-latin.woff2', './fonts/karla-normal-latin.woff2', './vendor/maplibre-gl.js', './vendor/maplibre-gl.css'];
 
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(SHELL).then(c => c.addAll(FILES)).then(() => self.skipWaiting()));

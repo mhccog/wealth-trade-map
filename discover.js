@@ -51,6 +51,18 @@ async function cabPull(force) {
 }
 function cabForget() { try { localStorage.removeItem(CAB_LS); } catch (e) { } Object.assign(CAB, { data: null, rev: 0, dirty: false, loaded: false, conflict: null }); }
 
+/* ---------- visual status ---------- */
+function statusStrip(all) {
+  return '<div class="sstrip" role="group" aria-label="Finds by status">' + DISC_STATUS.map((s, i) => {
+    const n = all.filter(d => (d.status || 'noted') === s[0]).length;
+    return '<div class="sstep s-' + s[0] + (n ? ' has' : '') + '"><span class="sstep-dot">' + (i + 1) + '</span><b>' + n + '</b><span class="sstep-l">' + esc(s[1]) + '</span></div>';
+  }).join('') + '</div>';
+}
+function statusSteps(d) {
+  const cur = d.status || 'noted', at = Math.max(0, DISC_STATUS.findIndex(s => s[0] === cur));
+  return '<div class="ssteps" role="group" aria-label="Status">' + DISC_STATUS.map((s, i) => '<button type="button" class="sstepbtn' + (i < at ? ' past' : '') + '" data-cab="status" data-id="' + esc(d.id) + '" data-status="' + s[0] + '" aria-pressed="' + (cur === s[0]) + '"><span class="sstep-dot">' + (i < at ? '✓' : i + 1) + '</span><span>' + esc(s[1]) + '</span></button>').join('') + '</div>';
+}
+
 /* ---------- field notes ---------- */
 function discLockedHtml() {
   return '<div class="lock-card cab-lock"><div class="lock-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="5" y="10.5" width="14" height="10" rx="2"/><path d="M8 10.5V7.5a4 4 0 0 1 8 0v3"/></svg></div>' +
@@ -59,7 +71,7 @@ function discLockedHtml() {
 }
 function discRow(d) {
   const b = d.businessId ? bizBy(d.businessId) : null;
-  return '<button class="nrow" data-cab="open" data-id="' + esc(d.id) + '"><span class="nrow-k k-' + esc(d.kind || 'other') + '" aria-hidden="true"></span><span class="nrow-main"><span class="nrow-t">' + esc(d.title || 'Untitled find') + '</span>' +
+  return '<button class="nrow" data-cab="open" data-id="' + esc(d.id) + '"><span class="nrow-pic" aria-hidden="true">' + kindPic(d.kind) + '</span><span class="nrow-main"><span class="nrow-t">' + esc(d.title || 'Untitled find') + '</span>' +
     '<span class="nrow-s">' + esc([kindName(d.kind), d.place || (b && b.name), d.town, fmtDayShort(d.foundOn)].filter(Boolean).join(' · ')) + '</span></span>' +
     '<span class="ntag s-' + esc(d.status || 'noted') + '">' + esc(statusName(d.status)) + '</span></button>';
 }
@@ -84,9 +96,10 @@ function renderDiscover() {
   if (CAB.conflict) h += '<div class="bconflict">Your field notes were changed on another device. <button class="mini" data-cab="useother">Use the other version</button> <button class="mini" data-cab="keepmine">Keep this device\'s version</button></div>';
   h += '<section class="nextcard"><div class="eyebrow">Next</div><h3>' + esc(nx.t) + '</h3><p>' + esc(nx.d) + '</p><button class="btn primary" data-cab="' + nx.a + '"' + (nx.id ? ' data-id="' + esc(nx.id) + '"' : '') + '>' + esc(nx.l) + '</button></section>';
   h += '<div class="cabstats"><span><b>' + all.length + '</b> finds logged</span><span><b>' + visited + '</b> visited</span><span id="cabstate" class="cabstate">' + esc(CAB.state || '') + '</span></div>';
+  if (all.length) h += statusStrip(all);
   if (all.length) {
     const kinds = DISC_KINDS.filter(k => all.some(d => d.kind === k[0]));
-    h += '<div class="chips kchips"><button class="chip" data-cab="kind" data-kind="" aria-pressed="' + (!CAB.kind) + '">All</button>' + kinds.map(k => '<button class="chip" data-cab="kind" data-kind="' + k[0] + '" aria-pressed="' + (CAB.kind === k[0]) + '">' + esc(k[1]) + '</button>').join('') + '</div>';
+    h += '<div class="chips kchips"><button class="chip" data-cab="kind" data-kind="" aria-pressed="' + (!CAB.kind) + '">All</button>' + kinds.map(k => '<button class="chip vtile vtile-sm" data-cab="kind" data-kind="' + k[0] + '" aria-pressed="' + (CAB.kind === k[0]) + '">' + kindPic(k[0]) + '<span class="vtile-t">' + esc(k[1]) + '</span></button>').join('') + '</div>';
     h += '<div class="nlist">' + (list.map(discRow).join('') || '<p class="empty">Nothing of this kind yet.</p>') + '</div>';
     h += '<div class="row"><button class="btn" data-cab="add">+ Log a find</button></div>';
   } else {
@@ -101,9 +114,10 @@ function discDetail(id) {
   const b = d.businessId ? bizBy(d.businessId) : null;
   const q = d.questId && CAB.data.quests.find(x => x.id === d.questId);
   return '<div class="bback"><button class="mini" data-cab="back">‹ Field notes</button></div>' +
-    '<article class="ndetail" data-lkey="note:' + esc(d.id) + '"><div class="cabhead-h"><h2>' + esc(d.title || 'Untitled find') + '</h2>' + listenBtn('note:' + d.id, 'Listen: ' + (d.title || 'find')) + '</div>' +
+    '<article class="ndetail" data-lkey="note:' + esc(d.id) + '">' + '<div class="nd-pic" aria-hidden="true">' + (b && PHOTOS[b.id] ? '<img src="visuals/photos/' + esc(b.id) + '.webp" alt="" loading="lazy" decoding="async">' : kindPic(d.kind)) + '</div>' + '<div class="cabhead-h"><h2>' + esc(d.title || 'Untitled find') + '</h2>' + listenBtn('note:' + d.id, 'Listen: ' + (d.title || 'find')) + '</div>' +
+    (b && PHOTOS[b.id] ? '<div class="nd-credit">' + photoCredit(b.id) + '</div>' : '') +
     '<div class="meta">' + esc([kindName(d.kind), d.place, [d.town, d.country].filter(Boolean).join(', ')].filter(Boolean).join(' · ')) + '</div>' +
-    '<div class="seg statusseg" role="group" aria-label="Status">' + DISC_STATUS.map(s => '<button class="segbtn" data-cab="status" data-id="' + esc(d.id) + '" data-status="' + s[0] + '" aria-pressed="' + ((d.status || 'noted') === s[0]) + '">' + esc(s[1]) + '</button>').join('') + '</div>' +
+    statusSteps(d) +
     (d.note ? '<p class="nnote">' + esc(d.note).replace(/\n/g, '<br>') + '</p>' : '') +
     '<dl class="nkv">' + (d.foundOn ? '<div><dt>Found on</dt><dd>' + esc(fmtDayShort(d.foundOn)) + '</dd></div>' : '') +
     (b ? '<div><dt>On the atlas</dt><dd><button class="linkbtn" data-cab="showbiz" data-id="' + esc(b.id) + '">' + esc(b.name) + '</button></dd></div>' : '') +
@@ -151,23 +165,25 @@ function renderPlaybook() {
   let h = '<div class="cabhead" data-lkey="play:home"><div class="eyebrow">Playbook</div><div class="cabhead-h"><h2>Ways to make a living by connecting</h2>' + listenBtn('play:home', 'Listen: playbook') + '</div>' +
     '<p class="csub">' + lines.length + ' lines of work built on discovery: finding hidden things, getting into closed rooms, and bringing interesting people together. Pick one that sounds like a good Tuesday.</p></div>';
   h += '<div class="cabstats"><span><b>' + nTried + '</b> of ' + lines.length + ' tried</span></div>';
+  if (lines.length) h += '<div class="pbmeter novoice" aria-hidden="true">' + lines.map(l => '<i class="' + (tried[l.id] ? 'on' : '') + '" title="' + esc(l.name) + '"></i>').join('') + '</div>';
   for (const [g, ls] of groups) {
-    h += '<section class="pbgroup"><h3 class="pbgroup-h">' + esc(g) + '</h3><div class="pblist">' + ls.map(l => '<button class="pbrow" data-cab="pb" data-id="' + esc(l.id) + '"><span class="pbrow-main"><span class="pbrow-t">' + esc(l.name) + '</span><span class="pbrow-s">' + esc(l.short) + '</span></span>' +
-      (tried[l.id] ? '<span class="ntag s-visited">Tried</span>' : '') + (l.site === 'seekers' ? '<span class="ntag">Seekers\' Cabinet</span>' : '') + '<span class="chev" aria-hidden="true">›</span></button>').join('') + '</div></section>';
+    h += '<section class="pbgroup"><h3 class="pbgroup-h">' + esc(g) + '</h3><div class="pblist pbcards">' + ls.map(l => '<button class="pbrow pbcard" data-cab="pb" data-id="' + esc(l.id) + '">' + pbPic(l.id, 'pbcard-img') + '<span class="pbrow-main"><span class="pbrow-t">' + esc(l.name) + '</span><span class="pbrow-s">' + esc(l.short) + '</span><span class="pbtags">' +
+      (tried[l.id] ? '<span class="ntag s-visited">Tried</span>' : '') + (l.site === 'seekers' ? '<span class="ntag">Seekers\' Cabinet</span>' : '') + '</span></span></button>').join('') + '</div></section>';
   }
+  if (typeof roundsHtml === 'function') h += roundsHtml();
   pane.innerHTML = h; pane.scrollTop = st;
 }
 function pbDetail(l) {
   const tried = pbTried();
   const places = (l.finds || []).length ? S.businesses.filter(b => l.finds.includes(b.cat)).slice(0, 6) : [];
-  const sec = (k, title, text) => text ? '<section class="pbsec" data-lkey="pb:' + esc(l.id) + ':' + k + '"><div class="cabhead-h"><h3>' + esc(title) + '</h3>' + listenBtn('pb:' + l.id + ':' + k, 'Listen: ' + title) + '</div><p>' + esc(text) + '</p></section>' : '';
+  const sec = (k, title, text) => text ? '<details class="pbsec pbfold" data-lkey="pb:' + esc(l.id) + ':' + k + '"><summary><span class="cabhead-h"><h3>' + esc(title) + '</h3>' + listenBtn('pb:' + l.id + ':' + k, 'Listen: ' + title) + '</span><span class="chev" aria-hidden="true"></span></summary><p>' + esc(text) + '</p></details>' : '';
   return '<div class="bback"><button class="mini" data-cab="pbback">‹ Playbook</button></div>' +
-    '<article class="pbdetail"><div class="eyebrow">' + esc(l.group) + '</div><div class="cabhead-h"><h2>' + esc(l.name) + '</h2>' + listenBtn('pb:' + l.id + ':intro', 'Listen: ' + l.name) + '</div>' +
+    '<article class="pbdetail">' + pbPic(l.id, 'pbdetail-img') + '<div class="eyebrow">' + esc(l.group) + '</div><div class="cabhead-h"><h2>' + esc(l.name) + '</h2>' + listenBtn('pb:' + l.id + ':intro', 'Listen: ' + l.name) + '</div>' +
     '<p class="pblede" data-lkey="pb:' + esc(l.id) + ':intro">' + esc(l.short) + '</p>' +
     sec('day', 'What a day looks like', l.day) + sec('paid', 'How you get paid', l.paid) + sec('start', 'How to start this week', l.start) +
     (l.say ? '<section class="pbsec sayline" data-lkey="pb:' + esc(l.id) + ':say"><div class="cabhead-h"><h3>What to say</h3>' + listenBtn('pb:' + l.id + ':say', 'Listen: what to say') + '</div><blockquote>“' + esc(l.say) + '”</blockquote></section>' : '') +
     (l.licence ? '<p class="pblicence"><b>Rules to check:</b> ' + esc(l.licence) + '</p>' : '') +
-    (places.length ? '<section class="pbsec"><h3>Places on the atlas to start with</h3><div class="pbplaces">' + places.map(b => '<button class="chip" data-cab="showbiz" data-id="' + esc(b.id) + '">' + esc(b.name) + '<span class="n">' + esc(b.town) + '</span></button>').join('') + '</div></section>' : '') +
+    (places.length ? '<section class="pbsec"><h3>Places on the atlas to start with</h3><div class="pbplaces">' + places.map(b => '<button class="chip vplace" data-cab="showbiz" data-id="' + esc(b.id) + '">' + placePic(b, 'vplace-img') + '<span>' + esc(b.name) + '<span class="n">' + esc(b.town) + '</span></span></button>').join('') + '</div></section>' : '') +
     (l.site === 'seekers' ? '<p class="cabfoot">This line lives mainly in <a href="https://mhccog.github.io/seekers-cabinet/">The Seekers\' Cabinet</a>, with quests, gatherings and pairings.</p>' : '') +
     '<label class="switchrow"><input type="checkbox" class="switch" data-cab="tried" data-id="' + esc(l.id) + '"' + (tried[l.id] ? ' checked' : '') + '><span>I have tried this</span></label>' +
     '</article>';

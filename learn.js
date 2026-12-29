@@ -96,7 +96,7 @@ function learnBlock(c) {
     if (sl.id === 'money' && T.weak && bl.length) content = `<p class="weaknote">Treat these figures as estimates. The evidence is thinnest for ${esc(T.weak)}.</p>` + content;
     if (sl.id === 'say') content += `<p class="wibrow"><a class="wib" href="${esc(wibUrl())}" target="_blank" rel="noopener">Who I’m Becoming ↗</a></p>`;
     return `<section class="lslot" data-lkey="learn:${esc(c.id)}:${esc(sl.id)}">
-      <div class="lslot-h"><h4 class="lslot-t">${esc(sl.title)}</h4>${listenBtn(`learn:${c.id}:${sl.id}`, 'Listen: ' + sl.title)}</div>
+      <div class="lslot-h">${learnPic(sl.id)}<h4 class="lslot-t">${esc(sl.title)}</h4>${listenBtn(`learn:${c.id}:${sl.id}`, 'Listen: ' + sl.title)}</div>
       <div class="lslot-b">${content}</div></section>`;
   }).join('');
   const mix = T.mix || {}, srcs = T.sources || [];
@@ -120,7 +120,8 @@ function srcText(s) {
 
 /* ---------- the Learn hub tab ---------- */
 function hsec(key, title, inner, opts = {}) {
-  const head = `<div class="hsec-h"><h3>${esc(title)}</h3>${listenBtn(key, 'Listen: ' + title)}</div>`;
+  const hk = { 'hub:map': 'overview', 'hub:types': 'players', 'hub:path': 'future', 'hub:needs': 'links', 'hub:intros': 'clients', 'hub:playbook': 'say' }[key];
+  const head = `<div class="hsec-h">${hk ? learnPic(hk) : ''}<h3>${esc(title)}</h3>${listenBtn(key, 'Listen: ' + title)}</div>`;
   if (opts.fold) return `<details class="hsec fold" data-lkey="${key}" ${opts.open ? 'open' : ''}><summary>${head}<span class="chev" aria-hidden="true"></span></summary><div class="hsec-b">${inner}</div></details>`;
   return `<section class="hsec" data-lkey="${key}">${head}<div class="hsec-b">${inner}</div></section>`;
 }
@@ -144,9 +145,9 @@ function renderLearn() {
 
   // 1. the ten types + progress
   const typesList = `<p class="hmeta lstate">${nDone} of ${ids.length} types marked done</p>
-    <ul class="tlist">${ids.map(id => { const T = lt(id); return `<li class="${st.types[id] ? 'done' : ''}" style="--c:${esc(lcat(id).color)}">
+    <ul class="tlist vtlist">${ids.map(id => { const T = lt(id); return `<li class="${st.types[id] ? 'done' : ''}" style="--c:${esc(lcat(id).color)}">
       <button type="button" class="tick ${st.types[id] ? 'on' : ''}" data-ldone="${esc(id)}" aria-pressed="${!!st.types[id]}" aria-label="Mark ${esc(tname(id))} as done"></button>
-      ${dot(id)}<span class="tl-n">${esc(tname(id))}</span><span class="tl-m">about ${T.readMin} min<span class="lstate">${st.types[id] ? ', done' : ''}</span></span>${openBtn(id)}</li>`; }).join('')}</ul>`;
+      ${catPic(id, 'tl-pic novoice')}<span class="tl-n">${esc(tname(id))}</span><span class="tl-m">about ${T.readMin} min<span class="lstate">${st.types[id] ? ', done' : ''}</span></span>${openBtn(id)}</li>`; }).join('')}</ul>`;
 
   // 2. learning path
   const path = LEARN.path || [];
@@ -158,7 +159,7 @@ function renderLearn() {
 
   // 3. who needs whom
   const pairs = (H.pairs[LU.needs] || []).slice().sort((a, b) => (a.v === b.v ? 0 : a.v === 'H' ? -1 : 1)).filter(p => lcat(p.to));
-  const chips = ids.map(id => `<button type="button" class="nchip" data-needs="${esc(id)}" aria-pressed="${id === LU.needs}" style="--c:${esc(lcat(id).color)}">${dot(id)}${esc(tname(id))}</button>`).join('');
+  const chips = ids.map(id => `<button type="button" class="nchip vtile vtile-sm" data-needs="${esc(id)}" aria-pressed="${id === LU.needs}" style="--c:${esc(lcat(id).color)}">${catPic(id)}${esc(tname(id))}</button>`).join('');
   const needs = `<div class="nchips" role="group" aria-label="Pick a type">${chips}</div>
     <h4 class="needs-h">${esc(tname(LU.needs))} needs…</h4>
     <ul class="needs">${pairs.map(p => `<li><div class="np"><span class="pn">${dot(p.to)}${esc(tname(p.to))}</span> <span class="pv v-${p.v}">${p.v === 'H' ? 'High value' : 'Medium value'}</span></div>
@@ -208,6 +209,7 @@ function industriesHtml() {
   const row = i => { const ok = indReady(i), d = !!st.ind[i.id], n = indBiz(i.id).length;
     return `<li class="irow ${ok ? 'ready' : 'soon'} ${d ? 'done' : ''}" style="--c:${esc((lcat(i.sector) || {}).color || '#999')}">
       <button type="button" class="tick ${d ? 'on' : ''}" data-idone="${esc(i.id)}" aria-pressed="${d}" aria-label="Mark ${esc(i.title)} as done" ${ok ? '' : 'disabled'}></button>
+      ${catPic(i.sector, 'irow-pic novoice')}
       <button type="button" class="irow-main" data-goind="${esc(i.id)}"><span class="irow-t">${esc(i.title)}</span>${i.scope ? `<span class="irow-s">${esc(i.scope)}</span>` : ''}</button>
       <span class="irow-m">${ok ? `about ${i.readMin} min` : `<span class="researching">${esc(IND.placeholder || 'Researching…')}</span>`}</span>${n ? `<span class="irow-b" title="${n} on the map">${n}</span>` : ''}<span class="chev r" aria-hidden="true"></span></li>`; };
   return `<section class="indhub">
@@ -227,7 +229,7 @@ function primerHtml(I) {
   const bizList = biz.length ? `<section class="p-biz"><h3>On the map (${biz.length})</h3><ul>${biz.map(b => `<li><button type="button" class="p-bizb" data-act="open" data-id="${esc(b.id)}"><b>${esc(b.name)}</b><span>${esc(b.town)}</span></button></li>`).join('')}</ul></section>` : '';
   const nav = `<div class="p-nav">${prev ? `<button type="button" class="p-navb" data-goind="${esc(prev.id)}"><small>Previous</small>‹ ${esc(prev.title)}</button>` : '<span></span>'}${next ? `<button type="button" class="p-navb r" data-goind="${esc(next.id)}"><small>Next</small>${esc(next.title)} ›</button>` : '<span></span>'}</div>`;
   const head = `<button type="button" class="backlink" data-ind-back>‹ Industries</button>
-    <header class="p-head"><div class="p-sector">${indDot(I)}${esc(c.name || '')}</div>
+    <header class="p-head">${catPic(I.sector, 'p-pic novoice')}<div class="p-sector">${indDot(I)}${esc(c.name || '')}</div>
       <h2 class="p-title">${esc(I.title)}</h2>${I.scope ? `<p class="p-scope">${esc(I.scope)}</p>` : ''}
       <p class="p-meta lstate">${ok ? `about ${I.readMin} min` : esc(IND.placeholder || 'Researching…')}${biz.length ? ` · ${biz.length} on the map` : ''}${done ? ' · done' : ''}${ok && I.researched ? `<span class="lstate"> · researched ${esc(I.researched)}</span>` : ''}</p>`;
   if (!ok) return `<article class="primer soon" data-ind="${esc(I.id)}">${head}</header>
@@ -236,7 +238,7 @@ function primerHtml(I) {
   const toc = slots.map(sl => `<button type="button" class="toc-b" data-igo="${esc(sl.id)}">${esc(sl.title)}</button>`).join('');
   const allOpen = slots.every((sl, k) => openOf(sl, k));
   const body = slots.map((sl, k) => { const key = `ind:${I.id}:${sl.id}`;
-    return `<details class="isec" data-lkey="${esc(key)}" data-isec="${esc(sl.id)}" ${openOf(sl, k) ? 'open' : ''}><summary><h3 class="isec-t">${esc(sl.title)}</h3>${listenBtn(key, 'Listen: ' + sl.title)}<span class="chev" aria-hidden="true"></span></summary>
+    return `<details class="isec" data-lkey="${esc(key)}" data-isec="${esc(sl.id)}" ${openOf(sl, k) ? 'open' : ''}><summary>${learnPic(sl.id)}<h3 class="isec-t">${esc(sl.title)}</h3>${listenBtn(key, 'Listen: ' + sl.title)}<span class="chev" aria-hidden="true"></span></summary>
       <div class="isec-b">${lblocks(I.slots[sl.id], tid)}</div></details>`; }).join('');
   const mix = I.mix || {}, srcs = I.sources || [];
   const srcHtml = srcs.length || I.weak ? `<details class="srcs"><summary>Sources <span class="mix">${[mix.high ? mix.high + ' High' : '', mix.med ? mix.med + ' Medium' : '', mix.low ? mix.low + ' Low' : ''].filter(Boolean).join(' · ')}</span></summary>

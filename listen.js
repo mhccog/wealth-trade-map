@@ -9,7 +9,7 @@
   if (!SPEEDS.includes(P.rate)) P.rate = 1;
 
   /* ---------- text extraction: exactly what's written, minus buttons/controls ---------- */
-  const SKIP = 'button, select, input, textarea, svg, a.mini, .relabel, .ed, .learn-n, .tg-n, .tg-done, .links li .x, .cite, .wib, .wibrow, .xopen, .tick, .nchips, .donebtn, .srcs, .pl-chips, .indrow, .lstate, script, style, [hidden]';
+  const SKIP = 'button, select, input, textarea, svg, a.mini, .relabel, .ed, .learn-n, .tg-n, .tg-done, .links li .x, .cite, .wib, .wibrow, .xopen, .tick, .nchips, .donebtn, .srcs, .pl-chips, .indrow, .lstate, script, style, [hidden], .novoice';
   function readText(root) {
     let out = '';
     const walk = n => {

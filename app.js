@@ -113,6 +113,7 @@ async function boot() {
   try { const ir = await fetch('industries.json'); if (ir.ok) IND = await ir.json(); } catch (e) { }
   if (IND.audioBase && (IND.industries || []).some(i => i.ready)) fetch(IND.audioBase + 'manifest.json').then(r => (r.ok ? r.json() : null)).then(j => { PMAN = j; }).catch(() => { });
   render(); fitMapBox(); initMap(); setTimeout(fitMapBox, 300);
+  document.dispatchEvent(new Event('atlas:ready'));
   if (PREVIEW) { setStatus('warn', 'Preview'); $('#savestate').title = 'Preview copy: changes stay on this device and are never saved to your real map'; }
   else if (localStorage.getItem(LS.key)) await pull(true);
   else { setStatus('warn', L('offline')); if (!localStorage.getItem(LS.skip)) askUnlock(); }
@@ -200,15 +201,17 @@ function renderTowns() {
 function renderCats() {
   const counts = {}; for (const b of S.businesses) counts[b.cat] = (counts[b.cat] || 0) + 1;
   $('#cats').innerHTML = `<button class="chip" data-cat="" aria-pressed="${!U.cats.size}"><span data-label="allCats">${esc(L('allCats'))}</span></button>` +
-    [...S.categories.filter(c => c.group === 'Discoveries'), ...S.categories.filter(c => c.group !== 'Discoveries')].map(c => `<button class="chip" style="--c:${c.color}" data-cat="${esc(c.id)}" aria-pressed="${U.cats.has(c.id)}"><i style="background:${c.color}"></i>${esc(c.name)}<span class="n">${counts[c.id] || 0}</span></button>`).join('') +
+    [...S.categories.filter(c => c.group === 'Discoveries'), ...S.categories.filter(c => c.group !== 'Discoveries')].map(c => `<button class="chip vtile" style="--c:${c.color}" data-cat="${esc(c.id)}" aria-pressed="${U.cats.has(c.id)}">${typeof catPic === 'function' ? catPic(c.id) : `<i style="background:${c.color}"></i>`}<span class="vtile-t">${esc(c.name)}</span><span class="n">${counts[c.id] || 0}</span></button>`).join('') +
     `<button class="chip ed" data-act="addcat"><span data-label="addCat">${esc(L('addCat'))}</span></button>`;
 }
 function bizCard(b) {
   const i = S.businesses.indexOf(b), c = cat(b.cat), P = `businesses.${i}`;
   const links = linksOf(b.id);
   const dir = 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(b.name + ', ' + b.address);
-  return `<article class="card ${U.sel === b.id ? 'sel' : ''}" style="--c:${c.color}" data-id="${esc(b.id)}" data-lkey="biz:${esc(b.id)}">
-    <div class="card-top"><h3 data-path="${P}.name">${esc(b.name)}</h3>${listenBtn('biz:' + b.id, 'Listen: ' + b.name)}</div>
+  const hero = typeof cardHero === 'function' ? cardHero(b) : '';
+  return `<article class="card ${U.sel === b.id ? 'sel' : ''} ${hero ? 'has-hero' : ''}" style="--c:${c.color}" data-id="${esc(b.id)}" data-lkey="biz:${esc(b.id)}">
+    ${hero}
+    <div class="card-top">${!hero && typeof placePic === 'function' ? placePic(b, 'vthumb novoice') : ''}<h3 data-path="${P}.name">${esc(b.name)}</h3>${listenBtn('biz:' + b.id, 'Listen: ' + b.name)}</div>
     <div class="meta"><span data-path="${P}.sub">${esc(b.sub)}</span> · ${esc(c.name)} · ${esc(b.town)}</div>
     <p class="note" data-path="${P}.note">${esc(b.note)}</p>
     ${typeof indLink === 'function' ? indLink(b) : ''}
@@ -237,7 +240,7 @@ function listenBtn(key, label, cls = '') {
 function typeGroup(c, ci, list) {
   return `<section class="tgroup" style="--c:${c.color}" data-type="${esc(c.id)}">
     <header class="tg-head">
-      <i class="tg-dot" aria-hidden="true"></i>
+      ${typeof catPic === 'function' && V_CATS.includes(c.id) ? catPic(c.id, 'tg-pic novoice') : '<i class="tg-dot" aria-hidden="true"></i>'}
       <h2 class="tg-name"><span data-path="categories.${ci}.name">${esc(c.name)}</span></h2>
       <span class="tg-n">${list.length}</span>
       ${lt(c.id) ? `<button type="button" class="playall sm" data-playall="${esc(c.id)}" aria-label="Play all learning for ${esc(c.name)}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5v14l12-7L7 5Z"/></svg><span>Play all</span></button>` : ''}
@@ -269,10 +272,11 @@ function bulletList(path, arr) {
 function renderAbout() {
   const m = S.meta, counts = {}; for (const b of S.businesses) counts[b.cat] = (counts[b.cat] || 0) + 1;
   const group = g => S.categories.map((c, i) => [c, i]).filter(([c]) => (c.group || 'Products') === g).map(([c, i]) => `
-    <div class="catbox" style="--c:${c.color}"><h3><span data-path="categories.${i}.name">${esc(c.name)}</span><span class="n">${counts[c.id] || 0} places</span></h3>
+    <div class="catbox" style="--c:${c.color}">${typeof catPic === 'function' && V_CATS.includes(c.id) ? catPic(c.id, 'cb-pic novoice') : ''}<h3><span data-path="categories.${i}.name">${esc(c.name)}</span><span class="n">${counts[c.id] || 0} places</span></h3>
     ${bulletList(`categories.${i}.bullets`, c.bullets)}
     <div class="row"><button class="mini" data-act="filtercat" data-cat="${esc(c.id)}">Show these</button><button class="mini ed" data-act="editcat" data-cat="${esc(c.id)}">Colour, group or delete…</button></div></div>`).join('');
   $('#pane-about').innerHTML = `<div class="about">
+    <figure class="vabout-hero novoice"><img src="visuals/atlas-hero.webp" alt="" loading="lazy" decoding="async" width="640" height="640"><figcaption><b>${S.businesses.length}</b> places · <b>${S.categories.length}</b> kinds · <b>${typeof PHOTOS === 'object' ? Object.keys(PHOTOS).filter(id => bizBy(id)).length : 0}</b> real photographs</figcaption></figure>
     <p class="line" data-path="meta.line">${esc(m.line)}</p>
     <section class="asec" data-lkey="about:insight"><div class="asec-h"><h2 data-path="meta.insightTitle">${esc(m.insightTitle)}</h2>${listenBtn('about:insight', 'Listen: ' + m.insightTitle)}</div>${bulletList('meta.insight', m.insight)}</section>
     <section class="asec" data-lkey="about:goal"><div class="asec-h"><h2 data-path="meta.goalTitle">${esc(m.goalTitle)}</h2>${listenBtn('about:goal', 'Listen: ' + m.goalTitle)}</div>${bulletList('meta.goal', m.goal)}</section>
@@ -280,6 +284,7 @@ function renderAbout() {
     <section class="asec" data-lkey="about:services"><div class="asec-h"><h2 data-path="meta.servicesTitle">${esc(m.servicesTitle)}</h2>${listenBtn('about:services', 'Listen: ' + m.servicesTitle)}</div>${group('Services')}</section>
     ${S.categories.some(c => !['Products', 'Services'].includes(c.group || 'Products')) ? `<h2>Other</h2>${S.categories.map((c, i) => [c, i]).filter(([c]) => !['Products', 'Services'].includes(c.group)).map(([c, i]) => `<div class="catbox" style="--c:${c.color}"><h3 data-path="categories.${i}.name">${esc(c.name)}</h3>${bulletList(`categories.${i}.bullets`, c.bullets)}</div>`).join('')}` : ''}
     <div class="row ed" style="margin-top:10px"><button class="btn" data-act="addcat"><span data-label="addCat">${esc(L('addCat'))}</span></button></div>
+    ${typeof creditsHtml === 'function' ? creditsHtml() : ''}
     <p class="foot" data-path="meta.footer">${esc(m.footer)}</p></div>`;
 }
 function renderLinks() {
