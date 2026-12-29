@@ -92,7 +92,7 @@ function renderDiscover() {
   } else {
     h += '<div class="empty nb-empty"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M14 8h30a6 6 0 0 1 6 6v42H20a6 6 0 0 1-6-6V8Z"/><path d="M14 50a6 6 0 0 1 6-6h30"/><path d="M24 20h18M24 28h14"/></svg><p>Your notebook is empty. Every discovery starts with one note.</p></div>';
   }
-  h += '<p class="cabfoot">Quests from clients, gatherings and commissions are kept in <a href="https://mhccog.github.io/legacy-buyers/">The Seekers\' Cabinet</a>.</p>';
+  h += '<p class="cabfoot">Quests from clients, gatherings and commissions are kept in <a href="https://mhccog.github.io/seekers-cabinet/">The Seekers\' Cabinet</a>.</p>';
   pane.innerHTML = h; pane.scrollTop = st;
 }
 const discBy = id => CAB.data && CAB.data.discoveries.find(d => d.id === id);
@@ -168,7 +168,7 @@ function pbDetail(l) {
     (l.say ? '<section class="pbsec sayline" data-lkey="pb:' + esc(l.id) + ':say"><div class="cabhead-h"><h3>What to say</h3>' + listenBtn('pb:' + l.id + ':say', 'Listen: what to say') + '</div><blockquote>“' + esc(l.say) + '”</blockquote></section>' : '') +
     (l.licence ? '<p class="pblicence"><b>Rules to check:</b> ' + esc(l.licence) + '</p>' : '') +
     (places.length ? '<section class="pbsec"><h3>Places on the atlas to start with</h3><div class="pbplaces">' + places.map(b => '<button class="chip" data-cab="showbiz" data-id="' + esc(b.id) + '">' + esc(b.name) + '<span class="n">' + esc(b.town) + '</span></button>').join('') + '</div></section>' : '') +
-    (l.site === 'seekers' ? '<p class="cabfoot">This line lives mainly in <a href="https://mhccog.github.io/legacy-buyers/">The Seekers\' Cabinet</a>, with quests, gatherings and pairings.</p>' : '') +
+    (l.site === 'seekers' ? '<p class="cabfoot">This line lives mainly in <a href="https://mhccog.github.io/seekers-cabinet/">The Seekers\' Cabinet</a>, with quests, gatherings and pairings.</p>' : '') +
     '<label class="switchrow"><input type="checkbox" class="switch" data-cab="tried" data-id="' + esc(l.id) + '"' + (tried[l.id] ? ' checked' : '') + '><span>I have tried this</span></label>' +
     '</article>';
 }

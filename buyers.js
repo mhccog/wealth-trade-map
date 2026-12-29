@@ -212,7 +212,7 @@ function homeHtml() {
     progressHtml() +
     (D.deals.length ? '<section class="bsec"><div class="bsec-h"><h3>Introductions</h3><button class="mini" data-bact="stages">Edit stages</button></div>' + D.deals.slice().reverse().slice(0, 6).map(dealLine).join('') + '</section>' : '') +
     '<p class="bnote">Matches are based on trade and location only. The map does not say whether a business is for sale or what it is worth.</p>' +
-    '<p class="bnote"><a href="https://mhccog.github.io/legacy-buyers/" target="_blank" rel="noopener">Legacy Buyers workspace ›</a> <span class="bmuted">The buyer side: today, pipeline, follow-ups, prospects and sign-ups. Same private buyer list.</span></p>';
+    '<p class="bnote"><a href="https://mhccog.github.io/seekers-cabinet/" target="_blank" rel="noopener">The Seekers&#39; Cabinet ›</a> <span class="bmuted">Quests, seekers, gatherings and commissions.</span></p>';
 }
 function buyerRow(b) {
   const m = matchesForBuyer(b, 99).length;

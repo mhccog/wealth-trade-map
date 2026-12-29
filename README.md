@@ -15,7 +15,7 @@ Formerly **The Wealth Trade Map**. Renamed and restyled on 29 Dec 2026 for disco
 - Learning guides and industry primers, and their recordings, are unchanged.
 - Connections tab stays hidden (`SHOW_CONNECTIONS = false`).
 - The old Buyers tab is gone from view; `buyers.js` was replaced by `discover.js`. The `buyers` Worker document is untouched.
-- Sibling site: The Seekers' Cabinet, https://mhccog.github.io/legacy-buyers/ (quests, people, gatherings, pairings, commissions, enquiries).
+- Sibling site: The Seekers' Cabinet, https://mhccog.github.io/seekers-cabinet/ (quests, people, gatherings, pairings, commissions, enquiries).
 - Backups of the previous version: git tag and branch `backup-before-makeover-20261229` (commit 9acbae9).
 
 ## Worker: cabinet and enquiries
@@ -110,7 +110,7 @@ Base URL: `https://wealth-trade-map-sync.carplay.workers.dev`. Any page on `http
   }
   ```
   `trades[].id` is a category id from `data.json` (`cat`) or an industry id from `industries.json` (`ind`). `businessId` is a business id from the map. Ids are short strings of letters, digits, `-` or `_`.
-- **Legacy Buyers extras (29 Dec 2026):** the standalone [Legacy Buyers](https://mhccog.github.io/legacy-buyers/) workspace uses this same `/buyers` document. A buyer may also carry optional fields: `status` (prospect, contacted, talking, qualified, active), `followUp` (YYYY-MM-DD), `followNote`, `email`, `phone`, `background`, `role` (operator, investor, both), `funding` (self, investors, loan, mixed), `tradesText`, `budgetText`, `plans`, `prospectId`, `website`, `intakeId`, `log` ([{at, text}]). The Worker keeps each of these only when the saved buyer has it, and still drops unknown fields. The Buyers tab here keeps them because it edits a buyer in place (`Object.assign`). The Overview links to Legacy Buyers.
+- **Legacy Buyers extras (29 Dec 2026):** the standalone [Legacy Buyers](https://mhccog.github.io/seekers-cabinet/) workspace uses this same `/buyers` document. A buyer may also carry optional fields: `status` (prospect, contacted, talking, qualified, active), `followUp` (YYYY-MM-DD), `followNote`, `email`, `phone`, `background`, `role` (operator, investor, both), `funding` (self, investors, loan, mixed), `tradesText`, `budgetText`, `plans`, `prospectId`, `website`, `intakeId`, `log` ([{at, text}]). The Worker keeps each of these only when the saved buyer has it, and still drops unknown fields. The Buyers tab here keeps them because it edits a buyer in place (`Object.assign`). The Overview links to Legacy Buyers.
 - **Buyer sign-up inbox (Legacy Buyers sign-up page):** each submission is stored separately under `intake:<id>`.
   - `POST /intake` is public and write-only. Body: `name`, `email`, `consent: true` (required), optional `phone`, `background`, `trades`, `budget`, `locations`, `funding`, `role`, `plans`, and the honeypot `website_confirm` (if filled, the server answers ok and stores nothing). Limits: 20 KB body, field length caps, 3 accepted per visitor per day (`intakeip:<day>:<hash>`, the IP is only stored as a daily salted hash), 40 accepted per day in total (`intakecount:<day>`), 60 waiting in the inbox. Errors: `400 invalid`, `413 too_big`, `429 too_many`/`daily_limit`, `503 inbox_full`.
   - `GET /intake` (passphrase) lists waiting submissions, newest first.

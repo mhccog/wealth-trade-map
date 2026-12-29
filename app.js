@@ -165,7 +165,7 @@ function checkAdditions() {
   const el = $('#banner'); if (!el) return;
   const items = pendingBatches().reduce((n, b) => n + b.items.length, 0);
   if (!items || sessionStorage.getItem('wtm:nobanner')) { el.hidden = true; return; }
-  el.innerHTML = `<span>${items} new places for discovery are ready to add to your atlas: makers, hidden rooms, workshops, places on screen and antique markets. Your edits stay exactly as they are.</span> <button class="mini" data-act="addbatch">Add them</button> <button class="mini" data-act="skipbatch">Not now</button>`;
+  el.innerHTML = `<span>${items} new places ready to add. Your edits stay as they are.</span> <button class="mini" data-act="addbatch">Add them</button> <button class="mini" data-act="skipbatch">Not now</button>`;
   el.hidden = false;
 }
 function addBatches() {
@@ -181,7 +181,7 @@ function render(keepFocus) {
   document.title = S.meta.title || SITE_NAME;
   $$('[data-label]').forEach(el => { el.textContent = L(el.dataset.label); });
   $$('header [data-path]').forEach(el => { el.textContent = getPath(el.dataset.path) ?? ''; });
-  $('#tq').placeholder = L('townSearch');
+  $('#tq').placeholder = mobile() && L('townSearch') === 'Find a town…' ? 'Town…' : L('townSearch');
   $('#btn-edit').setAttribute('aria-pressed', U.editing); $('#btn-edit [data-label]').textContent = U.editing ? L('done') : L('edit');
   $('#btn-edit [data-label]').dataset.label = U.editing ? 'done' : 'edit';
   document.body.classList.toggle('editing', U.editing);
@@ -200,7 +200,7 @@ function renderTowns() {
 function renderCats() {
   const counts = {}; for (const b of S.businesses) counts[b.cat] = (counts[b.cat] || 0) + 1;
   $('#cats').innerHTML = `<button class="chip" data-cat="" aria-pressed="${!U.cats.size}"><span data-label="allCats">${esc(L('allCats'))}</span></button>` +
-    S.categories.map(c => `<button class="chip" style="--c:${c.color}" data-cat="${esc(c.id)}" aria-pressed="${U.cats.has(c.id)}"><i style="background:${c.color}"></i>${esc(c.name)}<span class="n">${counts[c.id] || 0}</span></button>`).join('') +
+    [...S.categories.filter(c => c.group === 'Discoveries'), ...S.categories.filter(c => c.group !== 'Discoveries')].map(c => `<button class="chip" style="--c:${c.color}" data-cat="${esc(c.id)}" aria-pressed="${U.cats.has(c.id)}"><i style="background:${c.color}"></i>${esc(c.name)}<span class="n">${counts[c.id] || 0}</span></button>`).join('') +
     `<button class="chip ed" data-act="addcat"><span data-label="addCat">${esc(L('addCat'))}</span></button>`;
 }
 function bizCard(b) {
