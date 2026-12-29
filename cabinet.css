@@ -222,3 +222,4 @@ input::placeholder,textarea::placeholder{color:#665845;opacity:1}
   .filters .chip{padding:4px 10px;font-size:13.5px;min-height:32px}
 }
 body.editing .relabel{background:#c9a45c;color:#2b2419}
+@media (max-width:820px){.top{align-items:stretch}.actions{justify-content:flex-start}}
