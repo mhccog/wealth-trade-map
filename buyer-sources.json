@@ -1,0 +1,239 @@
+{
+ "version": 1,
+ "checked": "29 Dec 2026",
+ "note": "Public list of places to find buyers for legacy businesses. No personal contact details.",
+ "groups": [
+  {
+   "id": "search",
+   "name": "Search funds & acquisition buyers",
+   "note": "People raising money to buy one established business and run it themselves."
+  },
+  {
+   "id": "mba",
+   "name": "MBA acquisition communities",
+   "note": "Business school groups where future buyers learn how to buy a company."
+  },
+  {
+   "id": "market",
+   "name": "Marketplaces & broker networks",
+   "note": "Places where buyers register and brokers who already know active buyers."
+  },
+  {
+   "id": "heritage",
+   "name": "Heritage, craft & trade bodies",
+   "note": "Where skilled makers, dealers and family firms gather. Good for finding the next owner inside a trade."
+  },
+  {
+   "id": "succession",
+   "name": "Succession routes",
+   "note": "Other ways a business can pass on, such as to its staff."
+  },
+  {
+   "id": "fairs",
+   "name": "Trade fairs & festivals",
+   "note": "Rooms full of makers, brands and trade buyers. Go to listen and meet people."
+  }
+ ],
+ "items": [
+  {
+   "id": "src1",
+   "group": "search",
+   "name": "UK Search Fund Association",
+   "url": "https://www.uksearchfundassociation.org.uk/",
+   "where": "UK",
+   "what": "The body for the UK search fund community. It brings together searchers, investors, lenders and advisers."
+  },
+  {
+   "id": "src2",
+   "group": "search",
+   "name": "Search Funds UK",
+   "url": "https://searchfunds.uk/",
+   "where": "UK",
+   "what": "Practical UK guides for searchers, investors and lenders, with a free weekly email."
+  },
+  {
+   "id": "src3",
+   "group": "search",
+   "name": "Acquisition Entrepreneurs",
+   "url": "https://acquisition-entrepreneurs.com/",
+   "where": "UK",
+   "what": "An open UK community for searchers, investors and acquisition entrepreneurs, with a directory, events and research."
+  },
+  {
+   "id": "src4",
+   "group": "search",
+   "name": "Searchfunder",
+   "url": "https://www.searchfunder.com/",
+   "where": "Global",
+   "what": "An online forum where searchers, independent sponsors and investors post deals, jobs and questions."
+  },
+  {
+   "id": "src5",
+   "group": "search",
+   "name": "Stanford GSB: Search Funds",
+   "url": "https://www.gsb.stanford.edu/experience/about/centers-institutes/ghces/research/search-funds",
+   "where": "Global",
+   "what": "Stanford's search fund research and primer. Useful background before you talk to searchers."
+  },
+  {
+   "id": "src6",
+   "group": "search",
+   "name": "IESE International Search Fund Center",
+   "url": "https://www.iese.edu/entrepreneurship/search-funds/",
+   "where": "Global",
+   "what": "IESE Business School's centre for search funds outside the US and Canada, with studies on international search funds."
+  },
+  {
+   "id": "src7",
+   "group": "mba",
+   "name": "London Business School: Entrepreneurship Through Acquisition",
+   "url": "https://www.london.edu/faculty-and-research/institute-of-entrepreneurship-and-private-capital/opportunities-and-resources/entrepreneurship-through-acquisition",
+   "where": "UK",
+   "what": "LBS teaches an ETA elective on its MBA, EMBA and Sloan programmes."
+  },
+  {
+   "id": "src8",
+   "group": "mba",
+   "name": "Cambridge ETA Club",
+   "url": "https://www.etacambridge.co.uk/",
+   "where": "UK",
+   "what": "A Cambridge student club about entrepreneurship through acquisition, which means buying a business to run it."
+  },
+  {
+   "id": "src9",
+   "group": "mba",
+   "name": "MIT Sloan ETA Club",
+   "url": "https://sloangroups.mit.edu/eta/home/",
+   "where": "Global",
+   "what": "Brings together business owners, investors, advisers and students interested in buying small companies. Runs the yearly ETA@MIT Summit."
+  },
+  {
+   "id": "src10",
+   "group": "market",
+   "name": "BusinessesForSale.com (UK)",
+   "url": "https://uk.businessesforsale.com/",
+   "where": "UK",
+   "what": "A large UK marketplace for businesses for sale. Buyers register there to get alerts."
+  },
+  {
+   "id": "src11",
+   "group": "market",
+   "name": "Daltons Business",
+   "url": "https://www.daltonsbusiness.com/",
+   "where": "UK",
+   "what": "A UK marketplace where people buy and sell businesses."
+  },
+  {
+   "id": "src12",
+   "group": "market",
+   "name": "Business Sale Report",
+   "url": "https://www.business-sale.com/",
+   "where": "UK",
+   "what": "A UK marketplace listing businesses for sale."
+  },
+  {
+   "id": "src13",
+   "group": "market",
+   "name": "iTABB: National Directory of Business Brokers",
+   "url": "https://itabb.org/uk/",
+   "where": "UK",
+   "what": "A UK directory of business brokers and transaction advisers. Brokers often know buyers who are looking."
+  },
+  {
+   "id": "src14",
+   "group": "heritage",
+   "name": "Heritage Crafts",
+   "url": "https://heritagecrafts.org.uk/",
+   "where": "UK",
+   "what": "The national charity that supports traditional craft skills and publishes the Red List of Endangered Crafts."
+  },
+  {
+   "id": "src15",
+   "group": "heritage",
+   "name": "Heritage Crafts: Opportunities",
+   "url": "https://heritagecrafts.org.uk/opportunities/",
+   "where": "UK",
+   "what": "Training and opportunity listings from Heritage Crafts, where makers building a career in a craft can be found."
+  },
+  {
+   "id": "src16",
+   "group": "heritage",
+   "name": "QEST (Queen Elizabeth Scholarship Trust)",
+   "url": "https://www.qest.org.uk/",
+   "where": "UK",
+   "what": "Funds training for craftspeople. Its alumni directory lists scholars, emerging makers and apprentices."
+  },
+  {
+   "id": "src17",
+   "group": "heritage",
+   "name": "Crafts Council",
+   "url": "https://www.craftscouncil.org.uk/",
+   "where": "UK",
+   "what": "The national charity for craft, with events, resources and the Collect art fair."
+  },
+  {
+   "id": "src18",
+   "group": "heritage",
+   "name": "Guild of Master Craftsmen: Find a Craftsman",
+   "url": "https://www.findacraftsman.com/",
+   "where": "UK",
+   "what": "A directory of vetted members of the Guild of Master Craftsmen across many trades."
+  },
+  {
+   "id": "src19",
+   "group": "heritage",
+   "name": "Walpole",
+   "url": "https://www.thewalpole.co.uk/",
+   "where": "UK",
+   "what": "The trade body for British luxury, representing over 250 luxury businesses, with its own events programme."
+  },
+  {
+   "id": "src20",
+   "group": "heritage",
+   "name": "Family Business UK",
+   "url": "https://familybusinessuk.org/",
+   "where": "UK",
+   "what": "A membership movement of family-run business owners, with events and succession guidance."
+  },
+  {
+   "id": "src21",
+   "group": "heritage",
+   "name": "BADA: British Antique Dealers' Association",
+   "url": "https://www.bada.org/",
+   "where": "UK",
+   "what": "A trade association of established British antique dealers."
+  },
+  {
+   "id": "src22",
+   "group": "heritage",
+   "name": "LAPADA: Association of Art & Antiques Dealers",
+   "url": "https://lapada.org/",
+   "where": "UK",
+   "what": "The largest UK trade association of art and antiques dealers, with over 500 members."
+  },
+  {
+   "id": "src23",
+   "group": "succession",
+   "name": "Employee Ownership Association",
+   "url": "https://employeeownership.co.uk/",
+   "where": "UK",
+   "what": "The UK body for employee-owned businesses. Useful when an owner might pass the firm to its staff."
+  },
+  {
+   "id": "src24",
+   "group": "fairs",
+   "name": "London Craft Week",
+   "url": "https://londoncraftweek.com/",
+   "where": "UK",
+   "what": "A yearly festival bringing together over 1,000 makers, designers, brands and galleries."
+  },
+  {
+   "id": "src25",
+   "group": "fairs",
+   "name": "Top Drawer (Olympia London)",
+   "url": "https://www.topdrawer.co.uk/",
+   "where": "UK",
+   "what": "A design-led retail trade show for lifestyle products, where independent brands and retail buyers meet."
+  }
+ ]
+}

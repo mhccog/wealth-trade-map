@@ -40,3 +40,46 @@ The Learn tab now opens with **Industries**: 37 industries, grouped under the 10
 - **Importing primers:** Friday writes `research/industries/NN-slug.md` (NN = the industry number). `python3 scripts/build-industries.py [folder]` rebuilds `industries.json` (add `--check` to preview). Missing files are fine; a file with fewer than 10 of the 12 sections stays "Researching…" and the report says what is missing. Nothing is typed by hand. Then bump `VERSION` in `sw.js` and commit.
 - **Audio for primers:** 37 primers x 2 voices is too much for the git repo, so they are recorded at 32 kbps mono (about 3.6 MB per 15-minute primer per voice; all 37 primers total 83,289 words, about 351 minutes of reading, which comes to roughly 133 MB per voice at 32 kbps, so about 266 MB for both voices) and hosted on a free Cloudflare Pages project, https://wealth-trade-map-audio.pages.dev, not in git. Steps: `python3 scripts/build-audio.py --primers` (only primers that exist **and** are listed in `research/industries/_final.json`, so nothing is recorded while Friday is still deepening it; `--include-provisional` overrides; skips unchanged text by hash; output in git-ignored `audio-primers/`), then `scripts/deploy-primer-audio.sh`. `industries.json` carries the address (`audioBase`). The player and service worker treat it exactly like the local recordings (cache on play only, 206 ranges built by the service worker, device voice if a recording is missing). Cloudflare Pages does not answer Range requests itself, so the very first play on a brand new device, before the service worker has taken control, may fall back to the device voice on Safari; every later visit is fine.
 - **Testing the UI before real primers exist:** `tools/make-ind-fixture.py` writes obviously-fake placeholder primers (never shipped) for `build-industries.py ../work/ind-fixture`, then `tools/p4-test.mjs` (set `FIXTURE=1`) exercises the list, primers, listening, picker, card links and back button. Run `build-industries.py` with no arguments afterwards to restore the real file.
+
+## Buyers tab (private)
+
+The **Buyers** tab is for brokering sales of legacy businesses. The businesses on the map are possible sellers. The tab keeps buyer profiles, matches, introductions and anonymous summaries.
+
+- **Locked without the passphrase.** The tab shows a locked card and the public list **Where to find buyers** (`buyer-sources.json`: 25 real organisations, UK first, links checked 29 Dec 2026). No buyer is seeded.
+- **Buyer profiles:** name, contact, trades wanted (the map's 10 types and 37 industries), budget range in £, locations, whether they would run it day to day, plans to keep the name, craft and staff, funds checked, source and notes. Edit with **Edit**. **Delete buyer** asks for confirmation first.
+- **Matches, both ways:** a buyer lists its best-fitting businesses, and each business card has a quiet **Buyers** fold (only when unlocked) listing its best-fitting buyers. Each match gives a short reason. Matching uses only trade (same industry, same type, or a related trade in the same type) and location (same town, same area, or "anywhere in the UK"). The map has no sale status or valuations, so a match never means a business is for sale. In **Sale notes** you can privately mark a business as open to selling, with an asking price and a note.
+- **Introductions:** shortlist a match, then move it through the stages Shortlisted, Fee agreed, Confidentiality agreement, Introduced, Closed. Stages can be renamed, reordered, added or removed (**Edit stages**). The Overview opens with one next step and a calm count per stage.
+- **Anonymous summary:** a one-page summary of a business with the name, address, phone and website left out. Location starts as "United Kingdom". Every field can be edited. **Copy text** or **Print / save as PDF**. A reminder asks you to get the owner's permission, and there is a permission tick.
+- **Listen:** buyer profiles, introductions, summaries, the overview and the sources list have the small listen button. They use the existing player. Private text is never recorded, so it is read by the device voice (or the chosen device voice).
+- **Connections tab hidden:** `SHOW_CONNECTIONS` at the top of `app.js` is `false`. The Connections tab, the Connect buttons and the connection lists on cards are hidden. The connection data and code are untouched. Set it to `true` to bring them back.
+
+### Buyer storage API (shared with a future standalone buyers site)
+
+Base URL: `https://wealth-trade-map-sync.carplay.workers.dev`. Any page on `https://mhccog.github.io` (the allowed origin) can use it, including a future buyers site at `mhccog.github.io/<name>/`.
+
+- **Auth:** send the passphrase in the `X-App-Key` header on **every** request, reads included. Missing or wrong passphrase: `401 {"error":"bad_passphrase"}`. A browser origin other than the allowed one: `403`.
+- **Storage:** Cloudflare KV key `buyers`, separate from the map document (`doc`). Buyer data is never written to `data.json`, the map document, git or recorded audio.
+- `GET /buyers` returns `{ "schema": 1, "data": BuyersDoc, "rev": n, "savedAt": iso|null }`. Before anything is saved, `rev` is 0 and `data` is empty.
+- `PUT /buyers` with body `{ "baseRev": n, "data": BuyersDoc, "device": "optional" }` returns `{ "ok": true, "rev": n+1, "savedAt": iso }`.
+  - `baseRev` must equal the current `rev`, otherwise the server answers `409 { "error": "stale", "rev", "data", "savedAt" }` with the newer copy, so an old copy never overwrites a newer one. The app then asks whether to use the newer version or keep this device's version.
+  - Missing `baseRev`: `400 need_baseRev`. Bad shape: `400 bad_shape`. Over 1.5 MB: `413`.
+  - The server keeps only known fields and trims lengths. Every 10th save, or a save after 6 hours, snapshots the previous version as `buyersbak:<savedAt>` for 90 days.
+  - KV is eventually consistent, so two writes within about a minute could still race. The rev check covers normal use across devices.
+- **BuyersDoc:**
+  ```
+  {
+    "buyers": [ { "id", "name", "contact", "trades": [ { "kind": "cat"|"ind", "id" } ],
+                 "budgetMin": number|null, "budgetMax": number|null, "locations": [string],
+                 "runsDayToDay": ""|"yes"|"no"|"maybe", "keepName": ..., "keepCraft": ..., "keepStaff": ...,
+                 "fundsChecked": boolean, "source", "notes", "createdAt", "updatedAt" } ],
+    "deals":  [ { "id", "buyerId", "businessId", "stage": stageId, "note",
+                 "history": [ { "stage", "at" } ], "createdAt", "updatedAt" } ],
+    "stages": [ { "id", "name" } ],            // default: shortlisted, fee, nda, introduced, closed
+    "sale":   { businessId: { "open": boolean, "askingPrice": number|null, "note", "updatedAt" } },
+    "summaries": { businessId: { "fields": { "headline", "trade", "location", "about", "known", "asking", "looking" },
+                                "permission": boolean, "updatedAt" } }
+  }
+  ```
+  `trades[].id` is a category id from `data.json` (`cat`) or an industry id from `industries.json` (`ind`). `businessId` is a business id from the map. Ids are short strings of letters, digits, `-` or `_`.
+- **Reserved:** KV key `buyers-intake` is set aside for a later public buyer sign-up form (a separate write-only inbox). It is not built yet, and nothing reads or writes it.
+- Offline copy on the device: `localStorage` key `wtm:buyers`, deleted when the passphrase is forgotten on that device.

@@ -15,6 +15,7 @@ let SHIPPED = null;         // the data.json that came with the site (new batche
 const PREVIEW = /\.pages\.dev$/.test(location.hostname) || /[?&]preview=1\b/.test(location.search);   // preview copies never read or write the saved data
 let LEARN = { slots: [], types: {} }; const LEARN_OPEN = new Set();
 let IND = { industries: [], subs: {} }, PMAN = null;   // Industries (industries.json) and the manifest of the recorded primers
+const SHOW_CONNECTIONS = false;   // Connections tab hidden (29 Dec 2026). Set true to bring the tab back; data and code are kept.
 const device = localStorage.getItem(LS.dev) || (() => { const d = (mobile() ? 'phone-' : 'computer-') + uid(); localStorage.setItem(LS.dev, d); return d; })();
 
 /* ---------------- helpers on data ---------------- */
@@ -153,7 +154,7 @@ function render(keepFocus) {
   $('#btn-edit').setAttribute('aria-pressed', U.editing); $('#btn-edit [data-label]').textContent = U.editing ? L('done') : L('edit');
   $('#btn-edit [data-label]').dataset.label = U.editing ? 'done' : 'edit';
   document.body.classList.toggle('editing', U.editing);
-  renderTowns(); renderCats(); renderList(); renderAbout(); renderLinks(); renderLearn(); checkAdditions(); renderCounts(); applyEditable(); addRelabels(); renderMap(); renderConnectBar();
+  renderTowns(); renderCats(); renderList(); renderAbout(); renderLinks(); renderLearn(); if (typeof renderBuyers === 'function') renderBuyers(); $$('[data-connections]').forEach(el => el.hidden = !SHOW_CONNECTIONS); if (!SHOW_CONNECTIONS && U.tab === 'links') U.tab = 'list'; checkAdditions(); renderCounts(); applyEditable(); addRelabels(); renderMap(); renderConnectBar();
   $('.main').dataset.tab = U.tab; $$('.bottomnav button').forEach(b => b.classList.toggle('on', b.dataset.tab === U.tab));
 }
 function renderCounts() { $('#count').textContent = visible().length; $('#lcount').textContent = S.connections.length || ''; }
@@ -193,9 +194,10 @@ function bizCard(b) {
       ${b.phone ? `<a class="mini" href="tel:${esc(b.phone.replace(/[^+\d]/g, ''))}"><span data-label="call">${esc(L('call'))}</span></a>` : ''}
       <a class="mini" href="${dir}" target="_blank" rel="noopener"><span data-label="directions">${esc(L('directions'))}</span></a>
       <button class="mini" data-act="show" data-id="${esc(b.id)}"><span data-label="showOnMap">${esc(L('showOnMap'))}</span></button>
-      <button class="mini" data-act="connect" data-id="${esc(b.id)}">↔ <span data-label="connect">${esc(L('connect'))}</span></button>
+      ${SHOW_CONNECTIONS ? `<button class="mini" data-act="connect" data-id="${esc(b.id)}">↔ <span data-label="connect">${esc(L('connect'))}</span></button>` : ''}
     </div>
-    ${links.length ? `<ul class="links">${links.map(l => { const o = bizBy(l.a === b.id ? l.b : l.a); const li = S.connections.indexOf(l); return `<li>↔ <b>${esc(o ? o.name : '?')}</b> <span data-path="connections.${li}.note">${esc(l.note || '')}</span><button class="x" title="Remove connection" data-act="dellink" data-link="${esc(l.id)}">×</button></li>`; }).join('')}</ul>` : ''}
+    ${typeof buyersOnCard === 'function' ? buyersOnCard(b) : ''}
+    ${SHOW_CONNECTIONS && links.length ? `<ul class="links">${links.map(l => { const o = bizBy(l.a === b.id ? l.b : l.a); const li = S.connections.indexOf(l); return `<li>↔ <b>${esc(o ? o.name : '?')}</b> <span data-path="connections.${li}.note">${esc(l.note || '')}</span><button class="x" title="Remove connection" data-act="dellink" data-link="${esc(l.id)}">×</button></li>`; }).join('')}</ul>` : ''}
   </article>`;
 }
 function listenBtn(key, label, cls = '') {
@@ -333,7 +335,7 @@ function pick(id, fromMap) {
   $$('.card.sel').forEach(c => c.classList.remove('sel')); const card = $(`.card[data-id="${CSS.escape(id)}"]`); if (card) card.classList.add('sel');
   if (mapReady) {
     popup?.remove();
-    popup = new maplibregl.Popup({ offset: 10, maxWidth: '260px' }).setLngLat([b.lng, b.lat]).setHTML(`<h3>${esc(b.name)}</h3><div class="meta">${esc(b.sub)} · ${esc(b.town)}</div><div style="display:flex;gap:6px;flex-wrap:wrap"><button class="mini" data-act="open" data-id="${esc(b.id)}">Open card</button><button class="mini" data-act="connect" data-id="${esc(b.id)}">↔ ${esc(L('connect'))}</button>${b.url ? `<a class="mini go" href="${esc(b.url)}" target="_blank" rel="noopener">${esc(L('website'))}</a>` : ''}</div>`).addTo(map);
+    popup = new maplibregl.Popup({ offset: 10, maxWidth: '260px' }).setLngLat([b.lng, b.lat]).setHTML(`<h3>${esc(b.name)}</h3><div class="meta">${esc(b.sub)} · ${esc(b.town)}</div><div style="display:flex;gap:6px;flex-wrap:wrap"><button class="mini" data-act="open" data-id="${esc(b.id)}">Open card</button>${SHOW_CONNECTIONS ? `<button class="mini" data-act="connect" data-id="${esc(b.id)}">↔ ${esc(L('connect'))}</button>` : ''}${b.url ? `<a class="mini go" href="${esc(b.url)}" target="_blank" rel="noopener">${esc(L('website'))}</a>` : ''}</div>`).addTo(map);
     if (!fromMap) map.flyTo({ center: [b.lng, b.lat], zoom: Math.max(map.getZoom(), 12), duration: 900 });
   }
   if (!fromMap && card && !mobile()) card.scrollIntoView({ block: 'nearest', behavior: 'smooth' });

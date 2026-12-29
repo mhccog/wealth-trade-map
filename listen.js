@@ -53,6 +53,12 @@
       const el = $(`.hsec[data-lkey="${CSS.escape(key)}"]`); if (!el) return null;
       return { key, title: $('h3', el).textContent.trim(), sub: 'Learn', lines: readText(el), el };
     }
+    if (kind === 'buyers' || kind === 'buyer' || kind === 'deal' || kind === 'summary' || kind === 'salebiz') {
+      const el = $(`[data-lkey="${CSS.escape(key)}"]`); if (!el) return null;
+      const h = $('h2', el);
+      const titles = { sources: 'Where to find buyers', home: 'Buyers overview' };
+      return { key, title: h ? h.textContent.trim() : (titles[a] || (kind === 'summary' ? 'Anonymous summary' : 'Buyers')), sub: 'Buyers (private)', lines: readText(el), el };
+    }
     return null;
   }
   // split into sentence-sized pieces (iOS Safari can stall on long utterances)
@@ -77,6 +83,7 @@
     if (kind === 'about') return $$('.asec[data-lkey]').map(e => e.dataset.lkey);
     if (kind === 'ind') return indKeys(a);
     if (kind === 'hub') return $$('#pane-learn .hsec[data-lkey]').map(e => e.dataset.lkey);
+    if (kind === 'buyers' || kind === 'buyer' || kind === 'deal' || kind === 'summary' || kind === 'salebiz') return [key];
     return [key];
   }
   function typeKeys(cid) { return (LEARN.slots || []).map(s => `learn:${cid}:${s.id}`); }
