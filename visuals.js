@@ -1,5 +1,5 @@
 /* The Curiosity Atlas: visuals.
-   Created illustrations (collector's-notebook style) for categories, the Playbook and learning sections,
+   Created illustrations (two-colour linocut prints, bottle-green ink on parchment, drawn in code) for categories, the Playbook and learning sections,
    plus genuine, openly licensed photographs of real named places (credits in visuals/photos.json).
    A place without a photo shows its category illustration, marked as an illustration, never as the place itself.
    Everything added here is marked .novoice, so the text the Listen player reads (and the recordings matched to it) stays exactly as before. */
