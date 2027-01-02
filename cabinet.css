@@ -223,3 +223,15 @@ input::placeholder,textarea::placeholder{color:#665845;opacity:1}
 }
 body.editing .relabel{background:#c9a45c;color:#2b2419}
 @media (max-width:820px){.top{align-items:stretch}.actions{justify-content:flex-start}}
+
+/* Field notes and Playbook hidden: spread the remaining navigation evenly */
+@media (min-width:821px){
+  body.fewer-tabs .tabs{display:flex;align-self:stretch;gap:4px;padding:0}
+  body.fewer-tabs .tabs .tab{flex:1 1 0;min-width:0;padding:11px 6px;text-align:center}
+}
+@media (max-width:820px){
+  body.fewer-tabs .bottomnav{padding-left:8px;padding-right:8px;gap:4px;box-shadow:0 -3px 12px rgba(43,36,25,.06)}
+  body.fewer-tabs .bottomnav button{flex:1 1 0;min-width:0;min-height:48px;justify-content:center;font-size:12px;gap:3px;border-radius:8px}
+  body.fewer-tabs .bottomnav button.on{background:rgba(31,74,66,.08)}
+  body.mobile-about .bottomnav .nav-about{display:flex!important}
+}

@@ -56,7 +56,7 @@ function creditsHtml() {
   const ids = Object.keys(PHOTOS).filter(id => bizBy(id));
   if (!ids.length) return '';
   return `<details class="asec fold vcredits novoice"><summary><div class="asec-h"><h2>Picture credits</h2></div><span class="chev" aria-hidden="true"></span></summary>
-    <div class="hsec-b"><p class="vnote">Photographs show the real places and come from Wikimedia Commons, under the licences below. The category, Playbook and learning pictures are illustrations made for the atlas.</p>
+    <div class="hsec-b"><p class="vnote">Photographs show the real places and come from Wikimedia Commons, under the licences below. ${SHOW_PLAYBOOK ? 'The category, Playbook and learning pictures' : 'The category and learning pictures'} are illustrations made for the atlas.</p>
     <ul class="vclist">${ids.map(id => { const p = PHOTOS[id]; return `<li><b>${esc(bizBy(id).name)}</b>: ${esc(p.a)}, <a href="${esc(p.lu || p.s)}" target="_blank" rel="noopener">${esc(p.l)}</a>, <a href="${esc(p.s)}" target="_blank" rel="noopener">Wikimedia Commons</a></li>`; }).join('')}</ul></div></details>`;
 }
 
@@ -74,6 +74,7 @@ const V_ROUNDS = [
 const VR = { i: 0, picked: null, score: 0, order: {} };
 function roundName(r, id) { if (!S) return ''; if (r.names) { const l = pbBy(id); return l ? l.name : id; } const b = bizBy(id); return b ? b.name : id; }
 function roundsHtml() {
+  if (!SHOW_PLAYBOOK) return '';
   const n = V_ROUNDS.length;
   if (!S) { document.addEventListener('atlas:ready', () => { if (typeof renderPlaybook === 'function') renderPlaybook(); }, { once: true }); return ''; }
   if (VR.i >= n) return `<section class="vrounds novoice" id="vrounds"><div class="eyebrow">Optional picture rounds</div><h3>Rounds finished</h3><p>You placed ${VR.score} of ${n} pictures.</p><button type="button" class="btn" data-vr="again">Play again</button></section>`;

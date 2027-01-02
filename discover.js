@@ -82,7 +82,7 @@ function discNext(list) {
   return { t: 'Log what you find next', d: 'You have ' + list.length + (list.length === 1 ? ' find' : ' finds') + ' in your notebook.', a: 'add', l: 'Log a find' };
 }
 function renderDiscover() {
-  const pane = $('#pane-notes'); if (!pane) return;
+  const pane = $('#pane-notes'); if (!pane || !SHOW_FIELD_NOTES) return;
   if (!cabKey()) { pane.innerHTML = discLockedHtml(); return; }
   if (!CAB.data) { cabLoadLocal(); if (!CAB.data) CAB.data = emptyCab(); if (!CAB.loaded) cabPull(true); }
   const st = pane.scrollTop;
@@ -154,7 +154,7 @@ async function loadPlaybook() { try { const r = await fetch('playbook.json'); if
 const pbBy = id => (PLAYBOOK.lines || []).find(l => l.id === id);
 function pbTried() { try { return JSON.parse(localStorage.getItem('ca:tried') || '{}'); } catch (e) { return {}; } }
 function renderPlaybook() {
-  const pane = $('#pane-play'); if (!pane) return;
+  const pane = $('#pane-play'); if (!pane || !SHOW_PLAYBOOK) return;
   const st = pane.scrollTop;
   if (CAB.play && pbBy(CAB.play)) { pane.innerHTML = pbDetail(pbBy(CAB.play)); pane.scrollTop = 0; return; }
   const lines = PLAYBOOK.lines || [];
@@ -193,6 +193,7 @@ function pbDetail(l) {
 document.addEventListener('click', async e => {
   const t = e.target.closest('[data-cab]'); if (!t) return;
   const a = t.dataset.cab, id = t.dataset.id;
+  if ((a === 'pb' || a === 'pbback') ? !SHOW_PLAYBOOK : !SHOW_FIELD_NOTES) return;
   if (a === 'unlock') { askUnlock('Enter your passphrase to open your private field notes.'); return; }
   if (a === 'add') { discForm(null); return; }
   if (a === 'open') { CAB.open = id; renderDiscover(); $('#pane-notes').scrollTop = 0; return; }
@@ -214,7 +215,7 @@ document.addEventListener('change', e => {
 });
 // Card button: log a find about this place
 document.addEventListener('click', e => {
-  const t = e.target.closest('[data-logfind]'); if (!t) return;
+  const t = e.target.closest('[data-logfind]'); if (!t || !SHOW_FIELD_NOTES) return;
   const b = bizBy(t.dataset.logfind); if (!b) return;
   if (!cabKey()) { askUnlock('Enter your passphrase to keep private field notes.'); return; }
   if (!CAB.data) { cabLoadLocal(); if (!CAB.data) CAB.data = emptyCab(); }
@@ -222,5 +223,5 @@ document.addEventListener('click', e => {
   discForm(null, { title: b.name, place: b.name, town: b.town, country: b.country || '', businessId: b.id, kind: map[b.cat] || 'place', source: b.url || '' });
 });
 addEventListener('storage', e => { if (e.key === LS.key) { if (!e.newValue) cabForget(); renderDiscover(); } });
-document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible' && cabKey()) cabPull(); });
-loadPlaybook();
+document.addEventListener('visibilitychange', () => { if (SHOW_FIELD_NOTES && document.visibilityState === 'visible' && cabKey()) cabPull(); });
+if (SHOW_PLAYBOOK) loadPlaybook();

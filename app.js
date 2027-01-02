@@ -16,7 +16,53 @@ const PREVIEW = /\.pages\.dev$/.test(location.hostname) || /[?&]preview=1\b/.tes
 let LEARN = { slots: [], types: {} }; const LEARN_OPEN = new Set();
 let IND = { industries: [], subs: {} }, PMAN = null;   // Industries (industries.json) and the manifest of the recorded primers
 const SHOW_CONNECTIONS = false;
+const SHOW_FIELD_NOTES = false;    // Field notes hidden (2 Jan 2027). Set true to bring the tab and "Log a find here" back; data and code are kept.
+const SHOW_PLAYBOOK = false;       // Playbook hidden (2 Jan 2027). Set true to bring the tab and picture puzzles back; data and code are kept.
 const SITE_NAME = 'The Curiosity Atlas';   // Connections tab hidden (29 Dec 2026). Set true to bring the tab back; data and code are kept.
+
+function hiddenTab(t) {
+  return (t === 'notes' && !SHOW_FIELD_NOTES) || (t === 'play' && !SHOW_PLAYBOOK) || (t === 'links' && !SHOW_CONNECTIONS);
+}
+function routeTab(value) {
+  let s = String(value || '');
+  try { s = decodeURIComponent(s); } catch (e) { }
+  s = s.toLowerCase().replace(/^[#/!]+/, '').replace(/^(?:tab|view)=/, '').split(/[/?=&]/)[0];
+  if (['notes', 'note', 'field-notes', 'fieldnotes', 'field_notes', 'field notes', 'pane-notes', 'discoveries'].includes(s)) return 'notes';
+  if (['play', 'playbook', 'pane-play', 'pb', 'vrounds', 'picture-rounds'].includes(s)) return 'play';
+  if (['links', 'connections'].includes(s)) return 'links';
+  return null;
+}
+function clearHiddenRoutes() {
+  const url = new URL(location.href); let found = false;
+  if (hiddenTab(routeTab(location.hash))) { url.hash = ''; found = true; }
+  for (const p of ['tab', 'view']) if (hiddenTab(routeTab(url.searchParams.get(p)))) { url.searchParams.delete(p); found = true; }
+  let state = null;
+  try { state = history.state; } catch (e) { }
+  if (state && typeof state === 'object' && (hiddenTab(routeTab(state.tab)) || hiddenTab(routeTab(state.view)))) {
+    state = { ...state }; delete state.tab; delete state.view; found = true;
+  }
+  if (found) {
+    U.tab = mobile() ? 'map' : 'list';
+    try { history.replaceState(state, '', url.pathname + url.search + url.hash); } catch (e) { }
+  }
+  return found;
+}
+function applyFeatureFlags() {
+  for (const [t, show] of [['notes', SHOW_FIELD_NOTES], ['play', SHOW_PLAYBOOK]]) {
+    $$('button[data-tab="' + t + '"]').forEach(el => el.hidden = !show);
+    const pane = $('#pane-' + t); if (pane) pane.hidden = !show;
+  }
+  document.body.classList.toggle('fewer-tabs', !SHOW_FIELD_NOTES || !SHOW_PLAYBOOK);
+  document.body.classList.toggle('mobile-about', !SHOW_FIELD_NOTES && !SHOW_PLAYBOOK);
+  const desc = $('meta[name="description"]');
+  if (desc) {
+    const extra = [SHOW_FIELD_NOTES ? 'field notes' : '', SHOW_PLAYBOOK ? 'a playbook for discovery-led connecting' : ''].filter(Boolean);
+    desc.content = "A collector's atlas of makers, hidden rooms, workshops, places on screen and antique markets" + (extra.length ? ', with ' + extra.join(' and ') : '.');
+  }
+}
+applyFeatureFlags();
+clearHiddenRoutes();
+for (const ev of ['hashchange', 'popstate', 'pageshow']) addEventListener(ev, () => { if (clearHiddenRoutes()) setTab(U.tab); });
 const device = localStorage.getItem(LS.dev) || (() => { const d = (mobile() ? 'phone-' : 'computer-') + uid(); localStorage.setItem(LS.dev, d); return d; })();
 
 /* ---------------- helpers on data ---------------- */
@@ -103,6 +149,7 @@ function normalise(d) {
   return d;
 }
 async function boot() {
+  clearHiddenRoutes();
   let shipped = null;
   try { shipped = await (await fetch('data.json', { cache: 'no-store' })).json(); } catch (e) { }
   const local = JSON.parse(localStorage.getItem(LS.local) || 'null');
@@ -159,7 +206,8 @@ function findExtras(b) {
   const bits = [];
   if (b.visit) bits.push(`<div class="fvisit"><b>Visiting</b> ${esc(b.visit)}</div>`);
   if (b.source || b.checked) bits.push(`<div class="fsrc">${b.source ? `Source: <a href="${esc(b.source)}" target="_blank" rel="noopener">${esc(String(b.source).replace(/^https?:\/\/(www\.)?/, '').split('/')[0])}</a>` : ''}${b.checked ? `${b.source ? ' · ' : ''}checked ${esc(b.checked)}` : ''}${b.country && !['England', 'Scotland', 'Wales', 'Northern Ireland'].includes(b.country) ? ` · ${esc(b.country)}` : ''}</div>`);
-  bits.push(`<div class="row flog"><button class="mini logfind" data-logfind="${esc(b.id)}">✎ Log a find here</button></div>`);
+  if (SHOW_FIELD_NOTES) bits.push(`<div class="row flog"><button class="mini logfind" data-logfind="${esc(b.id)}">✎ Log a find here</button></div>`);
+  if (!bits.length) return '';
   return `<div class="fextra">${bits.join('')}</div>`;
 }
 function checkAdditions() {
@@ -186,7 +234,7 @@ function render(keepFocus) {
   $('#btn-edit').setAttribute('aria-pressed', U.editing); $('#btn-edit [data-label]').textContent = U.editing ? L('done') : L('edit');
   $('#btn-edit [data-label]').dataset.label = U.editing ? 'done' : 'edit';
   document.body.classList.toggle('editing', U.editing);
-  renderTowns(); renderCats(); renderList(); renderAbout(); renderLinks(); renderLearn(); if (typeof renderDiscover === 'function') renderDiscover(); if (typeof renderPlaybook === 'function') renderPlaybook(); $$('[data-connections]').forEach(el => el.hidden = !SHOW_CONNECTIONS); if (!SHOW_CONNECTIONS && U.tab === 'links') U.tab = 'list'; checkAdditions(); renderCounts(); applyEditable(); addRelabels(); renderMap(); renderConnectBar();
+  renderTowns(); renderCats(); renderList(); renderAbout(); renderLinks(); renderLearn(); if (typeof renderDiscover === 'function') renderDiscover(); if (typeof renderPlaybook === 'function') renderPlaybook(); $$('[data-connections]').forEach(el => el.hidden = !SHOW_CONNECTIONS); if (!SHOW_CONNECTIONS && U.tab === 'links') U.tab = 'list'; if (hiddenTab(U.tab)) U.tab = mobile() ? 'map' : 'list'; applyFeatureFlags(); checkAdditions(); renderCounts(); applyEditable(); addRelabels(); renderMap(); renderConnectBar();
   $('.main').dataset.tab = U.tab; $$('.bottomnav button').forEach(b => b.classList.toggle('on', b.dataset.tab === U.tab));
 }
 function renderCounts() { $('#count').textContent = visible().length; $('#lcount').textContent = S.connections.length || ''; }
@@ -381,7 +429,7 @@ function pick(id, fromMap) {
 }
 function fitMapBox() { const w = $('.mapwrap'); if (!mobile()) { w.style.height = ''; return; } const top = w.getBoundingClientRect().top + scrollY; const nav = $('.bottomnav').offsetHeight || 60; w.style.height = Math.max(300, innerHeight - top - nav) + 'px'; map && map.resize(); }
 addEventListener('resize', () => setTimeout(fitMapBox, 50));
-function setTab(t) { U.tab = t; scrollTo(0, 0); setTimeout(fitMapBox, 10); $('.main').dataset.tab = t; $$('.bottomnav button').forEach(b => b.classList.toggle('on', b.dataset.tab === t)); if (map) setTimeout(() => map.resize(), 30); }
+function setTab(t) { if (hiddenTab(t) || hiddenTab(routeTab(t))) t = mobile() ? 'map' : 'list'; U.tab = t; scrollTo(0, 0); setTimeout(fitMapBox, 10); $('.main').dataset.tab = t; $$('.bottomnav button').forEach(b => b.classList.toggle('on', b.dataset.tab === t)); if (map) setTimeout(() => map.resize(), 30); }
 
 /* ---------------- connections ---------------- */
 function startConnect(id) { U.connectFrom = id; popup?.remove(); renderConnectBar(); toast('Now tap the second place, on the map or in the list'); }
